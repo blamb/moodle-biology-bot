@@ -99,6 +99,10 @@ lti.setup(
       sameSite: 'None', // required for cross-site iframe launch
     },
     devMode: false, // we ARE on HTTPS via ngrok, so leave this off
+    // ltijs defaults to 10s between Moodle signing the id_token and us
+    // validating it. Slow student connections and small Moodle/Railway clock
+    // skew blow past that (TOKEN_TOO_OLD); 60s is still single-use via nonce.
+    tokenMaxAge: 60,
     // Routes default to: appRoute='/', loginRoute='/login', keysetRoute='/keys',
     // dynRegRoute='/register'.
     dynReg: {
@@ -242,9 +246,31 @@ lti.onConnect(async (token: IdToken, req, res) => {
 
 lti.onInvalidToken((req, res) => {
   // ltijs calls this with just (req, res) — different from onConnect's signature.
+  // The real reason (e.g. MISSING_VALIDATION_COOKIE, TOKEN_TOO_OLD,
+  // NONCE_ALREADY_RECEIVED) is in res.locals.err.details.message; log it so a
+  // student report can be matched to a cause. Never log bodyReceived — it
+  // carries the raw id_token.
+  const code = String(res.locals.err?.details?.message ?? 'UNKNOWN');
+  console.warn(
+    `LTI invalid token: ${code} method=${req.method} path=${req.path} ` +
+      `ua=${JSON.stringify(req.headers['user-agent'] ?? '')}`
+  );
+
+  let hint = 'Go back to your Moodle course and open the Study Companion again.';
+  if (code === 'MISSING_VALIDATION_COOKIE') {
+    hint =
+      'Your browser blocked a cookie the Study Companion needs inside Moodle. ' +
+      'Allow third-party cookies for this site (or try Chrome, Edge or Firefox ' +
+      'outside a private window), then open it from Moodle again.';
+  } else if (code === 'NONCE_ALREADY_RECEIVED' || code === 'NO_LTIK_OR_IDTOKEN_FOUND') {
+    hint =
+      'This page can’t be refreshed, bookmarked or reopened with the Back button. ' +
+      'Go back to your Moodle course and click the Study Companion link again.';
+  }
   return res
     .status(401)
-    .send('LTI launch failed: invalid or expired token. Try launching from Moodle again.');
+    .type('html')
+    .send(`<p>LTI launch failed: invalid or expired token.</p><p>${escapeHtml(hint)}</p>`);
 });
 
 function escapeHtml(s: string): string {
