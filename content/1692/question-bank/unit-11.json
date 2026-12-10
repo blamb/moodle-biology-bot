@@ -1,0 +1,2953 @@
+{
+  "unit_no": 11,
+  "generated_at": "2026-12-10T18:04:03.485Z",
+  "levels": {
+    "basic": {
+      "mc": [
+        {
+          "id": "u11-basic-mc-01",
+          "question": {
+            "stem": "Which component of saliva is an enzyme that begins the chemical breakdown of starch in the mouth?",
+            "options": [
+              "Salivary amylase",
+              "Lysozyme",
+              "Immunoglobulin A",
+              "Bicarbonate ion",
+              "Lingual lipase"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Salivary amylase is the enzyme in saliva that initiates the breakdown of starch (a carbohydrate).\n\n**Why the other options are wrong:**\n- **(B)** Lysozyme is an antimicrobial protein, not a starch-digesting enzyme.\n- **(C)** Immunoglobulin A prevents microbes from penetrating the epithelium, not starch digestion.\n- **(D)** Bicarbonate ion acts as a chemical buffer to maintain salivary pH.\n- **(E)** Lingual lipase acts on triglycerides and is secreted by lingual glands, not a starch enzyme."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-02",
+          "question": {
+            "stem": "Which accessory digestive organ produces bile?",
+            "options": [
+              "Salivary glands",
+              "Gallbladder",
+              "Stomach",
+              "Liver",
+              "Pancreas"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The liver produces bile and exports it to the duodenum to emulsify lipids.\n\n**Why the other options are wrong:**\n- **(A)** Salivary glands secrete saliva, not bile.\n- **(B)** The gallbladder stores and concentrates bile but does not produce it.\n- **(C)** The stomach is part of the alimentary canal and secretes gastric juice, not bile.\n- **(E)** The pancreas produces digestive enzymes and bicarbonate, not bile."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-03",
+          "question": {
+            "stem": "Which of the following is the smallest of the three unique surface-area-increasing features of the small intestine, consisting of cylindrical extensions of the epithelial cell plasma membrane?",
+            "options": [
+              "Rugae",
+              "Microvilli",
+              "Circular folds",
+              "Villi",
+              "Intestinal crypts"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Microvilli are the smallest feature, being cylindrical extensions of the plasma membrane of the mucosal epithelial cells, forming the brush border.\n\n**Why the other options are wrong:**\n- **(A)** Rugae are folds of the stomach, not small intestine features.\n- **(C)** Circular folds are deep ridges in the mucosa and submucosa, much larger than microvilli.\n- **(D)** Villi are hair-like projections of the mucosa, larger than microvilli.\n- **(E)** Intestinal crypts are glands between villi that secrete intestinal juice, not surface projections."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-04",
+          "question": {
+            "stem": "Which statement correctly describes vitamins versus minerals?",
+            "options": [
+              "Both vitamins and minerals can be produced in large amounts by the body",
+              "Vitamins are inorganic ions, while minerals are organic compounds",
+              "Vitamins are organic compounds, while minerals are inorganic ions",
+              "Vitamins are a type of mineral stored exclusively in bone",
+              "Both vitamins and minerals are inorganic ions that must be ingested"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Vitamins are organic (carbon-containing) compounds, whereas minerals are inorganic ions that must be ingested.\n\n**Why the other options are wrong:**\n- **(A)** Both are essential nutrients that cannot be produced in sufficient amounts (minerals cannot be produced at all).\n- **(B)** This reverses the definitions; vitamins are organic and minerals are inorganic.\n- **(D)** Vitamins are not minerals, and not all minerals are stored in bone.\n- **(E)** Vitamins are organic, not inorganic."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-05",
+          "question": {
+            "stem": "In the peritoneum, the region that lines the abdominal wall is called the:",
+            "options": [
+              "Parietal peritoneum",
+              "Mesentery",
+              "Visceral peritoneum",
+              "Serosa",
+              "Adventitia"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The parietal peritoneum lines the abdominal wall, while the visceral peritoneum envelops the organs.\n\n**Why the other options are wrong:**\n- **(B)** The mesentery is a continuation of the visceral peritoneum that holds the intestines in place.\n- **(C)** The visceral peritoneum envelops the abdominal organs, not the wall.\n- **(D)** The serosa is the visceral peritoneum at the alimentary canal, not the wall lining.\n- **(E)** The adventitia is a collagen sheath found in the mouth, pharynx, and esophagus, not the peritoneum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-06",
+          "question": {
+            "stem": "The brush border enzyme that breaks down lactose into glucose and galactose is:",
+            "options": [
+              "Maltase",
+              "Pepsin",
+              "Lactase",
+              "Sucrase",
+              "Pancreatic amylase"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Lactase is the brush border enzyme that hydrolyzes lactose into one glucose and one galactose molecule.\n\n**Why the other options are wrong:**\n- **(A)** Maltase breaks down maltose into glucose molecules.\n- **(B)** Pepsin is a protein-digesting enzyme in the stomach.\n- **(D)** Sucrase splits sucrose into glucose and fructose.\n- **(E)** Pancreatic amylase digests starch, not disaccharides, and is not a brush border enzyme."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-07",
+          "question": {
+            "stem": "Which hormone, secreted by enteroendocrine G cells in response to food in the stomach, stimulates parietal cells to secrete gastric acid (HCl)?",
+            "options": [
+              "Cholecystokinin (CCK)",
+              "Gastric inhibitory peptide (GIP)",
+              "Secretin",
+              "Gastrin",
+              "Insulin"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Gastrin is secreted by G cells in the presence of food and stimulates parietal cells to produce HCl.\n\n**Why the other options are wrong:**\n- **(A)** CCK stimulates pancreatic enzymes and bile release, not gastric acid from parietal cells.\n- **(B)** GIP inhibits gastric secretions rather than stimulating them.\n- **(C)** Secretin stimulates pancreatic bicarbonate release, not gastric acid.\n- **(E)** Insulin is a pancreatic hormone that regulates blood glucose, not gastric acid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-08",
+          "question": {
+            "stem": "After being absorbed by intestinal epithelial cells, lipid-soluble nutrients are packaged into chylomicrons that enter which structure for transport?",
+            "options": [
+              "Pancreatic duct",
+              "Intestinal crypts",
+              "Lacteals of the lymphatic system",
+              "Hepatic portal vein",
+              "Blood capillaries of the villi"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Lipid-soluble nutrients packaged into chylomicrons enter the lacteals (lymphatic capillaries) of the villi for transport via lymphatic vessels.\n\n**Why the other options are wrong:**\n- **(A)** The pancreatic duct delivers pancreatic juice to the duodenum, not absorbed nutrients.\n- **(B)** Intestinal crypts secrete intestinal juice; they are not absorption transport routes.\n- **(D)** The hepatic portal vein carries water-soluble nutrients (sugars, amino acids) to the liver.\n- **(E)** Blood capillaries of the villi absorb water-soluble nutrients, not chylomicrons."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-09",
+          "question": {
+            "stem": "Which mineral is a critical component of hemoglobin in red blood cells?",
+            "options": [
+              "Iron",
+              "Sodium",
+              "Phosphorus",
+              "Calcium",
+              "Magnesium"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Iron (Fe2+) is a key component of hemoglobin, the oxygen-carrying protein in red blood cells.\n\n**Why the other options are wrong:**\n- **(B)** Sodium maintains cellular membrane gradients as an electrolyte.\n- **(C)** Phosphorus is used in phosphorylation and strengthening bones.\n- **(D)** Calcium is involved in bones, muscles, and vesicle release, not hemoglobin.\n- **(E)** Magnesium functions in enzyme activation and ATP production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-10",
+          "question": {
+            "stem": "Within the mucosa of the alimentary canal, which cell type secretes mucus into the lumen?",
+            "options": [
+              "Parietal cells",
+              "Enteroendocrine cells",
+              "Chief cells",
+              "Absorptive enterocytes",
+              "Goblet cells"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Goblet cells, interspersed among the epithelial cells of the mucosa, secrete mucus and fluid into the lumen.\n\n**Why the other options are wrong:**\n- **(A)** Parietal cells secrete HCl and intrinsic factor in the stomach.\n- **(B)** Enteroendocrine cells secrete hormones into the interstitial spaces, not mucus into the lumen.\n- **(C)** Chief cells secrete pepsinogen in the stomach.\n- **(D)** Absorptive enterocytes take up nutrients rather than secreting mucus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-11",
+          "question": {
+            "stem": "Which hormone, secreted by the duodenum in response to acidic chyme, stimulates the pancreas to release bicarbonate-rich pancreatic juice?",
+            "options": [
+              "Secretin",
+              "Gastrin",
+              "Cholecystokinin (CCK)",
+              "Gastric inhibitory peptide (GIP)",
+              "Pepsin"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Secretin is released by the duodenum when acidic chyme arrives and stimulates the pancreas to secrete a watery, bicarbonate-rich juice that neutralizes the acid.\n\n**Why the other options are wrong:**\n- **(B)** Gastrin is secreted by stomach G cells and stimulates gastric acid secretion, not pancreatic bicarbonate.\n- **(C)** CCK stimulates pancreatic enzyme secretion and bile release, not bicarbonate secretion.\n- **(D)** GIP inhibits gastric secretion and promotes insulin release, not bicarbonate secretion.\n- **(E)** Pepsin is a protein-digesting enzyme, not a hormone."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-12",
+          "question": {
+            "stem": "What is the primary function of the large intestine?",
+            "options": [
+              "Secreting digestive enzymes to complete carbohydrate breakdown",
+              "Mechanical breakdown of food into chyme",
+              "Producing bile for lipid emulsification",
+              "Finishing absorption of nutrients and water, and forming/eliminating feces",
+              "Most chemical digestion of proteins and lipids"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The large intestine finishes absorbing remaining nutrients and water, synthesizes some vitamins via bacteria, and forms and eliminates feces.\n\n**Why the other options are wrong:**\n- **(A)** The large intestine secretes little to no digestive enzymes.\n- **(B)** The stomach churns food into chyme; the large intestine receives already-processed residue.\n- **(C)** Bile is produced by the liver, not the large intestine.\n- **(E)** Most chemical digestion of proteins and lipids occurs in the small intestine, not the large intestine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-13",
+          "question": {
+            "stem": "Which cells of the gastric glands produce hydrochloric acid and intrinsic factor?",
+            "options": [
+              "Goblet cells",
+              "Chief cells",
+              "Enteroendocrine G cells",
+              "Mucous neck cells",
+              "Parietal cells"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Parietal cells produce both hydrochloric acid, which acidifies the stomach, and intrinsic factor, needed for vitamin B12 absorption.\n\n**Why the other options are wrong:**\n- **(A)** Goblet cells secrete mucus and are found in the intestines, not producing HCl.\n- **(B)** Chief cells secrete pepsinogen, not HCl or intrinsic factor.\n- **(C)** Enteroendocrine G cells secrete the hormone gastrin.\n- **(D)** Mucous neck cells secrete thin, acidic mucus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-14",
+          "question": {
+            "stem": "In digestive terminology, the alimentary canal is best defined as:",
+            "options": [
+              "The continuous one-way tube from mouth to anus through which food passes",
+              "The nervous system network running from esophagus to anus",
+              "The accessory organs that secrete enzymes and bile",
+              "The serous membrane that holds the digestive organs in place",
+              "The network of blood vessels draining the intestines to the liver"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The alimentary canal (GI tract) is the continuous muscular tube running from the mouth to the anus through which food travels and is digested.\n\n**Why the other options are wrong:**\n- **(B)** This describes the enteric nervous system.\n- **(C)** Accessory organs (liver, pancreas, gallbladder, teeth) are a separate category from the alimentary canal.\n- **(D)** This describes the peritoneum.\n- **(E)** This describes the hepatic portal system, not the alimentary canal."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-15",
+          "question": {
+            "stem": "Which of the following is an example of mechanical digestion rather than chemical digestion?",
+            "options": [
+              "Pancreatic lipase breaking down triglycerides",
+              "Churning of food in the stomach to form chyme",
+              "Lactase breaking lactose into monosaccharides",
+              "Pepsin breaking proteins into polypeptides",
+              "Salivary amylase splitting starch"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Churning physically breaks food apart and mixes it without altering its chemical makeup, which is the definition of mechanical digestion.\n\n**Why the other options are wrong:**\n- **(A)** Pancreatic lipase chemically hydrolyzes triglycerides.\n- **(C)** Lactase chemically breaks down the disaccharide lactose.\n- **(D)** Pepsin chemically cleaves peptide bonds in proteins.\n- **(E)** Salivary amylase chemically breaks down starch."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-16",
+          "question": {
+            "stem": "Which mineral is critical to the formation of hemoglobin?",
+            "options": [
+              "Potassium",
+              "Magnesium",
+              "Calcium",
+              "Phosphorus",
+              "Iron"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Iron ions are a critical component of hemoglobin, the oxygen-carrying molecule in red blood cells.\n\n**Why the other options are wrong:**\n- **(A)** Potassium maintains cellular membrane gradients.\n- **(B)** Magnesium functions in enzyme activation and ATP production.\n- **(C)** Calcium is used in bones, muscle contraction, and vesicle release, not hemoglobin.\n- **(D)** Phosphorus is used for phosphorylation and strengthening bones."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-17",
+          "question": {
+            "stem": "After being absorbed by intestinal epithelial cells, lipid-soluble nutrients are transported out of the small intestine by entering the:",
+            "options": [
+              "Common bile duct",
+              "Hepatic portal vein",
+              "Lacteals of the lymphatic system",
+              "Capillary beds of the villi directly",
+              "Pancreatic duct"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Lipid-soluble nutrients are packaged into chylomicrons and enter the lacteals (lymphatic capillaries) of the villi for transport via the lymphatic system.\n\n**Why the other options are wrong:**\n- **(A)** The common bile duct carries bile into the duodenum, not absorbed nutrients out.\n- **(B)** The hepatic portal vein carries water-soluble nutrients, not lipids, to the liver.\n- **(D)** Water-soluble nutrients enter blood capillaries directly; lipids use lacteals.\n- **(E)** The pancreatic duct delivers pancreatic juice, not absorbed nutrients."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-18",
+          "question": {
+            "stem": "Which pair of fatty acids are considered essential, meaning they must be obtained from the diet?",
+            "options": [
+              "Stearic acid and arachidonic acid",
+              "Linoleic acid (omega-6) and linolenic acid (omega-3)",
+              "Oleic acid and palmitic acid",
+              "Glycerol and triglyceride",
+              "Cholesterol and lecithin"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Linoleic acid (an omega-6 fatty acid) and linolenic acid (an omega-3 fatty acid) are the two essential fatty acids humans cannot synthesize and must ingest.\n\n**Why the other options are wrong:**\n- **(A)** Arachidonic acid can be made from linoleic acid, and stearic acid is non-essential.\n- **(C)** Oleic and palmitic acids can be synthesized by the body and are not essential.\n- **(D)** Glycerol and triglyceride are components/forms of fats, not essential fatty acids.\n- **(E)** Cholesterol and lecithin are lipids but not the essential fatty acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-19",
+          "question": {
+            "stem": "Which component of saliva initiates the chemical breakdown of starch?",
+            "options": [
+              "Salivary amylase",
+              "Lysozyme",
+              "Immunoglobulin A",
+              "Salivary mucus",
+              "Bicarbonate ions"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Salivary amylase is the enzyme in saliva that begins breaking down starch in the mouth.\n\n**Why the other options are wrong:**\n- **(B)** Lysozyme is an antimicrobial protein, not a starch-digesting enzyme.\n- **(C)** Immunoglobulin A prevents microbes from penetrating the epithelium.\n- **(D)** Salivary mucus lubricates food to aid swallowing, not digest starch.\n- **(E)** Bicarbonate ions act as chemical buffers to maintain salivary pH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-20",
+          "question": {
+            "stem": "Which organ of the alimentary canal is considered the primary site where most digestion and nutrient absorption occur?",
+            "options": [
+              "Esophagus",
+              "Stomach",
+              "Pharynx",
+              "Small intestine",
+              "Large intestine"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The small intestine is the workhorse of the digestive system, where the majority of chemical digestion and nearly all nutrient absorption take place.\n\n**Why the other options are wrong:**\n- **(A)** The esophagus only propels food to the stomach.\n- **(B)** The stomach mostly stores food and begins protein digestion, with little nutrient absorption.\n- **(C)** The pharynx is a passageway for both food and air with no digestive breakdown.\n- **(E)** The large intestine mainly absorbs water and forms feces, not most nutrients."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-21",
+          "question": {
+            "stem": "Which nutrient is considered a major nutrient that the body requires in large amounts to fuel metabolism, repair, and growth?",
+            "options": [
+              "Iron",
+              "Calcium",
+              "Vitamin D",
+              "Vitamin C",
+              "Protein"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Proteins are major nutrients taken in large amounts and used for building, repair, and other essential functions.\n\n**Why the other options are wrong:**\n- **(A)** Iron is a trace mineral required in very small quantities.\n- **(B)** Calcium is a mineral needed in moderate amounts, not a major energy nutrient.\n- **(C)** Vitamin D is a fat-soluble vitamin required in small amounts.\n- **(D)** Vitamin C is a water-soluble vitamin needed only in small amounts."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-22",
+          "question": {
+            "stem": "Which type of epithelial cell found in the mucosa of the stomach and intestines secretes mucus into the lumen?",
+            "options": [
+              "Chief cell",
+              "Goblet cell",
+              "Enteroendocrine cell",
+              "Mucous neck cell",
+              "Parietal cell"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Goblet cells are interspersed among the epithelial cells of the mucosa and secrete mucus and fluid into the lumen.\n\n**Why the other options are wrong:**\n- **(A)** Chief cells secrete pepsinogen.\n- **(C)** Enteroendocrine cells secrete hormones into the interstitial spaces, not mucus into the lumen.\n- **(D)** Mucous neck cells secrete a thin acidic mucus within gastric glands, but the general mucus-secreting cells of the epithelium are goblet cells.\n- **(E)** Parietal cells produce HCl and intrinsic factor, not luminal mucus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-23",
+          "question": {
+            "stem": "Which component of saliva initiates the chemical breakdown of starch in the mouth?",
+            "options": [
+              "Bicarbonate ions",
+              "Salivary amylase",
+              "Salivary mucus",
+              "Lysozyme",
+              "Immunoglobulin A"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Salivary amylase is the enzyme in saliva that begins digesting starch into smaller carbohydrates.\n\n**Why the other options are wrong:**\n- **(A)** Bicarbonate ions act as buffers to maintain salivary pH.\n- **(C)** Salivary mucus lubricates food but does not chemically digest it.\n- **(D)** Lysozyme is an antimicrobial protein, not a digestive enzyme for starch.\n- **(E)** Immunoglobulin A prevents microbes from penetrating the epithelium."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-24",
+          "question": {
+            "stem": "During gastric emptying, which type of food empties from the stomach the fastest?",
+            "options": [
+              "Proteins",
+              "Nucleic acids",
+              "Fats",
+              "Cholesterol",
+              "Carbohydrates"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Foods heavy in carbohydrates empty from the stomach fastest, followed by high-protein foods, then fats.\n\n**Why the other options are wrong:**\n- **(A)** Proteins empty more slowly than carbohydrates.\n- **(B)** Nucleic acids are not a category used for ranking gastric emptying rate.\n- **(C)** Fats remain in the stomach the longest because they are digested slowly in the small intestine.\n- **(D)** Cholesterol is a lipid component that would remain longer, not empty fastest."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-25",
+          "question": {
+            "stem": "In digestive terminology, what is the acidic, soup-like mixture of partially digested food and gastric juice formed in the stomach called?",
+            "options": [
+              "Pepsinogen",
+              "Bolus",
+              "Flatus",
+              "Chyme",
+              "Bile"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Chyme is the acidic mixture created when food is churned together with gastric juice in the stomach.\n\n**Why the other options are wrong:**\n- **(A)** Pepsinogen is the inactive precursor of the enzyme pepsin.\n- **(B)** A bolus is the ball of chewed food formed in the mouth before swallowing.\n- **(C)** Flatus is the gas produced by bacterial fermentation in the colon.\n- **(E)** Bile is the lipid-emulsifying secretion from the liver."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-26",
+          "question": {
+            "stem": "Which three features of the small intestine's mucosa and submucosa greatly increase its absorptive surface area?",
+            "options": [
+              "Rugae, gastric pits, and acini",
+              "Haustra, tenia coli, and rugae",
+              "Circular folds, villi, and microvilli",
+              "Serosa, submucosa, and muscularis",
+              "Lacteals, crypts, and papillae"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Circular folds, villi, and microvilli are the three unique features that increase the small intestine's surface area more than 600-fold.\n\n**Why the other options are wrong:**\n- **(A)** Rugae and gastric pits are stomach structures, and acini are pancreatic.\n- **(B)** Haustra and tenia coli are large intestine features, and rugae are in the stomach.\n- **(D)** These are the four tissue layers of the alimentary canal, not surface-area features.\n- **(E)** Lacteals, crypts, and papillae are real structures but are not the three surface-area features."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-27",
+          "question": {
+            "stem": "Which enzyme is responsible for almost all lipid digestion, breaking each triglyceride into two free fatty acids and a monoglyceride?",
+            "options": [
+              "Lingual lipase",
+              "Trypsin",
+              "Pancreatic amylase",
+              "Gastric lipase",
+              "Pancreatic lipase"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Because the pancreas is the only consequential source of lipase, pancreatic lipase performs virtually all lipid digestion in the small intestine.\n\n**Why the other options are wrong:**\n- **(A)** Lingual lipase does only a tiny bit of lipid digestion.\n- **(B)** Trypsin is a protease that digests proteins.\n- **(C)** Pancreatic amylase digests carbohydrates, not lipids.\n- **(D)** Gastric lipase contributes only a small amount of lipid digestion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-28",
+          "question": {
+            "stem": "Which organ of the digestive system is responsible for the majority of digestion and nearly all absorption of nutrients?",
+            "options": [
+              "Stomach",
+              "Large intestine",
+              "Esophagus",
+              "Small intestine",
+              "Pharynx"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The small intestine is the primary digestive organ of the body, where most chemical digestion is completed and where practically all nutrient absorption occurs.\n\n**Why the other options are wrong:**\n- **(A)** The stomach performs churning and initial protein digestion but absorbs almost nothing except small nonpolar substances like alcohol.\n- **(B)** The large intestine mainly absorbs remaining water and forms feces, not the bulk of nutrients.\n- **(C)** The esophagus is only a muscular tube that propels food to the stomach.\n- **(E)** The pharynx simply receives food and directs it into the esophagus during swallowing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-29",
+          "question": {
+            "stem": "In digestive system terminology, what does the term 'chyme' refer to?",
+            "options": [
+              "The undigested residue eliminated as feces",
+              "The acidic, soupy mixture of partially digested food and gastric juice in the stomach",
+              "The enzyme that begins starch digestion in the mouth",
+              "The watery bicarbonate-rich secretion of the pancreas",
+              "The emulsifying fluid produced by the liver"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Chyme is the acidic 'soup' created when the stomach's churning mixes food with gastric juice, and it is then released into the small intestine.\n\n**Why the other options are wrong:**\n- **(A)** Undigested residue eliminated from the body is feces.\n- **(C)** The starch-digesting enzyme in the mouth is salivary amylase.\n- **(D)** That describes pancreatic juice, not chyme.\n- **(E)** The emulsifying fluid from the liver is bile."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-mc-30",
+          "question": {
+            "stem": "During protein digestion, which enzyme begins breaking proteins into smaller polypeptides in the stomach?",
+            "options": [
+              "Aminopeptidase",
+              "Chymotrypsin",
+              "Pepsin",
+              "Trypsin",
+              "Pancreatic amylase"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Protein digestion starts in the stomach, where pepsin breaks proteins into smaller polypeptides.\n\n**Why the other options are wrong:**\n- **(A)** Aminopeptidase is a brush border enzyme that further breaks down peptides in the small intestine.\n- **(B)** Chymotrypsin is also a pancreatic enzyme acting in the small intestine.\n- **(D)** Trypsin is a pancreatic enzyme that acts in the small intestine, not the stomach.\n- **(E)** Pancreatic amylase digests carbohydrates, not proteins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u11-basic-tf-01",
+          "question": {
+            "stem": "Salivary amylase is the component of saliva that begins the chemical breakdown of starch in the mouth.",
+            "correct": true,
+            "explanation": "Salivary amylase initiates starch breakdown in the mouth and continues acting until inactivated by stomach acid. Other components like lysozyme and immunoglobulin A serve antimicrobial roles instead."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-02",
+          "question": {
+            "stem": "Minerals are organic compounds that the body can synthesize from ingested precursor molecules.",
+            "correct": false,
+            "explanation": "Minerals are inorganic ions that cannot be produced in the body at all and must be ingested. It is vitamins that are organic compounds, some of which can be made from ingested precursors."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-03",
+          "question": {
+            "stem": "The alimentary canal is the one-way tube running from the mouth to the anus, also called the gastrointestinal (GI) tract.",
+            "correct": true,
+            "explanation": "The alimentary canal (GI tract) is about 8 m long and runs mouth to anus. Accessory digestive organs (teeth, tongue, liver, pancreas, gallbladder) are a separate category connected by ducts."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-04",
+          "question": {
+            "stem": "Fat-soluble nutrients are absorbed into lacteals and travel via the lymphatic vessels, whereas water-soluble nutrients enter blood capillaries and travel to the liver via the hepatic portal vein.",
+            "correct": true,
+            "explanation": "Lipid-soluble nutrients are packaged into chylomicrons and enter lacteals (lymphatic capillaries), while water-soluble nutrients (sugars, amino acids) enter the capillary blood and are carried to the liver by the hepatic portal vein."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-05",
+          "question": {
+            "stem": "The gallbladder produces bile, which it then secretes into the duodenum.",
+            "correct": false,
+            "explanation": "The liver produces bile; the gallbladder only stores and concentrates it, then releases it. The pancreas, meanwhile, produces digestive enzymes and bicarbonate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-06",
+          "question": {
+            "stem": "During swallowing, the soft palate and uvula move upward to help keep food and liquid from entering the nasal cavity.",
+            "correct": true,
+            "explanation": "The soft palate and uvula rise reflexively during swallowing to close off the entrance to the nasopharynx, preventing food and liquid from entering the nasal cavity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-07",
+          "question": {
+            "stem": "Gastrin is a hormone secreted in response to food that stimulates parietal cells to produce gastric acid (HCl).",
+            "correct": true,
+            "explanation": "Gastrin is released by enteroendocrine G cells when food is present and stimulates HCl secretion by parietal cells, as well as having indirect effects on stomach motility and enzyme release."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-08",
+          "question": {
+            "stem": "In the absence of food, the stomach's mucosa and submucosa fall into large folds called rugae.",
+            "correct": true,
+            "explanation": "When empty, the stomach deflates inward and its mucosa and submucosa form large folds called rugae; these allow the stomach to expand greatly when filled."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-09",
+          "question": {
+            "stem": "Circular folds, villi, and microvilli are three features of the small intestine that greatly increase its surface area for absorption.",
+            "correct": true,
+            "explanation": "These three unique features of the small intestine's mucosa and submucosa increase absorptive surface area more than 600-fold, making it an effective site for digestion and absorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-10",
+          "question": {
+            "stem": "The epithelium of the stomach and intestines is a stratified squamous epithelium specialized for protection.",
+            "correct": false,
+            "explanation": "The stomach and intestines are lined by simple columnar epithelium specialized for secretion and absorption. Stratified squamous epithelium (for protection) is found in the mouth, pharynx, esophagus, and anal canal."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-11",
+          "question": {
+            "stem": "The small intestine is the primary site of digestion and absorption in the body.",
+            "correct": true,
+            "explanation": "The small intestine is the workhorse of the digestive system, where the majority of chemical digestion occurs and where practically all nutrient absorption takes place."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-12",
+          "question": {
+            "stem": "Mechanical digestion chemically breaks food molecules into smaller building blocks without changing their chemical makeup.",
+            "correct": false,
+            "explanation": "Mechanical digestion (chewing, churning, segmentation) physically breaks food into smaller pieces WITHOUT altering its chemical makeup. It is chemical digestion that breaks molecules into smaller chemical building blocks."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-13",
+          "question": {
+            "stem": "Gastrin is secreted by enteroendocrine G cells and stimulates parietal cells to produce gastric acid (HCl).",
+            "correct": true,
+            "explanation": "Gastrin, secreted by G cells in response to food, stimulates HCl secretion by parietal cells and also has indirect stimulatory effects on stomach motility and enzyme release."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-14",
+          "question": {
+            "stem": "The pancreas is an accessory digestive organ that supplies digestive enzymes and bicarbonate to the small intestine.",
+            "correct": true,
+            "explanation": "The pancreas is an accessory organ whose exocrine acini produce pancreatic juice containing digestive enzymes and sodium bicarbonate, which buffers acidic chyme in the duodenum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-15",
+          "question": {
+            "stem": "Defecation is the final step of digestion, in which undigested materials are eliminated from the body as feces.",
+            "correct": true,
+            "explanation": "Defecation is the last of the six digestive processes; undigested materials are removed from the body as feces."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-16",
+          "question": {
+            "stem": "Lipid-soluble nutrients are absorbed directly into the hepatic portal vein, while water-soluble nutrients are absorbed into lacteals.",
+            "correct": false,
+            "explanation": "This is reversed. Water-soluble nutrients enter the blood capillaries and travel to the liver via the hepatic portal vein, while lipid-soluble nutrients are packaged into chylomicrons and enter the lacteals (lymphatic capillaries)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-17",
+          "question": {
+            "stem": "Ingestion refers to the entry of food into the alimentary canal through the mouth.",
+            "correct": true,
+            "explanation": "Ingestion is the first digestive process, referring to the entry of food into the alimentary canal through the mouth, where it is chewed and mixed with saliva."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-18",
+          "question": {
+            "stem": "Salivary amylase in saliva begins the chemical breakdown of proteins in the mouth.",
+            "correct": false,
+            "explanation": "Salivary amylase begins the breakdown of starch (carbohydrates), not proteins. Protein digestion does not begin until the stomach, through the action of pepsin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-19",
+          "question": {
+            "stem": "Chyme is the acidic, soupy mixture of partially digested food and gastric juice produced in the stomach.",
+            "correct": true,
+            "explanation": "Churning in the stomach mixes food with gastric juice to create chyme, an acidic 'soup' that is released into the small intestine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-20",
+          "question": {
+            "stem": "Circular folds, villi, and microvilli are features of the small intestine that increase its absorptive surface area.",
+            "correct": true,
+            "explanation": "These three unique mucosal/submucosal features increase the absorptive surface area of the small intestine more than 600-fold, making it an effective site of digestion and absorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-21",
+          "question": {
+            "stem": "Peristalsis refers to sequential, alternating waves of contraction and relaxation of smooth muscle that propel food along the alimentary canal.",
+            "correct": true,
+            "explanation": "Peristalsis is correctly defined as these alternating waves of contraction and relaxation that move food through the digestive tract. This is distinct from segmentation, which mixes contents back and forth rather than propelling them forward."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-22",
+          "question": {
+            "stem": "The serosa is present along the entire alimentary canal, including the mouth, pharynx, and esophagus.",
+            "correct": false,
+            "explanation": "The serosa (visceral peritoneum) is present only in the abdominal cavity regions of the alimentary canal. The mouth, pharynx, and esophagus instead have a dense sheath of collagen fibres called adventitia."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-23",
+          "question": {
+            "stem": "The churning of food in the stomach is a form of mechanical digestion that creates chyme.",
+            "correct": true,
+            "explanation": "Churning in the stomach is mechanical digestion, physically breaking food apart and mixing it with gastric juice to form the acidic 'soup' called chyme without altering its chemical makeup."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-24",
+          "question": {
+            "stem": "Salivary amylase, a component of saliva, initiates the chemical breakdown of starch in the mouth.",
+            "correct": true,
+            "explanation": "Salivary amylase is the enzyme in saliva responsible for beginning starch (carbohydrate) digestion in the mouth, continuing to act until it is inactivated by stomach acid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-25",
+          "question": {
+            "stem": "Minerals are organic compounds that the body can synthesize from precursor molecules obtained in the diet.",
+            "correct": false,
+            "explanation": "Minerals are inorganic ions, not organic compounds, and cannot be produced in the body at all—they must be ingested. Vitamins are the organic compounds, some of which can be made from ingested precursors."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-26",
+          "question": {
+            "stem": "Water is considered an essential nutrient because the body loses more water through evaporation and sweat than it produces through metabolism.",
+            "correct": true,
+            "explanation": "Although cellular respiration produces some water, the body loses far more through breath, mucous membranes, and sweat, so water must be regularly ingested, making it an essential nutrient."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-27",
+          "question": {
+            "stem": "Microvilli are large, hair-like projections of the mucosa that each contain an arteriole, venule, and lacteal.",
+            "correct": false,
+            "explanation": "That description fits villi, not microvilli. Microvilli are much smaller cylindrical extensions of the plasma membrane of epithelial cells (forming the brush border); it is the larger villi that each contain an arteriole, venule, and lacteal."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-28",
+          "question": {
+            "stem": "Parietal cells in the gastric glands produce hydrochloric acid and intrinsic factor.",
+            "correct": true,
+            "explanation": "Parietal cells secrete HCl, which lowers stomach pH and activates pepsin, as well as intrinsic factor, a glycoprotein needed for vitamin B12 absorption in the small intestine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-29",
+          "question": {
+            "stem": "The gallbladder produces bile, which it then secretes into the small intestine.",
+            "correct": false,
+            "explanation": "The liver produces bile; the gallbladder stores and concentrates it between meals and releases it into the duodenum when stimulated. The gallbladder does not produce bile."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-tf-30",
+          "question": {
+            "stem": "Fat-soluble nutrients are absorbed into lacteals and transported via the lymphatic vessels, whereas water-soluble nutrients enter blood capillaries and travel to the liver via the hepatic portal vein.",
+            "correct": true,
+            "explanation": "Lipid-soluble nutrients are packaged into chylomicrons and enter the lacteals of the villi (lymphatic route), while water-soluble nutrients (carbohydrates and proteins) enter blood capillaries and are carried to the liver through the hepatic portal vein."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u11-basic-fitb-01",
+          "question": {
+            "stem": "In the stomach, the muscularis contains a third muscle layer that enables the ____________ of food to break it apart and mix it with gastric juice.",
+            "answer": "churning",
+            "accepted_synonyms": [
+              "churn"
+            ],
+            "explanation": "The oblique muscle layer unique to the stomach allows churning, a mechanical process that further breaks up food into chyme."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-02",
+          "question": {
+            "stem": "The accessory organ that produces bile, which is then stored and concentrated by the gallbladder, is the ____________.",
+            "answer": "liver",
+            "accepted_synonyms": [],
+            "explanation": "The liver produces bile and exports it to the duodenum; the gallbladder stores and concentrates it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-03",
+          "question": {
+            "stem": "The one-way tube running from the mouth to the anus through which food passes, also called the gastrointestinal tract, is the ____________.",
+            "answer": "alimentary canal",
+            "accepted_synonyms": [
+              "gastrointestinal tract",
+              "GI tract",
+              "gut"
+            ],
+            "explanation": "The alimentary canal is the continuous tube from mouth to anus, about 8 metres long."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-04",
+          "question": {
+            "stem": "The enzyme in saliva that initiates the breakdown of starch is salivary ____________.",
+            "answer": "amylase",
+            "accepted_synonyms": [],
+            "explanation": "Salivary amylase begins carbohydrate (starch) digestion in the mouth."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-05",
+          "question": {
+            "stem": "Because they are packaged into chylomicrons and are too large to enter blood capillaries, lipid-soluble nutrients are absorbed into the lacteals of the ____________ rather than directly into the blood.",
+            "answer": "villi",
+            "accepted_synonyms": [
+              "villus",
+              "intestinal villi"
+            ],
+            "explanation": "Each villus contains a lacteal (lymphatic capillary) that absorbs lipid-soluble nutrients packaged into chylomicrons."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-06",
+          "question": {
+            "stem": "Inorganic ions such as calcium, sodium, iron, and phosphorus that cannot be produced by the body and must be obtained from the diet are collectively called ____________.",
+            "answer": "minerals",
+            "accepted_synonyms": [
+              "mineral"
+            ],
+            "explanation": "Minerals are inorganic ions essential to body function that must be ingested."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-07",
+          "question": {
+            "stem": "Saliva contains the antimicrobial protein lysozyme, immunoglobulin A, and salivary ____________, which begins the chemical digestion of starch.",
+            "answer": "amylase",
+            "accepted_synonyms": [],
+            "explanation": "Salivary amylase is the enzyme in saliva responsible for initiating starch breakdown."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-08",
+          "question": {
+            "stem": "The localized contractions of circular muscle that isolate small sections of the small intestine and mix chyme with digestive juices without propelling it forward is called ____________.",
+            "answer": "segmentation",
+            "accepted_synonyms": [
+              "segment"
+            ],
+            "explanation": "Segmentation is a form of mechanical digestion in the small intestine that mixes chyme with digestive juices."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-09",
+          "question": {
+            "stem": "In response to the presence of food, enteroendocrine G cells of the stomach secrete the hormone ____________, which stimulates parietal cells to produce gastric acid.",
+            "answer": "gastrin",
+            "accepted_synonyms": [],
+            "explanation": "Gastrin, secreted by G cells, is the main digestive hormone of the stomach and stimulates HCl secretion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-10",
+          "question": {
+            "stem": "Interspersed among the epithelial cells of the mucosa are ____________ cells, which secrete mucus and fluid into the lumen of the alimentary canal.",
+            "answer": "goblet cell",
+            "accepted_synonyms": [
+              "goblet cells",
+              "goblet"
+            ],
+            "explanation": "Goblet cells in the mucosal epithelium secrete mucus into the lumen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-11",
+          "question": {
+            "stem": "The accessory organ that produces bile and processes nutrients delivered by the hepatic portal vein is the ____________.",
+            "answer": "liver",
+            "accepted_synonyms": [
+              "livers"
+            ],
+            "explanation": "The liver is the largest gland, producing bile and processing nutrient-rich blood from the hepatic portal system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-12",
+          "question": {
+            "stem": "The cylindrical apical extensions of the plasma membrane of intestinal epithelial cells that form the 'brush border' and carry digestive enzymes are called ____________.",
+            "answer": "microvilli",
+            "accepted_synonyms": [
+              "microvillus"
+            ],
+            "explanation": "Microvilli form the brush border and greatly increase surface area; brush border enzymes are fixed to their membranes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-13",
+          "question": {
+            "stem": "The teeth and tongue, salivary glands, liver, gallbladder, and pancreas are collectively classified as the ____________ digestive organs rather than part of the one-way tube itself.",
+            "answer": "accessory",
+            "accepted_synonyms": [
+              "accessory organs",
+              "accessory digestive organs"
+            ],
+            "explanation": "These structures aid digestion but are not part of the alimentary canal; the unit calls them accessory digestive organs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-14",
+          "question": {
+            "stem": "Lipid-soluble nutrients are packaged into chylomicrons and absorbed into lacteals, whereas water-soluble nutrients must pass through epithelial cells and enter the blood of the ____________ system to reach the liver.",
+            "answer": "hepatic portal system",
+            "accepted_synonyms": [
+              "hepatic portal",
+              "hepatic portal circulation"
+            ],
+            "explanation": "Water-soluble nutrients enter capillaries of the villi and travel to the liver via the hepatic portal system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-15",
+          "question": {
+            "stem": "The acidic 'soup' created when food is mechanically churned and mixed with gastric juice in the stomach is called ____________.",
+            "answer": "chyme",
+            "accepted_synonyms": [
+              "chymes"
+            ],
+            "explanation": "Churning the stomach contents with gastric juice produces the acidic mixture called chyme."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-16",
+          "question": {
+            "stem": "Interspersed among the columnar epithelial cells of the intestinal mucosa, ____________ cells secrete mucus and fluid into the lumen.",
+            "answer": "goblet cell",
+            "accepted_synonyms": [
+              "goblet cells",
+              "goblet"
+            ],
+            "explanation": "Goblet cells are mucus-secreting cells found in the mucosal epithelium of the intestines."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-17",
+          "question": {
+            "stem": "Water-soluble nutrients cannot slip between adjacent intestinal epithelial cells because the cells are bound together by ____________.",
+            "answer": "tight junctions",
+            "accepted_synonyms": [
+              "tight junction"
+            ],
+            "explanation": "Tight junctions seal epithelial cells together, forcing nutrients to pass through the cells rather than between them."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-18",
+          "question": {
+            "stem": "Inorganic ions such as calcium, sodium, potassium, and iron that cannot be made in the body and must be ingested are collectively called ____________.",
+            "answer": "minerals",
+            "accepted_synonyms": [
+              "mineral"
+            ],
+            "explanation": "Minerals are inorganic ions obtained only from the diet, used in processes such as bone hardening and hemoglobin formation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-19",
+          "question": {
+            "stem": "In response to the presence of food, enteroendocrine G cells of the stomach secrete the hormone ____________, which stimulates parietal cells to produce HCl.",
+            "answer": "gastrin",
+            "accepted_synonyms": [
+              "gastrins"
+            ],
+            "explanation": "Gastrin is the main digestive hormone of the stomach, stimulating gastric acid secretion by parietal cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-20",
+          "question": {
+            "stem": "The two fatty acids (linoleic and linolenic acid) that the body cannot synthesize and must obtain from the diet are known as the ____________.",
+            "answer": "essential fatty acids",
+            "accepted_synonyms": [
+              "essential fatty acid"
+            ],
+            "explanation": "Linoleic (omega-6) and linolenic (omega-3) acids are the essential fatty acids that must be ingested."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-21",
+          "question": {
+            "stem": "The accessory digestive organ that produces bile and exports it to the duodenum is the ____________.",
+            "answer": "liver",
+            "accepted_synonyms": [],
+            "explanation": "The liver is the accessory organ that produces bile; the gallbladder only stores and concentrates it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-22",
+          "question": {
+            "stem": "In the stomach, enteroendocrine G cells secrete the hormone ____________ in the presence of food, which stimulates parietal cells to produce hydrochloric acid.",
+            "answer": "gastrin",
+            "accepted_synonyms": [],
+            "explanation": "Gastrin is the main digestive hormone of the stomach, stimulating gastric acid secretion by parietal cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-23",
+          "question": {
+            "stem": "The eight teeth that are flatter in shape with two rounded cusps used for mashing food, also known as bicuspids, are the ____________.",
+            "answer": "premolars",
+            "accepted_synonyms": [
+              "premolar",
+              "bicuspids",
+              "bicuspid"
+            ],
+            "explanation": "Premolars (bicuspids) have two rounded cusps and are used for mashing food."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-24",
+          "question": {
+            "stem": "The purely physical process that breaks food into smaller pieces without altering its chemical makeup, such as chewing and churning, is called ____________.",
+            "answer": "mechanical digestion",
+            "accepted_synonyms": [
+              "mechanical",
+              "physical digestion"
+            ],
+            "explanation": "Mechanical digestion physically breaks food apart without changing its chemical nature."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-25",
+          "question": {
+            "stem": "Interspersed among the epithelial cells of the mucosa are ____________, which secrete mucus and fluid into the lumen of the alimentary canal.",
+            "answer": "goblet cell",
+            "accepted_synonyms": [
+              "goblet cells",
+              "goblet",
+              "goblet cell"
+            ],
+            "explanation": "Goblet cells are mucus-secreting cells found in the mucosal epithelium."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-26",
+          "question": {
+            "stem": "The primary digestive organ of the body, where almost all absorption occurs, is the ____________.",
+            "answer": "small intestine",
+            "accepted_synonyms": [
+              "small bowel"
+            ],
+            "explanation": "The small intestine is the primary site of digestion and nearly all absorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-27",
+          "question": {
+            "stem": "While the fundus of the stomach stores food, the digestive activities of salivary amylase continue there, meaning carbohydrate digestion continues in the ____________ before mixing with acidic chyme.",
+            "answer": "fundus",
+            "accepted_synonyms": [],
+            "explanation": "Carbohydrate digestion by salivary amylase continues in the fundus until the food mixes with acidic chyme."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-28",
+          "question": {
+            "stem": "The sequential, alternating waves of smooth muscle contraction and relaxation that propel food along the alimentary canal are called ____________.",
+            "answer": "peristalsis",
+            "accepted_synonyms": [],
+            "explanation": "Peristalsis is the involuntary wave-like movement that propels food through the digestive tract."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-29",
+          "question": {
+            "stem": "The enzyme in saliva that initiates the chemical breakdown of starch is salivary ____________.",
+            "answer": "amylase",
+            "accepted_synonyms": [
+              "salivary amylase"
+            ],
+            "explanation": "Salivary amylase begins the breakdown of starch in the mouth."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fitb-30",
+          "question": {
+            "stem": "Inorganic ions, such as calcium and iron, that must be ingested because they cannot be produced in the body are called ____________.",
+            "answer": "minerals",
+            "accepted_synonyms": [
+              "mineral"
+            ],
+            "explanation": "Minerals are inorganic ions that cannot be made by the body and must come from the diet."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u11-basic-fr-01",
+          "question": {
+            "prompt": "The mucosa of the alimentary canal is made up of three sublayers. Name the sublayer of the mucosa that is in direct contact with the lumen, and state TWO types of cells found in it besides ordinary epithelial cells, giving the function of each.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Identifies the epithelium as the sublayer in direct contact with the lumen."
+              },
+              {
+                "points": 1,
+                "criterion": "Names goblet cells and states they secrete mucus."
+              },
+              {
+                "points": 1,
+                "criterion": "Names enteroendocrine cells and states they secrete/release hormones."
+              }
+            ],
+            "model_answer": "The epithelium is the sublayer of the mucosa in direct contact with the lumen. Among its cells are goblet cells, which secrete mucus (and fluid) into the lumen, and enteroendocrine cells, which release hormones into the interstitial spaces."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fr-02",
+          "question": {
+            "prompt": "Name TWO accessory digestive organs (not organs of the alimentary canal itself) and briefly state the digestive function of each.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names one accessory organ (e.g. liver, gallbladder, pancreas, teeth, tongue, salivary glands)."
+              },
+              {
+                "points": 1,
+                "criterion": "States a correct function of that first organ."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a second, different accessory organ."
+              },
+              {
+                "points": 1,
+                "criterion": "States a correct function of that second organ."
+              }
+            ],
+            "model_answer": "The liver produces bile, which emulsifies lipids. The pancreas produces digestive enzymes and bicarbonate ions that it releases into the duodenum. (Other acceptable answers: gallbladder stores and concentrates bile; teeth perform mechanical digestion; salivary glands begin chemical digestion.)"
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fr-03",
+          "question": {
+            "prompt": "The alimentary canal uses the processes of 'propulsion' and 'mechanical digestion'. Define each of these two terms in your own words.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Defines propulsion as the movement of food through/along the digestive tract (e.g. swallowing, peristalsis)."
+              },
+              {
+                "points": 2,
+                "criterion": "Defines mechanical digestion as the physical breakdown of food into smaller pieces without changing its chemical nature."
+              }
+            ],
+            "model_answer": "Propulsion is the movement of food through the digestive tract; it includes the voluntary act of swallowing and the involuntary process of peristalsis. Mechanical digestion is a purely physical process that breaks food into smaller pieces to increase surface area, without altering the chemical makeup of the food (e.g. chewing, churning, segmentation)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fr-04",
+          "question": {
+            "prompt": "The enteroendocrine G cells of the stomach secrete the hormone gastrin. State the stimulus that triggers gastrin secretion, and describe ONE effect gastrin has on the stomach.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that gastrin is secreted in response to the presence of food in the stomach (or partially digested proteins/rising pH)."
+              },
+              {
+                "points": 2,
+                "criterion": "Describes an effect of gastrin: stimulates parietal cells to secrete gastric acid (HCl) OR increases stomach motility/enzyme release."
+              }
+            ],
+            "model_answer": "Gastrin is secreted by enteroendocrine G cells in response to the presence of food in the stomach (such as partially digested proteins). It stimulates the parietal cells to secrete gastric acid (HCl), and also has indirect stimulatory effects on stomach motility and enzyme release."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fr-05",
+          "question": {
+            "prompt": "Saliva is a watery secretion with several components. Name TWO components of saliva and state the purpose of each.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names one component of saliva (e.g. salivary amylase, bicarbonate/phosphate, mucus, immunoglobulin A, lysozyme)."
+              },
+              {
+                "points": 1,
+                "criterion": "States the correct purpose of that first component."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a second, different component of saliva."
+              },
+              {
+                "points": 1,
+                "criterion": "States the correct purpose of that second component."
+              }
+            ],
+            "model_answer": "Salivary amylase begins the chemical breakdown of starch. Salivary mucus lubricates the food, aiding bolus formation and swallowing. (Other acceptable pairs: bicarbonate/phosphate ions act as buffers to maintain salivary pH; immunoglobulin A prevents microbes from penetrating the epithelium; lysozyme makes saliva antimicrobial.)"
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fr-06",
+          "question": {
+            "prompt": "The digestive system can be divided into two main categories of organs: the alimentary canal and the accessory digestive organs. State the key difference between these two categories in terms of how food passes through them.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Identifies the alimentary canal as the continuous one-way tube through which food actually passes (from mouth to anus)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies accessory organs as organs that aid digestion but that food does not pass through (they contribute secretions/actions via ducts)."
+              }
+            ],
+            "model_answer": "The alimentary canal is the continuous one-way tube running from the mouth to the anus through which ingested food actually travels. The accessory digestive organs are not part of this tube — food does not pass through them; instead they aid digestion by contributing secretions (such as bile or enzymes) or mechanical actions, often connecting to the canal by ducts."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fr-07",
+          "question": {
+            "prompt": "The small intestine is called 'small' even though it is much longer than the large intestine. Explain why the small intestine is named 'small', and state why the large intestine is named 'large'.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Explains that the small intestine is 'small' because of its smaller diameter (not its length)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the large intestine is 'large' because of its larger (wider) diameter."
+              }
+            ],
+            "model_answer": "The small intestine is named 'small' because of its relatively smaller diameter (about 2.5 cm), not because of its length — in fact it is roughly five times longer than the large intestine. The large intestine is called 'large' because it has a much larger (wider) diameter, about 7.6 cm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fr-08",
+          "question": {
+            "prompt": "Mechanical digestion occurs at more than one site along the alimentary canal. Name the means of mechanical digestion that occurs in the stomach and the means that occurs in the small intestine, and briefly state what each accomplishes.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Identifies churning (mixing waves) in the stomach and states it breaks food apart / mixes it with gastric juice to form chyme."
+              },
+              {
+                "points": 2,
+                "criterion": "Identifies segmentation in the small intestine and states it mixes chyme with digestive juices / pushes food against the mucosa for absorption."
+              }
+            ],
+            "model_answer": "In the stomach, churning (mixing waves) mechanically breaks up the food and mixes it with gastric juice to create chyme. In the small intestine, segmentation involves localized contractions that shove the contents back and forth, mixing the chyme with digestive juices and pushing food particles against the mucosa to facilitate absorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fr-09",
+          "question": {
+            "prompt": "Nutrients absorbed in the small intestine take one of two different routes out of the mucosal epithelial cells depending on their solubility. State the route taken by water-soluble nutrients and the route taken by lipid-soluble nutrients after absorption.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "States that water-soluble nutrients enter the blood capillaries of the villi and travel to the liver via the hepatic portal vein/system."
+              },
+              {
+                "points": 2,
+                "criterion": "States that lipid-soluble nutrients enter the lacteals and are transported via the lymphatic vessels."
+              }
+            ],
+            "model_answer": "Water-soluble nutrients (such as sugars and amino acids) enter the blood capillaries within the villi and travel to the liver via the hepatic portal vein. Lipid-soluble nutrients are packaged and enter the lacteals (lymphatic capillaries) of the villi, and are transported through the lymphatic vessels before reaching the bloodstream."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-basic-fr-10",
+          "question": {
+            "prompt": "The small intestine has three structural features that greatly increase its absorptive surface area. Name TWO of these features and briefly describe what each is.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names one feature (circular folds, villi, or microvilli)."
+              },
+              {
+                "points": 1,
+                "criterion": "Briefly and correctly describes that first feature."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a second, different feature."
+              },
+              {
+                "points": 1,
+                "criterion": "Briefly and correctly describes that second feature."
+              }
+            ],
+            "model_answer": "Villi are small hair-like projections of the mucosa that increase surface area and each contain a capillary bed and a lacteal. Microvilli are tiny cylindrical extensions of the plasma membrane of the mucosal epithelial cells (forming the 'brush border') that further increase surface area and carry digestive enzymes. (Circular folds — deep ridges of the mucosa and submucosa that make chyme spiral and slow its movement — are also acceptable.)"
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    },
+    "advanced": {
+      "mc": [
+        {
+          "id": "u11-advanced-mc-01",
+          "question": {
+            "stem": "A patient has a defect that prevents chylomicrons from being released from intestinal epithelial cells. Which class of absorbed nutrients would be most directly impaired in reaching the circulation, and by which route are they normally transported?",
+            "options": [
+              "Monosaccharides, which normally enter the hepatic portal vein",
+              "Amino acids, which normally enter the hepatic portal vein",
+              "Water-soluble vitamins, which normally enter the hepatic portal vein",
+              "Long-chain fatty acids and monoglycerides, which normally enter the lacteals",
+              "Minerals, which normally enter the lacteals"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Lipid-soluble breakdown products are repackaged into chylomicrons that are too large for blood capillaries and instead enter the lacteals (lymphatic capillaries) of the villi.\n\n**Why the other options are wrong:**\n- **(A)** Monosaccharides are water-soluble and enter blood capillaries, not chylomicrons.\n- **(B)** Amino acids are water-soluble and travel via the hepatic portal vein, independent of chylomicrons.\n- **(C)** Water-soluble vitamins enter the blood directly and do not require chylomicrons.\n- **(E)** Minerals are absorbed as ions into the blood, not via lacteals or chylomicrons."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-02",
+          "question": {
+            "stem": "A student is distinguishing two forms of intestinal motility. Which statement correctly contrasts segmentation with peristalsis?",
+            "options": [
+              "Segmentation mixes contents in place without net propulsion, whereas peristalsis propels contents forward",
+              "Segmentation propels contents forward, whereas peristalsis only mixes contents in place",
+              "Segmentation occurs only in the esophagus, whereas peristalsis occurs only in the stomach",
+              "Both terms refer to the same type of contraction",
+              "Both segmentation and peristalsis are purely chemical processes"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Segmentation involves localized contractions that mix chyme and push it against the mucosa without net forward movement, while peristalsis consists of sequential waves that propel contents along the canal.\n\n**Why the other options are wrong:**\n- **(B)** This reverses the two processes.\n- **(C)** Segmentation occurs mainly in the small intestine and peristalsis occurs throughout the canal.\n- **(D)** They are distinct contraction patterns, not synonyms.\n- **(E)** Both are mechanical, not chemical, processes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-03",
+          "question": {
+            "stem": "A person eats a meal of corn and beans together instead of corn alone. Why does this combination better meet the body's protein needs?",
+            "options": [
+              "The combination increases the mineral content of the meal only",
+              "Beans provide the essential fatty acids missing from corn",
+              "Corn and beans together supply more water than either alone",
+              "Beans supply all essential vitamins that corn lacks",
+              "Together they provide all eight essential amino acids, which a single plant source often lacks"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Most single plant foods lack one or more essential amino acids, but combining cereal grains (corn) with legumes (beans) provides all eight essential amino acids.\n\n**Why the other options are wrong:**\n- **(A)** The key benefit is complete protein, not mineral content.\n- **(B)** Essential fatty acids are a separate nutrient category not the reason here.\n- **(C)** Water content is not the nutritional benefit being described.\n- **(D)** The combination addresses amino acids, not vitamins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-04",
+          "question": {
+            "stem": "A clinician explains why fat-soluble vitamins can accumulate to toxic levels (hypervitaminosis) more readily than water-soluble vitamins. What is the correct reasoning?",
+            "options": [
+              "Fat-soluble vitamins are inorganic ions and cannot be excreted",
+              "Fat-soluble vitamins are stored in body lipid reserves, whereas excess water-soluble vitamins are excreted in the urine",
+              "Water-soluble vitamins require intrinsic factor and are never excreted",
+              "Both vitamin classes are stored equally, but only fat-soluble vitamins are toxic",
+              "Water-soluble vitamins are stored in bone, whereas fat-soluble vitamins are excreted in bile"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Fat-soluble vitamins (A, D, E, K) can accumulate in the body's lipid stores, while excess water-soluble vitamins are readily excreted in urine, making toxicity rare.\n\n**Why the other options are wrong:**\n- **(A)** Vitamins are organic compounds, not inorganic ions.\n- **(C)** Only vitamin B12 requires intrinsic factor, and water-soluble vitamins are excreted.\n- **(D)** The classes are not stored equally; storage differs between them.\n- **(E)** Water-soluble vitamins are not stored in bone and are excreted in urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-05",
+          "question": {
+            "stem": "A patient's gallbladder is surgically removed. Which function is most directly lost, given the gallbladder's role among the accessory digestive organs?",
+            "options": [
+              "Secretion of intrinsic factor",
+              "Concentration and storage of bile between meals",
+              "Secretion of digestive enzymes into the duodenum",
+              "Production of bicarbonate ions",
+              "Production of bile"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The gallbladder's primary role is to store and concentrate bile between meals and release it when stimulated; it does not produce bile.\n\n**Why the other options are wrong:**\n- **(A)** Intrinsic factor is secreted by parietal cells of the stomach.\n- **(C)** Digestive enzymes are secreted by the pancreas.\n- **(D)** Bicarbonate ions are produced by the pancreas.\n- **(E)** Bile is produced by the liver, not the gallbladder."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-06",
+          "question": {
+            "stem": "Acidic chyme enters the duodenum. Which hormonal response best buffers this acid, and which accessory organ carries out the effect?",
+            "options": [
+              "Secretin stimulates parietal cells to secrete intrinsic factor",
+              "Gastrin stimulates the stomach to release more HCl",
+              "GIP stimulates the gallbladder to release bile salts",
+              "Cholecystokinin stimulates the liver to secrete lysozyme",
+              "Secretin stimulates the pancreas to release bicarbonate-rich juice"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Acidic chyme in the duodenum triggers secretin release, which stimulates the pancreas to secrete bicarbonate-rich juice that neutralizes the acid.\n\n**Why the other options are wrong:**\n- **(A)** Secretin does not control intrinsic factor secretion.\n- **(B)** Gastrin increases acid secretion, which would worsen the acidity.\n- **(C)** GIP inhibits gastric secretion and promotes insulin release, not bile salt release for buffering.\n- **(D)** CCK stimulates enzyme and bile secretion, and lysozyme is a salivary antimicrobial."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-07",
+          "question": {
+            "stem": "A strict vegan who eats no soybean or quinoa is counseled on obtaining essential nutrients. Which of the following is an essential nutrient that the body cannot synthesize in adequate amounts and must obtain from the diet?",
+            "options": [
+              "Glucose, synthesized readily from amino acids",
+              "Bilirubin, a byproduct of red blood cell breakdown",
+              "Cholesterol, which the liver manufactures",
+              "Linoleic acid (an omega-6 fatty acid), which cannot be made from other molecules",
+              "Salivary amylase, which is produced by salivary glands"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Linoleic acid is an essential fatty acid that cannot be synthesized by the human body and must be ingested from dietary sources.\n\n**Why the other options are wrong:**\n- **(A)** Glucose can be produced by the body and is not an essential nutrient.\n- **(B)** Bilirubin is a waste product, not a nutrient.\n- **(C)** Cholesterol is synthesized by the liver and is not essential in the diet.\n- **(E)** Salivary amylase is an enzyme made by the body, not a dietary nutrient."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-08",
+          "question": {
+            "stem": "A researcher examining the small intestine notices deep crevices between the villi leading into tubular glands (crypts). What is the primary secretion of these intestinal crypts, and how does it contrast with the secretion of gastric glands in the stomach?",
+            "options": [
+              "Hydrochloric acid; in contrast, gastric glands secrete bicarbonate",
+              "Bile; in contrast, gastric glands secrete intrinsic factor",
+              "An alkaline mixture of water and mucus; in contrast, gastric glands secrete acidic gastric juice containing HCl",
+              "Digestive enzymes; in contrast, gastric glands secrete only mucus",
+              "Hormones such as secretin; in contrast, gastric glands secrete pepsinogen"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Intestinal crypts produce intestinal juice, a slightly alkaline (pH 7.4–7.8) mixture of water and mucus, which contrasts with the highly acidic gastric juice containing HCl produced by gastric glands.\n\n**Why the other options are wrong:**\n- **(A)** HCl is secreted by parietal cells in the stomach, not by intestinal crypts.\n- **(B)** Bile is produced by the liver, not by intestinal crypts.\n- **(D)** The crypts secrete alkaline fluid and mucus, not digestive enzymes; brush border enzymes are on the microvilli, not secreted by crypts.\n- **(E)** Secretin is released by enteroendocrine cells, not by the crypt glands as their primary product."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-09",
+          "question": {
+            "stem": "During swallowing, how does the uvula and soft palate help prevent food from entering an unintended passage?",
+            "options": [
+              "They move upward to close off the entrance to the nasal cavity",
+              "They contract the upper esophageal sphincter to admit air",
+              "They seal the laryngopharynx from the oropharynx",
+              "They fold down over the glottis to block the trachea",
+              "They push the bolus back into the oral cavity"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** During swallowing the soft palate and uvula rise to close off the entrance to the nasopharynx, preventing food and liquid from entering the nasal cavity.\n\n**Why the other options are wrong:**\n- **(B)** The uvula does not control the upper esophageal sphincter to admit air.\n- **(C)** The uvula seals off the nasopharynx, not the junction of laryngopharynx and oropharynx.\n- **(D)** It is the epiglottis, not the uvula, that folds over the glottis to block the trachea.\n- **(E)** The tongue, not the uvula, moves the bolus; the uvula does not push it back."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-10",
+          "question": {
+            "stem": "A student maps the pathway of food through the alimentary canal and the role of each organ. Which organ is correctly paired with its primary function?",
+            "options": [
+              "Esophagus — primary site of nutrient absorption",
+              "Stomach — production of bile for lipid emulsification",
+              "Large intestine — initial mechanical breakdown of food by chewing",
+              "Pharynx — secretion of pancreatic enzymes",
+              "Small intestine — site where most digestion and absorption occur"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The small intestine is the primary digestive organ where most digestion is completed and almost all absorption occurs.\n\n**Why the other options are wrong:**\n- **(A)** The esophagus is a muscular conduit for propulsion, not absorption.\n- **(B)** Bile is produced by the liver, not the stomach.\n- **(C)** Chewing (mastication) occurs in the mouth, not the large intestine.\n- **(D)** Pancreatic enzymes are secreted by the pancreas, not the pharynx."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-11",
+          "question": {
+            "stem": "A histologist examines a tissue sample from the alimentary canal and identifies simple columnar epithelium containing goblet cells, along with underlying lamina propria and a muscularis mucosa. From which region was this sample most likely taken?",
+            "options": [
+              "Pharynx",
+              "Oral cavity",
+              "Anal canal",
+              "Proximal esophagus",
+              "Small intestine"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The stomach and intestines are lined by simple columnar epithelium specialized for secretion and absorption, and goblet cells secreting mucus are characteristic of the intestinal mucosa.\n\n**Why the other options are wrong:**\n- **(A)** The pharynx is lined by stratified squamous epithelium for protection.\n- **(B)** The mouth has protective stratified squamous epithelium, not simple columnar.\n- **(C)** The anal canal uses stratified squamous epithelium to withstand abrasion.\n- **(D)** The proximal esophagus is lined by stratified squamous epithelium."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-12",
+          "question": {
+            "stem": "The small intestine has three structural adaptations that dramatically increase its absorptive surface area. Which pairing correctly matches the adaptation to its distinctive feature?",
+            "options": [
+              "Microvilli — each contains an arteriole, venule, and lacteal",
+              "Circular folds — cylindrical extensions of the epithelial cell plasma membrane",
+              "Circular folds — bear digestive brush-border enzymes on their surface",
+              "Villi — finger-like projections each containing a capillary bed and a lacteal",
+              "Villi — deep ridges of mucosa and submucosa that cause chyme to spiral"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Each villus is a hair-like projection of the mucosa containing a capillary bed (one arteriole and venule) and a lymphatic lacteal that absorbs lipids.\n\n**Why the other options are wrong:**\n- **(A)** The arteriole/venule/lacteal are found in villi, not microvilli.\n- **(B)** Cylindrical membrane extensions describe microvilli, not circular folds.\n- **(C)** Brush-border enzymes are on microvilli, not circular folds.\n- **(E)** Deep ridges that cause chyme to spiral describe circular folds, not villi."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-13",
+          "question": {
+            "stem": "A patient's diet is deficient in a nutrient needed for blood clotting, which is normally obtained from green fruits and vegetables and is stored in the body's lipid deposits. Which deficiency, and the associated storage risk, best fits this description?",
+            "options": [
+              "Calcium — risk of impaired bone hardening",
+              "Vitamin K — risk of hypervitaminosis if consumed in excess",
+              "Iron — risk of impaired hemoglobin formation",
+              "Vitamin K — excess is readily excreted in urine with no toxicity risk",
+              "Vitamin C — risk of connective tissue impairment"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Vitamin K supports blood clotting, comes from green vegetables, and is fat-soluble, so it can accumulate in lipid stores and cause hypervitaminosis.\n\n**Why the other options are wrong:**\n- **(A)** Calcium strengthens bone but is not involved in the clotting role described here as a stored fat-soluble vitamin.\n- **(C)** Iron affects hemoglobin, not clotting, and is a mineral.\n- **(D)** As a fat-soluble vitamin, excess vitamin K is stored, not freely excreted.\n- **(E)** Vitamin C relates to connective tissue, not clotting, and is water-soluble."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-14",
+          "question": {
+            "stem": "A student is distinguishing the terms 'segmentation' and 'peristalsis.' Which statement correctly captures the functional difference between these two processes?",
+            "options": [
+              "Segmentation mixes contents by shoving them back and forth, while peristalsis moves food along the canal",
+              "Peristalsis is a chemical process, while segmentation is a mechanical process",
+              "Segmentation propels food forward, while peristalsis only mixes contents in place",
+              "Segmentation is voluntary, while peristalsis is involuntary",
+              "Both occur only in the stomach and produce chyme"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Segmentation isolates and shoves contents back and forth to mix them with digestive juices, while peristalsis consists of waves that propel food along the canal.\n\n**Why the other options are wrong:**\n- **(B)** Both are mechanical processes, not chemical.\n- **(C)** This reverses the roles; peristalsis propels and segmentation mixes.\n- **(D)** Both are involuntary smooth muscle actions.\n- **(E)** Segmentation occurs mainly in the small intestine, and neither is confined to the stomach."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-15",
+          "question": {
+            "stem": "A person eats a starchy meal, but the carbohydrate-digesting enzyme in their saliva stops working shortly after the food reaches the stomach. Which component of saliva was responsible for the initial digestion, and why did it stop?",
+            "options": [
+              "Lysozyme — it was neutralized by salivary bicarbonate",
+              "Immunoglobulin A — it was consumed by gut bacteria",
+              "Salivary amylase — it was inactivated by intrinsic factor",
+              "Lingual lipase — it requires an alkaline pH to function",
+              "Salivary amylase — it was denatured by the acidic gastric environment"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Salivary amylase initiates starch breakdown in the mouth but is denatured and inactivated once mixed with acidic stomach contents.\n\n**Why the other options are wrong:**\n- **(A)** Lysozyme is antimicrobial and does not digest starch.\n- **(B)** Immunoglobulin A prevents microbial penetration and does not digest carbohydrates.\n- **(C)** Intrinsic factor aids vitamin B12 absorption and does not inactivate amylase.\n- **(D)** Lingual lipase digests triglycerides, not starch, and is activated by stomach acid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-16",
+          "question": {
+            "stem": "When classifying the digestive system into two categories, which of the following is correctly identified as an accessory digestive organ rather than part of the alimentary canal?",
+            "options": [
+              "Esophagus",
+              "Stomach",
+              "Pancreas",
+              "Large intestine",
+              "Small intestine"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The pancreas is an accessory organ that connects to the gut by a duct and supplies digestive enzymes and bicarbonate, rather than being part of the continuous alimentary tube.\n\n**Why the other options are wrong:**\n- **(A)** The esophagus is part of the alimentary canal.\n- **(B)** The stomach is a segment of the alimentary canal.\n- **(D)** The large intestine is part of the alimentary canal.\n- **(E)** The small intestine is a segment of the alimentary canal."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-17",
+          "question": {
+            "stem": "A person is eating a tough piece of meat. They first use their front teeth to bite off a piece, then use the fang-like teeth beside them to tear it, and finally use their rearmost large teeth to crush it. Which sequence of teeth did they use?",
+            "options": [
+              "Premolars → molars → incisors",
+              "Incisors → canines → molars",
+              "Molars → canines → incisors",
+              "Incisors → premolars → canines",
+              "Canines → incisors → molars"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Incisors are the sharp front teeth for biting, canines (cuspids) have a pointed cusp for tearing, and molars have several cusps for crushing food.\n\n**Why the other options are wrong:**\n- **(A)** Premolars and molars are not used for biting first.\n- **(C)** This reverses the natural sequence of bite, tear, then crush.\n- **(D)** Premolars mash rather than tear, and the order is scrambled.\n- **(E)** Incisors come before canines in biting, and tearing precedes crushing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-18",
+          "question": {
+            "stem": "A patient has their gallbladder removed and also has reduced pancreatic enzyme output. Which combination of digestive functions would be most directly impaired as a result?",
+            "options": [
+              "Secretion of gastric acid, plus production of bile",
+              "Production of bile, plus storage of vitamin B12",
+              "Production of intrinsic factor, plus emulsification of lipids",
+              "Storage and concentration of bile, plus supply of digestive enzymes and bicarbonate",
+              "Mechanical digestion of food, plus production of saliva"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The gallbladder concentrates and stores bile, while the pancreas supplies digestive enzymes and bicarbonate, so losing both impairs exactly these functions.\n\n**Why the other options are wrong:**\n- **(A)** Gastric acid is produced by stomach parietal cells, not the pancreas or gallbladder.\n- **(B)** Bile is produced by the liver, and B12 storage is not a gallbladder or pancreatic role.\n- **(C)** Intrinsic factor is made by the stomach, not these accessory organs.\n- **(E)** Mechanical digestion and saliva production involve teeth, tongue, and salivary glands."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-19",
+          "question": {
+            "stem": "After a fatty meal, a long-chain fatty acid and a glucose molecule are both absorbed by the small intestinal epithelium. Which statement correctly contrasts how each is handled?",
+            "options": [
+              "Glucose is packaged into chylomicrons, while the fatty acid uses a membrane transporter",
+              "Both diffuse directly through the plasma membrane and enter the hepatic portal vein",
+              "The fatty acid diffuses through the membrane and enters a lacteal, while glucose uses a transporter and enters the hepatic portal blood",
+              "Both are packaged into chylomicrons and enter the lymphatic lacteals",
+              "Glucose enters the lacteal, while the fatty acid enters the capillary of the villus"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Lipid-soluble long-chain fatty acids diffuse through the membrane, are packaged into chylomicrons, and enter lacteals, while water-soluble glucose requires a transporter and enters capillary blood draining to the hepatic portal vein.\n\n**Why the other options are wrong:**\n- **(A)** This reverses the pathways; glucose uses transporters, not chylomicrons.\n- **(B)** Glucose cannot freely diffuse through the membrane and lipids do not enter the portal vein directly.\n- **(D)** Glucose is not packaged into chylomicrons.\n- **(E)** This swaps the destinations; glucose enters capillaries and fatty acids enter lacteals."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-20",
+          "question": {
+            "stem": "Which statement correctly matches a main organ of the alimentary canal with its primary digestive role?",
+            "options": [
+              "The small intestine is where most chemical digestion and nearly all absorption occurs",
+              "The stomach completes the digestion and absorption of all major nutrients",
+              "The pharynx produces digestive enzymes that begin lipid breakdown",
+              "The esophagus is the primary site of nutrient absorption",
+              "The large intestine is the main site of protein and carbohydrate digestion"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The small intestine is the primary digestive organ, where most chemical digestion is completed and practically all nutrient absorption occurs.\n\n**Why the other options are wrong:**\n- **(B)** The stomach begins protein digestion but completes very little and absorbs almost nothing.\n- **(C)** The pharynx is a passageway and does not produce digestive enzymes.\n- **(D)** The esophagus only propels food via peristalsis and does not absorb nutrients.\n- **(E)** The large intestine finishes water absorption; it does not digest proteins and carbohydrates."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-21",
+          "question": {
+            "stem": "A researcher examines a gastric gland and finds a cell that produces both hydrochloric acid and a glycoprotein essential for vitamin B12 absorption. Which cell type is this, and what would be the consequence of its loss?",
+            "options": [
+              "Mucous neck cell; loss would eliminate the protective alkaline mucus coating",
+              "Enteroendocrine G cell; loss would stop gastrin release and reduce acid secretion",
+              "Chief cell; loss would prevent conversion of pepsinogen to pepsin",
+              "Parietal cell; loss would impair vitamin B12 absorption in the small intestine",
+              "Goblet cell; loss would reduce mucus secretion into the lumen"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Parietal cells produce both HCl and intrinsic factor, the glycoprotein needed for vitamin B12 absorption in the small intestine, so their loss impairs B12 absorption.\n\n**Why the other options are wrong:**\n- **(A)** Mucous neck cells secrete thin acidic mucus, not HCl or intrinsic factor.\n- **(B)** G cells secrete gastrin, a hormone, not HCl or intrinsic factor directly.\n- **(C)** Chief cells secrete pepsinogen, not HCl or intrinsic factor.\n- **(E)** Goblet cells secrete mucus and are found in the intestinal epithelium, not the gastric gland described."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-22",
+          "question": {
+            "stem": "A clinician explains that one organ of the alimentary canal serves primarily as a holding chamber that releases its contents gradually while beginning protein digestion, whereas an accessory organ produces a secretion stored elsewhere until needed. Which pairing correctly matches these descriptions?",
+            "options": [
+              "Large intestine (holding chamber) and gallbladder (produces bile)",
+              "Stomach (holding chamber) and gallbladder (produces bile stored in liver)",
+              "Stomach (holding chamber) and liver (produces bile stored in gallbladder)",
+              "Esophagus (holding chamber) and liver (produces pancreatic enzymes)",
+              "Small intestine (holding chamber) and pancreas (produces stored bile)"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The stomach serves as a temporary holding chamber and begins protein digestion, while the liver produces bile that is stored and concentrated in the gallbladder.\n\n**Why the other options are wrong:**\n- **(A)** The large intestine forms feces; the gallbladder stores bile but does not produce it.\n- **(B)** Bile is stored in the gallbladder and produced by the liver, not the reverse.\n- **(D)** The esophagus is a conduit, not a holding chamber, and the liver does not make pancreatic enzymes.\n- **(E)** The small intestine is the primary site of digestion/absorption, not a holding chamber, and the pancreas does not produce bile."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-23",
+          "question": {
+            "stem": "Two nutrients are absorbed by the intestinal epithelium: one is a long-chain fatty acid and the other is an amino acid. How do their absorption routes differ once they leave the epithelial cells?",
+            "options": [
+              "Both are packaged into chylomicrons and enter the lymphatic vessels",
+              "The amino acid enters a lacteal; the fatty acid diffuses directly into the systemic circulation",
+              "The fatty acid enters the hepatic portal vein; the amino acid enters a lacteal",
+              "Both enter the hepatic portal vein directly for transport to the liver",
+              "The amino acid enters the hepatic portal vein; the fatty acid is packaged into a chylomicron and enters a lacteal"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Water-soluble amino acids enter blood capillaries and travel via the hepatic portal vein, whereas long-chain fatty acids are packaged into chylomicrons and enter lacteals for lymphatic transport.\n\n**Why the other options are wrong:**\n- **(A)** Amino acids are not packaged into chylomicrons.\n- **(B)** Amino acids do not enter lacteals, and fatty acids do not diffuse directly into systemic blood.\n- **(C)** The routes are reversed — amino acids use the portal vein, fatty acids use lacteals.\n- **(D)** Lipid breakdown products do not enter the hepatic portal vein; they use lacteals."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-24",
+          "question": {
+            "stem": "After a fatty meal enters the duodenum, a particular hormone is released that stimulates the pancreas to secrete enzyme-rich juice and triggers the gallbladder to release bile. Which hormone is this, and what distinguishes its action from that of secretin?",
+            "options": [
+              "Cholecystokinin (CCK); unlike secretin which stimulates bicarbonate, CCK stimulates pancreatic enzymes and bile release",
+              "Gastric inhibitory peptide (GIP); unlike secretin it promotes insulin release",
+              "Gastrin; unlike secretin it stimulates parietal cell HCl production",
+              "Secretin; unlike CCK it stimulates gallbladder contraction",
+              "Motilin; unlike secretin it initiates migrating motility complexes"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** CCK, released in response to proteins and fats in the duodenum, stimulates pancreatic enzyme secretion and bile release, whereas secretin stimulates watery bicarbonate secretion.\n\n**Why the other options are wrong:**\n- **(B)** GIP inhibits gastric secretion and promotes insulin release, not bile and enzyme release.\n- **(C)** Gastrin acts on the stomach to stimulate HCl, not on the gallbladder for bile release.\n- **(D)** Secretin stimulates bicarbonate secretion; it is CCK that triggers gallbladder contraction.\n- **(E)** Motilin initiates peristalsis in the small intestine, not pancreatic enzyme or bile secretion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-25",
+          "question": {
+            "stem": "A patient has had their gallbladder removed. Which function is lost, and why can digestion still proceed reasonably well?",
+            "options": [
+              "Bile production is lost, but the pancreas can substitute by producing bile",
+              "Bile storage and concentration are lost, but the liver still produces bile that reaches the duodenum",
+              "Pancreatic enzyme production is lost, but the liver compensates with enzymes",
+              "Bicarbonate secretion is lost, but the stomach compensates with mucus",
+              "Intrinsic factor production is lost, but it can be replaced by injections"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The gallbladder stores and concentrates bile but does not produce it; the liver continues producing bile that can reach the duodenum, so lipid emulsification still occurs.\n\n**Why the other options are wrong:**\n- **(A)** The pancreas does not produce bile; the liver does.\n- **(C)** Pancreatic enzymes come from the pancreas, not the gallbladder, and the liver does not make them.\n- **(D)** Bicarbonate is secreted by the pancreas, unaffected by gallbladder removal.\n- **(E)** Intrinsic factor is produced by stomach parietal cells, not the gallbladder."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-26",
+          "question": {
+            "stem": "A student is asked which component of saliva both begins chemical digestion and which component provides antimicrobial protection. Which pairing is correct?",
+            "options": [
+              "Lingual lipase begins starch digestion; mucus provides antimicrobial action",
+              "Bicarbonate begins carbohydrate digestion; salivary amylase provides antimicrobial action",
+              "Salivary amylase begins protein digestion; immunoglobulin A buffers pH",
+              "Salivary amylase begins starch digestion; lysozyme provides antimicrobial action",
+              "Salivary amylase begins lipid digestion; bicarbonate provides antimicrobial action"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Salivary amylase initiates starch (carbohydrate) breakdown, while lysozyme makes saliva antimicrobial.\n\n**Why the other options are wrong:**\n- **(A)** Lingual lipase acts on triglycerides, not starch, and mucus lubricates rather than kills microbes.\n- **(B)** Bicarbonate buffers pH rather than digesting carbohydrate; amylase is not antimicrobial.\n- **(C)** Salivary amylase digests starch, not protein, and IgA prevents microbial penetration rather than buffering pH.\n- **(E)** Amylase digests carbohydrates, not lipids, and bicarbonate is a buffer, not antimicrobial."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-27",
+          "question": {
+            "stem": "During swallowing, a reflex structure rises to prevent food and liquid from entering the nasal cavity. If this structure failed to function properly, what would most likely happen?",
+            "options": [
+              "Food would enter the trachea, causing choking",
+              "The lower esophageal sphincter would relax, causing acid reflux",
+              "The uvula and soft palate would fail to rise, allowing food to enter the nasal cavity",
+              "The epiglottis would fail, allowing food into the esophagus prematurely",
+              "The upper esophageal sphincter would close, blocking the bolus"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The soft palate and uvula rise during swallowing to close off the nasopharynx; failure would allow food or liquid to enter the nasal cavity.\n\n**Why the other options are wrong:**\n- **(A)** Food entering the trachea results from epiglottis/glottis failure, not the soft palate and uvula.\n- **(B)** The lower esophageal sphincter controls stomach contents, unrelated to nasal entry.\n- **(D)** The epiglottis covers the glottis to block the trachea, not the nasal cavity.\n- **(E)** The upper esophageal sphincter controls esophageal entry, not nasal passage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-28",
+          "question": {
+            "stem": "The small intestine has three structural features that dramatically increase its absorptive surface area. Which feature is correctly matched with its specific contribution?",
+            "options": [
+              "Circular folds each contain an arteriole, venule, and lacteal for direct absorption",
+              "Microvilli are the brush border extensions of epithelial cell membranes that carry digestive enzymes",
+              "Villi are deep ridges of mucosa and submucosa that cause chyme to spiral",
+              "Villi are cylindrical membrane extensions that house a single lacteal and no blood vessels",
+              "Circular folds are extensions of individual epithelial cell membranes bearing brush border enzymes"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Microvilli are the cylindrical apical extensions of epithelial cell membranes forming the brush border, where digestive enzymes finish carbohydrate and protein digestion.\n\n**Why the other options are wrong:**\n- **(A)** Circular folds are macroscopic ridges; it is villi that contain the arteriole, venule, and lacteal.\n- **(C)** Villi are hair-like projections of mucosa, not deep ridges causing spiraling — that describes circular folds.\n- **(D)** Villi contain a lacteal plus an arteriole and venule, not just a lacteal.\n- **(E)** Circular folds are ridges of mucosa and submucosa, not cell membrane extensions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-29",
+          "question": {
+            "stem": "A student is confused about intestinal terminology. Which statement correctly uses the terms 'segmentation' and 'peristalsis' as defined in this unit?",
+            "options": [
+              "Segmentation propels food in one direction, while peristalsis mixes food in place",
+              "Peristalsis isolates small sections of intestine while segmentation forms sequential waves",
+              "Segmentation mixes chyme with digestive juices without net forward movement, while peristalsis propels contents along the canal",
+              "Both segmentation and peristalsis only occur in the stomach to create chyme",
+              "Segmentation is a chemical process while peristalsis is a mechanical process"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Segmentation involves localized back-and-forth contractions that mix chyme with digestive juices without net forward movement, while peristalsis is sequential waves that propel contents along the canal.\n\n**Why the other options are wrong:**\n- **(A)** The functions are reversed — segmentation mixes, peristalsis propels.\n- **(B)** The definitions are swapped; segmentation isolates sections, peristalsis forms propelling waves.\n- **(D)** Both occur in the intestines, not exclusively the stomach, and both are mechanical.\n- **(E)** Both are mechanical processes, not one chemical."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-mc-30",
+          "question": {
+            "stem": "A nutritionist distinguishes between major and minor nutrients and their roles. Which statement correctly pairs a nutrient category with its function as described in this unit?",
+            "options": [
+              "Iron is a mineral critical to hemoglobin formation, and it must be ingested because the body cannot produce it",
+              "Minerals are organic compounds that act mainly as energy sources",
+              "Vitamins are inorganic ions that form the structural hardening of bone",
+              "Water is a non-essential nutrient because the body produces enough through metabolism",
+              "Essential amino acids are non-essential because the body can synthesize all of them"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Iron is an inorganic mineral essential for hemoglobin formation, and because minerals cannot be made in the body, it must be obtained from the diet.\n\n**Why the other options are wrong:**\n- **(B)** Minerals are inorganic ions, not organic compounds, and are not primary energy sources.\n- **(C)** Vitamins are organic compounds, not inorganic ions; minerals like calcium and phosphorus harden bone.\n- **(D)** Water is an essential nutrient because metabolic production cannot replace losses from sweat and evaporation.\n- **(E)** Essential amino acids are called essential precisely because the body cannot synthesize them."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u11-advanced-tf-01",
+          "question": {
+            "stem": "The pyloric sphincter is located at the junction between the pylorus of the stomach and the duodenum, where it controls stomach emptying.",
+            "correct": true,
+            "explanation": "The funnel-shaped pylorus connects the stomach to the duodenum, and the smooth muscle pyloric sphincter at this point regulates the release of chyme into the small intestine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-02",
+          "question": {
+            "stem": "In the small intestine, nucleic acids arrive largely pre-digested from the stomach, so pancreatic nuclease plays only a minor role.",
+            "correct": false,
+            "explanation": "Nucleic acids arrive at the small intestine undigested; they are digested there by pancreatic nuclease. It is lipids and nucleic acids (not partially digested nucleic acids) that undergo most of their chemical digestion in the small intestine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-03",
+          "question": {
+            "stem": "Salivary amylase and lysozyme serve different purposes: amylase begins the chemical breakdown of starch, while lysozyme contributes antimicrobial activity.",
+            "correct": true,
+            "explanation": "Salivary amylase initiates starch breakdown, whereas lysozyme makes saliva antimicrobial. Together with immunoglobulin A, buffers, and mucus, these are distinct functional components of saliva."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-04",
+          "question": {
+            "stem": "The small intestine is the primary site where most digestion is completed and nearly all nutrient absorption occurs.",
+            "correct": true,
+            "explanation": "Chyme entering the small intestine undergoes the completion of digestion, and practically all absorption of nutrients occurs here, making it the workhorse of the digestive system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-05",
+          "question": {
+            "stem": "The gallbladder produces bile, which it then concentrates and stores until it is needed for lipid digestion.",
+            "correct": false,
+            "explanation": "The liver produces bile; the gallbladder only concentrates, stores, and releases it. The statement incorrectly assigns bile production to the gallbladder."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-06",
+          "question": {
+            "stem": "In the mouth, pharynx, esophagus, and anal canal the mucosal epithelium is stratified squamous for protection, whereas in the stomach and intestines it is simple columnar for secretion and absorption.",
+            "correct": true,
+            "explanation": "The protective stratified squamous epithelium lines regions exposed to abrasion, while the simple columnar epithelium of the stomach and intestines is specialized for secretion and absorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-07",
+          "question": {
+            "stem": "Fat-soluble vitamins such as A, D, E, and K can accumulate in the body's lipid stores, so excessive intake can lead to hypervitaminosis more readily than with water-soluble vitamins.",
+            "correct": true,
+            "explanation": "Because fat-soluble vitamins are stored in body lipids, they can build up to toxic levels, while excess water-soluble vitamins are generally excreted in the urine, making their hypervitaminosis rare."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-08",
+          "question": {
+            "stem": "Cholecystokinin (CCK) stimulates pancreatic bicarbonate secretion, while secretin stimulates the release of pancreatic digestive enzymes and bile.",
+            "correct": false,
+            "explanation": "The roles are reversed: secretin stimulates pancreatic bicarbonate secretion, while CCK stimulates pancreatic enzyme secretion and bile release from the liver and gallbladder."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-09",
+          "question": {
+            "stem": "In the digestive system, the terms 'exocrine' and 'endocrine' describe the same mode of secretion, both releasing products through ducts.",
+            "correct": false,
+            "explanation": "Exocrine secretion is released through ducts (e.g., pancreatic acini secreting digestive enzymes), whereas endocrine secretion releases hormones directly into the blood (e.g., islets of Langerhans secreting insulin). They are distinct terms with different meanings."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-10",
+          "question": {
+            "stem": "Churning in the stomach and segmentation in the small intestine are both forms of mechanical digestion that do not chemically alter food.",
+            "correct": true,
+            "explanation": "Mechanical digestion physically breaks food apart without changing its chemical nature. Stomach churning creates chyme and intestinal segmentation mixes contents and exposes them to digestive juices—both are mechanical rather than chemical processes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-11",
+          "question": {
+            "stem": "The stomach is capable of absorbing small amounts of nonpolar substances such as alcohol and aspirin, even though it is not the primary absorptive organ.",
+            "correct": true,
+            "explanation": "Although nearly all nutrient absorption occurs in the small intestine, the stomach does absorb some nonpolar substances like alcohol and aspirin, which can cross the mucosa without specialized transport."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-12",
+          "question": {
+            "stem": "Minerals are organic compounds that the body can synthesize from precursor molecules, whereas vitamins are inorganic ions that must be ingested.",
+            "correct": false,
+            "explanation": "This reverses the definitions. Vitamins are organic (carbon-containing) compounds, while minerals are inorganic ions. Both are essential nutrients that must come from the diet because the body cannot produce them in sufficient amounts."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-13",
+          "question": {
+            "stem": "Water-soluble nutrients enter the hepatic portal vein after absorption, while lipid-soluble nutrients are packaged into chylomicrons and enter lacteals.",
+            "correct": true,
+            "explanation": "Water-soluble nutrients (sugars, amino acids) pass into the blood capillaries of the villi and travel to the liver via the hepatic portal vein, while lipid-soluble nutrients are packaged as chylomicrons and absorbed into lacteals (lymphatic capillaries)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-14",
+          "question": {
+            "stem": "Peristalsis refers to localized contractions that isolate small sections of the intestine for mixing, whereas segmentation refers to sequential waves that propel food along the tract.",
+            "correct": false,
+            "explanation": "The definitions are reversed. Peristalsis consists of sequential waves of contraction/relaxation that propel food, while segmentation involves localized contractions that isolate sections to mix contents and facilitate absorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-15",
+          "question": {
+            "stem": "The gallbladder produces bile, which it then stores and concentrates between meals.",
+            "correct": false,
+            "explanation": "The liver produces bile; the gallbladder only stores and concentrates it (up to about 10-fold) between meals, then releases it into the duodenum via the common bile duct when stimulated."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-16",
+          "question": {
+            "stem": "Parietal cells of the gastric glands produce hydrochloric acid and intrinsic factor, while chief cells secrete pepsinogen.",
+            "correct": true,
+            "explanation": "Parietal cells produce HCl (which lowers stomach pH and activates pepsin) and intrinsic factor (needed for vitamin B12 absorption), while chief cells secrete the inactive proenzyme pepsinogen, which HCl converts to active pepsin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-17",
+          "question": {
+            "stem": "Chemical digestion of lipids occurs primarily in the small intestine because pancreatic lipase is the only consequential source of lipase.",
+            "correct": true,
+            "explanation": "Although lingual and gastric lipases contribute minimally, the pancreas is the only consequential source of lipase, so virtually all lipid digestion occurs in the small intestine, facilitated by bile emulsification and pancreatic lipase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-18",
+          "question": {
+            "stem": "The small intestine is the primary digestive organ of the body, where most digestion and nearly all absorption occur.",
+            "correct": true,
+            "explanation": "The small intestine is the primary site of digestion and absorption; its length and surface-area features (circular folds, villi, microvilli) make it highly effective for absorbing nutrients into the blood and lymph."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-19",
+          "question": {
+            "stem": "A person can typically survive longer without any water intake than without several of the other dietary nutrients.",
+            "correct": false,
+            "explanation": "Water is uniquely critical; under extreme conditions death from dehydration can occur within hours, and even in comfortable surroundings only about a week without water. The lack of most other dietary nutrients in an otherwise healthy person would not prove fatal nearly as quickly."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-20",
+          "question": {
+            "stem": "Microvilli, villi, and circular folds all increase the absorptive surface area of the small intestine, and each villus contains a lacteal for absorbing lipid breakdown products.",
+            "correct": true,
+            "explanation": "These three features increase the surface area more than 600-fold. Each villus contains a capillary bed (arteriole and venule) plus a lacteal (lymphatic capillary); the lacteal absorbs lipid breakdown products, which are transported via the lymphatic system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-21",
+          "question": {
+            "stem": "Segmentation in the small intestine is a form of chemical digestion because it relies on pancreatic enzymes to break food apart.",
+            "correct": false,
+            "explanation": "Segmentation is a form of mechanical digestion — it uses localized circular muscle contractions to mix chyme with digestive juices and push food against the mucosa. It does not involve enzymatic bond-breaking, which is what defines chemical digestion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-22",
+          "question": {
+            "stem": "Goblet cells and enteroendocrine cells are both found in the epithelial layer of the alimentary canal mucosa, but they release their products to different destinations.",
+            "correct": true,
+            "explanation": "True. Both are interspersed among the epithelial cells. Goblet cells secrete mucus into the lumen, while enteroendocrine cells secrete hormones into the interstitial spaces between cells (ultimately into the blood)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-23",
+          "question": {
+            "stem": "In the small intestine, intestinal juice combines with pancreatic juice to create a liquid medium that facilitates nutrient absorption, and most water is also absorbed here.",
+            "correct": true,
+            "explanation": "True. Slide 65 states that intestinal juice and pancreatic juice together provide a liquid medium facilitating absorption, and that the small intestine is where most water is absorbed, via osmosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-24",
+          "question": {
+            "stem": "The liver produces bile, while the gallbladder concentrates and stores bile and the pancreas produces digestive enzymes and bicarbonate ions.",
+            "correct": true,
+            "explanation": "True. These are the three accessory organs described in Part 6: the liver produces bile, the gallbladder stores and concentrates it, and the pancreas supplies digestive enzymes plus bicarbonate to the duodenum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-25",
+          "question": {
+            "stem": "The term 'chyme' refers to the acidic, soupy mixture of partially digested food and gastric juice that is produced in the stomach.",
+            "correct": true,
+            "explanation": "True. Chyme is the acidic 'soup' created when the stomach's churning mixes food with gastric juice; it is then released in small amounts into the duodenum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-26",
+          "question": {
+            "stem": "Minerals are organic compounds that the body can synthesize from ingested precursor molecules, whereas vitamins are inorganic ions that must be ingested.",
+            "correct": false,
+            "explanation": "This reverses the definitions. Vitamins are ORGANIC (carbon-containing) compounds that generally cannot be produced by the body, while minerals are INORGANIC ions that cannot be produced at all and must be ingested."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-27",
+          "question": {
+            "stem": "The stomach serves as a temporary holding chamber and releases chyme into the small intestine only in small amounts at a time.",
+            "correct": true,
+            "explanation": "True. Because digestion and absorption are slow, the stomach holds food and, during gastric emptying, forces about 3 mL of chyme at a time through the pyloric sphincter into the duodenum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-28",
+          "question": {
+            "stem": "The teeth and tongue are accessory digestive organs that contribute mainly to mechanical digestion.",
+            "correct": true,
+            "explanation": "True. As accessory organs, the teeth and tongue begin mechanical digestion (chewing and breaking food), while the salivary and lingual glands begin chemical digestion via enzymes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-29",
+          "question": {
+            "stem": "Microvilli of the small intestine are folds of the entire mucosa and submucosa, whereas circular folds are extensions of individual epithelial cell membranes.",
+            "correct": false,
+            "explanation": "This swaps the two structures. Circular folds are deep ridges of the mucosa and submucosa, while microvilli are cylindrical extensions of the plasma membrane of individual mucosal epithelial cells (forming the brush border). Both increase surface area for absorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-tf-30",
+          "question": {
+            "stem": "Fat-soluble vitamins such as A, D, E, and K can accumulate in the body's lipid stores, making hypervitaminosis more likely than with water-soluble vitamins.",
+            "correct": true,
+            "explanation": "True. Fat-soluble vitamins are stored in body lipids for months and can build up to toxic levels (hypervitaminosis). Water-soluble vitamins (B vitamins and C) are easily excreted in urine and rarely cause toxicity except with excessive supplementation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u11-advanced-fitb-01",
+          "question": {
+            "stem": "When partially digested proteins and rising pH stimulate enteroendocrine G cells to release a hormone that drives parietal cells to produce more HCl, the hormone being secreted is ____________.",
+            "answer": "gastrin",
+            "accepted_synonyms": [],
+            "explanation": "Gastrin is secreted by G cells in response to food and stimulates gastric acid (HCl) secretion by parietal cells, exemplifying hormonal regulation of digestion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-02",
+          "question": {
+            "stem": "The mechanical digestion process unique to the stomach, made possible by its extra oblique muscle layer, that mixes food with gastric juice to form chyme is called ____________.",
+            "answer": "churning",
+            "accepted_synonyms": [],
+            "explanation": "Churning, enabled by the stomach's third (oblique) muscle layer, mechanically breaks food apart and mixes it into chyme."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-03",
+          "question": {
+            "stem": "The entire one-way tube running from the mouth to the anus, through which food passes and whose contents are technically considered outside the body, is the ____________.",
+            "answer": "alimentary canal",
+            "accepted_synonyms": [
+              "gastrointestinal tract",
+              "GI tract",
+              "gut"
+            ],
+            "explanation": "The alimentary canal (GI tract) is the continuous ~8 m tube from mouth to anus; nutrients must be absorbed across its wall to enter the body."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-04",
+          "question": {
+            "stem": "The intestinal hormone that both inhibits gastric secretions and promotes insulin release from the pancreas is ____________.",
+            "answer": "gastric inhibitory peptide / glucose-dependent insulinotropic polypeptide (GIP)",
+            "accepted_synonyms": [
+              "gastric inhibitory peptide",
+              "GIP",
+              "glucose-dependent insulinotropic polypeptide"
+            ],
+            "explanation": "GIP inhibits gastric secretion/motility while stimulating pancreatic insulin release, distinguishing it from secretin and CCK."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-05",
+          "question": {
+            "stem": "The thin smooth muscle layer within the mucosa that is in constant tension, pulling the stomach and small intestine lining into folds to increase surface area, is the ____________ mucosa.",
+            "answer": "muscularis",
+            "accepted_synonyms": [
+              "muscularis mucosae"
+            ],
+            "explanation": "The muscularis mucosa is the smooth muscle layer of the mucosa whose tension creates folds that expand digestive/absorptive surface area."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-06",
+          "question": {
+            "stem": "Because they diffuse through the plasma membrane and are then packaged into chylomicrons that enter lacteals rather than blood capillaries, ____________ follow a lymphatic absorption route distinct from water-soluble nutrients.",
+            "answer": "lipids",
+            "accepted_synonyms": [
+              "lipid",
+              "fats",
+              "fat"
+            ],
+            "explanation": "Fat-soluble lipids are packaged into chylomicrons and absorbed into lacteals (lymphatic vessels), unlike water-soluble nutrients that enter the hepatic portal blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-07",
+          "question": {
+            "stem": "The accessory organ that produces bile but does not store it, and that also processes nutrient-rich blood arriving via the hepatic portal vein, is the ____________.",
+            "answer": "liver",
+            "accepted_synonyms": [],
+            "explanation": "The liver produces bile and processes nutrients/toxins from hepatic portal blood; the gallbladder merely stores and concentrates the bile."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-08",
+          "question": {
+            "stem": "The deep ridges in the mucosa and submucosa of the small intestine that cause chyme to spiral and slow its movement, increasing absorption time, are called ____________.",
+            "answer": "circular folds",
+            "accepted_synonyms": [
+              "circular fold",
+              "plicae circulares",
+              "plica circulare"
+            ],
+            "explanation": "Circular folds (plicae circulares) spiral the chyme, slowing transit and increasing surface area for absorption; villi and microvilli are the other two surface-area features."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-09",
+          "question": {
+            "stem": "Fatty acids such as linoleic acid and linolenic acid, which the body cannot synthesize and must obtain from the diet to serve as precursors for signaling lipids, are collectively termed ____________.",
+            "answer": "essential fatty acids",
+            "accepted_synonyms": [
+              "essential fatty acid"
+            ],
+            "explanation": "Linoleic (omega-6) and linolenic (omega-3) acids are essential fatty acids because the body cannot produce them and must ingest them."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-10",
+          "question": {
+            "stem": "Fat-soluble vitamin D is converted to calcitriol to promote the intestinal absorption of a mineral that is also stored in bones and needed for muscle contraction and vesicle release; this inorganic nutrient is one of the ____________.",
+            "answer": "minerals",
+            "accepted_synonyms": [
+              "mineral"
+            ],
+            "explanation": "Calcium is a mineral—an inorganic ion that must be ingested—whose absorption vitamin D (via calcitriol) enhances; minerals cannot be produced by the body at all."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-11",
+          "question": {
+            "stem": "Because they are inorganic ions that the body cannot synthesize at all, substances such as calcium, iron, and sodium that must be ingested from the diet are classified as ____________.",
+            "answer": "minerals",
+            "accepted_synonyms": [
+              "mineral"
+            ],
+            "explanation": "Minerals are inorganic ions (e.g. Ca2+ in bone, Fe2+ in hemoglobin) that cannot be produced in the body and must be ingested, distinguishing them from organic vitamins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-12",
+          "question": {
+            "stem": "In the stomach, enteroendocrine G cells secrete the hormone ____________ in response to the presence of food, which then stimulates parietal cells to release HCl.",
+            "answer": "gastrin",
+            "accepted_synonyms": [],
+            "explanation": "Gastrin is the stomach's main digestive hormone; it is secreted by G cells and stimulates gastric acid secretion by parietal cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-13",
+          "question": {
+            "stem": "The accessory organ whose only digestive role is to produce bile, which is then exported toward the duodenum to emulsify lipids, is the ____________.",
+            "answer": "liver",
+            "accepted_synonyms": [],
+            "explanation": "The liver produces bile; the gallbladder only stores and concentrates it, so the production role belongs to the liver."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-14",
+          "question": {
+            "stem": "Scattered among the columnar epithelial cells of the stomach and intestinal mucosa are ____________, which secrete mucus and fluid directly into the lumen.",
+            "answer": "goblet cell",
+            "accepted_synonyms": [
+              "goblet cells",
+              "goblet"
+            ],
+            "explanation": "Goblet cells are interspersed in the mucosal epithelium and secrete mucus into the lumen, distinct from the hormone-releasing enteroendocrine cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-15",
+          "question": {
+            "stem": "Linoleic acid and linolenic acid cannot be synthesized by the human body and must be obtained from the diet, so they are classified as ____________.",
+            "answer": "essential fatty acids",
+            "accepted_synonyms": [
+              "essential fatty acid"
+            ],
+            "explanation": "The two omega fatty acids (an omega-6 and an omega-3) must come from the diet, making them essential fatty acids rather than minerals or vitamins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-16",
+          "question": {
+            "stem": "In the gastric glands, chief cells secrete the inactive proenzyme ____________, which is converted into pepsin only once it contacts HCl.",
+            "answer": "pepsinogen",
+            "accepted_synonyms": [],
+            "explanation": "Chief cells secrete pepsinogen, the inactive form that HCl converts to the active enzyme pepsin; the blank calls for the inactive precursor, not pepsin itself."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-17",
+          "question": {
+            "stem": "The involuntary process of sequential alternating waves of smooth-muscle contraction and relaxation that propels food along the alimentary canal is called ____________.",
+            "answer": "peristalsis",
+            "accepted_synonyms": [],
+            "explanation": "Peristalsis is the involuntary propulsive wave; segmentation, by contrast, mixes rather than propels, so the propulsion cue forces peristalsis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-18",
+          "question": {
+            "stem": "Localized contractions of the circular muscle that isolate small sections of the small intestine and shove the contents back and forth to mix them with digestive juices, without advancing the chyme, are called ____________.",
+            "answer": "segmentation",
+            "accepted_synonyms": [],
+            "explanation": "Segmentation is a form of mechanical digestion that mixes contents back and forth in the small intestine rather than propelling them forward (which is peristalsis)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-19",
+          "question": {
+            "stem": "The primary digestive organ of the body, where almost all absorption occurs and where chyme from the stomach first enters the duodenum, is the ____________.",
+            "answer": "small intestine",
+            "accepted_synonyms": [],
+            "explanation": "The small intestine is the main site of digestion and almost all absorption; its first segment, the duodenum, receives chyme from the stomach."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-20",
+          "question": {
+            "stem": "The cylindrical apical extensions of the plasma membrane of intestinal epithelial cells, which form the 'brush border' bearing digestive enzymes, are the ____________.",
+            "answer": "microvilli",
+            "accepted_synonyms": [
+              "microvillus"
+            ],
+            "explanation": "Microvilli are membrane extensions of individual epithelial cells forming the brush border, distinct from the larger finger-like villi projections of the mucosa."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-21",
+          "question": {
+            "stem": "The semi-liquid, acidic mixture of partially digested food and gastric juice produced by churning in the stomach is called ____________.",
+            "answer": "chyme",
+            "accepted_synonyms": [],
+            "explanation": "Churning in the stomach mixes food with gastric juice to form an acidic 'soup' called chyme, a key term for navigating the unit."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-22",
+          "question": {
+            "stem": "Although they make up only about 4% of total body mass, inorganic ions such as calcium, iron, and sodium, which cannot be produced by the body, are classified as ____________.",
+            "answer": "minerals",
+            "accepted_synonyms": [
+              "mineral"
+            ],
+            "explanation": "Minerals are inorganic ions that must be ingested; they serve roles such as bone hardening, hemoglobin formation, and membrane gradients."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-23",
+          "question": {
+            "stem": "The salivary enzyme that initiates the chemical breakdown of starch in the mouth is salivary ____________.",
+            "answer": "amylase",
+            "accepted_synonyms": [],
+            "explanation": "Salivary amylase begins carbohydrate (starch) digestion in the mouth, continuing until inactivated by stomach acid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-24",
+          "question": {
+            "stem": "When partially digested proteins and rising pH stimulate enteroendocrine G cells of the stomach, they release the hormone ____________, which triggers parietal cells to produce HCl.",
+            "answer": "gastrin",
+            "accepted_synonyms": [],
+            "explanation": "Gastrin, secreted by G cells during the gastric phase, stimulates HCl secretion and gastric motility — part of hormonal regulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-25",
+          "question": {
+            "stem": "The cylindrical apical extensions of the plasma membrane of intestinal epithelial cells, which form the 'brush border' and bear digestive enzymes, are the ____________.",
+            "answer": "microvilli",
+            "accepted_synonyms": [
+              "microvillus"
+            ],
+            "explanation": "Microvilli form the brush border and greatly increase absorptive surface area while bearing enzymes that finish carbohydrate and protein digestion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-26",
+          "question": {
+            "stem": "The internal anal sphincter is composed of involuntary smooth muscle, whereas the ____________ is composed of skeletal muscle and is under voluntary control.",
+            "answer": "external anal sphincter",
+            "accepted_synonyms": [
+              "external sphincter"
+            ],
+            "explanation": "Slide 67 contrasts the involuntary smooth-muscle internal anal sphincter with the voluntary skeletal-muscle external anal sphincter."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-27",
+          "question": {
+            "stem": "Unlike water-soluble nutrients, fat-soluble nutrients packaged into chylomicrons are too large to enter blood capillaries and instead enter lymphatic capillaries called lacteals within the intestinal ____________.",
+            "answer": "villi",
+            "accepted_synonyms": [
+              "villus"
+            ],
+            "explanation": "Each villus contains a lacteal; lipid-soluble nutrients in chylomicrons enter the lacteals of the villi rather than the blood capillaries used by water-soluble nutrients."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-28",
+          "question": {
+            "stem": "The roughly 8-metre one-way tube running from the mouth to the anus, whose contents are technically considered outside the body until absorbed, is the ____________.",
+            "answer": "alimentary canal",
+            "accepted_synonyms": [
+              "gastrointestinal tract",
+              "GI tract",
+              "gut"
+            ],
+            "explanation": "The alimentary canal (GI tract) is the continuous tube from mouth to anus; its contents are 'outside' the body until nutrients are absorbed."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-29",
+          "question": {
+            "stem": "The accessory organ that both stores and concentrates bile between meals, contracting to send it into the common bile duct, is the ____________.",
+            "answer": "gallbladder",
+            "accepted_synonyms": [],
+            "explanation": "Among the accessory organs, the gallbladder stores and concentrates bile produced by the liver and releases it when stimulated."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fitb-30",
+          "question": {
+            "stem": "In the small intestine, localized contractions of circular muscle that shove contents back and forth to mix chyme with digestive juices — rather than propelling it forward — define the mechanical process of ____________.",
+            "answer": "segmentation",
+            "accepted_synonyms": [],
+            "explanation": "Segmentation is a form of mechanical digestion in the small intestine that mixes chyme and pushes it against the mucosa without net forward propulsion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u11-advanced-fr-01",
+          "question": {
+            "prompt": "A triglyceride breakdown product (a free fatty acid) and glucose are both absorbed by the epithelial cells of the small intestine. For EACH, explain: (a) how the molecule crosses the apical membrane of the epithelial cell (diffusion vs. a transport mechanism) and why, and (b) which route it takes to leave the intestine (blood capillary/hepatic portal vein vs. lacteal/lymphatic vessel).",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States the fatty acid (lipid-soluble) can diffuse directly through the plasma membrane."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains this is possible because it is lipid-soluble / the membrane is made of hydrophobic phospholipids."
+              },
+              {
+                "points": 1,
+                "criterion": "States glucose (water-soluble) must use a transport mechanism (e.g. carrier protein / co-transport / facilitated diffusion) rather than diffusing through the membrane."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains glucose needs a transporter because it is water-soluble and cannot cross the hydrophobic membrane freely."
+              },
+              {
+                "points": 1,
+                "criterion": "States the lipid product is packaged into a chylomicron and enters a lacteal / lymphatic vessel."
+              },
+              {
+                "points": 1,
+                "criterion": "States glucose enters a blood capillary and travels via the hepatic portal vein to the liver."
+              }
+            ],
+            "model_answer": "The free fatty acid is lipid-soluble, so it can diffuse directly across the plasma membrane because the membrane is made of hydrophobic phospholipids. Once inside, it is repackaged into a chylomicron, which is too large for blood capillaries and so enters the lacteal and is carried by lymphatic vessels. Glucose is water-soluble and cannot cross the hydrophobic membrane freely, so it must use a transport protein (co-transport/secondary active transport). After entering the cell it passes into a blood capillary in the villus and travels to the liver via the hepatic portal vein."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fr-02",
+          "question": {
+            "prompt": "Vitamins and minerals are both essential nutrients, yet they differ chemically. State the chemical nature of each category (organic vs. inorganic), give ONE specific example of each, and state a function of each example you name.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States vitamins are organic (carbon-containing) compounds."
+              },
+              {
+                "points": 1,
+                "criterion": "States minerals are inorganic ions/compounds."
+              },
+              {
+                "points": 1,
+                "criterion": "Names one specific vitamin (e.g. vitamin D, vitamin K, vitamin C, a B vitamin, vitamin A)."
+              },
+              {
+                "points": 1,
+                "criterion": "States a correct function for the named vitamin (e.g. vitamin D → calcium absorption; K → blood clotting; C → connective tissue)."
+              },
+              {
+                "points": 1,
+                "criterion": "Names one specific mineral (e.g. calcium, iron, sodium, phosphorus, magnesium)."
+              },
+              {
+                "points": 1,
+                "criterion": "States a correct function for the named mineral (e.g. iron → hemoglobin; calcium → bones/muscle; sodium → membrane gradients)."
+              }
+            ],
+            "model_answer": "Vitamins are organic (carbon-containing) compounds, while minerals are inorganic ions. Example vitamin: vitamin D, which is converted to calcitriol and promotes calcium absorption. Example mineral: iron (Fe2+), which is required to form hemoglobin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fr-03",
+          "question": {
+            "prompt": "The small intestine has three structural features of its mucosa/submucosa that increase its absorptive surface area: circular folds, villi, and microvilli. Name all three, and for villi and microvilli explain ONE additional function beyond simply adding surface area (i.e. what each villus contains for absorption, and what the microvilli carry on their surface).",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names circular folds as one of the three features."
+              },
+              {
+                "points": 1,
+                "criterion": "Names villi as one of the three features."
+              },
+              {
+                "points": 1,
+                "criterion": "Names microvilli as one of the three features."
+              },
+              {
+                "points": 1,
+                "criterion": "States each villus contains a capillary bed (arteriole/venule) and a lacteal for absorbing nutrients."
+              },
+              {
+                "points": 2,
+                "criterion": "States the microvilli (brush border) carry digestive (brush border) enzymes on their surface that finish digesting carbohydrates and proteins."
+              }
+            ],
+            "model_answer": "The three features are circular folds, villi, and microvilli. Each villus contains a capillary bed (an arteriole and venule) plus a lacteal, allowing absorbed sugars/amino acids to enter the blood and lipids to enter the lymph. The microvilli form the brush border and carry digestive (brush border) enzymes fixed to their membranes, which complete the digestion of carbohydrates and proteins right at the absorptive surface."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fr-04",
+          "question": {
+            "prompt": "During swallowing, food is prevented from entering the respiratory passages. Describe what happens to (a) the soft palate and uvula, and (b) the larynx and epiglottis, and state which passageway each of these actions protects.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States the soft palate and uvula rise/move upward."
+              },
+              {
+                "points": 1,
+                "criterion": "States this closes off the entrance to the nasopharynx (preventing food entering the nasal cavity)."
+              },
+              {
+                "points": 1,
+                "criterion": "States the larynx is pulled superiorly and the epiglottis folds down/inferiorly over the glottis (opening to larynx)."
+              },
+              {
+                "points": 2,
+                "criterion": "States this blocks access to the trachea (and bronchi) / respiratory tract."
+              }
+            ],
+            "model_answer": "The soft palate and uvula rise, closing off the entrance to the nasopharynx so that food and liquid cannot enter the nasal cavity. At the same time the larynx is pulled superiorly and the cartilaginous epiglottis folds downward over the glottis, blocking access to the trachea and bronchi so food does not enter the respiratory tract."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fr-05",
+          "question": {
+            "prompt": "Saliva contains several components, each with a distinct purpose. Name the enzyme in saliva that begins chemical digestion and state what it acts on, and name TWO other saliva components and give the function of each.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names salivary amylase as the digestive enzyme."
+              },
+              {
+                "points": 1,
+                "criterion": "States salivary amylase begins the breakdown of starch/carbohydrate."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a second component (e.g. mucus, bicarbonate/phosphate ions, lysozyme, immunoglobulin A)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives the correct function of that second component."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a third component distinct from the second."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives the correct function of that third component."
+              }
+            ],
+            "model_answer": "Salivary amylase is the enzyme that begins chemical digestion, breaking down starch (carbohydrate). Mucus lubricates the food, aiding bolus formation and swallowing. Lysozyme is antimicrobial, killing microbes (or: bicarbonate/phosphate ions buffer the saliva to keep its pH slightly acidic; or immunoglobulin A prevents microbes from penetrating the epithelium)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fr-06",
+          "question": {
+            "prompt": "Mechanical digestion and chemical digestion are different processes. For mechanical digestion, name ONE site where it occurs and the specific means used there; for chemical digestion, name ONE site where it occurs and the means used there. Then state the key difference between the two processes in terms of their effect on food molecules, explaining both how chemical digestion affects food molecules and how mechanical digestion affects food molecules.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names a site of mechanical digestion with its means (e.g. mouth–mastication, stomach–churning, small intestine–segmentation)."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a site of chemical digestion with its means (e.g. mouth–salivary amylase, stomach–pepsin/HCl, small intestine–pancreatic enzymes)."
+              },
+              {
+                "points": 2,
+                "criterion": "States chemical digestion breaks large molecules into smaller/different molecules (changes chemical makeup)."
+              },
+              {
+                "points": 1,
+                "criterion": "States mechanical digestion only physically breaks food into smaller pieces without changing its chemical makeup."
+              }
+            ],
+            "model_answer": "Mechanical digestion occurs in the stomach via churning (or in the mouth via mastication/chewing). Chemical digestion occurs in the small intestine via pancreatic enzymes (or in the stomach via pepsin and HCl). The key difference is that mechanical digestion only physically breaks food into smaller pieces without altering its chemical makeup, whereas chemical digestion uses enzymes to break large molecules into smaller, chemically different building blocks."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fr-07",
+          "question": {
+            "prompt": "The alimentary canal and the accessory digestive organs are the two groups of digestive organs. Explain the difference between these two groups, and for TWO named accessory organs state one function each.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States the alimentary canal is the continuous one-way tube through which food passes (mouth to anus)."
+              },
+              {
+                "points": 1,
+                "criterion": "States accessory organs are not part of the tube/food does not pass through them but they contribute secretions (via ducts) to digestion."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a first accessory organ (e.g. liver, gallbladder, pancreas, salivary glands, teeth, tongue)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct function for that first accessory organ."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a second accessory organ distinct from the first."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct function for that second accessory organ."
+              }
+            ],
+            "model_answer": "The alimentary canal is the continuous one-way tube (mouth → pharynx → esophagus → stomach → intestines → anus) through which food actually passes. The accessory organs are not part of this tube; food does not pass through them, but they contribute secretions (via ducts) that aid digestion. For example, the liver produces bile to emulsify lipids, and the pancreas produces digestive enzymes and bicarbonate that it delivers to the duodenum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fr-08",
+          "question": {
+            "prompt": "Food leaving the mouth travels through the digestive tract by two forms of propulsion. Name both forms, state whether each is voluntary or involuntary, and briefly describe what physically happens in peristalsis, including what it does to the food.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names swallowing (deglutition) as a form of propulsion and states it is voluntary."
+              },
+              {
+                "points": 1,
+                "criterion": "Names peristalsis as a form of propulsion and states it is involuntary."
+              },
+              {
+                "points": 2,
+                "criterion": "Describes peristalsis as sequential/alternating waves of contraction and relaxation of smooth muscle."
+              },
+              {
+                "points": 1,
+                "criterion": "States that peristalsis acts to move/propel food along the canal."
+              }
+            ],
+            "model_answer": "The two forms of propulsion are swallowing (deglutition), which is voluntary, and peristalsis, which is involuntary. In peristalsis, the longitudinal and circular smooth muscle layers of the canal wall undergo sequential, alternating waves of contraction and relaxation, which push food along the alimentary canal (and help mix it with digestive juices)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fr-09",
+          "question": {
+            "prompt": "The body requires both major nutrients and nutrients needed in smaller amounts. Name TWO major (macro) nutrients and state a role of each, and name ONE nutrient that is required but needed in only small amounts, stating its role.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names a first major nutrient (carbohydrate, protein, or lipid/fat)."
+              },
+              {
+                "points": 1,
+                "criterion": "States a correct role for that first major nutrient."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a second major nutrient distinct from the first."
+              },
+              {
+                "points": 1,
+                "criterion": "States a correct role for that second major nutrient."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a micronutrient needed in small amounts (a specific vitamin or mineral/trace mineral)."
+              },
+              {
+                "points": 1,
+                "criterion": "States a correct role for that micronutrient."
+              }
+            ],
+            "model_answer": "Carbohydrates are a major nutrient used as the body's main fuel source for metabolism. Proteins are a major nutrient that provide amino acids for growth and repair of tissues. A nutrient needed only in small amounts is iron (a mineral), which is required to form hemoglobin (alternatively, vitamin K for blood clotting)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u11-advanced-fr-10",
+          "question": {
+            "prompt": "Using correct terminology from this unit, define the following three terms and explain how they relate to one another: chyme, bolus, and emulsification. Your answer should make clear where/when each occurs.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Defines bolus as the rounded/chewed mass of food (mixed with saliva) formed in the mouth and swallowed."
+              },
+              {
+                "points": 2,
+                "criterion": "Defines chyme as the acidic, soupy mixture of partially digested food and gastric juice formed in the stomach."
+              },
+              {
+                "points": 2,
+                "criterion": "Defines emulsification as the breaking up of large lipid globules into smaller ones (by bile) to increase surface area for lipid-digesting enzymes, occurring in the small intestine."
+              }
+            ],
+            "model_answer": "A bolus is the rounded mass of chewed food mixed with saliva that is formed in the mouth and then swallowed. In the stomach, mechanical churning and gastric juice convert the bolus into chyme, an acidic soupy mixture of partially digested food. When chyme reaches the small intestine, bile carries out emulsification, breaking large lipid globules into many smaller droplets to increase the surface area available for pancreatic lipase to act on. Thus food progresses from bolus (mouth) to chyme (stomach), and in the small intestine its lipids undergo emulsification."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    }
+  }
+}

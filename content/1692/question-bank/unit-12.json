@@ -1,0 +1,2925 @@
+{
+  "unit_no": 12,
+  "generated_at": "2026-12-10T18:06:37.931Z",
+  "levels": {
+    "basic": {
+      "mc": [
+        {
+          "id": "u12-basic-mc-01",
+          "question": {
+            "stem": "Which statement best describes a catabolic reaction?",
+            "options": [
+              "A large organic molecule is broken down into smaller molecules, releasing energy",
+              "Amino acids are strung together to form a protein",
+              "Energy is stored by building fat molecules for long-term reserves",
+              "Smaller molecules are joined together using energy to build a larger molecule",
+              "Glucose is stored as glycogen in the liver"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Catabolic reactions break large organic molecules into smaller molecules and release the energy held in their chemical bonds.\n\n**Why the other options are wrong:**\n- **(B)** Stringing amino acids into protein is a classic anabolic reaction.\n- **(C)** Building fat for storage is an anabolic, energy-consuming process.\n- **(D)** Joining smaller molecules into larger ones using energy describes an anabolic reaction.\n- **(E)** Storing glucose as glycogen is anabolic synthesis, not breakdown."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-02",
+          "question": {
+            "stem": "During glycolysis, what is the net yield of ATP produced from one molecule of glucose?",
+            "options": [
+              "6 ATP",
+              "32 ATP",
+              "2 ATP",
+              "0 ATP",
+              "4 ATP"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Glycolysis produces four ATP but consumes two to start, giving a net yield of two ATP per glucose.\n\n**Why the other options are wrong:**\n- **(A)** Six ATP is not a value associated with glycolysis.\n- **(B)** 32 ATP is the total from complete aerobic respiration of glucose, not glycolysis alone.\n- **(D)** Glycolysis does produce a net gain of ATP, so zero is incorrect.\n- **(E)** Four ATP is the gross amount produced before subtracting the two consumed."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-03",
+          "question": {
+            "stem": "In the electron transport chain, which molecule serves as the final (terminal) electron acceptor?",
+            "options": [
+              "Carbon dioxide",
+              "NAD+",
+              "ATP",
+              "Pyruvate",
+              "Oxygen"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** In aerobic respiration, oxygen is the terminal electron acceptor, combining with electrons and hydrogen ions to form water.\n\n**Why the other options are wrong:**\n- **(A)** Carbon dioxide is a waste product released in the Krebs cycle, not an electron acceptor.\n- **(B)** NAD+ is an electron carrier early in the pathway, not the terminal acceptor.\n- **(C)** ATP is the energy product, not an electron acceptor.\n- **(D)** Pyruvate acts as the final electron acceptor only in anaerobic lactic acid fermentation, not in the electron transport chain."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-04",
+          "question": {
+            "stem": "Which pairing correctly matches a macromolecular group with its monomer?",
+            "options": [
+              "Proteins → glycerol",
+              "Nucleic acids → monosaccharides",
+              "Lipids → nucleotides",
+              "Proteins → amino acids",
+              "Carbohydrates → fatty acids"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Proteins are polymers that can be broken down into their monomer building blocks, amino acids.\n\n**Why the other options are wrong:**\n- **(A)** Glycerol is a component of triglycerides, not the monomer of proteins.\n- **(B)** Nucleic acids break down into nucleotides, not monosaccharides.\n- **(C)** Nucleotides are the monomers of nucleic acids, not lipids.\n- **(E)** The monomers of carbohydrates are monosaccharides, not fatty acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-05",
+          "question": {
+            "stem": "According to the unit, which monosaccharide is the most common fuel for ATP production in cells?",
+            "options": [
+              "Sucrose",
+              "Glucose",
+              "Fructose",
+              "Glycogen",
+              "Galactose"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Glucose is the most common fuel for ATP production, which is why there are many endocrine mechanisms to regulate its blood concentration.\n\n**Why the other options are wrong:**\n- **(A)** Sucrose is a disaccharide, not a monosaccharide.\n- **(C)** Fructose is a monosaccharide but not the primary ATP fuel.\n- **(D)** Glycogen is a polysaccharide storage form, not a monosaccharide.\n- **(E)** Galactose is a monosaccharide but not the main cellular fuel."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-06",
+          "question": {
+            "stem": "Which of the following is a polysaccharide?",
+            "options": [
+              "Glycogen",
+              "Fructose",
+              "Glucose",
+              "Galactose",
+              "Sucrose"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Glycogen is a polysaccharide made of many monosaccharide units and serves as an energy storage molecule.\n\n**Why the other options are wrong:**\n- **(B)** Fructose is a monosaccharide.\n- **(C)** Glucose is a monosaccharide.\n- **(D)** Galactose is a monosaccharide.\n- **(E)** Sucrose is a disaccharide."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-07",
+          "question": {
+            "stem": "Which process is defined as the breakdown of triglycerides into fatty acids and glycerol?",
+            "options": [
+              "Lipogenesis",
+              "Glycogenolysis",
+              "Lipolysis",
+              "Gluconeogenesis",
+              "Ketogenesis"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Lipolysis is the hydrolysis of triglycerides into their two principal components, fatty acids and glycerol.\n\n**Why the other options are wrong:**\n- **(A)** Lipogenesis is the anabolic synthesis of lipids from acetyl CoA, the opposite process.\n- **(B)** Glycogenolysis is the breakdown of glycogen into glucose.\n- **(D)** Gluconeogenesis is the synthesis of new glucose from non-carbohydrate sources.\n- **(E)** Ketogenesis is the production of ketone bodies from excess acetyl CoA."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-08",
+          "question": {
+            "stem": "True or False: Glucose, glycerol, and fatty acids can all be converted into acetyl CoA.",
+            "options": [
+              "False",
+              "False, because glycerol cannot enter any metabolic pathway",
+              "True",
+              "True, but only fatty acids yield acetyl CoA",
+              "True, but only glucose yields acetyl CoA"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Glucose (via glycolysis to pyruvate), fatty acids (via β-oxidation), and glycerol (via glycolysis to pyruvate) can all ultimately be converted into acetyl CoA.\n\n**Why the other options are wrong:**\n- **(A)** The statement is actually true, so False is incorrect.\n- **(B)** Glycerol does enter the glycolytic pathway, so this is false.\n- **(D)** Glucose and glycerol also yield acetyl CoA, not only fatty acids.\n- **(E)** Fatty acids and glycerol also contribute to acetyl CoA, not just glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-09",
+          "question": {
+            "stem": "What is the correct term for the removal of an amino group from an amino acid, producing ammonia?",
+            "options": [
+              "Gluconeogenesis",
+              "Glycolysis",
+              "Chemiosmosis",
+              "Beta-oxidation",
+              "Deamination"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Deamination is the removal of the amino group from an amino acid, which produces ammonia (NH3) as a nitrogenous waste.\n\n**Why the other options are wrong:**\n- **(A)** Chemiosmosis is the use of a proton gradient to drive ATP synthesis.\n- **(B)** Glycolysis is the breakdown of glucose into pyruvate.\n- **(C)** Gluconeogenesis is the synthesis of new glucose molecules.\n- **(D)** Beta-oxidation is the breakdown of fatty acids into acetyl CoA."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-10",
+          "question": {
+            "stem": "Which pancreatic cells release insulin during the absorptive (fed) state?",
+            "options": [
+              "Pancreatic delta cells",
+              "Hepatocytes",
+              "Pancreatic alpha cells",
+              "Adipocytes",
+              "Pancreatic beta cells"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** During the absorptive state, rising blood glucose stimulates pancreatic beta cells to release insulin, promoting glucose uptake and storage.\n\n**Why the other options are wrong:**\n- **(A)** Delta cells are not identified in this unit as the source of insulin.\n- **(B)** Hepatocytes are liver cells that respond to insulin but do not secrete it.\n- **(C)** Pancreatic alpha cells release glucagon during the postabsorptive (fasting) state.\n- **(D)** Adipocytes store fat and respond to insulin but do not secrete it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-11",
+          "question": {
+            "stem": "Which process is the breakdown of stored glycogen back into glucose?",
+            "options": [
+              "Lipogenesis",
+              "Lipolysis",
+              "Ketogenesis",
+              "Gluconeogenesis",
+              "Glycogenolysis"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Glycogenolysis is specifically the breakdown of stored glycogen into glucose, which occurs in the liver during fasting.\n\n**Why the other options are wrong:**\n- **(A)** Lipogenesis is the synthesis of lipids from acetyl CoA.\n- **(B)** Lipolysis is the breakdown of triglycerides into fatty acids and glycerol.\n- **(C)** Ketogenesis is the production of ketone bodies from excess acetyl CoA.\n- **(D)** Gluconeogenesis is the synthesis of new glucose from non-carbohydrate sources, not the breakdown of glycogen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-12",
+          "question": {
+            "stem": "Which pair correctly matches a macromolecular group with its monomer?",
+            "options": [
+              "Lipids — nucleotides",
+              "Nucleic acids — monosaccharides",
+              "Proteins — fatty acids",
+              "Proteins — amino acids",
+              "Carbohydrates — amino acids"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Proteins are polymers that are broken down into their monomers, individual amino acids.\n\n**Why the other options are wrong:**\n- **(A)** Nucleotides are the monomers of nucleic acids, not lipids.\n- **(B)** The monomers of nucleic acids are nucleotides, not monosaccharides.\n- **(C)** Fatty acids are components of lipids, not the monomers of proteins.\n- **(E)** Amino acids are the monomers of proteins, not carbohydrates."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-13",
+          "question": {
+            "stem": "In a redox reaction, what defines a reduction?",
+            "options": [
+              "A phosphate is added to ADP",
+              "A reactant gains an electron",
+              "A reactant loses an electron",
+              "A molecule is split into two smaller molecules",
+              "A molecule releases carbon dioxide"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Reduction is the gain of an electron (often with an accompanying hydrogen), as seen when NAD+ is reduced to NADH.\n\n**Why the other options are wrong:**\n- **(A)** Adding a phosphate to ADP is phosphorylation, not reduction.\n- **(C)** Losing an electron is oxidation, not reduction.\n- **(D)** Splitting a molecule describes a different type of reaction, not reduction.\n- **(E)** Releasing carbon dioxide describes decarboxylation, not reduction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-14",
+          "question": {
+            "stem": "In which process is the first stage of glucose breakdown, producing pyruvate, two ATP, and two NADH?",
+            "options": [
+              "Oxidative phosphorylation",
+              "Krebs cycle",
+              "Electron transport chain",
+              "β-oxidation",
+              "Glycolysis"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Glycolysis breaks one glucose molecule down into two pyruvate, with a net yield of two ATP and two NADH.\n\n**Why the other options are wrong:**\n- **(A)** Oxidative phosphorylation uses NADH and FADH2 to produce ATP via the proton gradient, not to break down glucose.\n- **(B)** The Krebs cycle processes acetyl CoA, after glucose has already been broken to pyruvate.\n- **(C)** The electron transport chain transfers electrons to generate a proton gradient, not pyruvate.\n- **(D)** β-oxidation breaks down fatty acids, not glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-15",
+          "question": {
+            "stem": "According to the unit, which molecule is the most common fuel for ATP production in cells?",
+            "options": [
+              "Glycogen",
+              "Fructose",
+              "Starch",
+              "Glucose",
+              "Sucrose"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Glucose is the most common fuel for ATP production in cells, which is why there are many endocrine mechanisms to regulate its concentration.\n\n**Why the other options are wrong:**\n- **(A)** Glycogen is a storage polysaccharide, not the direct common fuel.\n- **(B)** Fructose is a monosaccharide but not the most common fuel for ATP.\n- **(C)** Starch is a storage polysaccharide, not the direct common fuel.\n- **(E)** Sucrose is a disaccharide, not the direct cellular fuel."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-16",
+          "question": {
+            "stem": "Which statement best describes catabolic reactions?",
+            "options": [
+              "They build larger molecules from smaller ones using energy",
+              "They synthesize proteins from amino acids",
+              "They convert glycerol into glucose",
+              "They store excess energy by building fat molecules",
+              "They break down large molecules into smaller ones, releasing energy"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Catabolic reactions break down large organic molecules into smaller ones, releasing the energy stored in their bonds.\n\n**Why the other options are wrong:**\n- **(A)** Building larger molecules using energy describes anabolic reactions.\n- **(B)** Synthesizing proteins from amino acids is anabolic.\n- **(C)** Converting glycerol into glucose (gluconeogenesis) is an anabolic synthesis process.\n- **(D)** Storing energy by building fat is an anabolic process."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-17",
+          "question": {
+            "stem": "During lipolysis, triglycerides are broken down into which two products?",
+            "options": [
+              "Ketone bodies and acetone",
+              "Pyruvate and acetyl CoA",
+              "Fatty acids and glycerol",
+              "Glucose and glycogen",
+              "Amino acids and ammonia"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Lipolysis breaks triglycerides down by hydrolysis into their two principal components, fatty acids and glycerol.\n\n**Why the other options are wrong:**\n- **(A)** Ketone bodies and acetone are products of ketogenesis, not lipolysis.\n- **(B)** Pyruvate and acetyl CoA are produced later, downstream in metabolism.\n- **(D)** Glucose and glycogen relate to carbohydrate metabolism, not lipolysis.\n- **(E)** Amino acids and ammonia relate to protein breakdown and deamination."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-18",
+          "question": {
+            "stem": "Which hormone is released from pancreatic alpha cells in response to low blood glucose, raising blood glucose levels?",
+            "options": [
+              "Acetyl CoA",
+              "Insulin",
+              "Pyruvate",
+              "Glucagon",
+              "Urea"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Glucagon is released from pancreatic alpha cells when blood glucose falls and acts on the liver to raise blood glucose.\n\n**Why the other options are wrong:**\n- **(A)** Acetyl CoA is a metabolic intermediate, not a hormone.\n- **(B)** Insulin lowers blood glucose and is released in the fed state, opposite to glucagon.\n- **(C)** Pyruvate is a product of glycolysis, not a hormone.\n- **(E)** Urea is a nitrogenous waste product, not a hormone."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-19",
+          "question": {
+            "stem": "Which process is the anabolic synthesis of new glucose molecules from sources such as pyruvate, lactate, glycerol, and some amino acids?",
+            "options": [
+              "Gluconeogenesis",
+              "Glycolysis",
+              "Lipolysis",
+              "Glycogenolysis",
+              "Ketogenesis"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Gluconeogenesis is the anabolic production of new glucose from pyruvate, lactate, glycerol, and some amino acids, occurring mainly in the liver.\n\n**Why the other options are wrong:**\n- **(B)** Glycolysis is the catabolic breakdown of glucose to pyruvate, the reverse direction.\n- **(C)** Lipolysis breaks down triglycerides into fatty acids and glycerol.\n- **(D)** Glycogenolysis breaks down glycogen into glucose, not synthesis from non-carbohydrates.\n- **(E)** Ketogenesis produces ketone bodies from excess acetyl CoA."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-20",
+          "question": {
+            "stem": "In cellular respiration terminology, which term refers to a reaction in which a reactant gains an electron (often along with a hydrogen atom)?",
+            "options": [
+              "Oxidation",
+              "Reduction",
+              "Deamination",
+              "Catabolism",
+              "Phosphorylation"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Reduction is defined as a reactant gaining an electron (often with an accompanying hydrogen), such as when NAD+ is reduced to NADH.\n\n**Why the other options are wrong:**\n- **(A)** Oxidation is the loss of an electron, the opposite of reduction.\n- **(C)** Deamination is the removal of an amino group from an amino acid, not an electron-gain reaction.\n- **(D)** Catabolism is the general breakdown of large molecules, not specifically electron gain.\n- **(E)** Phosphorylation is the addition of a phosphate group, not electron gain."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-21",
+          "question": {
+            "stem": "Which metabolic process is defined as the breakdown of stored glycogen back into glucose?",
+            "options": [
+              "Glycogenolysis",
+              "Ketogenesis",
+              "Lipolysis",
+              "Gluconeogenesis",
+              "Lipogenesis"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Glycogenolysis is the breakdown of stored glycogen back into glucose, stimulated by glucagon in the liver.\n\n**Why the other options are wrong:**\n- **(B)** Ketogenesis is the production of ketone bodies from excess acetyl CoA.\n- **(C)** Lipolysis is the breakdown of triglycerides into fatty acids and glycerol.\n- **(D)** Gluconeogenesis is the synthesis of new glucose from non-carbohydrate sources, not the breakdown of glycogen.\n- **(E)** Lipogenesis is the synthesis of lipids from acetyl CoA."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-22",
+          "question": {
+            "stem": "During which stage of cellular respiration is a single glucose molecule broken down into two pyruvate molecules?",
+            "options": [
+              "Glycolysis",
+              "Krebs cycle",
+              "Electron transport chain",
+              "Chemiosmosis",
+              "Beta-oxidation"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Glycolysis is the first stage of cellular respiration, breaking one glucose molecule down into two pyruvate molecules.\n\n**Why the other options are wrong:**\n- **(B)** The Krebs cycle processes acetyl CoA, not glucose directly, and does not produce pyruvate.\n- **(C)** The electron transport chain uses NADH and FADH2 to pump protons, not to split glucose.\n- **(D)** Chemiosmosis uses the proton gradient to make ATP, not to break down glucose.\n- **(E)** Beta-oxidation breaks down fatty acids, not glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-23",
+          "question": {
+            "stem": "Which molecule serves as the final (terminal) electron acceptor at the end of the electron transport chain under aerobic conditions?",
+            "options": [
+              "Carbon dioxide",
+              "Oxygen",
+              "Lactic acid",
+              "Pyruvate",
+              "NAD+"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Oxygen is the terminal electron acceptor in the electron transport chain, combining with electrons and hydrogen ions to form water.\n\n**Why the other options are wrong:**\n- **(A)** Carbon dioxide is a waste product released in the Krebs cycle, not an electron acceptor in the ETC.\n- **(C)** Lactic acid is a product of fermentation, not an electron acceptor in the ETC.\n- **(D)** Pyruvate serves as the final electron acceptor only in anaerobic lactic acid fermentation, not in the electron transport chain.\n- **(E)** NAD+ accepts electrons earlier (in glycolysis and the Krebs cycle), not at the end of the ETC."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-24",
+          "question": {
+            "stem": "Why can the accumulation of β-hydroxybutyric acid and acetoacetic acid in the blood cause a dangerous condition called ketoacidosis?",
+            "options": [
+              "Because these ketone bodies are acids that lower blood pH",
+              "Because these ketone bodies are converted directly into glucose",
+              "Because these ketone bodies raise blood glucose to toxic levels",
+              "Because these ketone bodies cannot be used by the brain",
+              "Because these ketone bodies trigger excessive insulin release"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Both β-hydroxybutyric acid and acetoacetic acid are acids, so their build-up in the blood lowers pH, producing ketoacidosis.\n\n**Why the other options are wrong:**\n- **(B)** Ketone bodies are converted to acetyl CoA, not directly into glucose.\n- **(C)** Ketoacidosis is driven by acidity, not by raising blood glucose.\n- **(D)** The brain can actually use ketone bodies as an alternative fuel; that is not the cause of ketoacidosis.\n- **(E)** Ketone bodies do not trigger insulin release; ketoacidosis often arises when insulin is lacking."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-25",
+          "question": {
+            "stem": "Which pancreatic cells release insulin in response to a rise in blood glucose after a meal?",
+            "options": [
+              "Adipocytes",
+              "Pancreatic alpha cells",
+              "Pancreatic beta cells",
+              "Red blood cells",
+              "Hepatocytes"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Pancreatic beta cells release insulin into the bloodstream when blood glucose rises, initiating glucose uptake and storage.\n\n**Why the other options are wrong:**\n- **(A)** Adipocytes are fat-storage cells, not hormone-secreting pancreatic cells.\n- **(B)** Pancreatic alpha cells release glucagon, which raises blood glucose, not insulin.\n- **(D)** Red blood cells have no role in secreting insulin.\n- **(E)** Hepatocytes are liver cells that respond to insulin and store glycogen; they do not secrete insulin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-26",
+          "question": {
+            "stem": "In response to falling blood glucose during the postabsorptive state, glucagon is released and acts on the liver to do which of the following?",
+            "options": [
+              "Stimulate uptake of glucose by muscle cells",
+              "Stimulate glycogenolysis to release glucose",
+              "Promote the synthesis of glycogen from glucose",
+              "Promote storage of glucose as triglycerides",
+              "Promote protein synthesis in muscle"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Glucagon acts on liver cells to inhibit glycogenesis and stimulate glycogenolysis, releasing glucose to raise blood glucose levels.\n\n**Why the other options are wrong:**\n- **(A)** Stimulating glucose uptake by muscle is an action of insulin, not glucagon.\n- **(C)** Promoting glycogen synthesis (glycogenesis) is inhibited, not stimulated, by glucagon.\n- **(D)** Promoting fat storage occurs during the fed state under insulin, not glucagon.\n- **(E)** Promoting protein synthesis in muscle is an insulin effect during the absorptive state."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-27",
+          "question": {
+            "stem": "During lipogenesis, excess acetyl CoA generated when glucose is plentiful can be converted into which of the following?",
+            "options": [
+              "Nucleotides and nucleic acids",
+              "Urea and ammonia",
+              "Amino acids and proteins",
+              "Fatty acids, cholesterol, steroids, and bile salts",
+              "Glucose and glycogen"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Lipogenesis converts excess acetyl CoA into fatty acids, cholesterol, steroids, and bile salts in the cytoplasm of adipocytes and hepatocytes.\n\n**Why the other options are wrong:**\n- **(A)** Nucleotides and nucleic acids are products of nucleic acid metabolism, not lipogenesis.\n- **(B)** Urea and ammonia are nitrogenous wastes from amino acid breakdown, not lipogenesis products.\n- **(C)** Making amino acids and proteins is part of protein metabolism, not lipogenesis.\n- **(E)** Producing glucose and glycogen is gluconeogenesis/glycogenesis, not lipogenesis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-28",
+          "question": {
+            "stem": "Which pairing correctly matches a macromolecular group with its monomer or building block?",
+            "options": [
+              "Polysaccharides are made of monomers called fatty acids",
+              "Triglycerides are made of monomers called amino acids",
+              "Proteins are made of monomers called amino acids",
+              "Nucleic acids are made of monomers called glucose",
+              "Carbohydrates are made of monomers called nucleotides"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Proteins are polymers built from monomers called amino acids.\n\n**Why the other options are wrong:**\n- **(A)** Polysaccharides are made of monosaccharide monomers, not fatty acids.\n- **(B)** Triglycerides are built from glycerol and fatty acids, not amino acids.\n- **(D)** Nucleic acids are made of nucleotides, not glucose.\n- **(E)** Carbohydrates are made of monosaccharides, not nucleotides."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-29",
+          "question": {
+            "stem": "Which term refers to the final product of glycolysis that is formed when glucose is broken down?",
+            "options": [
+              "Lactic acid",
+              "Pyruvate",
+              "Acetyl CoA",
+              "Urea",
+              "Glycerol"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Glycolysis breaks one glucose molecule down into two pyruvate molecules as its end product.\n\n**Why the other options are wrong:**\n- **(A)** Lactic acid is formed from pyruvate during fermentation, a separate anaerobic step.\n- **(C)** Acetyl CoA is formed from pyruvate only after glycolysis, under aerobic conditions.\n- **(D)** Urea is a nitrogenous waste product of protein metabolism, not glycolysis.\n- **(E)** Glycerol is a product of lipolysis, not glycolysis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-mc-30",
+          "question": {
+            "stem": "In this unit's overview of metabolic reactions, which macromolecular group is identified as the most common source of energy to fuel the body?",
+            "options": [
+              "Proteins",
+              "Vitamins",
+              "Lipids",
+              "Carbohydrates",
+              "Nucleic acids"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Carbohydrates are described as the most common source of energy, with glucose being the most common fuel for ATP production.\n\n**Why the other options are wrong:**\n- **(A)** Proteins are used for energy mainly in starvation, not as the usual fuel.\n- **(B)** Vitamins are not one of the four major macromolecular groups discussed.\n- **(C)** Lipids are important energy stores but are not listed as the most common fuel source.\n- **(E)** Nucleic acids are broken into nucleotides for nucleic acid metabolism, not primarily for energy."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u12-basic-tf-01",
+          "question": {
+            "stem": "During glycolysis, one glucose molecule is broken down into two pyruvate molecules.",
+            "correct": true,
+            "explanation": "Glycolysis splits one six-carbon glucose into two three-carbon pyruvate molecules, with a net yield of 2 ATP and 2 NADH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-02",
+          "question": {
+            "stem": "Anabolic reactions release energy by breaking large molecules into smaller ones.",
+            "correct": false,
+            "explanation": "This describes catabolic reactions. Anabolic reactions instead use energy to build larger molecules from smaller ones, such as forming proteins from amino acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-03",
+          "question": {
+            "stem": "In times of starvation, amino acids can be used as a source of energy.",
+            "correct": true,
+            "explanation": "The body has no capacity to store excess amino acids; during starvation, existing proteins and amino acids can be broken down and used for energy through pathways that lead to pyruvate and acetyl CoA."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-04",
+          "question": {
+            "stem": "Amino acids are the monomers that make up proteins.",
+            "correct": true,
+            "explanation": "Proteins are polymers that can be broken down into their individual monomers, amino acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-05",
+          "question": {
+            "stem": "Glycogen and starch are examples of monosaccharides.",
+            "correct": false,
+            "explanation": "Glycogen and starch are polysaccharides (complex carbohydrates). Monosaccharides are simple sugars such as glucose and fructose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-06",
+          "question": {
+            "stem": "Lipolysis is the breakdown of triglycerides into fatty acids and glycerol.",
+            "correct": true,
+            "explanation": "Lipolysis is the hydrolysis of triglycerides into their two principal components, fatty acids and glycerol, taking place in the cytoplasm of adipocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-07",
+          "question": {
+            "stem": "Oxidation is a process in which a reactant gains an electron.",
+            "correct": false,
+            "explanation": "Oxidation is the loss of an electron (and often a hydrogen). Gaining an electron is reduction, such as when NAD+ is reduced to NADH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-08",
+          "question": {
+            "stem": "Gluconeogenesis is the synthesis of new glucose molecules from non-carbohydrate sources such as glycerol and some amino acids.",
+            "correct": true,
+            "explanation": "Gluconeogenesis is an anabolic process, occurring mainly in the liver during low-glucose conditions, that builds new glucose from pyruvate, lactate, glycerol, and certain amino acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-09",
+          "question": {
+            "stem": "The absorptive state occurs after a meal, when the body is digesting food and absorbing nutrients.",
+            "correct": true,
+            "explanation": "The absorptive (fed) state follows a meal; anabolism exceeds catabolism and nutrients are absorbed and stored, driven by insulin release from pancreatic beta cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-10",
+          "question": {
+            "stem": "Glucagon is released by pancreatic beta cells during the absorptive (fed) state.",
+            "correct": false,
+            "explanation": "Glucagon is released by pancreatic alpha cells during the postabsorptive (fasting) state to raise blood glucose. During the absorptive state, beta cells release insulin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-11",
+          "question": {
+            "stem": "Insulin, released by pancreatic beta cells, lowers blood glucose by promoting glucose uptake and storage.",
+            "correct": true,
+            "explanation": "Insulin is released by pancreatic beta cells in response to rising blood glucose and stimulates cells to take up glucose and store it as glycogen and fat, lowering blood glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-12",
+          "question": {
+            "stem": "Glucagon is released by pancreatic beta cells and acts to lower blood glucose levels.",
+            "correct": false,
+            "explanation": "Glucagon is released by pancreatic ALPHA cells and RAISES blood glucose by stimulating glycogenolysis and gluconeogenesis in the liver. It is insulin (from beta cells) that lowers blood glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-13",
+          "question": {
+            "stem": "Among the four macromolecular groups, carbohydrates are the most common source of energy to fuel the body.",
+            "correct": true,
+            "explanation": "Carbohydrates, especially glucose, are the most common and readily available fuel for ATP production, which is why there are many endocrine mechanisms to regulate blood glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-14",
+          "question": {
+            "stem": "Excess glucose can be stored as glycogen in the liver and skeletal muscles.",
+            "correct": true,
+            "explanation": "Excess glucose is stored as the polysaccharide glycogen in the liver and skeletal muscles, and can also be converted to triglycerides in adipocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-15",
+          "question": {
+            "stem": "Lipogenesis occurs when glucose is plentiful and converts excess acetyl CoA into fatty acids and other lipids.",
+            "correct": true,
+            "explanation": "When glucose levels are high, the excess acetyl CoA is anabolically converted into fatty acids, cholesterol, steroids, and bile salts through lipogenesis in adipocytes and hepatocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-16",
+          "question": {
+            "stem": "Catabolic reactions build larger molecules from smaller ones and consume energy.",
+            "correct": false,
+            "explanation": "Catabolic reactions BREAK DOWN large molecules into smaller ones, RELEASING energy. It is ANABOLIC reactions that build larger molecules from smaller ones and consume energy."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-17",
+          "question": {
+            "stem": "Metabolism is defined as the sum of all the chemical reactions involved in catabolism and anabolism.",
+            "correct": true,
+            "explanation": "Metabolism encompasses both catabolic (breakdown, energy-releasing) and anabolic (synthesis, energy-using) reactions in the body."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-18",
+          "question": {
+            "stem": "In the reduction of NAD+ to NADH, NAD+ gains an electron (and an accompanying hydrogen).",
+            "correct": true,
+            "explanation": "Reduction is the gain of an electron (often with a hydrogen). NAD+ is reduced to NADH by gaining an electron and hydrogen; oxidation is the reverse (loss of an electron)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-19",
+          "question": {
+            "stem": "Glycolysis uses oxygen as its final electron acceptor to produce 32 ATP per glucose molecule.",
+            "correct": false,
+            "explanation": "Glycolysis is anaerobic and produces a net of only 2 ATP per glucose. Oxygen serves as the terminal electron acceptor in the electron transport chain, and the full aerobic pathway yields a net total of about 32 ATP per glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-20",
+          "question": {
+            "stem": "Proteins are polymers that can be broken down into their monomers, individual amino acids.",
+            "correct": true,
+            "explanation": "Proteins are polymers of amino acid monomers. These amino acids can be reused to build new proteins or broken down further for energy, especially during starvation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-21",
+          "question": {
+            "stem": "The monomers of proteins are amino acids.",
+            "correct": true,
+            "explanation": "Proteins are polymers that can be broken down into their monomers, individual amino acids, which can then be reassembled into new proteins or broken down for energy."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-22",
+          "question": {
+            "stem": "Insulin, released by pancreatic beta cells, raises blood glucose concentration.",
+            "correct": false,
+            "explanation": "Insulin, released by pancreatic beta cells, lowers blood glucose by triggering body cells to take up glucose from the blood. Glucagon, released by alpha cells, raises blood glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-23",
+          "question": {
+            "stem": "Deamination is the removal of an amino group from an amino acid, producing ammonia.",
+            "correct": true,
+            "explanation": "Deamination removes the amino group, producing nitrogenous waste (ammonia), which the liver's urea cycle then converts into the less toxic urea for excretion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-24",
+          "question": {
+            "stem": "In lactic acid fermentation under anaerobic conditions, pyruvate serves as the final electron acceptor and is reduced to lactic acid.",
+            "correct": true,
+            "explanation": "When oxygen is limited, pyruvate replaces oxygen as the final electron acceptor, accepting electrons from NADH (regenerating NAD+ for glycolysis) and being reduced to lactic acid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-25",
+          "question": {
+            "stem": "Glycogen and starch are examples of polysaccharides.",
+            "correct": true,
+            "explanation": "Glycogen, starch, and cellulose are all polysaccharides, which are complex carbohydrates made of multiple monosaccharide units."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-26",
+          "question": {
+            "stem": "Anabolic reactions release energy by breaking down large molecules into smaller ones.",
+            "correct": false,
+            "explanation": "This describes catabolic reactions. Anabolic reactions use the energy released by catabolism to synthesize larger molecules from smaller ones, such as building proteins from amino acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-27",
+          "question": {
+            "stem": "Although meals are eaten periodically, the brain requires a continuous supply of glucose, which is why the body must store energy for later use.",
+            "correct": true,
+            "explanation": "The brain and other organs need a continuous supply of glucose, but food is eaten only periodically, so the body has mechanisms to store energy and release it during fasting."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-28",
+          "question": {
+            "stem": "In the postabsorptive (fasting) state, pancreatic alpha cells release glucagon.",
+            "correct": true,
+            "explanation": "During the postabsorptive state, falling blood glucose triggers alpha cells to release glucagon, which stimulates glycogenolysis and gluconeogenesis in the liver to raise blood glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-29",
+          "question": {
+            "stem": "The body has a dedicated storage mechanism for excess amino acids similar to how it stores glucose as glycogen.",
+            "correct": false,
+            "explanation": "The body has no capacity or mechanism for storing excess amino acids. Instead, they are converted into glucose or ketone bodies via intermediate steps through pyruvate and acetyl CoA."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-tf-30",
+          "question": {
+            "stem": "The monomers (building blocks) that join together to form proteins are amino acids.",
+            "correct": true,
+            "explanation": "Proteins are polymers made of amino acid monomers. Similarly, monosaccharides are the monomers of carbohydrate polysaccharides, and nucleotides are the monomers of nucleic acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u12-basic-fitb-01",
+          "question": {
+            "stem": "In response to rising blood glucose after a meal, pancreatic beta cells release ____________, which stimulates body cells to take up glucose from the blood.",
+            "answer": "insulin",
+            "accepted_synonyms": [],
+            "explanation": "Insulin is the beta-cell hormone that lowers blood glucose by promoting cellular uptake and storage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-02",
+          "question": {
+            "stem": "When blood glucose levels drop during fasting, pancreatic alpha cells release ____________, which triggers the liver to break down glycogen and raise blood glucose.",
+            "answer": "glucagon",
+            "accepted_synonyms": [],
+            "explanation": "Glucagon is the alpha-cell hormone that raises blood glucose during the postabsorptive state."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-03",
+          "question": {
+            "stem": "Of the four major macromolecular groups, the one that includes DNA and RNA is ____________.",
+            "answer": "nucleic acid",
+            "accepted_synonyms": [
+              "nucleic acids"
+            ],
+            "explanation": "Nucleic acids (DNA and RNA) are one of the four macromolecular groups processed by digestion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-04",
+          "question": {
+            "stem": "Under anaerobic conditions, pyruvate accepts electrons from NADH and is reduced to lactic acid in a process called ____________.",
+            "answer": "lactic acid fermentation",
+            "accepted_synonyms": [
+              "fermentation"
+            ],
+            "explanation": "Lactic acid fermentation regenerates NAD+ so glycolysis can continue when oxygen is limited."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-05",
+          "question": {
+            "stem": "The first stage of cellular respiration, in which one glucose molecule is broken down into two molecules of pyruvate, is ____________.",
+            "answer": "glycolysis",
+            "accepted_synonyms": [],
+            "explanation": "Glycolysis is the initial glucose-splitting pathway that yields pyruvate, ATP, and NADH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-06",
+          "question": {
+            "stem": "The anabolic synthesis of new glucose molecules from pyruvate, lactate, glycerol, or some amino acids, occurring mainly in the liver, is called ____________.",
+            "answer": "gluconeogenesis",
+            "accepted_synonyms": [],
+            "explanation": "Gluconeogenesis builds new glucose from non-carbohydrate sources during low-glucose conditions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-07",
+          "question": {
+            "stem": "The monomer units that join together to form proteins are called ____________.",
+            "answer": "amino acid",
+            "accepted_synonyms": [
+              "amino acids"
+            ],
+            "explanation": "Amino acids are the monomers strung together to build proteins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-08",
+          "question": {
+            "stem": "A chemical reaction in which a reactant gains an electron (often with an accompanying hydrogen), such as NAD+ becoming NADH, is called ____________.",
+            "answer": "reduction",
+            "accepted_synonyms": [],
+            "explanation": "Reduction is the gain of an electron, exemplified by NAD+ being reduced to NADH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-09",
+          "question": {
+            "stem": "In the mitochondria, electrons from NADH and FADH2 are passed through a series of membrane protein complexes known as the ____________, generating a proton gradient.",
+            "answer": "electron transport chain",
+            "accepted_synonyms": [
+              "ETC"
+            ],
+            "explanation": "The electron transport chain uses electrons from NADH and FADH2 to pump protons and build the gradient."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-10",
+          "question": {
+            "stem": "Reactions that break down large organic molecules into smaller ones, releasing energy stored in their chemical bonds, are described as ____________.",
+            "answer": "catabolic",
+            "accepted_synonyms": [
+              "catabolism"
+            ],
+            "explanation": "Catabolic reactions break down large molecules and release energy, as opposed to anabolic reactions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-11",
+          "question": {
+            "stem": "The breakdown of triglycerides into fatty acids and glycerol is called ____________.",
+            "answer": "lipolysis",
+            "accepted_synonyms": [],
+            "explanation": "Lipolysis is the hydrolysis of triglycerides into fatty acids and glycerol in adipocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-12",
+          "question": {
+            "stem": "When blood glucose drops during fasting, the pancreatic alpha cells release the hormone ____________.",
+            "answer": "glucagon",
+            "accepted_synonyms": [],
+            "explanation": "Glucagon is released from pancreatic alpha cells to raise blood glucose during the postabsorptive state."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-13",
+          "question": {
+            "stem": "Reactions that use energy to build larger molecules from smaller ones, such as stringing amino acids into proteins, are described as ____________.",
+            "answer": "anabolic",
+            "accepted_synonyms": [
+              "anabolism"
+            ],
+            "explanation": "Anabolic reactions synthesize larger molecules from smaller ones using energy."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-14",
+          "question": {
+            "stem": "The sum of all chemical reactions involved in catabolism and anabolism in the body is called ____________.",
+            "answer": "metabolism",
+            "accepted_synonyms": [],
+            "explanation": "Metabolism is defined as the total of all catabolic and anabolic reactions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-15",
+          "question": {
+            "stem": "The liver process of synthesizing new glucose molecules from pyruvate, lactate, glycerol, or some amino acids is called ____________.",
+            "answer": "gluconeogenesis",
+            "accepted_synonyms": [],
+            "explanation": "Gluconeogenesis is the anabolic production of glucose from non-carbohydrate sources, primarily in the liver."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-16",
+          "question": {
+            "stem": "The monomer building block that is joined together to form proteins is the ____________.",
+            "answer": "amino acid",
+            "accepted_synonyms": [
+              "amino acids"
+            ],
+            "explanation": "Amino acids are the monomers that are strung together to form the polymer proteins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-17",
+          "question": {
+            "stem": "The first stage of cellular respiration, in which one glucose molecule is broken down into two pyruvate molecules, is called ____________.",
+            "answer": "glycolysis",
+            "accepted_synonyms": [],
+            "explanation": "Glycolysis breaks down glucose into two pyruvate, producing a net of 2 ATP and 2 NADH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-18",
+          "question": {
+            "stem": "When excess amino acids are deaminated, the amino group is removed and forms the toxic nitrogenous waste ____________.",
+            "answer": "ammonia",
+            "accepted_synonyms": [
+              "NH3",
+              "ammonium"
+            ],
+            "explanation": "Deamination of amino acids removes the amino group to produce ammonia, which the liver converts to urea."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-19",
+          "question": {
+            "stem": "In the final step of the electron transport chain, oxygen serves as the terminal electron acceptor during the process called ____________.",
+            "answer": "oxidative phosphorylation",
+            "accepted_synonyms": [],
+            "explanation": "Oxidative phosphorylation uses the electron transport chain and chemiosmosis to produce ATP, with oxygen as the final electron acceptor."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-20",
+          "question": {
+            "stem": "The two-carbon molecule that glucose, glycerol, and fatty acids can all be converted into before entering the Krebs cycle is ____________.",
+            "answer": "acetyl CoA",
+            "accepted_synonyms": [
+              "acetyl coenzyme A",
+              "acetyl-CoA"
+            ],
+            "explanation": "Acetyl CoA is a common intermediate formed from carbohydrates, lipids, and proteins that feeds into the Krebs cycle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-21",
+          "question": {
+            "stem": "During the absorptive state, rising blood glucose stimulates the pancreatic beta cells to release ____________, which promotes glucose uptake by body cells.",
+            "answer": "insulin",
+            "accepted_synonyms": [],
+            "explanation": "Insulin is the pancreatic hormone released in the fed state to lower blood glucose by promoting cellular uptake and storage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-22",
+          "question": {
+            "stem": "When blood glucose falls during fasting, the pancreatic alpha cells release ____________, which stimulates the breakdown of glycogen in the liver.",
+            "answer": "glucagon",
+            "accepted_synonyms": [],
+            "explanation": "Glucagon, released by pancreatic alpha cells, raises blood glucose by stimulating glycogenolysis and gluconeogenesis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-23",
+          "question": {
+            "stem": "The two-carbon molecule bound to coenzyme A that enters the Krebs cycle and can be formed from pyruvate, fatty acids, or some amino acids is called ____________.",
+            "answer": "acetyl CoA",
+            "accepted_synonyms": [
+              "acetyl coenzyme A",
+              "acetyl-CoA"
+            ],
+            "explanation": "Acetyl CoA is the central intermediate entering the Krebs cycle, derived from several fuel sources."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-24",
+          "question": {
+            "stem": "The first stage of cellular respiration, in which one glucose molecule is broken down into two pyruvate molecules in the cytoplasm, is called ____________.",
+            "answer": "glycolysis",
+            "accepted_synonyms": [],
+            "explanation": "Glycolysis splits glucose into two pyruvate molecules while generating a net of 2 ATP and 2 NADH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-25",
+          "question": {
+            "stem": "In the final step of the electron transport chain, oxygen acts as the terminal electron acceptor, combining with electrons and hydrogen ions to produce ____________.",
+            "answer": "water",
+            "accepted_synonyms": [
+              "H2O",
+              "H20"
+            ],
+            "explanation": "Oxygen is the terminal electron acceptor, combining with electrons and H+ to form water inside the mitochondria."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-26",
+          "question": {
+            "stem": "During protein metabolism, when amino acids are broken down for energy, the amino group is removed by deamination, producing the toxic nitrogenous waste ____________.",
+            "answer": "ammonia",
+            "accepted_synonyms": [
+              "NH3",
+              "ammonium",
+              "NH4+"
+            ],
+            "explanation": "Deamination of amino acids releases ammonia, which is converted to less toxic urea in the liver."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-27",
+          "question": {
+            "stem": "Under anaerobic conditions, pyruvate acts as the final electron acceptor and accepts electrons from NADH to regenerate NAD+ in a process called ____________.",
+            "answer": "lactic acid fermentation",
+            "accepted_synonyms": [
+              "fermentation"
+            ],
+            "explanation": "Lactic acid fermentation regenerates NAD+ so glycolysis can continue when oxygen is limited."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-28",
+          "question": {
+            "stem": "The anabolic synthesis of new glucose molecules from non-carbohydrate sources such as glycerol, lactate, and some amino acids, occurring mainly in the liver, is called ____________.",
+            "answer": "gluconeogenesis",
+            "accepted_synonyms": [],
+            "explanation": "Gluconeogenesis makes new glucose from non-carbohydrate precursors during fasting and starvation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-29",
+          "question": {
+            "stem": "Reactions that break down large organic molecules into smaller ones and release the energy stored in their chemical bonds are described as ____________.",
+            "answer": "catabolic",
+            "accepted_synonyms": [
+              "catabolism"
+            ],
+            "explanation": "Catabolic reactions break down molecules and release energy, in contrast to energy-consuming anabolic reactions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fitb-30",
+          "question": {
+            "stem": "The monomers that are strung together to build the polymers known as proteins are called ____________.",
+            "answer": "amino acid",
+            "accepted_synonyms": [
+              "amino acids"
+            ],
+            "explanation": "Amino acids are the monomers that make up proteins, one of the four major macromolecular groups."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u12-basic-fr-01",
+          "question": {
+            "prompt": "During glycolysis, explain what happens to a glucose molecule in general terms. State what pyruvate molecule(s) are produced, and name the two other energy-related products of glycolysis.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that glucose is broken down (into smaller molecules), releasing energy."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies that 2 pyruvate molecules are produced per glucose."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies ATP (net 2 ATP) as a product."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies NADH as a product."
+              }
+            ],
+            "model_answer": "In glycolysis, one glucose molecule is broken down (partially oxidized) into smaller molecules, releasing some of the energy stored in its bonds. This produces 2 pyruvate molecules, a net gain of 2 ATP, and 2 NADH molecules (which can later be used to make ATP in the mitochondria)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fr-02",
+          "question": {
+            "prompt": "For proteins and for polysaccharides (complex carbohydrates), identify the monomer that each polymer is built from. Give one specific example of a polysaccharide.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that the monomer of proteins is amino acids."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the monomer of polysaccharides is monosaccharides (e.g. glucose)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct example of a polysaccharide (e.g. starch, glycogen, or cellulose)."
+              }
+            ],
+            "model_answer": "Proteins are polymers built from amino acid monomers. Polysaccharides are built from monosaccharide monomers (such as glucose). An example of a polysaccharide is glycogen (or starch/cellulose)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fr-03",
+          "question": {
+            "prompt": "Define gluconeogenesis and define glycogenolysis. Briefly explain how the two processes differ in terms of what glucose is made from.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines gluconeogenesis as the synthesis/production of new glucose from non-carbohydrate sources (e.g. pyruvate, lactate, glycerol, amino acids)."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines glycogenolysis as the breakdown of stored glycogen into glucose."
+              },
+              {
+                "points": 1,
+                "criterion": "States that gluconeogenesis makes glucose from non-carbohydrate molecules."
+              },
+              {
+                "points": 1,
+                "criterion": "States that glycogenolysis releases glucose from an existing glycogen store (a carbohydrate)."
+              }
+            ],
+            "model_answer": "Gluconeogenesis is the synthesis of new glucose molecules from non-carbohydrate sources such as pyruvate, lactate, glycerol, or some amino acids. Glycogenolysis is the breakdown of already-stored glycogen back into glucose. They differ in their starting material: gluconeogenesis builds glucose from non-carbohydrate molecules, whereas glycogenolysis simply releases glucose from an existing carbohydrate store (glycogen)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fr-04",
+          "question": {
+            "prompt": "Define the terms 'oxidation' and 'reduction' as used in this unit, and give one example of each (such as a change involving NAD+/NADH).",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines oxidation as the loss of an electron (often with a hydrogen)."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines reduction as the gain of an electron (often with a hydrogen)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct example of reduction (e.g. NAD+ → NADH)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct example of oxidation (e.g. NADH → NAD+)."
+              }
+            ],
+            "model_answer": "Oxidation is a reaction in which a reactant loses an electron (and often a hydrogen), for example NADH being oxidized to NAD+. Reduction is a reaction in which a reactant gains an electron (and often a hydrogen), for example NAD+ being reduced to NADH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fr-05",
+          "question": {
+            "prompt": "Define metabolism, then compare catabolic and anabolic reactions by stating what each type of reaction does with molecules and with energy.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines metabolism as the sum of all chemical reactions in the body (involving catabolism and anabolism)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that catabolic reactions break down large molecules into smaller ones."
+              },
+              {
+                "points": 1,
+                "criterion": "States that catabolic reactions release energy (used to form ATP)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that anabolic reactions build larger molecules from smaller ones and use/consume energy."
+              }
+            ],
+            "model_answer": "Metabolism is the sum of all the chemical reactions in the body, including both catabolism and anabolism. Catabolic reactions break down large molecules into smaller ones and release energy, some of which is used to form ATP. Anabolic reactions do the opposite: they use energy to synthesize larger molecules from smaller ones (for example, building proteins from amino acids)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fr-06",
+          "question": {
+            "prompt": "Name the pancreatic hormone released during the fed (absorptive) state and the pancreatic hormone released during the fasting (postabsorptive) state. For each, state its effect on blood glucose (raises or lowers it).",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies insulin as the hormone released in the absorptive/fed state."
+              },
+              {
+                "points": 1,
+                "criterion": "States that insulin lowers blood glucose (promotes glucose uptake/storage)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies glucagon as the hormone released in the postabsorptive/fasting state."
+              },
+              {
+                "points": 1,
+                "criterion": "States that glucagon raises blood glucose (stimulates glycogenolysis/gluconeogenesis)."
+              }
+            ],
+            "model_answer": "During the fed (absorptive) state, pancreatic beta cells release insulin, which lowers blood glucose by promoting glucose uptake into cells and its storage as glycogen and fat. During the fasting (postabsorptive) state, pancreatic alpha cells release glucagon, which raises blood glucose by stimulating glycogenolysis and gluconeogenesis in the liver."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fr-07",
+          "question": {
+            "prompt": "Define lipolysis and define lipogenesis, and state whether each is a catabolic or an anabolic process.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines lipolysis as the breakdown of triglycerides into fatty acids and glycerol."
+              },
+              {
+                "points": 1,
+                "criterion": "States that lipolysis is catabolic."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines lipogenesis as the synthesis of lipids/fatty acids (from acetyl CoA/excess glucose)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that lipogenesis is anabolic."
+              }
+            ],
+            "model_answer": "Lipolysis is the breakdown of triglycerides into their components, fatty acids and glycerol; it is a catabolic process. Lipogenesis is the synthesis of lipids (such as fatty acids and triglycerides) from acetyl CoA when glucose is plentiful; it is an anabolic process."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fr-08",
+          "question": {
+            "prompt": "The ketone bodies β-hydroxybutyric acid and acetoacetic acid can serve as a backup fuel for the brain, yet their buildup can cause ketoacidosis. Explain why these ketone bodies can lower blood pH, and explain how an organ like the brain uses a ketone body to make energy.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that β-hydroxybutyric acid and acetoacetic acid are acids."
+              },
+              {
+                "points": 1,
+                "criterion": "States that their accumulation in the blood lowers pH / makes the blood more acidic (ketoacidosis)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that organs like the brain convert ketone bodies into acetyl CoA."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the acetyl CoA enters the Krebs cycle to generate energy."
+              }
+            ],
+            "model_answer": "β-hydroxybutyric acid and acetoacetic acid are acids, so when they accumulate in the blood they lower the blood pH, making it more acidic — a dangerous condition called ketoacidosis. To use them for energy, organs like the brain convert the ketone bodies into acetyl CoA molecules, which then enter the Krebs cycle to generate energy."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fr-09",
+          "question": {
+            "prompt": "List the four major macromolecular groups processed by digestion, and state which of these is the most common source of energy used to fuel the body.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies carbohydrates as one group."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies lipids as one group."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies proteins and nucleic acids as the remaining two groups."
+              },
+              {
+                "points": 1,
+                "criterion": "States that carbohydrates are the most common source of energy to fuel the body."
+              }
+            ],
+            "model_answer": "The four major macromolecular groups are carbohydrates, lipids, proteins, and nucleic acids. Of these, carbohydrates are the most common source of energy used to fuel the body."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-basic-fr-10",
+          "question": {
+            "prompt": "For the carbohydrate group, classify monosaccharides, disaccharides, and polysaccharides according to whether each is a simple sugar or a complex carbohydrate, and give one example of a monosaccharide and one example of a polysaccharide.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Classifies monosaccharides and disaccharides as simple sugars (and polysaccharides as complex carbohydrates)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies polysaccharides as the complex carbohydrates."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct example of a monosaccharide (e.g. glucose, fructose, or galactose)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct example of a polysaccharide (e.g. starch, glycogen, or cellulose)."
+              }
+            ],
+            "model_answer": "Monosaccharides and disaccharides are simple sugars, while polysaccharides are complex carbohydrates. An example of a monosaccharide is glucose (or fructose/galactose), and an example of a polysaccharide is glycogen (or starch/cellulose)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    },
+    "advanced": {
+      "mc": [
+        {
+          "id": "u12-advanced-mc-01",
+          "question": {
+            "stem": "A liver hepatocyte takes up a large amount of glucose shortly after a carbohydrate-rich meal, but the cell is not currently exerting much energy demand. Which of the following best describes what happens to this glucose?",
+            "options": [
+              "It is deaminated and used to build amino acids",
+              "It is released back into the intestine for re-digestion",
+              "It is immediately passed through glycolysis to pyruvate and converted into lactic acid",
+              "It is converted directly into NADH for later ATP production",
+              "It is stored as glycogen in the hepatocyte rather than being catabolized right away"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** In the liver, hepatocytes either pass glucose on through the circulation or store excess glucose as glycogen; with low immediate energy demand, the glucose is stored as glycogen.\n\n**Why the other options are wrong:**\n- **(A)** Deamination applies to amino acids, not glucose.\n- **(B)** Absorbed glucose is not returned to the intestine.\n- **(C)** Lactic acid fermentation occurs under anaerobic conditions in energy-demanding cells, not as the fate of excess glucose in a well-oxygenated liver.\n- **(D)** NADH is a coenzyme carrier produced during glycolysis, not a storage form that glucose is converted into."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-02",
+          "question": {
+            "stem": "During glycolysis, NAD+ is converted to NADH. How should this conversion be classified, and why?",
+            "options": [
+              "Oxidation, because NAD+ gains an electron",
+              "Reduction, because NAD+ gains an electron (and accompanying hydrogen)",
+              "Reduction, because NAD+ loses a hydrogen ion",
+              "Neither oxidation nor reduction, because no electrons are transferred",
+              "Oxidation, because NAD+ loses an electron"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Reduction is the gain of an electron (often with an accompanying hydrogen), and NAD+ → NADH is exactly this type of reaction.\n\n**Why the other options are wrong:**\n- **(A)** The direction is reduction (gain), but the term 'oxidation' is incorrect for a gain of electrons.\n- **(C)** Reduction involves gaining, not losing, a hydrogen ion in this case.\n- **(D)** Electrons are clearly transferred to NAD+, forming NADH.\n- **(E)** Oxidation is loss of an electron; NAD+ gains one here."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-03",
+          "question": {
+            "stem": "Stringing together individual amino acids to form a new protein, and breaking down a large starch molecule into glucose for energy release, are examples of which two categories of metabolic reaction, respectively?",
+            "options": [
+              "Anabolic, then catabolic",
+              "Catabolic, then anabolic",
+              "Both are catabolic reactions",
+              "Both are anabolic reactions",
+              "Neither is part of metabolism"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Building a protein from amino acids synthesizes a larger molecule and uses energy (anabolic), while breaking starch into glucose releases energy from bonds (catabolic).\n\n**Why the other options are wrong:**\n- **(B)** The order is reversed; protein building comes first as the anabolic example.\n- **(C)** Protein synthesis is anabolic, not catabolic.\n- **(D)** Starch breakdown is catabolic, not anabolic.\n- **(E)** Both reactions are part of metabolism, which is the sum of catabolism and anabolism."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-04",
+          "question": {
+            "stem": "A student is sorting unit terms by whether they describe building up or breaking down. Which of the following terms refers to a process that BREAKS DOWN a stored molecule?",
+            "options": [
+              "Ketogenesis",
+              "Lipogenesis",
+              "Glycogenolysis",
+              "Protein synthesis",
+              "Gluconeogenesis"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Glycogenolysis is the breakdown of stored glycogen back into glucose, a catabolic process.\n\n**Why the other options are wrong:**\n- **(A)** Ketogenesis synthesizes ketone bodies from acetyl CoA (anabolic).\n- **(B)** Lipogenesis builds lipids from acetyl CoA (anabolic).\n- **(D)** Protein synthesis builds proteins from amino acids (anabolic).\n- **(E)** Gluconeogenesis synthesizes new glucose (anabolic)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-05",
+          "question": {
+            "stem": "Lipolysis and lipogenesis are opposite processes. Which statement correctly distinguishes them?",
+            "options": [
+              "Both lipolysis and lipogenesis break triglycerides down into fatty acids",
+              "Lipolysis builds triglycerides from acetyl CoA, while lipogenesis breaks triglycerides into fatty acids and glycerol",
+              "Lipolysis and lipogenesis both occur only in the brain",
+              "Lipolysis converts fatty acids into glucose, while lipogenesis converts glucose into ammonia",
+              "Lipolysis breaks triglycerides into fatty acids and glycerol, while lipogenesis builds lipids from acetyl CoA"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Lipolysis hydrolyzes triglycerides into fatty acids and glycerol, whereas lipogenesis is the anabolic creation of lipids from acetyl CoA.\n\n**Why the other options are wrong:**\n- **(A)** Only lipolysis breaks down triglycerides; lipogenesis builds lipids.\n- **(B)** The two definitions are reversed.\n- **(C)** These processes occur in adipocytes and hepatocytes, not the brain.\n- **(D)** Lipogenesis does not produce ammonia, and lipolysis does not directly convert fatty acids into glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-06",
+          "question": {
+            "stem": "In lactic acid fermentation under anaerobic conditions, pyruvate accepts electrons from NADH. What is the key functional benefit of this step for the cell?",
+            "options": [
+              "It pumps protons across the inner mitochondrial membrane",
+              "It converts glycerol into acetyl CoA for the Krebs cycle",
+              "It directly produces 32 ATP per glucose molecule",
+              "It regenerates NAD+ so that glycolysis can continue producing ATP",
+              "It releases carbon dioxide needed for the Krebs cycle"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** By accepting electrons from NADH, pyruvate regenerates NAD+, the coenzyme glycolysis requires to keep running and producing ATP when oxygen is absent.\n\n**Why the other options are wrong:**\n- **(A)** Proton pumping across the inner membrane is part of the electron transport chain, not fermentation.\n- **(B)** Glycerol conversion is unrelated to lactic acid fermentation's regeneration of NAD+.\n- **(C)** The ~32 ATP figure comes from aerobic respiration, not fermentation.\n- **(E)** CO2 is released in the Krebs cycle, not during lactic acid fermentation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-07",
+          "question": {
+            "stem": "A student is matching each macromolecular group to its correct monomer. Which pairing is correct?",
+            "options": [
+              "Protein → monosaccharide",
+              "Carbohydrate → nucleotide",
+              "Protein → amino acid",
+              "Nucleic acid → fatty acid",
+              "Carbohydrate → amino acid"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Proteins are polymers whose monomers are amino acids.\n\n**Why the other options are wrong:**\n- **(A)** Monosaccharides are the monomers of carbohydrates, not proteins.\n- **(B)** Carbohydrate polymers are built from monosaccharides, not nucleotides.\n- **(D)** Nucleic acids are built from nucleotides, not fatty acids.\n- **(E)** Amino acids are the monomers of proteins, not carbohydrates."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-08",
+          "question": {
+            "stem": "During prolonged starvation, excess acetyl CoA in the liver is diverted toward ketogenesis. If these ketone bodies accumulate in the blood, what dangerous condition can result, and why?",
+            "options": [
+              "Gluconeogenesis, because ketone bodies are converted into glucose",
+              "Ketoacidosis, because ketone bodies raise blood pH to dangerous levels",
+              "Ketoacidosis, because β-hydroxybutyric acid and acetoacetic acid lower blood pH",
+              "Lipogenesis, because excess ketone bodies are stored as fat",
+              "Glycogenolysis, because ketone bodies trigger glycogen breakdown"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Two ketone bodies exist as acids (β-hydroxybutyric acid and acetoacetic acid), and their accumulation in blood can cause ketoacidosis, a dangerous drop in pH.\n\n**Why the other options are wrong:**\n- **(A)** Gluconeogenesis is glucose synthesis, not a condition caused by ketone accumulation.\n- **(B)** Acids lower pH rather than raising it.\n- **(D)** Lipogenesis is the anabolic creation of lipids, not a consequence of ketone acidity.\n- **(E)** Glycogenolysis is glycogen breakdown, unrelated to ketone-induced acidosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-09",
+          "question": {
+            "stem": "After an overnight fast, blood glucose begins to fall. Which pancreatic cell releases which hormone, and in what direction does it push glucose metabolism?",
+            "options": [
+              "Alpha cells release insulin, which raises blood glucose",
+              "Beta cells release insulin, which lowers blood glucose",
+              "Alpha cells release glucagon, which lowers blood glucose by stimulating glycogenesis",
+              "Beta cells release glucagon, which lowers blood glucose",
+              "Alpha cells release glucagon, which raises blood glucose by stimulating glycogenolysis"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** In the postabsorptive state, a drop in blood glucose triggers pancreatic alpha cells to release glucagon, which stimulates glycogenolysis in the liver and raises blood glucose.\n\n**Why the other options are wrong:**\n- **(A)** Alpha cells release glucagon, not insulin.\n- **(B)** Insulin lowers glucose, but it is released after a meal, not during fasting when glucose is already falling.\n- **(C)** Glucagon raises glucose and stimulates glycogenolysis, not glycogenesis.\n- **(D)** Beta cells release insulin, not glucagon."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-10",
+          "question": {
+            "stem": "A student encounters the term 'deamination' while studying protein metabolism. Which description correctly defines this process and names its immediate nitrogen-containing product?",
+            "options": [
+              "Addition of an amino group to a fatty acid, producing urea",
+              "Removal of the amino group from an amino acid, producing ammonia",
+              "Combination of ammonia with CO2, producing acetyl CoA",
+              "Breakdown of glycogen into glucose, producing urea",
+              "Conversion of glucose into pyruvate, producing ammonia"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Deamination removes the amino group from an amino acid, releasing ammonia (NH3) as nitrogenous waste.\n\n**Why the other options are wrong:**\n- **(A)** Deamination removes rather than adds an amino group, and urea forms later in the urea cycle.\n- **(C)** Combining ammonia with CO2 is the urea cycle producing urea, not acetyl CoA.\n- **(D)** Glycogen breakdown to glucose is glycogenolysis and does not produce urea.\n- **(E)** Converting glucose to pyruvate is glycolysis, not deamination."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-11",
+          "question": {
+            "stem": "During intense exercise, a glycolytic muscle cell runs short of oxygen but must keep producing ATP rapidly. Which statement best explains why lactic acid fermentation allows glycolysis to continue?",
+            "options": [
+              "Lactic acid donates protons to the electron transport chain to drive chemiosmosis",
+              "Pyruvate is oxidized to lactic acid, producing large amounts of ATP in the mitochondria",
+              "Oxygen is used as the terminal electron acceptor at the ATP synthase complex",
+              "Pyruvate is reduced to lactic acid, regenerating NAD+ so glycolysis has an electron acceptor available",
+              "Lactic acid enters the Krebs cycle directly to produce FADH2"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** In lactic acid fermentation, pyruvate accepts electrons from NADH and is reduced to lactic acid, regenerating NAD+ that glycolysis needs to keep running.\n\n**Why the other options are wrong:**\n- **(A)** The electron transport chain and chemiosmosis require oxygen and are not operating during anaerobic fermentation.\n- **(B)** Pyruvate is reduced (not oxidized), and fermentation yields only the small ATP gain from glycolysis, not mitochondrial ATP.\n- **(C)** Fermentation is anaerobic; oxygen is unavailable, so it cannot be the terminal acceptor here.\n- **(E)** Lactic acid is converted back to pyruvate under aerobic conditions, not fed directly into the Krebs cycle during fermentation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-12",
+          "question": {
+            "stem": "A chronically starving person has depleted their glycogen and is breaking down muscle protein. After deamination, the carbon-containing hydrocarbon portion of the amino acids is most directly used to do what?",
+            "options": [
+              "It is converted to glucose via gluconeogenesis or to ketone bodies via pyruvate and acetyl CoA",
+              "It is converted directly into NADH for the electron transport chain",
+              "It is combined with CO2 to form urea",
+              "It is stored as new protein for later use",
+              "It is excreted unchanged by the kidneys"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The carbon skeleton (hydrocarbon portion) of amino acids can be used to form glucose through gluconeogenesis or converted via pyruvate and acetyl CoA into ketone bodies.\n\n**Why the other options are wrong:**\n- **(B)** The carbon skeleton is not converted directly into NADH; it enters metabolic pathways first.\n- **(C)** It is the nitrogenous amino group (ammonia) that enters the urea cycle, not the carbon skeleton.\n- **(D)** The body has no mechanism to store excess amino acids as protein for later energy use.\n- **(E)** It is metabolized for energy or glucose synthesis, not excreted unchanged."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-13",
+          "question": {
+            "stem": "A diabetic patient's breath smells sweet like alcohol, and blood tests reveal β-hydroxybutyric acid and acetoacetic acid lowering their blood pH. Which pair of processes best explains this clinical picture?",
+            "options": [
+              "Glycogenolysis producing glucose, leading to ketoacidosis",
+              "Ketogenesis producing ketone bodies, leading to ketoacidosis",
+              "Gluconeogenesis producing ketone bodies, followed by lipolysis",
+              "Lipolysis producing urea, leading to ketoacidosis",
+              "Lipogenesis producing acetone, followed by glycogenolysis"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Excess acetyl CoA is diverted in the liver to form ketone bodies (ketogenesis); because two of these are acids, they lower blood pH, producing ketoacidosis, with acetone exhaled giving the sweet breath.\n\n**Why the other options are wrong:**\n- **(A)** Glycogenolysis releases glucose and does not itself cause ketoacidosis.\n- **(C)** Gluconeogenesis makes glucose, not ketone bodies, so this pairing is incorrect.\n- **(D)** Lipolysis releases fatty acids and glycerol, not urea, and does not directly produce ketoacidosis.\n- **(E)** Lipogenesis builds fats and does not produce the acidic ketone bodies responsible here."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-14",
+          "question": {
+            "stem": "Which of the following correctly pairs a macromolecular group with its monomer or building block?",
+            "options": [
+              "Glycogen — nucleotide",
+              "Triglyceride — fatty acids and glycerol",
+              "Nucleic acid — fatty acid",
+              "Protein — monosaccharide",
+              "Carbohydrate — amino acid"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** A triglyceride is built from (and broken down into) fatty acids and glycerol, its principal components.\n\n**Why the other options are wrong:**\n- **(A)** Glycogen is a polysaccharide built from monosaccharides (glucose), not nucleotides.\n- **(C)** Nucleic acids are built from nucleotides, not fatty acids.\n- **(D)** Proteins are polymers of amino acids, not monosaccharides.\n- **(E)** Carbohydrates (polysaccharides) are built from monosaccharides, not amino acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-15",
+          "question": {
+            "stem": "A healthy person skips breakfast and lunch, so their body shifts from the fed state to relying on stored and newly made glucose. Which sequence correctly describes the metabolic states the body moves through from immediately after a meal into prolonged food deprivation?",
+            "options": [
+              "Starvation → absorptive state → postabsorptive state",
+              "Absorptive state → postabsorptive state → starvation",
+              "Absorptive state → starvation → postabsorptive state",
+              "Postabsorptive state → absorptive state → starvation",
+              "Postabsorptive state → starvation → absorptive state"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The fed (absorptive) state follows a meal, then the fasting (postabsorptive) state occurs after nutrients are stored, and prolonged deprivation leads to starvation.\n\n**Why the other options are wrong:**\n- **(A)** Starvation is the last state, not the first.\n- **(C)** The postabsorptive state precedes starvation, not the reverse.\n- **(D)** The absorptive (fed) state comes first after eating, not the postabsorptive state.\n- **(E)** The absorptive state follows a meal and cannot come after starvation in this sequence."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-16",
+          "question": {
+            "stem": "A student encounters the terms 'reduction' and 'oxidation' while studying cellular respiration. Which statement correctly applies this terminology to the coenzyme NAD?",
+            "options": [
+              "Both NAD+ → NADH and NADH → NAD+ are reductions",
+              "NADH → NAD+ is a reduction because an electron is gained",
+              "NAD+ → NADH is an oxidation because an electron is lost",
+              "NAD+ → NADH involves no electron transfer at all",
+              "NAD+ → NADH is a reduction because an electron (and often H) is gained"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Reduction means gaining an electron (often with an accompanying hydrogen), which is exactly what happens when NAD+ becomes NADH.\n\n**Why the other options are wrong:**\n- **(A)** The two directions are opposite redox events, not both reductions.\n- **(B)** NADH → NAD+ is a loss of an electron, so it is an oxidation, not a reduction.\n- **(C)** NAD+ → NADH is a gain of an electron, making it a reduction, not an oxidation.\n- **(D)** The conversion of NAD+ to NADH specifically involves gaining an electron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-17",
+          "question": {
+            "stem": "After a carbohydrate-rich meal, blood glucose rises sharply. Which hormone is released and what direction of effect does it drive?",
+            "options": [
+              "Glucagon from pancreatic alpha cells, driving glucose uptake into cells",
+              "Insulin from pancreatic beta cells, driving anabolism and glucose uptake into cells",
+              "Insulin from pancreatic alpha cells, driving gluconeogenesis",
+              "Insulin from pancreatic alpha cells, driving glycogenolysis",
+              "Glucagon from pancreatic beta cells, driving catabolism and glycogenolysis"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Rising blood glucose stimulates pancreatic beta cells to release insulin, which promotes anabolic processes such as glucose uptake and glycogen/triglyceride/protein synthesis.\n\n**Why the other options are wrong:**\n- **(A)** Glucagon raises blood glucose and does not promote glucose uptake into cells.\n- **(C)** Insulin comes from beta cells (not alpha) and inhibits, rather than drives, gluconeogenesis.\n- **(D)** Insulin is made by beta cells and promotes storage, not glycogenolysis.\n- **(E)** Glucagon is released when glucose is low and comes from alpha cells, driving catabolism."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-18",
+          "question": {
+            "stem": "Both gluconeogenesis and lipolysis are active during fasting. How do these two processes differ in what they produce?",
+            "options": [
+              "Gluconeogenesis builds new glucose, while lipolysis breaks triglycerides into fatty acids and glycerol",
+              "Both processes break down glucose into pyruvate",
+              "Gluconeogenesis stores glucose as glycogen, while lipolysis stores fat",
+              "Gluconeogenesis produces ketone bodies, while lipolysis produces urea",
+              "Gluconeogenesis breaks down glycogen, while lipolysis builds new triglycerides"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Gluconeogenesis is the anabolic synthesis of new glucose, whereas lipolysis is the breakdown of triglycerides into fatty acids and glycerol.\n\n**Why the other options are wrong:**\n- **(B)** Neither process is the breakdown of glucose to pyruvate; that is glycolysis.\n- **(C)** Storing glucose as glycogen is glycogenesis, and storing fat is lipogenesis, not these processes.\n- **(D)** Gluconeogenesis produces glucose, and lipolysis does not produce urea.\n- **(E)** Gluconeogenesis makes glucose (it is not glycogenolysis), and lipolysis breaks down (not builds) fats."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-19",
+          "question": {
+            "stem": "A textbook defines metabolism as the sum of all chemical reactions involving catabolism and anabolism. Which scenario best illustrates an anabolic process coupled to catabolism?",
+            "options": [
+              "Glycogen is broken down into glucose to raise blood sugar",
+              "Pyruvate is reduced to lactic acid in an oxygen-poor muscle",
+              "Energy released from breaking down glucose is used to string amino acids into a protein",
+              "Triglycerides are hydrolyzed into fatty acids and glycerol for fuel",
+              "A large starch molecule is digested into monosaccharides"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Anabolic reactions build larger molecules (like proteins from amino acids) using energy released by catabolic reactions such as glucose breakdown.\n\n**Why the other options are wrong:**\n- **(A)** Breaking glycogen into glucose is a catabolic breakdown, not an anabolic synthesis.\n- **(B)** Reducing pyruvate to lactic acid is part of a catabolic energy-yielding pathway, not an anabolic one.\n- **(D)** Hydrolyzing triglycerides into smaller components is catabolic.\n- **(E)** Digesting starch into monosaccharides breaks a large molecule into smaller ones, which is catabolic."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-20",
+          "question": {
+            "stem": "In oxidative phosphorylation, the electron transport chain and chemiosmosis work together. What is the direct role of ATP synthase in this coupled process?",
+            "options": [
+              "It transfers electrons from NADH to oxygen",
+              "It reduces oxygen to water as the terminal electron acceptor",
+              "It pumps H+ ions across the inner mitochondrial membrane to build the gradient",
+              "It uses the flow of H+ ions back across the membrane to drive ATP formation from ADP and Pi",
+              "It converts pyruvate into acetyl CoA before the Krebs cycle"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** ATP synthase acts as a turbine driven by H+ ions flowing down their gradient into the matrix, using that movement to synthesize ATP from ADP and Pi.\n\n**Why the other options are wrong:**\n- **(A)** Transferring electrons is the job of the electron transport chain carriers, not ATP synthase.\n- **(B)** Reducing oxygen to water is the role of oxygen as the terminal electron acceptor in the ETC, not ATP synthase.\n- **(C)** Pumping H+ to build the gradient is done by the electron transport chain complexes, not ATP synthase.\n- **(E)** Converting pyruvate to acetyl CoA occurs before the Krebs cycle and is unrelated to ATP synthase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-21",
+          "question": {
+            "stem": "A person skips breakfast and lunch, and their blood glucose begins to drop. Which pancreatic cells respond, and what metabolic direction does the released hormone promote?",
+            "options": [
+              "Beta cells release insulin, promoting glycogen synthesis",
+              "Beta cells release glucagon, promoting lipogenesis",
+              "Beta cells release insulin, promoting gluconeogenesis",
+              "Alpha cells release insulin, promoting glucose uptake",
+              "Alpha cells release glucagon, promoting glycogenolysis"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** When blood glucose falls, pancreatic alpha cells release glucagon, which stimulates glycogenolysis in the liver to raise blood glucose.\n\n**Why the other options are wrong:**\n- **(A)** Insulin from beta cells is released when glucose is high, not when it is dropping.\n- **(B)** Glucagon is released by alpha cells, not beta cells.\n- **(C)** Insulin lowers blood glucose by promoting uptake and storage, not gluconeogenesis.\n- **(D)** Alpha cells release glucagon, not insulin, and this scenario calls for raising glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-22",
+          "question": {
+            "stem": "In the electron transport chain, what is the role of molecular oxygen, and what byproduct results from this role?",
+            "options": [
+              "It reduces pyruvate to lactic acid, forming NAD+",
+              "It pumps protons across the inner mitochondrial membrane, forming CO2",
+              "It donates electrons to NAD+, forming NADH",
+              "It directly phosphorylates ADP, forming lactic acid",
+              "It serves as the terminal electron acceptor, combining with electrons and H+ to form water"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Oxygen is the terminal electron acceptor of the electron transport chain, combining with electrons and hydrogen ions to produce water.\n\n**Why the other options are wrong:**\n- **(A)** Reducing pyruvate to lactic acid is lactic acid fermentation, an anaerobic pathway not involving oxygen.\n- **(B)** Protons are pumped by the electron carriers, not oxygen, and CO2 is produced in the Krebs cycle.\n- **(C)** Oxygen accepts electrons at the end of the chain; it does not donate them to NAD+.\n- **(D)** ATP synthase, not oxygen, phosphorylates ADP, and lactic acid is not a product here."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-23",
+          "question": {
+            "stem": "Which statement correctly distinguishes catabolic from anabolic reactions?",
+            "options": [
+              "Both catabolic and anabolic reactions release energy that is stored as ATP",
+              "Catabolic reactions build larger molecules and consume energy; anabolic reactions break molecules down and release energy",
+              "Catabolic reactions break molecules down and release energy; anabolic reactions build larger molecules and use energy",
+              "Anabolic reactions produce ATP directly, while catabolic reactions produce only heat",
+              "Catabolic reactions occur only in the liver, while anabolic reactions occur only in muscle"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Catabolism breaks large molecules into smaller ones and releases energy, while anabolism uses that released energy to synthesize larger molecules from smaller ones.\n\n**Why the other options are wrong:**\n- **(A)** Anabolic reactions consume energy rather than release it.\n- **(B)** This reverses the two definitions.\n- **(D)** Catabolism, not anabolism, releases the energy used to form ATP.\n- **(E)** Both reaction types occur throughout the body, not restricted to one organ."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-24",
+          "question": {
+            "stem": "A muscle cell is working so hard that oxygen delivery cannot keep up. How does it continue to produce ATP, and what allows glycolysis to keep running?",
+            "options": [
+              "It performs gluconeogenesis, which regenerates NAD+ from lactate",
+              "It performs ketogenesis, converting acetyl CoA to ketone bodies to regenerate NAD+",
+              "It uses β-oxidation, which regenerates NAD+ from fatty acids",
+              "It performs lactic acid fermentation, where pyruvate accepts electrons from NADH to regenerate NAD+",
+              "It activates oxidative phosphorylation, where oxygen regenerates NADH"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Without oxygen, pyruvate replaces oxygen as the final electron acceptor, taking electrons from NADH to regenerate NAD+ (becoming lactic acid) so glycolysis can continue.\n\n**Why the other options are wrong:**\n- **(A)** Gluconeogenesis synthesizes glucose and does not regenerate NAD+ for ongoing glycolysis.\n- **(B)** Ketogenesis produces ketone bodies in the liver and does not regenerate NAD+ for glycolysis.\n- **(C)** β-oxidation breaks down fatty acids to acetyl CoA and requires aerobic processing downstream.\n- **(E)** Oxidative phosphorylation requires oxygen, which is lacking in this scenario."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-25",
+          "question": {
+            "stem": "A student reads that NAD+ is 'reduced' during glycolysis. What does this term indicate about NAD+?",
+            "options": [
+              "NAD+ gains an electron (and often an accompanying hydrogen), becoming NADH",
+              "NAD+ loses an electron and a hydrogen, becoming more oxidized",
+              "NAD+ is broken down into ammonia and urea",
+              "NAD+ is converted into ATP by substrate-level phosphorylation",
+              "NAD+ gains a phosphate group to become ADP"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Reduction means gaining an electron (often with an accompanying hydrogen), which is exactly what happens when NAD+ becomes NADH.\n\n**Why the other options are wrong:**\n- **(B)** Losing electrons is oxidation, the opposite of reduction.\n- **(C)** NAD+ is a coenzyme electron carrier, not a nitrogen source for urea.\n- **(D)** NAD+ is not converted into ATP; it carries electrons that later help produce ATP.\n- **(E)** Reduction involves gaining electrons, not a phosphate group."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-26",
+          "question": {
+            "stem": "During prolonged starvation, why does the body rely on ketone bodies before cannibalizing muscle protein?",
+            "options": [
+              "Protein breakdown produces more ATP per gram than fat, so it is saved for last",
+              "Ketone bodies prevent the brain from ever needing glucose again",
+              "Ketone bodies provide an alternate fuel that decreases glucose demand and spares proteins from gluconeogenesis",
+              "Ketone bodies are stored in the liver in larger quantities than triglycerides",
+              "Ketone bodies can only be used by adipocytes, which have no other fuel source"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Using ketone bodies (made from triglycerides/fatty acids) as fuel lowers the demand for glucose, minimizing gluconeogenesis and conserving body proteins.\n\n**Why the other options are wrong:**\n- **(A)** Fat yields more energy per gram than protein, which is one reason lipids are used before protein.\n- **(B)** The brain still needs some glucose; ketone bodies only reduce, not eliminate, that need.\n- **(D)** Energy is stored primarily as triglyceride in adipose tissue, not as stored ketone bodies in the liver.\n- **(E)** The brain and heart use ketone bodies, not just adipocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-27",
+          "question": {
+            "stem": "Which pairing of a macromolecular group with its correct monomer is accurate?",
+            "options": [
+              "Proteins are polymers built from monosaccharides",
+              "Carbohydrates are polymers built from fatty acids",
+              "Nucleic acids are polymers built from amino acids",
+              "Polysaccharides are polymers built from monosaccharides",
+              "Triglycerides are polymers built from nucleotides"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Polysaccharides such as glycogen and starch are polymers made from many monosaccharide units.\n\n**Why the other options are wrong:**\n- **(A)** Proteins are built from amino acids, not monosaccharides.\n- **(B)** Carbohydrates are built from monosaccharides, not fatty acids.\n- **(C)** Nucleic acids are built from nucleotides, not amino acids.\n- **(E)** Triglycerides are built from glycerol and fatty acids, not nucleotides."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-28",
+          "question": {
+            "stem": "A diabetic patient who cannot utilize circulating glucose develops acidic blood and sweet-smelling breath. Which pair of processes best explains these two findings?",
+            "options": [
+              "Gluconeogenesis producing the acidosis, and lipolysis causing the sweet breath",
+              "Lipolysis producing the acidosis, and gluconeogenesis causing the sweet breath",
+              "Lipogenesis causing the acidosis, and glycogenolysis causing the sweet breath",
+              "Ketogenesis producing acidic ketone bodies (ketoacidosis), and exhaled acetone causing the sweet breath",
+              "Glycogenolysis producing the acidosis, and ketogenesis causing the sweet breath via lactic acid"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Ketogenesis produces acidic ketone bodies (β-hydroxybutyric and acetoacetic acids) causing ketoacidosis, while the third ketone body acetone is exhaled, giving the sweet breath.\n\n**Why the other options are wrong:**\n- **(A)** Gluconeogenesis makes glucose and does not acidify blood; lipolysis releases fatty acids/glycerol, not acetone.\n- **(B)** Lipolysis itself does not acidify the blood; gluconeogenesis does not produce the sweet-smelling acetone.\n- **(C)** Lipogenesis builds lipids and does not cause acidosis.\n- **(E)** Glycogenolysis releases glucose and is not acidic; the sweet breath comes from acetone, not lactic acid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-29",
+          "question": {
+            "stem": "If a person's catabolic reactions over a day release more energy than their anabolic reactions use, what does the body do with the excess?",
+            "options": [
+              "It stores the excess, usually by building and storing fat molecules",
+              "It releases the excess exclusively as exhaled acetone",
+              "It breaks down muscle proteins to dissipate the excess",
+              "It immediately converts all the excess into additional ATP for storage",
+              "It excretes the excess energy as urea in the urine"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** When the net energy change is positive, the body stores the surplus by building fat molecules for long-term storage.\n\n**Why the other options are wrong:**\n- **(B)** Acetone is exhaled during ketogenesis, not as a routine way to shed excess energy.\n- **(C)** Protein breakdown occurs during energy deficit (e.g., starvation), not surplus.\n- **(D)** ATP is not a long-term storage molecule; excess energy is stored as fat.\n- **(E)** Urea is a nitrogenous waste from protein breakdown, not a form of energy excretion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-mc-30",
+          "question": {
+            "stem": "Which statement about the four major macromolecular groups and their energy roles is correct?",
+            "options": [
+              "Triglycerides, the main storage form of energy, yield more than twice the energy per unit mass of carbohydrates or proteins",
+              "Amino acids, the monomers of nucleic acids, are stored long-term as glycogen",
+              "Glucose, a disaccharide, is the most common fuel for ATP production",
+              "Starch, a monosaccharide, is stored in liver and skeletal muscle as the main energy reserve",
+              "Nucleic acids are the body's most common source of energy for ATP"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Triglycerides are the primary long-term energy store and, being packed with carbon bonds, yield more than twice the energy per unit mass compared to carbohydrates and proteins.\n\n**Why the other options are wrong:**\n- **(B)** Amino acids are the monomers of proteins, not nucleic acids, and are not stored long-term.\n- **(C)** Glucose is a monosaccharide, not a disaccharide.\n- **(D)** Starch is a polysaccharide, and glycogen (not starch) is the storage polymer in liver and muscle.\n- **(E)** Carbohydrates, especially glucose, are the most common ATP fuel, not nucleic acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u12-advanced-tf-01",
+          "question": {
+            "stem": "Carbon dioxide is released as a waste product during the Krebs cycle, not during glycolysis.",
+            "correct": true,
+            "explanation": "The Krebs cycle releases CO2 as electrons are transferred to NAD+ and FAD. Glycolysis breaks glucose into pyruvate without releasing CO2; its products are pyruvate, ATP, and NADH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-02",
+          "question": {
+            "stem": "During the postabsorptive (fasting) state, pancreatic alpha cells release glucagon, which stimulates glycogenolysis in the liver.",
+            "correct": true,
+            "explanation": "As blood glucose falls, alpha cells secrete glucagon, which acts on hepatocytes to inhibit glycogenesis and stimulate glycogenolysis, breaking stored glycogen back into glucose to raise blood glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-03",
+          "question": {
+            "stem": "Monosaccharides such as glucose are the monomers that join together to form the polysaccharide glycogen.",
+            "correct": true,
+            "explanation": "Glycogen is a polysaccharide polymer built from many monosaccharide (glucose) monomers, which parallels how amino acids are the monomers of proteins and nucleotides the monomers of nucleic acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-04",
+          "question": {
+            "stem": "Insulin, released by pancreatic beta cells, raises blood glucose by stimulating glycogen breakdown.",
+            "correct": false,
+            "explanation": "Insulin LOWERS blood glucose. It promotes cellular glucose uptake and glycogenesis (storage as glycogen). Glucagon from alpha cells raises blood glucose via glycogenolysis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-05",
+          "question": {
+            "stem": "Lipolysis and lipogenesis are opposite processes: lipolysis breaks triglycerides into fatty acids and glycerol, while lipogenesis builds lipids from acetyl CoA.",
+            "correct": true,
+            "explanation": "Lipolysis is the catabolic hydrolysis of triglycerides into fatty acids and glycerol; lipogenesis is the anabolic synthesis of fatty acids and lipids from excess acetyl CoA, occurring when glucose is plentiful."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-06",
+          "question": {
+            "stem": "Both catabolic and anabolic reactions release energy that the body stores as fat.",
+            "correct": false,
+            "explanation": "Only catabolic reactions release energy (used to form ATP). Anabolic reactions CONSUME energy to build larger molecules. If catabolism releases more energy than anabolism uses, the net excess is stored as fat."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-07",
+          "question": {
+            "stem": "In lactic acid fermentation, pyruvate acts as the final electron acceptor and regenerates NAD+ so that glycolysis can continue.",
+            "correct": true,
+            "explanation": "Under anaerobic conditions, pyruvate accepts electrons from NADH (becoming lactic acid), regenerating NAD+. This allows glycolysis to keep producing ATP in the absence of oxygen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-08",
+          "question": {
+            "stem": "If amino acids are present in excess, the body stores them in a dedicated amino acid reserve for later use.",
+            "correct": false,
+            "explanation": "The body has no capacity to store excess amino acids. Instead they are converted into glucose or ketone bodies (via pyruvate and acetyl CoA), and the amino group is removed by deamination for disposal."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-09",
+          "question": {
+            "stem": "Ketoacidosis refers to a dangerous drop in blood pH caused by the accumulation of acidic ketone bodies such as β-hydroxybutyric acid and acetoacetic acid.",
+            "correct": true,
+            "explanation": "Because β-hydroxybutyric acid and acetoacetic acid are acids, their accumulation in the blood (e.g., in uncontrolled diabetes) can cause ketoacidosis, matching the unit's defined terminology."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-10",
+          "question": {
+            "stem": "Cellulose and starch are both polysaccharides, but cellulose serves a structural role while starch serves energy storage.",
+            "correct": true,
+            "explanation": "The unit notes polysaccharides include starch, glycogen, and cellulose; starch and glycogen serve as energy storage, while cellulose (in plants) is structural, like chitin in insects."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-11",
+          "question": {
+            "stem": "During lactic acid fermentation, pyruvate serves as the final electron acceptor, regenerating NAD+ so that glycolysis can continue.",
+            "correct": true,
+            "explanation": "Under anaerobic conditions, pyruvate replaces oxygen as the final electron acceptor, accepting electrons from NADH to regenerate NAD+. This allows glycolysis to keep producing ATP, and pyruvate is reduced to lactic acid in the process."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-12",
+          "question": {
+            "stem": "In catabolic reactions, larger molecules are synthesized from smaller ones using the energy released by anabolic reactions.",
+            "correct": false,
+            "explanation": "This is reversed. Catabolic reactions break down large molecules into smaller ones and release energy; anabolic reactions use that released energy to synthesize larger molecules from smaller ones (e.g., amino acids into proteins)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-13",
+          "question": {
+            "stem": "Oxidation refers to a reactant losing an electron, whereas reduction refers to a reactant gaining an electron.",
+            "correct": true,
+            "explanation": "By definition, oxidation is the loss of an electron (often with an accompanying hydrogen), as when NADH is oxidized to NAD+. Reduction is the gain of an electron, as when NAD+ is reduced to NADH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-14",
+          "question": {
+            "stem": "Amino acids are the monomers that make up proteins, which are polymers.",
+            "correct": true,
+            "explanation": "Proteins are polymers that can be broken down into their monomers, individual amino acids. Likewise, monosaccharides are the monomers of polysaccharides and nucleotides are the monomers of nucleic acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-15",
+          "question": {
+            "stem": "A diabetic patient whose breath smells sweet, like acetone, is likely producing ketone bodies through ketogenesis.",
+            "correct": true,
+            "explanation": "When excess acetyl CoA in the liver is diverted into ketone bodies, one of the ketone bodies (acetone) is removed by exhalation, giving the breath a sweet, alcohol-like smell — a sign of ketogenesis that occurs in uncontrolled diabetes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-16",
+          "question": {
+            "stem": "Insulin is released by pancreatic beta cells and lowers blood glucose, while glucagon is released by pancreatic alpha cells and raises blood glucose.",
+            "correct": true,
+            "explanation": "In the absorptive state, beta cells release insulin to drive glucose uptake and storage (lowering blood glucose). In the postabsorptive state, alpha cells release glucagon to stimulate glycogenolysis and gluconeogenesis (raising blood glucose)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-17",
+          "question": {
+            "stem": "Glycogenolysis and gluconeogenesis both raise blood glucose, but glycogenolysis breaks down stored glycogen whereas gluconeogenesis builds new glucose from non-carbohydrate sources.",
+            "correct": true,
+            "explanation": "Both processes supply glucose during fasting. Glycogenolysis breaks down liver glycogen into glucose, providing glucose for several hours, while gluconeogenesis synthesizes new glucose from pyruvate, lactate, glycerol, or some amino acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-18",
+          "question": {
+            "stem": "In oxidative phosphorylation, oxygen acts as the terminal electron acceptor and combines with electrons and H+ ions to form water.",
+            "correct": true,
+            "explanation": "At the end of the electron transport chain, molecular oxygen accepts the electrons and, with H+ ions from the matrix, forms water. Without oxygen, electron flow through the chain ceases."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-19",
+          "question": {
+            "stem": "Lipolysis is the anabolic synthesis of triglycerides from acetyl CoA, while lipogenesis is the catabolic breakdown of triglycerides into fatty acids and glycerol.",
+            "correct": false,
+            "explanation": "These definitions are swapped. Lipolysis is the catabolic breakdown of triglycerides into fatty acids and glycerol, whereas lipogenesis is the anabolic synthesis of lipids (fatty acids, cholesterol, etc.) from acetyl CoA."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-20",
+          "question": {
+            "stem": "In chemiosmosis, ATP synthase uses the flow of H+ ions down their gradient across the inner mitochondrial membrane to drive the synthesis of ATP from ADP and Pi.",
+            "correct": true,
+            "explanation": "ATP synthase is a protein pore complex in the inner mitochondrial membrane that acts like a turbine; as H+ ions flow through it down the gradient into the matrix, the rotation powers ATP synthesis from ADP and inorganic phosphate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-21",
+          "question": {
+            "stem": "β-oxidation is the general term for breaking down large molecules into smaller ones in the body.",
+            "correct": false,
+            "explanation": "The general term for breaking down large molecules into smaller ones is catabolism. β-oxidation is a specific catabolic pathway that breaks down fatty acids into acetyl CoA — it is not the overarching term for all breakdown reactions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-22",
+          "question": {
+            "stem": "A polysaccharide such as glycogen is a polymer made of many monosaccharide monomers.",
+            "correct": true,
+            "explanation": "Polysaccharides (e.g., starch, glycogen, cellulose) are polymers composed of multiple monosaccharide units, making the monosaccharide the monomer and the polysaccharide the polymer."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-23",
+          "question": {
+            "stem": "A diabetic patient's breath smelling sweet like alcohol is caused by the ketone body acetone being eliminated through exhalation.",
+            "correct": true,
+            "explanation": "Acetone is the third ketone body and is removed by exhalation, producing a sweet, alcohol-like smell on the breath — a sign that ketogenesis is occurring, such as in uncontrolled diabetes mellitus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-24",
+          "question": {
+            "stem": "Amino acids are the monomers from which the polymer proteins are built.",
+            "correct": true,
+            "explanation": "Proteins are polymers, and their monomer building blocks are amino acids. Stringing amino acids together to form proteins is an example of an anabolic process."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-25",
+          "question": {
+            "stem": "Oxidation refers to a reactant gaining an electron, as when NAD+ is converted to NADH.",
+            "correct": false,
+            "explanation": "This describes reduction, not oxidation. Oxidation is the loss of an electron (and often an accompanying hydrogen), as when NADH is converted back to NAD+. The conversion of NAD+ to NADH is a reduction reaction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-26",
+          "question": {
+            "stem": "When catabolic reactions release more energy than anabolic reactions consume, the body stores the excess energy, primarily by building fat molecules.",
+            "correct": true,
+            "explanation": "A net positive energy balance leads the body to store the surplus, usually as fat (triglycerides), because triglycerides are hydrophobic and store energy densely without binding water."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-27",
+          "question": {
+            "stem": "Both insulin and glucagon are released from pancreatic beta cells to regulate blood glucose.",
+            "correct": false,
+            "explanation": "Insulin is released from pancreatic beta cells (lowering blood glucose), whereas glucagon is released from pancreatic alpha cells (raising blood glucose). They originate from different cell types."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-28",
+          "question": {
+            "stem": "Both gluconeogenesis and glycogenolysis increase blood glucose, but gluconeogenesis synthesizes new glucose from non-carbohydrate sources while glycogenolysis breaks down stored glycogen.",
+            "correct": true,
+            "explanation": "Both processes raise blood glucose during fasting. Gluconeogenesis builds new glucose from pyruvate, lactate, glycerol, or amino acids, while glycogenolysis simply breaks down existing glycogen stores back into glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-29",
+          "question": {
+            "stem": "Lipogenesis is a catabolic process because it breaks triglycerides down into fatty acids and glycerol.",
+            "correct": false,
+            "explanation": "Lipogenesis is an anabolic process that builds lipids from acetyl CoA, consuming ATP. The breakdown of triglycerides into fatty acids and glycerol is lipolysis, a catabolic process."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-tf-30",
+          "question": {
+            "stem": "A dietary nutrient is defined as a substance that must be ingested and is essential for growth and the maintenance of life.",
+            "correct": true,
+            "explanation": "True. By definition, a dietary nutrient is a substance that cannot be adequately synthesized by the body and therefore must be obtained from food, and it is essential for growth and maintaining life. Both the quantity and quality of these nutrients affect health."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u12-advanced-fitb-01",
+          "question": {
+            "stem": "Reactions that use the energy released from the breakdown of food to join amino acids into proteins are classified as ____________ reactions.",
+            "answer": "anabolic",
+            "accepted_synonyms": [
+              "anabolism"
+            ],
+            "explanation": "Building larger molecules (proteins) from smaller ones (amino acids) using energy defines anabolic reactions, in contrast to energy-releasing catabolic reactions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-02",
+          "question": {
+            "stem": "Of the four major macromolecular groups processed by digestion, the group whose members (DNA and RNA) are broken down into constituent nucleotides rather than used mainly for ATP production is the ____________ group.",
+            "answer": "nucleic acid",
+            "accepted_synonyms": [
+              "nucleic acids"
+            ],
+            "explanation": "Nucleic acids (DNA and RNA) are digested into nucleotides for use in nucleic acid metabolism, distinguishing them from carbohydrates, lipids, and proteins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-03",
+          "question": {
+            "stem": "When blood glucose falls during an overnight fast, the pancreatic alpha cells secrete ____________, which stimulates the liver to break down glycogen and raise blood glucose.",
+            "answer": "glucagon",
+            "accepted_synonyms": [],
+            "explanation": "Glucagon from the alpha cells opposes insulin, raising blood glucose by stimulating glycogenolysis and gluconeogenesis in the liver."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-04",
+          "question": {
+            "stem": "In the final step of the electron transport chain, oxygen combines with electrons and hydrogen ions to form water, allowing the generation of ATP through the overall process called ____________.",
+            "answer": "oxidative phosphorylation",
+            "accepted_synonyms": [
+              "oxidative phosphorilation"
+            ],
+            "explanation": "Oxidative phosphorylation encompasses the electron transport chain plus chemiosmosis; it uses O2 as the terminal electron acceptor and produces ATP and water."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-05",
+          "question": {
+            "stem": "The repeating monomer that is strung together to build the polymer glycogen is a ____________ such as glucose.",
+            "answer": "monosaccharide",
+            "accepted_synonyms": [
+              "monosaccharides"
+            ],
+            "explanation": "Polysaccharides like glycogen are polymers built from monosaccharide monomers such as glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-06",
+          "question": {
+            "stem": "Both carbohydrate and lipid metabolism converge on a common two-carbon intermediate, because products of glucose breakdown can be converted into ____________, which is also the molecule produced when fatty acids are oxidized before entering the Krebs cycle.",
+            "answer": "acetyl CoA",
+            "accepted_synonyms": [
+              "acetyl coenzyme A",
+              "acetyl-CoA",
+              "acetylCoA"
+            ],
+            "explanation": "Slide 27 notes that products of glucose (such as acetyl CoA) can be converted into lipids, linking carbohydrate and lipid metabolism; acetyl CoA is the shared intermediate feeding the Krebs cycle from both pathways."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-07",
+          "question": {
+            "stem": "The anabolic process that uses excess acetyl CoA to synthesize fatty acids, cholesterol, and bile salts in the cytoplasm of adipocytes and hepatocytes is called ____________.",
+            "answer": "lipogenesis",
+            "accepted_synonyms": [],
+            "explanation": "Lipogenesis is the acetyl CoA–consuming anabolic creation of lipids, distinct from lipolysis (breakdown) and ketogenesis (ketone body formation)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-08",
+          "question": {
+            "stem": "Proteins are polymers that, during digestion, are broken down into their individual monomer units, each one being an ____________.",
+            "answer": "amino acid",
+            "accepted_synonyms": [
+              "amino acids"
+            ],
+            "explanation": "Amino acids are the monomers of proteins, which can then be used to build new proteins or broken down further for energy."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-09",
+          "question": {
+            "stem": "Under anaerobic conditions, pyruvate accepts electrons from NADH to regenerate NAD+ so glycolysis can continue; this oxidation of NADH occurs during ____________.",
+            "answer": "lactic acid fermentation",
+            "accepted_synonyms": [
+              "lactic acid fermentaion",
+              "fermentation"
+            ],
+            "explanation": "In lactic acid fermentation, pyruvate replaces oxygen as the final electron acceptor, regenerating NAD+ and being reduced to lactic acid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-10",
+          "question": {
+            "stem": "Because their accumulation in the blood lowers pH, the acidic ketone bodies β-hydroxybutyric acid and acetoacetic acid can produce the dangerous condition known as ____________ in uncontrolled diabetics.",
+            "answer": "ketoacidosis",
+            "accepted_synonyms": [
+              "keto-acidosis"
+            ],
+            "explanation": "Ketoacidosis results when acidic ketone bodies accumulate in the blood, a dangerous state seen in prolonged starvation or uncontrolled diabetes mellitus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-11",
+          "question": {
+            "stem": "The reactions in which a reactant loses an electron (and often an accompanying hydrogen ion), such as the conversion of NADH back to NAD+, are collectively called ____________.",
+            "answer": "oxidation",
+            "accepted_synonyms": [
+              "oxidation reaction",
+              "oxidized"
+            ],
+            "explanation": "Oxidation is defined in the unit as a reactant losing an electron (and often an H+), exemplified by NADH → NAD+."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-12",
+          "question": {
+            "stem": "A reaction that uses the energy released from the breakdown of food to synthesize larger molecules from smaller ones, such as stringing amino acids together to form a protein, is best described as ____________.",
+            "answer": "anabolic",
+            "accepted_synonyms": [
+              "anabolic reaction"
+            ],
+            "explanation": "Anabolic reactions build larger molecules from smaller ones using energy, as distinguished from catabolic (breakdown) reactions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-13",
+          "question": {
+            "stem": "Under anaerobic conditions, pyruvate accepts electrons from NADH to regenerate NAD+ so that glycolysis can continue; this NAD+-regenerating process is called ____________.",
+            "answer": "lactic acid fermentation",
+            "accepted_synonyms": [
+              "lactic acid fermentation",
+              "lactic-acid fermentation",
+              "fermentation"
+            ],
+            "explanation": "In lactic acid fermentation, pyruvate replaces oxygen as the final electron acceptor, regenerating NAD+ for continued glycolysis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-14",
+          "question": {
+            "stem": "When excess dietary protein is consumed, the body has no storage mechanism for its monomers, so the individual ____________ are converted into glucose or ketone bodies.",
+            "answer": "amino acid",
+            "accepted_synonyms": [
+              "amino acids"
+            ],
+            "explanation": "Amino acids are the monomers of protein; in excess they are converted to glucose or ketone bodies since there is no amino acid storage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-15",
+          "question": {
+            "stem": "Starch, glycogen, and cellulose are all long polymers built from many monosaccharide units and are therefore classified as ____________.",
+            "answer": "polysaccharide",
+            "accepted_synonyms": [
+              "polysaccharides"
+            ],
+            "explanation": "Polysaccharides are long carbohydrate polymers composed of multiple monosaccharide molecules, such as starch, glycogen, and cellulose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-16",
+          "question": {
+            "stem": "When blood glucose falls during an overnight fast, the pancreatic alpha cells release the hormone ____________, which stimulates glycogenolysis in the liver.",
+            "answer": "glucagon",
+            "accepted_synonyms": [
+              "glucagon"
+            ],
+            "explanation": "Glucagon, released by pancreatic alpha cells in the postabsorptive state, raises blood glucose by stimulating glycogenolysis in the liver."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-17",
+          "question": {
+            "stem": "In the final step of the electron transport chain, electrons combine with hydrogen ions and oxygen to form water; the two-component process in which this electron transfer drives ATP production is called ____________.",
+            "answer": "oxidative phosphorylation",
+            "accepted_synonyms": [
+              "oxidative phosphorylation"
+            ],
+            "explanation": "Oxidative phosphorylation comprises the electron transport chain and chemiosmosis, with oxygen as the terminal electron acceptor forming water."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-18",
+          "question": {
+            "stem": "When blood glucose concentration falls during fasting, the pancreatic alpha cells release the hormone ____________, which stimulates the liver to break down glycogen and raise blood glucose back to normal.",
+            "answer": "glucagon",
+            "accepted_synonyms": [],
+            "explanation": "Glucagon is released by alpha cells when glucose drops and raises blood glucose, the opposite direction to insulin from beta cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-19",
+          "question": {
+            "stem": "The anabolic synthesis of new glucose molecules from pyruvate, lactate, glycerol, and some amino acids, occurring primarily in the liver during fasting, is called ____________.",
+            "answer": "gluconeogenesis",
+            "accepted_synonyms": [
+              "gluconeogenesis"
+            ],
+            "explanation": "Gluconeogenesis builds new glucose from non-carbohydrate sources in the liver during low-glucose conditions, distinct from catabolic breakdown pathways."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-20",
+          "question": {
+            "stem": "The sum of all the chemical reactions involved in both catabolism and anabolism in the body is collectively termed ____________.",
+            "answer": "metabolism",
+            "accepted_synonyms": [
+              "metabolism"
+            ],
+            "explanation": "Metabolism is defined as the sum of all catabolic and anabolic chemical reactions in the body."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-21",
+          "question": {
+            "stem": "When blood glucose drops during an overnight fast, the pancreatic alpha cells release ____________, which stimulates glycogenolysis in the liver to raise blood glucose.",
+            "answer": "glucagon",
+            "accepted_synonyms": [],
+            "explanation": "Glucagon is the hormone from alpha cells that raises blood glucose; insulin (from beta cells) acts in the opposite direction by lowering it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-22",
+          "question": {
+            "stem": "When oxygen is limited, pyruvate replaces oxygen as the final electron acceptor, accepting electrons from NADH to regenerate NAD+ in a process called ____________.",
+            "answer": "lactic acid fermentation",
+            "accepted_synonyms": [
+              "lactic acid fermentation",
+              "fermentation"
+            ],
+            "explanation": "Under anaerobic conditions pyruvate is reduced to lactic acid, regenerating NAD+ so glycolysis can continue."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-23",
+          "question": {
+            "stem": "In skeletal muscle and the liver, excess circulating glucose is stored as the complex polymer ____________, which can later be broken back down to supply glucose.",
+            "answer": "glycogen",
+            "accepted_synonyms": [],
+            "explanation": "Slide 6 states excess glucose is stored as glycogen in the liver and skeletal muscles; in adipocytes it is instead stored as triglyceride."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-24",
+          "question": {
+            "stem": "During prolonged ____________, lipid stores are fully depleted before the body begins breaking down muscle proteins for glucose synthesis, leading to muscle wasting.",
+            "answer": "starvation",
+            "accepted_synonyms": [],
+            "explanation": "Part 5 describes starvation as the state where, after lipid depletion, muscle protein is cannibalized for gluconeogenesis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-25",
+          "question": {
+            "stem": "The coenzyme NAD+ is converted to ____________ when it gains an electron and hydrogen; this energy-carrying form later donates electrons to the electron transport chain.",
+            "answer": "NADH",
+            "accepted_synonyms": [],
+            "explanation": "The reduced form NADH results from NAD+ gaining an electron/hydrogen and shuttles electrons to the ETC."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-26",
+          "question": {
+            "stem": "Proteins are polymers whose constituent monomers are individual ____________, which can be reassembled into new proteins or broken down for energy.",
+            "answer": "amino acid",
+            "accepted_synonyms": [
+              "amino acids",
+              "amino acid"
+            ],
+            "explanation": "Amino acids are the monomers of proteins, as stated in Part 1 and Part 4."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-27",
+          "question": {
+            "stem": "A ____________ such as starch or glycogen is a carbohydrate polymer made of many monosaccharide units linked together.",
+            "answer": "polysaccharide",
+            "accepted_synonyms": [
+              "polysaccharides",
+              "polysaccharide"
+            ],
+            "explanation": "Polysaccharides (starch, glycogen, cellulose) are the polymer form of carbohydrates, built from monosaccharide monomers."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-28",
+          "question": {
+            "stem": "In the liver, excess acetyl CoA that overloads the Krebs cycle is diverted to produce ketone bodies through the process of ____________.",
+            "answer": "ketogenesis",
+            "accepted_synonyms": [],
+            "explanation": "Ketogenesis is the hepatic conversion of surplus acetyl CoA into ketone bodies, distinct from lipogenesis or lipolysis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-29",
+          "question": {
+            "stem": "A reaction such as stringing amino acids together into a protein, which uses energy to build larger molecules from smaller ones, is described as ____________.",
+            "answer": "anabolic",
+            "accepted_synonyms": [
+              "anabolism"
+            ],
+            "explanation": "Anabolic reactions consume energy to synthesize larger molecules, contrasting with energy-releasing catabolic reactions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fitb-30",
+          "question": {
+            "stem": "The sum of all catabolic and anabolic chemical reactions occurring in the body is collectively termed ____________.",
+            "answer": "metabolism",
+            "accepted_synonyms": [],
+            "explanation": "Metabolism is defined as the sum of all catabolic and anabolic reactions in the body."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u12-advanced-fr-01",
+          "question": {
+            "prompt": "For the carbohydrate, lipid (triglyceride), and protein macromolecular groups, identify the monomer (or building-block subunit) that each is broken down into during digestion.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "States that carbohydrates (polysaccharides) are broken down into monosaccharides (e.g., glucose)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that triglycerides are broken down into fatty acids and glycerol."
+              },
+              {
+                "points": 1,
+                "criterion": "States that proteins are broken down into amino acids."
+              }
+            ],
+            "model_answer": "Carbohydrates such as polysaccharides are broken down into their monosaccharide subunits, for example glucose. Triglycerides are broken down into fatty acids and glycerol. Proteins are broken down into their monomers, the amino acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fr-02",
+          "question": {
+            "prompt": "A triglyceride is being catabolized for energy. Explain the fate of the fatty acid portion via β-oxidation, state what the glycerol portion does, and explain why triglycerides yield more energy per unit mass than carbohydrates.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Explains that fatty acids are oxidized by β-oxidation into acetyl CoA, which enters the Krebs cycle (and then oxidative phosphorylation)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that glycerol enters the glycolysis pathway (and is converted to pyruvate)."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that triglycerides contain many carbon bonds (three long fatty acid chains), so they yield more than twice the energy per unit mass compared to carbohydrates."
+              }
+            ],
+            "model_answer": "During β-oxidation, fatty acids are oxidized into acetyl CoA molecules, which then enter the Krebs cycle and feed into oxidative phosphorylation to generate ATP. The glycerol released from the triglyceride enters the glycolysis pathway and is converted onward to pyruvate. Because a triglyceride is packed with carbon bonds (three fatty acid chains, each with many carbons), it yields more than twice the energy per unit mass compared to carbohydrates or proteins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fr-03",
+          "question": {
+            "prompt": "Compare gluconeogenesis and glycogenolysis. In your answer, define each process, name the main organ where each occurs, and state the metabolic state (fed or fasting) in which they are active, indicating which process is relied on first.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines gluconeogenesis as the synthesis of new glucose from non-carbohydrate sources (e.g., pyruvate, lactate, glycerol, amino acids)."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines glycogenolysis as the breakdown of stored glycogen back into glucose."
+              },
+              {
+                "points": 1,
+                "criterion": "States that both occur primarily in the liver."
+              },
+              {
+                "points": 2,
+                "criterion": "States that both occur during the postabsorptive/fasting state (periods of low glucose); glycogenolysis is relied on first, with gluconeogenesis also beginning."
+              }
+            ],
+            "model_answer": "Gluconeogenesis is the anabolic synthesis of new glucose molecules from non-carbohydrate sources such as pyruvate, lactate, glycerol, and some amino acids. Glycogenolysis is the breakdown of stored glycogen back into glucose. Both occur primarily in the liver. Both are active during the postabsorptive (fasting) state when blood glucose is low: liver glycogen is broken down by glycogenolysis first to supply glucose for several hours, while gluconeogenesis also begins to replace used glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fr-04",
+          "question": {
+            "prompt": "Define metabolism, and then distinguish catabolic from anabolic reactions, explaining the relationship each has with energy (ATP).",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines metabolism as the sum of all chemical reactions involved in catabolism and anabolism."
+              },
+              {
+                "points": 2,
+                "criterion": "States that catabolic reactions break down large molecules into smaller ones, releasing energy (used to form ATP)."
+              },
+              {
+                "points": 2,
+                "criterion": "States that anabolic reactions build larger molecules from smaller ones, using energy (released from catabolism)."
+              }
+            ],
+            "model_answer": "Metabolism is the sum of all the chemical reactions involved in catabolism and anabolism in the body. Catabolic reactions break down large organic molecules into smaller ones, releasing the energy stored in their chemical bonds, some of which is used to form ATP. Anabolic reactions do the reverse: they use the energy released by catabolism to synthesize larger molecules from smaller ones, for example building proteins from amino acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fr-05",
+          "question": {
+            "prompt": "Describe oxidative phosphorylation by explaining the role of the electron transport chain, the role of oxygen as the terminal electron acceptor, and the role of chemiosmosis (ATP synthase) in producing ATP.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Explains that the electron transport chain uses electrons from NADH and FADH2 to pump H+ across the inner mitochondrial membrane, generating a proton gradient."
+              },
+              {
+                "points": 2,
+                "criterion": "States that oxygen serves as the terminal (final) electron acceptor, combining with electrons and H+ to form water."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that in chemiosmosis, H+ flow back across the membrane through ATP synthase, which acts as a turbine to drive synthesis of ATP from ADP + Pi."
+              }
+            ],
+            "model_answer": "Oxidative phosphorylation has two coupled components. In the electron transport chain, NADH and FADH2 donate electrons that are passed along carriers in the inner mitochondrial membrane; the energy released pumps H+ ions across the membrane, building a proton gradient. Oxygen is the terminal electron acceptor at the end of the chain, combining with the electrons and H+ ions to form water. In chemiosmosis, the accumulated H+ flows back across the membrane through ATP synthase, a protein pore that acts like a turbine; its rotation drives the attachment of a phosphate to ADP, producing ATP."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fr-06",
+          "question": {
+            "prompt": "Define oxidation and reduction as they apply to redox reactions, and using NAD+/NADH as your example, state which conversion is oxidation and which is reduction.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines reduction as a reactant gaining an electron (often with an accompanying hydrogen)."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines oxidation as a reactant losing an electron (often with an accompanying hydrogen)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies NAD+ → NADH as reduction."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies NADH → NAD+ as oxidation."
+              }
+            ],
+            "model_answer": "Reduction is a reaction in which a reactant gains an electron, often along with an accompanying hydrogen atom. Oxidation is a reaction in which a reactant loses an electron, often along with a hydrogen. The conversion of NAD+ to NADH is a reduction (NAD+ gains an electron and hydrogen). The conversion of NADH back to NAD+ is an oxidation (NADH loses an electron and hydrogen)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fr-07",
+          "question": {
+            "prompt": "Define ketogenesis and ketoacidosis, and explain the relationship between them, including which ketone bodies are responsible for ketoacidosis.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines ketogenesis as the conversion of excess acetyl CoA (in the liver) into ketone bodies."
+              },
+              {
+                "points": 2,
+                "criterion": "Identifies β-hydroxybutyric acid and acetoacetic acid as the acidic ketone bodies that can cause ketoacidosis."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that ketoacidosis is a dangerous condition caused by accumulation of these acids in the blood, lowering blood pH."
+              }
+            ],
+            "model_answer": "Ketogenesis is the process in which excess acetyl CoA in the liver is converted into ketone bodies. Two of these ketone bodies, β-hydroxybutyric acid and acetoacetic acid, are acids. When these acids accumulate in the blood, they lower blood pH, producing ketoacidosis — a dangerous condition, particularly in uncontrolled diabetics. Thus ketoacidosis arises as a consequence of excessive ketogenesis producing more acidic ketone bodies than the body can handle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fr-08",
+          "question": {
+            "prompt": "Insulin and glucagon are the two pancreatic hormones that regulate blood glucose. For each hormone, name the pancreatic cell type that secretes it and state whether it raises or lowers blood glucose.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that insulin is secreted by pancreatic beta cells."
+              },
+              {
+                "points": 1,
+                "criterion": "States that insulin lowers blood glucose (promotes glucose uptake/storage)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that glucagon is secreted by pancreatic alpha cells."
+              },
+              {
+                "points": 1,
+                "criterion": "States that glucagon raises blood glucose."
+              }
+            ],
+            "model_answer": "Insulin is secreted by the pancreatic beta cells and lowers blood glucose by stimulating body cells to take up glucose and by promoting its storage as glycogen and triglyceride. Glucagon is secreted by the pancreatic alpha cells and raises blood glucose by stimulating glycogenolysis and gluconeogenesis in the liver."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fr-09",
+          "question": {
+            "prompt": "Explain how glucagon acts on the liver to restore blood glucose during the postabsorptive (fasting) state. Name the pancreatic cell that releases glucagon, name the stored-glucose process it stimulates, and name the additional process that produces glucose from non-carbohydrate sources.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that glucagon is released from the pancreatic alpha cells."
+              },
+              {
+                "points": 2,
+                "criterion": "States that glucagon stimulates glycogenolysis (breakdown of liver glycogen into glucose)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that glucagon also stimulates gluconeogenesis (production of glucose from non-carbohydrates)."
+              }
+            ],
+            "model_answer": "When blood glucose falls in the postabsorptive state, glucagon is released from the pancreatic alpha cells. Acting on liver cells, it stimulates glycogenolysis, the breakdown of stored liver glycogen back into glucose, which is released to supply the tissues and brain for several hours. Glucagon also stimulates gluconeogenesis, the production of new glucose from non-carbohydrate sources, to further replace glucose used by peripheral tissues."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u12-advanced-fr-10",
+          "question": {
+            "prompt": "In protein metabolism, when excess amino acids are catabolized they must have their amino group removed. Explain what deamination produces, why this product is a problem, and how the body converts it to a safer form for excretion. In your answer, name the cycle and organ responsible for this conversion, and state what the toxic product is combined with to form the safer excretory product.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that deamination removes the amino group, producing ammonia (NH3)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that ammonia is toxic at high concentrations."
+              },
+              {
+                "points": 2,
+                "criterion": "States that the urea cycle in the liver converts ammonia into the less toxic urea."
+              },
+              {
+                "points": 1,
+                "criterion": "States that ammonia is combined with CO2 to form urea (and water)."
+              }
+            ],
+            "model_answer": "When excess amino acids are catabolized, the amino group is removed by deamination, producing ammonia (NH3). Ammonia is toxic at high concentrations. To make it safe for excretion, the urea cycle in the liver converts ammonia into the much less toxic urea; in this process ammonia is combined with CO2 to yield urea and water. The urea is then excreted by the kidneys in the urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    }
+  }
+}

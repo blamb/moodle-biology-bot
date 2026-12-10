@@ -1,0 +1,3013 @@
+{
+  "unit_no": 7,
+  "generated_at": "2026-12-10T17:53:14.387Z",
+  "levels": {
+    "basic": {
+      "mc": [
+        {
+          "id": "u7-basic-mc-01",
+          "question": {
+            "stem": "After a blood sample is centrifuged, which layer makes up approximately 45% of the sample and settles at the bottom of the tube?",
+            "options": [
+              "Fibrinogen",
+              "Serum",
+              "Buffy coat",
+              "Plasma",
+              "Erythrocytes (packed cell volume)"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Erythrocytes are the heaviest formed element, so they settle at the bottom and constitute about 45% of the sample, a value measured as the hematocrit.\n\n**Why the other options are wrong:**\n- **(A)** Fibrinogen is a plasma protein, not a centrifuged layer.\n- **(B)** Serum is plasma without clotting factors, not a bottom layer of 45%.\n- **(C)** The buffy coat (leukocytes and platelets) is less than 1% and lies in the middle.\n- **(D)** Plasma is the lightest component (~54%) and sits on top, not the bottom."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-02",
+          "question": {
+            "stem": "In a hemoglobin molecule, which component directly binds oxygen?",
+            "options": [
+              "The fibrin strands",
+              "The globin protein chains",
+              "The plasma membrane of the erythrocyte",
+              "A carbon dioxide binding site on globin",
+              "The iron (Fe2+) ion within each heme"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Each heme group contains an iron (Fe2+) ion, and each iron ion binds one oxygen molecule, so one hemoglobin can carry four oxygen molecules.\n\n**Why the other options are wrong:**\n- **(A)** Fibrin is a clotting protein unrelated to gas binding.\n- **(B)** The globin chains fold and hold the heme but do not directly bind oxygen.\n- **(C)** The plasma membrane does not bind oxygen.\n- **(D)** Carbon dioxide binds hemoglobin at a different site, not where oxygen binds, and that site is not the oxygen binding site."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-03",
+          "question": {
+            "stem": "Which cell gives rise to platelets by releasing fragments of its cytoplasm?",
+            "options": [
+              "Neutrophil",
+              "Monocyte",
+              "Lymphoid stem cell",
+              "Megakaryocyte",
+              "Erythrocyte"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Platelets are cytoplasmic fragments released by megakaryocytes, which are large cells derived from myeloid stem cells that remain in the bone marrow.\n\n**Why the other options are wrong:**\n- **(A)** Neutrophils are phagocytic leukocytes, not platelet producers.\n- **(B)** Monocytes mature into macrophages and dendritic cells, not platelets.\n- **(C)** The lymphoid stem cell gives rise to lymphocytes, not platelets.\n- **(E)** Erythrocytes transport gases and do not produce platelets."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-04",
+          "question": {
+            "stem": "Which of the following correctly distinguishes the intrinsic pathway from the extrinsic pathway of coagulation?",
+            "options": [
+              "The intrinsic pathway responds in seconds, while the extrinsic pathway takes minutes",
+              "The intrinsic pathway does not require any clotting factors",
+              "The extrinsic pathway produces fibrinogen while the intrinsic pathway produces fibrin",
+              "The extrinsic pathway is triggered by tissue damage, while the intrinsic pathway is triggered by damage to the vessel wall",
+              "The extrinsic pathway uses clotting factors only found inside the bloodstream"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The extrinsic (tissue factor) pathway is triggered by damage to extravascular tissues, whereas the intrinsic (contact activation) pathway is triggered by damage to the vessel wall, with clotting factors present within the bloodstream.\n\n**Why the other options are wrong:**\n- **(A)** It is reversed: the extrinsic pathway acts in seconds while the intrinsic pathway takes minutes.\n- **(B)** Both pathways depend on clotting factors.\n- **(C)** Both pathways converge on the common pathway, which converts fibrinogen into fibrin.\n- **(E)** The intrinsic pathway, not the extrinsic one, uses factors already within the bloodstream."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-05",
+          "question": {
+            "stem": "When an activated B cell differentiates into a plasma cell, what does the plasma cell secrete?",
+            "options": [
+              "Heparin",
+              "Antibodies (immunoglobulins)",
+              "Erythropoietin",
+              "Antigens",
+              "Histamine"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Activated B cells become plasma cells packed with rough ER that synthesize and secrete antibodies (immunoglobulins), providing humoral immunity.\n\n**Why the other options are wrong:**\n- **(A)** Heparin is an anticoagulant released by basophils.\n- **(C)** Erythropoietin is a hormone secreted by the kidneys to stimulate erythrocyte production.\n- **(D)** An antigen is a marker on a pathogen that is recognized, not secreted by plasma cells.\n- **(E)** Histamine is released by basophils to intensify inflammation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-06",
+          "question": {
+            "stem": "Which term refers to the fluid left after clotting factors have been removed from a blood sample?",
+            "options": [
+              "Buffy coat",
+              "Fibrinogen",
+              "Hematocrit",
+              "Serum",
+              "Plasma"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Serum is blood plasma with its clotting factors (including fibrinogen) removed, which is what remains after clotting occurs.\n\n**Why the other options are wrong:**\n- **(A)** The buffy coat is the leukocyte and platelet layer, not a fluid.\n- **(B)** Fibrinogen is one of the clotting proteins removed to form serum, not the fluid itself.\n- **(C)** Hematocrit is the percentage of erythrocytes, not a fluid.\n- **(E)** Plasma still contains the clotting factors, so it is not serum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-07",
+          "question": {
+            "stem": "Which leukocyte is the most abundant in blood and acts as a rapid-responding phagocyte against bacteria?",
+            "options": [
+              "Monocyte",
+              "Eosinophil",
+              "Lymphocyte",
+              "Basophil",
+              "Neutrophil"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Neutrophils make up 50–70% of leukocytes and are rapid-responding phagocytes with a preference for bacteria.\n\n**Why the other options are wrong:**\n- **(A)** Monocytes (2–8%) mature into macrophages but are not the most abundant leukocyte.\n- **(B)** Eosinophils (2–4%) primarily target parasitic worms and counteract histamine.\n- **(C)** Lymphocytes (20–30%) drive adaptive immunity rather than rapid bacterial phagocytosis.\n- **(D)** Basophils (<1%) release histamine and heparin and are the least common leukocyte."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-08",
+          "question": {
+            "stem": "In adults, hematopoiesis occurs mainly in the red bone marrow, where all formed elements arise from two main lineages of stem cells. What are these two lineages?",
+            "options": [
+              "Neutrophil stem cells and monocyte stem cells",
+              "Erythroid stem cells and platelet stem cells",
+              "Myeloid stem cells and lymphoid stem cells",
+              "Megakaryocytes and plasma cells",
+              "Alpha globulin cells and gamma globulin cells"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** All formed elements arise from myeloid and lymphoid stem cell lineages; lymphocytes come from lymphoid stem cells and the others from myeloid stem cells.\n\n**Why the other options are wrong:**\n- **(A)** Neutrophils and monocytes are mature cell types, not the two main stem lineages.\n- **(B)** These are not the named stem cell lineages described in the unit.\n- **(D)** Megakaryocytes and plasma cells are differentiated cells, not the two parent stem lineages.\n- **(E)** Globulins are plasma proteins, not stem cell lineages."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-09",
+          "question": {
+            "stem": "How does the biconcave shape of an erythrocyte support its function?",
+            "options": [
+              "It gives the cell a nucleus for rapid division",
+              "It increases surface area relative to volume, improving gas exchange",
+              "It allows the cell to store more organelles for energy",
+              "It makes the cell too large to leave the capillaries",
+              "It enables the cell to produce antibodies"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The biconcave disk shape provides a greater surface area-to-volume ratio than a sphere, enhancing the diffusion of gases during exchange.\n\n**Why the other options are wrong:**\n- **(A)** Mature erythrocytes lack a nucleus and do not divide.\n- **(C)** Erythrocytes lack most organelles, freeing interior space for hemoglobin rather than storing organelles.\n- **(D)** Erythrocytes are small and flexible, forming rouleaux stacks to pass through narrow capillaries.\n- **(E)** Erythrocytes do not produce antibodies; plasma cells do."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-10",
+          "question": {
+            "stem": "Approximately how long does a platelet circulate before it is phagocytosed by macrophages?",
+            "options": [
+              "About 10 days",
+              "Several years",
+              "About 4 to 6 weeks",
+              "About 24 hours",
+              "About 120 days"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Platelets circulate for only about 10 days before being removed from the blood by macrophages.\n\n**Why the other options are wrong:**\n- **(B)** Only memory lymphocytes survive for years, not platelets.\n- **(C)** 4 to 6 weeks is the time it takes to replace donated blood cells, not a platelet's lifespan.\n- **(D)** 24 hours is how quickly donated plasma is replaced, not a platelet's lifespan.\n- **(E)** 120 days is roughly the lifespan of an erythrocyte, not a platelet."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-11",
+          "question": {
+            "stem": "Which lymphocyte is the only formed element that arises from the lymphoid stem cell line, while all other leukocytes arise from the myeloid stem cell line?",
+            "options": [
+              "Neutrophil",
+              "Lymphocyte",
+              "Monocyte",
+              "Basophil",
+              "Eosinophil"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Lymphocytes are the only leukocytes that develop from the lymphoid stem cell lineage; all the other listed leukocytes come from the myeloid lineage.\n\n**Why the other options are wrong:**\n- **(A)** Neutrophils arise from myeloid stem cells.\n- **(C)** Monocytes arise from myeloid stem cells.\n- **(D)** Basophils arise from myeloid stem cells.\n- **(E)** Eosinophils arise from myeloid stem cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-12",
+          "question": {
+            "stem": "Which structural feature of erythrocytes directly increases the surface-area-to-volume ratio available for gas exchange?",
+            "options": [
+              "Their biconcave disk shape",
+              "Their rough endoplasmic reticulum",
+              "Their large central nucleus",
+              "Their lobed nucleus",
+              "Their abundance of mitochondria"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The biconcave disk shape gives erythrocytes a greater surface area relative to volume than a sphere of the same diameter, favouring efficient gas diffusion.\n\n**Why the other options are wrong:**\n- **(B)** Erythrocytes lack rough endoplasmic reticulum; that feature is characteristic of plasma cells.\n- **(C)** Mature erythrocytes lack a nucleus, which leaves more room for hemoglobin.\n- **(D)** Erythrocytes do not have a lobed nucleus; that describes certain granular leukocytes.\n- **(E)** Mature erythrocytes lack mitochondria and most organelles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-13",
+          "question": {
+            "stem": "Which leukocyte is the most abundant in the blood and acts as a rapid-responding phagocyte with a preference for bacteria?",
+            "options": [
+              "Neutrophil",
+              "Basophil",
+              "Monocyte",
+              "Eosinophil",
+              "Lymphocyte"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Neutrophils comprise 50–70% of leukocytes and are efficient early phagocytes that preferentially target bacteria.\n\n**Why the other options are wrong:**\n- **(B)** Basophils are the least common (<1%) and intensify inflammation.\n- **(C)** Monocytes (2–8%) become macrophages but are not the most abundant leukocyte.\n- **(D)** Eosinophils make up only 2–4% and specialize in parasitic worms and allergies.\n- **(E)** Lymphocytes (20–30%) drive adaptive immunity, not rapid bacterial phagocytosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-14",
+          "question": {
+            "stem": "During the formation of a platelet plug, which chemical released from platelet granules helps additional platelets adhere to the injury site?",
+            "options": [
+              "Fibrinogen",
+              "Adenosine diphosphate (ADP)",
+              "Antithrombin",
+              "Heparin",
+              "Erythropoietin"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** ADP released from platelet granules recruits and helps additional platelets adhere to the injury site, reinforcing and expanding the platelet plug.\n\n**Why the other options are wrong:**\n- **(A)** Fibrinogen is a plasma protein converted into fibrin during coagulation, not a platelet-granule recruiter.\n- **(C)** Antithrombin inactivates clotting factors and opposes clot formation.\n- **(D)** Heparin is an anticoagulant that opposes clotting.\n- **(E)** Erythropoietin stimulates erythrocyte production, not platelet aggregation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-15",
+          "question": {
+            "stem": "Approximately how many platelets does a single megakaryocyte release during its lifespan?",
+            "options": [
+              "300 million",
+              "10",
+              "25 trillion",
+              "2,000–3,000",
+              "150,000–160,000"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Each megakaryocyte releases about 2,000–3,000 platelets during its lifespan before its remnants are phagocytosed by macrophages.\n\n**Why the other options are wrong:**\n- **(A)** 300 million is the number of hemoglobin molecules in a single erythrocyte.\n- **(B)** 10 is the approximate lifespan of a platelet in days, not the number released.\n- **(C)** 25 trillion is the approximate number of erythrocytes in the body.\n- **(E)** 150,000–160,000 is the typical platelet count per µL of blood, not the number released by one megakaryocyte."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-16",
+          "question": {
+            "stem": "After a blood sample is centrifuged, which layer sits at the bottom of the tube and makes up roughly 45% of the sample?",
+            "options": [
+              "Serum",
+              "Leukocytes",
+              "Erythrocytes",
+              "Plasma",
+              "Buffy coat"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Erythrocytes are the heaviest formed elements, so they settle at the bottom and constitute about 45% of the sample (the hematocrit).\n\n**Why the other options are wrong:**\n- **(A)** Serum is plasma without clotting factors, not a centrifuged blood layer.\n- **(B)** Leukocytes are part of the thin buffy coat, not the 45% bottom layer.\n- **(D)** Plasma is lightweight and forms the top layer (~54%).\n- **(E)** The buffy coat is a thin middle layer that is less than 1% of the sample."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-17",
+          "question": {
+            "stem": "Which term refers specifically to the percentage of a blood sample that is composed of red blood cells?",
+            "options": [
+              "Hemorrhage",
+              "Hematopoiesis",
+              "Hematocrit",
+              "Hemoglobin",
+              "Hemostasis"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Hematocrit is the clinical measure of the percentage of erythrocytes (red blood cells) in a blood sample.\n\n**Why the other options are wrong:**\n- **(A)** Hemorrhage is excessive bleeding.\n- **(B)** Hematopoiesis is the production of formed elements.\n- **(D)** Hemoglobin is the oxygen-carrying protein inside erythrocytes.\n- **(E)** Hemostasis is the process of stopping blood loss from a damaged vessel."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-18",
+          "question": {
+            "stem": "Platelets are produced as fragments of the cytoplasm of which large cell found in the bone marrow?",
+            "options": [
+              "Megakaryocyte",
+              "Plasma cell",
+              "Erythrocyte",
+              "Macrophage",
+              "Lymphoid stem cell"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Platelets are cytoplasmic fragments released from megakaryocytes, large cells descended from myeloid stem cells that remain in the bone marrow.\n\n**Why the other options are wrong:**\n- **(B)** Plasma cells are activated B cells that secrete antibodies.\n- **(C)** Erythrocytes are mature red blood cells, not the source of platelets.\n- **(D)** Macrophages phagocytose debris and spent platelets; they do not produce them.\n- **(E)** Lymphoid stem cells give rise to lymphocytes, not platelets."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-19",
+          "question": {
+            "stem": "If clotted blood is allowed to form and the clot is then removed, the remaining fluid is called:",
+            "options": [
+              "Fibrinogen",
+              "Interstitial fluid",
+              "Serum",
+              "Buffy coat",
+              "Plasma"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Serum is blood plasma that remains after the clotting factors (including fibrinogen) have been used up in forming the clot.\n\n**Why the other options are wrong:**\n- **(A)** Fibrinogen is the clotting protein that is consumed during clot formation.\n- **(B)** Interstitial fluid is the fluid between tissue cells, not a product of clotting.\n- **(D)** The buffy coat is the leukocyte-and-platelet layer of centrifuged blood.\n- **(E)** Plasma still contains clotting factors such as fibrinogen; it is the fluid before clotting."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-20",
+          "question": {
+            "stem": "In a hemoglobin molecule, each oxygen molecule binds to which specific component?",
+            "options": [
+              "A globin protein chain",
+              "An albumin binding site",
+              "The plasma membrane",
+              "A fibrinogen strand",
+              "The iron (Fe2+) ion in a heme group"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Each heme group contains an iron (Fe2+) ion, and each iron ion binds one oxygen molecule, allowing a hemoglobin molecule to carry four oxygen molecules.\n\n**Why the other options are wrong:**\n- **(A)** The globin chains fold around the heme but do not themselves bind oxygen.\n- **(B)** Albumin transports fatty acids and steroid hormones, not oxygen.\n- **(C)** Oxygen binds to heme iron inside hemoglobin, not to the cell membrane.\n- **(D)** Fibrinogen is a clotting protein unrelated to oxygen transport."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-21",
+          "question": {
+            "stem": "Which term refers to blood plasma after the clotting factors (such as fibrinogen) have been removed during clot formation?",
+            "options": [
+              "Buffy coat",
+              "Interstitial fluid",
+              "Hematocrit",
+              "Plasma",
+              "Serum"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Serum is blood plasma that has had its clotting factors removed, which is what remains after a clot forms and retracts.\n\n**Why the other options are wrong:**\n- **(A)** The buffy coat is the thin layer of leukocytes and platelets in centrifuged blood.\n- **(B)** Interstitial fluid is the fluid in tissue spaces, not derived from clotted blood.\n- **(C)** Hematocrit is the percentage of erythrocytes in a blood sample.\n- **(D)** Plasma still contains fibrinogen and the other clotting factors."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-22",
+          "question": {
+            "stem": "How does the biconcave shape of an erythrocyte support its function of gas transport?",
+            "options": [
+              "It allows the cell to carry a nucleus for repair",
+              "It increases surface area-to-volume ratio for efficient gas diffusion",
+              "It permits the cell to engulf pathogens by phagocytosis",
+              "It helps the cell manufacture clotting factors",
+              "It enables the cell to produce its own hemoglobin continuously"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The biconcave disk shape gives a greater surface area relative to volume than a sphere, maximizing the area available for gas exchange.\n\n**Why the other options are wrong:**\n- **(A)** Mature erythrocytes lack a nucleus; the shape is not related to carrying one.\n- **(C)** Phagocytosis is a leukocyte function, not an erythrocyte one.\n- **(D)** Clotting factors are made by the liver and platelets, not erythrocytes.\n- **(E)** Erythrocytes do not continuously make hemoglobin; they are packed with it after losing organelles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-23",
+          "question": {
+            "stem": "When a blood sample is spun in a centrifuge, which layer settles at the bottom of the tube?",
+            "options": [
+              "Plasma",
+              "Leukocytes",
+              "Buffy coat",
+              "Erythrocytes",
+              "Platelets"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Erythrocytes are the heaviest formed elements, so they settle at the bottom, making up about 45% of the sample (the hematocrit).\n\n**Why the other options are wrong:**\n- **(A)** Plasma is the lightest component and sits on top.\n- **(B)** Leukocytes are part of the buffy coat in the middle.\n- **(C)** The buffy coat forms a thin middle layer, not the bottom.\n- **(E)** Platelets are also found in the buffy coat, not at the bottom."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-24",
+          "question": {
+            "stem": "Which of the following correctly describes the three steps of hemostasis in their proper order?",
+            "options": [
+              "Vascular spasm, platelet plug formation, coagulation",
+              "Vascular spasm, coagulation, platelet plug formation",
+              "Coagulation, platelet plug formation, vascular spasm",
+              "Platelet plug formation, coagulation, vascular spasm",
+              "Coagulation, vascular spasm, platelet plug formation"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Hemostasis proceeds as vascular spasm, then platelet plug formation, then coagulation (blood clotting).\n\n**Why the other options are wrong:**\n- **(B)** The platelet plug forms before coagulation, not after.\n- **(C)** The order is reversed; vascular spasm must come first.\n- **(D)** Vascular spasm occurs first, not last.\n- **(E)** Coagulation is the final, most durable step, not the first."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-25",
+          "question": {
+            "stem": "Hemostasis is best defined as which of the following?",
+            "options": [
+              "The regulation of blood pH by plasma buffers",
+              "The process by which the body stops blood loss from a damaged vessel",
+              "The breakdown of old erythrocytes by macrophages",
+              "The transport of oxygen by hemoglobin",
+              "The production of new blood cells in the bone marrow"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Hemostasis is the process by which the body seals a ruptured vessel and prevents further blood loss.\n\n**Why the other options are wrong:**\n- **(A)** pH regulation is a buffering function of blood, unrelated to hemostasis.\n- **(C)** Breakdown of old erythrocytes is a separate recycling process.\n- **(D)** Oxygen transport is a function of erythrocytes, not the definition of hemostasis.\n- **(E)** The production of new blood cells is hematopoiesis, not hemostasis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-26",
+          "question": {
+            "stem": "During hematopoiesis, from which two main stem cell lineages do all formed elements arise?",
+            "options": [
+              "Cortical and medullary stem cells",
+              "Alpha and beta stem cells",
+              "Erythroid and thrombocytic stem cells",
+              "Myeloid and lymphoid stem cells",
+              "Granular and agranular stem cells"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The two main lineages produced during hematopoiesis are the myeloid stem cell line and the lymphoid stem cell line.\n\n**Why the other options are wrong:**\n- **(A)** Cortical and medullary are bone regions, not stem cell types.\n- **(B)** Alpha and beta describe globin chains and globulin subgroups, not stem cell lines.\n- **(C)** Erythroid and thrombocytic are specific outcomes, not the two main lineages.\n- **(E)** Granular and agranular describe leukocyte categories, not stem cell lineages."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-27",
+          "question": {
+            "stem": "In a hemoglobin molecule, each iron (Fe²⁺) ion within a heme group can bind how many oxygen molecules?",
+            "options": [
+              "Two",
+              "Four",
+              "One",
+              "Three hundred million",
+              "Eight"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Each iron ion in a heme group binds a single oxygen molecule, so the four heme groups together carry four oxygen molecules per hemoglobin.\n\n**Why the other options are wrong:**\n- **(A)** Two is incorrect; one iron binds exactly one oxygen.\n- **(B)** Four is the total per hemoglobin molecule, not per iron ion.\n- **(D)** Three hundred million is roughly the number of hemoglobin molecules in an erythrocyte, not oxygen per iron.\n- **(E)** Eight exceeds the capacity of a hemoglobin molecule entirely."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-28",
+          "question": {
+            "stem": "Which leukocyte is the most abundant in the blood and acts as a rapid-responding phagocyte that preferentially attacks bacteria?",
+            "options": [
+              "Neutrophil",
+              "Eosinophil",
+              "Basophil",
+              "Monocyte",
+              "Lymphocyte"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Neutrophils make up 50–70% of leukocytes and are rapid-responding phagocytes with a preference for bacteria.\n\n**Why the other options are wrong:**\n- **(B)** Eosinophils (2–4%) primarily target parasitic worms and moderate allergic responses.\n- **(C)** Basophils (<1%) release histamine and heparin to intensify inflammation.\n- **(D)** Monocytes (2–8%) mature into macrophages and dendritic cells.\n- **(E)** Lymphocytes (20–30%) mediate adaptive immunity, not rapid bacterial phagocytosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-29",
+          "question": {
+            "stem": "In a normal blood sample, which component makes up the largest proportion by volume?",
+            "options": [
+              "Buffy coat (<1%)",
+              "Leukocytes (~10%)",
+              "Platelets (~5%)",
+              "Erythrocytes (~45%)",
+              "Plasma (~54%)"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Plasma constitutes roughly 54% of blood volume, the largest single proportion.\n\n**Why the other options are wrong:**\n- **(A)** The buffy coat (leukocytes and platelets) is less than 1%.\n- **(B)** Leukocytes alone are a tiny fraction, far less than 10%.\n- **(C)** Platelets contribute well under 1%, not 5%.\n- **(D)** Erythrocytes make up about 45%, slightly less than plasma."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-mc-30",
+          "question": {
+            "stem": "Platelets are produced as fragments released from which cell in the bone marrow?",
+            "options": [
+              "Macrophage",
+              "Lymphocyte",
+              "Megakaryocyte",
+              "Neutrophil",
+              "Erythrocyte"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Platelets are cytoplasmic fragments shed from large megakaryocytes, which remain within the bone marrow.\n\n**Why the other options are wrong:**\n- **(A)** Macrophages phagocytose platelet and megakaryocyte remnants rather than producing platelets.\n- **(B)** Lymphocytes are agranular leukocytes involved in adaptive immunity.\n- **(D)** Neutrophils are phagocytic leukocytes, not platelet sources.\n- **(E)** Erythrocytes transport gases and are not the source of platelets."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u7-basic-tf-01",
+          "question": {
+            "stem": "Neutrophils are the most common type of leukocyte, making up 50–70% of the total leukocyte count.",
+            "correct": true,
+            "explanation": "Neutrophils normally comprise 50–70% of leukocytes and are rapid-responding phagocytes with a preference for bacteria. They are the most abundant leukocyte, followed by lymphocytes (20–30%)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-02",
+          "question": {
+            "stem": "After centrifuging a blood sample, the plasma settles to the bottom of the tube because it is the heaviest component.",
+            "correct": false,
+            "explanation": "The erythrocytes are the heaviest component and settle to the bottom (the hematocrit, ~45%). Plasma is the lightest and remains on top (~54%), with the buffy coat in between."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-03",
+          "question": {
+            "stem": "The biconcave shape of erythrocytes increases their surface-area-to-volume ratio, improving gas exchange.",
+            "correct": true,
+            "explanation": "The biconcave disk shape provides a greater surface area relative to volume than a sphere of the same diameter, which enhances diffusion of gases across the membrane."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-04",
+          "question": {
+            "stem": "Leukocytes commonly leave the bloodstream and move through tissues by a process called diapedesis.",
+            "correct": true,
+            "explanation": "Unlike erythrocytes, which remain in the vessels, leukocytes routinely exit the bloodstream and move through tissue spaces by diapedesis, often guided toward injury by positive chemotaxis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-05",
+          "question": {
+            "stem": "Platelets are whole cells produced directly by lymphoid stem cells.",
+            "correct": false,
+            "explanation": "Platelets are not cells; they are cytoplasmic fragments of megakaryocytes. Megakaryocytes descend from myeloid (not lymphoid) stem cells, each releasing about 2000–3000 platelets."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-06",
+          "question": {
+            "stem": "Each hemoglobin molecule can bind and transport up to four oxygen molecules.",
+            "correct": true,
+            "explanation": "Hemoglobin has four globin chains, each with a heme group containing one Fe2+ ion. Each iron binds one oxygen molecule, so one hemoglobin carries up to four oxygen molecules."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-07",
+          "question": {
+            "stem": "Single-celled organisms require a blood supply to exchange nutrients and wastes with their environment.",
+            "correct": false,
+            "explanation": "Single-celled organisms do not need blood; they exchange nutrients and wastes directly with their external environment. Large multicellular bodies require blood to deliver these to distant cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-08",
+          "question": {
+            "stem": "The intrinsic clotting pathway responds more slowly than the extrinsic pathway.",
+            "correct": true,
+            "explanation": "The extrinsic (tissue factor) pathway is completed in seconds, while the intrinsic (contact activation) pathway is longer, more complex, and completed in minutes. Both merge into the common pathway."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-09",
+          "question": {
+            "stem": "Serum is blood plasma that still contains its clotting factors, including fibrinogen.",
+            "correct": false,
+            "explanation": "Serum is plasma that has had its clotting factors removed—it is what remains after a clot forms and retracts, wringing out fibrinogen (converted to fibrin). Plasma, not serum, contains fibrinogen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-10",
+          "question": {
+            "stem": "All formed elements of the blood arise from stem cells of the red bone marrow.",
+            "correct": true,
+            "explanation": "Hematopoiesis in adults occurs mainly in red bone marrow, where all formed elements arise from stem cells that differentiate into myeloid and lymphoid lineages."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-11",
+          "question": {
+            "stem": "Platelets are produced as fragments of the cytoplasm of large cells called megakaryocytes.",
+            "correct": true,
+            "explanation": "Platelets are not whole cells but fragments of megakaryocyte cytoplasm enclosed by a bit of plasma membrane; each megakaryocyte releases 2000–3000 platelets."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-12",
+          "question": {
+            "stem": "Monocytes and lymphocytes are classified as agranular leukocytes.",
+            "correct": true,
+            "explanation": "Agranular leukocytes have few, less-visible granules and include monocytes (which mature into macrophages and dendritic cells) and lymphocytes. The granular leukocytes are neutrophils, eosinophils, and basophils."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-13",
+          "question": {
+            "stem": "After blood is centrifuged, the leukocytes and platelets form the buffy coat, a thin layer located between the plasma and the packed erythrocytes.",
+            "correct": true,
+            "explanation": "Centrifugation separates blood into plasma on top (~54%), a thin buffy coat of leukocytes and platelets (<1%) in the middle, and the heavier erythrocytes (~45%) on the bottom."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-14",
+          "question": {
+            "stem": "Albumin is the least abundant of the plasma proteins.",
+            "correct": false,
+            "explanation": "Albumin is the MOST abundant plasma protein. Fibrinogen is the least abundant of the three main plasma proteins (albumin, globulins, fibrinogen)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-15",
+          "question": {
+            "stem": "Each hemoglobin molecule contains four heme groups, each able to bind one oxygen molecule, so one hemoglobin can carry up to four oxygen molecules.",
+            "correct": true,
+            "explanation": "Hemoglobin consists of four globin chains, each bound to a heme group containing an iron (Fe2+) ion. Each iron binds one O2, so one hemoglobin transports up to four oxygen molecules."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-16",
+          "question": {
+            "stem": "Carbon monoxide binds hemoglobin at the same iron site used by oxygen, which is why it competes with and displaces oxygen.",
+            "correct": true,
+            "explanation": "Carbon monoxide competes with oxygen for the Fe2+ binding site, making it deadly. In contrast, carbon dioxide binds at a different site on hemoglobin and does not compete for the iron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-17",
+          "question": {
+            "stem": "In adults, hematopoiesis occurs mainly in the red bone marrow of spongy bone, including the sternum, vertebrae, and pelvic bones.",
+            "correct": true,
+            "explanation": "In adults, hematopoiesis is largely restricted to red marrow in cranial and pelvic bones, vertebrae, the sternum, and the proximal epiphyses of the femur and humerus. In children it can also occur in the medullary cavity of long bones."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-18",
+          "question": {
+            "stem": "Lymphocytes are the only formed element of blood that arise from lymphoid stem cells.",
+            "correct": true,
+            "explanation": "Lymphocytes arise from the lymphoid stem cell line, whereas all other leukocytes (neutrophils, eosinophils, basophils, monocytes), as well as erythrocytes and platelets, arise from myeloid stem cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-19",
+          "question": {
+            "stem": "Neutrophils are the least common leukocyte, typically making up less than 1% of the total leukocyte count.",
+            "correct": false,
+            "explanation": "Neutrophils are the MOST common leukocyte, comprising 50–70% of the total. Basophils are the least common, at less than 1%."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-20",
+          "question": {
+            "stem": "The biconcave shape of erythrocytes increases their surface-area-to-volume ratio, improving efficiency of gas exchange.",
+            "correct": true,
+            "explanation": "The biconcave disk shape gives a greater surface area relative to volume than a sphere of similar diameter, enhancing diffusion of gases, and also allows the cells to fold to pass through narrow capillaries."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-21",
+          "question": {
+            "stem": "Neutrophils are the most common type of leukocyte, making up about 50–70% of the total leukocyte count.",
+            "correct": true,
+            "explanation": "Neutrophils are the most abundant leukocyte (50–70%) and act as rapid-responding phagocytes with a preference for bacteria. Lymphocytes are second (20–30%), while basophils are least common (<1%)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-22",
+          "question": {
+            "stem": "Platelets are complete cells with their own nucleus that circulate in the blood.",
+            "correct": false,
+            "explanation": "False. Platelets are not cells but fragments of the cytoplasm of megakaryocytes, surrounded by a plasma membrane. They lack a nucleus, which is why the name 'thrombocyte' (suggesting a cell) is considered inaccurate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-23",
+          "question": {
+            "stem": "During hemostasis, the extrinsic pathway responds more quickly (in seconds) than the intrinsic pathway.",
+            "correct": true,
+            "explanation": "True. The extrinsic (tissue factor) pathway is triggered by tissue damage and completes in seconds, whereas the intrinsic (contact activation) pathway is longer, triggered by damage to the vessel wall, and takes a few minutes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-24",
+          "question": {
+            "stem": "Each hemoglobin molecule contains four heme groups, allowing it to bind up to four oxygen molecules.",
+            "correct": true,
+            "explanation": "True. Hemoglobin has four globin chains, each bound to a heme group containing an Fe2+ ion. Each iron binds one oxygen molecule, so one hemoglobin can carry four oxygen molecules."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-25",
+          "question": {
+            "stem": "After centrifugation, plasma settles at the bottom of the tube because it is the heaviest component of blood.",
+            "correct": false,
+            "explanation": "False. Plasma is the lightweight liquid portion and settles on top (~54%). The heaviest component, the erythrocytes (hematocrit, ~45%), settles at the bottom, with the buffy coat (leukocytes and platelets, <1%) in between."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-26",
+          "question": {
+            "stem": "Platelets are produced from megakaryocytes, which remain within the bone marrow and release thousands of platelets each.",
+            "correct": true,
+            "explanation": "True. Megakaryocytes are large cells descended from myeloid stem cells that stay in the bone marrow and release 2000–3000 platelets each as cytoplasmic fragments."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-27",
+          "question": {
+            "stem": "The biconcave shape of erythrocytes gives them a greater surface-area-to-volume ratio, which improves gas exchange.",
+            "correct": true,
+            "explanation": "True. The biconcave disk shape increases surface area relative to volume compared to a sphere, enhancing diffusion of gases. The lack of a nucleus and most organelles also leaves more room for hemoglobin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-28",
+          "question": {
+            "stem": "The three steps of hemostasis, in order, are vascular spasm, formation of a platelet plug, and coagulation.",
+            "correct": true,
+            "explanation": "True. Hemostasis proceeds through vascular spasm (smooth muscle contraction), platelet plug formation, and coagulation (blood clotting). Failure of any step results in hemorrhage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-29",
+          "question": {
+            "stem": "In adults, hematopoiesis occurs mainly in the red bone marrow of spongy bone, such as the sternum, vertebrae, and pelvic bones.",
+            "correct": true,
+            "explanation": "True. In adults, hematopoiesis is largely restricted to red marrow in the cranial and pelvic bones, vertebrae, sternum, and proximal epiphyses of the femur and humerus. In children it can also occur in the medullary cavity of long bones."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-tf-30",
+          "question": {
+            "stem": "An embolus is a stationary clot that forms and remains within an intact blood vessel.",
+            "correct": false,
+            "explanation": "False. A thrombus is a clot that forms within a vessel. An embolus is a piece of a thrombus that has broken free and travels through the bloodstream; when it lodges and blocks a vessel it causes an embolism."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u7-basic-fitb-01",
+          "question": {
+            "stem": "Platelets are small fragments released from the cytoplasm of a large bone marrow cell called a ____________.",
+            "answer": "megakaryocyte",
+            "accepted_synonyms": [
+              "megakaryocytes"
+            ],
+            "explanation": "Platelets are cytoplasmic fragments shed from megakaryocytes, which remain within the bone marrow and release 2000–3000 platelets each."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-02",
+          "question": {
+            "stem": "Because they lack a nucleus and most organelles, the ____________ has extra interior space packed with hemoglobin and a biconcave shape that maximizes gas exchange.",
+            "answer": "erythrocyte",
+            "accepted_synonyms": [
+              "erythrocytes",
+              "red blood cell",
+              "red blood cells",
+              "RBC",
+              "RBCs"
+            ],
+            "explanation": "The erythrocyte's loss of a nucleus and organelles, plus its biconcave shape, matches its gas-transport function."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-03",
+          "question": {
+            "stem": "The temporary seal formed when activated platelets clump together and bind to exposed collagen fibres is called the ____________.",
+            "answer": "platelet plug",
+            "accepted_synonyms": [
+              "platelet plugs"
+            ],
+            "explanation": "The second step of hemostasis is formation of the platelet plug, which temporarily seals small vessel openings."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-04",
+          "question": {
+            "stem": "The iron-containing protein inside erythrocytes that binds up to four oxygen molecules and also carries carbon dioxide is ____________.",
+            "answer": "hemoglobin",
+            "accepted_synonyms": [
+              "haemoglobin"
+            ],
+            "explanation": "Hemoglobin has four globin chains, each with a heme group whose Fe2+ binds one oxygen; CO2 binds at a different site."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-05",
+          "question": {
+            "stem": "The lymphocyte line of blood cells arises from the ____________, whereas erythrocytes, granulocytes, monocytes, and megakaryocytes arise from the myeloid line.",
+            "answer": "lymphoid stem cell",
+            "accepted_synonyms": [
+              "lymphoid stem cells"
+            ],
+            "explanation": "Lymphocytes are the only formed element that arises from the lymphoid stem cell line; all others come from myeloid stem cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-06",
+          "question": {
+            "stem": "The most abundant plasma protein, which transports fatty acids and steroid hormones and is the chief contributor to blood osmotic pressure, is ____________.",
+            "answer": "albumin",
+            "accepted_synonyms": [
+              "albumins"
+            ],
+            "explanation": "Albumin is the most abundant plasma protein, serving as a binding/transport protein and maintaining blood osmotic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-07",
+          "question": {
+            "stem": "Roughly one-third of the body's platelets are stored in the spleen and released in response to vessel rupture; once in circulation, platelets last about 10 days before being removed by a ____________.",
+            "answer": "macrophage",
+            "accepted_synonyms": [
+              "macrophages"
+            ],
+            "explanation": "Aged platelets are phagocytosed by macrophages after their roughly 10-day lifespan."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-08",
+          "question": {
+            "stem": "Lymphocytes are the only formed element of blood that arise from the ____________, whereas all other leukocytes arise from the myeloid stem cell line.",
+            "answer": "lymphoid stem cell",
+            "accepted_synonyms": [
+              "lymphoid stem cells"
+            ],
+            "explanation": "During hematopoiesis in red bone marrow, lymphocytes develop from the lymphoid stem cell lineage, distinguishing them from the myeloid lineage that produces the other formed elements."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-09",
+          "question": {
+            "stem": "The most common leukocyte, comprising 50–70% of the total count and acting as a rapid-responding phagocyte with a preference for bacteria, is the ____________.",
+            "answer": "neutrophil",
+            "accepted_synonyms": [
+              "neutrophils"
+            ],
+            "explanation": "Neutrophils are the most numerous leukocytes and are rapid-responding bacterial phagocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-10",
+          "question": {
+            "stem": "The straw-coloured fluid that remains after a blood clot has formed and been removed, essentially plasma minus its clotting factors, is called ____________.",
+            "answer": "serum",
+            "accepted_synonyms": [
+              "serums"
+            ],
+            "explanation": "Serum is blood plasma without its clotting factors, wrung out of the clot during clot retraction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-11",
+          "question": {
+            "stem": "The process by which the body seals a ruptured blood vessel and prevents further loss of blood is called ____________.",
+            "answer": "hemostasis",
+            "accepted_synonyms": [
+              "haemostasis"
+            ],
+            "explanation": "Hemostasis is the overall process that stops bleeding, consisting of vascular spasm, platelet plug formation, and coagulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-12",
+          "question": {
+            "stem": "After centrifuging a blood sample, the thin pale layer between the packed red cells and the plasma, consisting of leukocytes and platelets, is called the ____________.",
+            "answer": "buffy coat",
+            "accepted_synonyms": [
+              "buffy layer"
+            ],
+            "explanation": "The buffy coat is the middle layer of centrifuged blood containing the leukocytes and platelets, normally less than 1% of the sample."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-13",
+          "question": {
+            "stem": "In the second step of hemostasis, activated platelets become spiked and sticky and clump together at the injury site to temporarily seal a small vessel opening, forming the ____________.",
+            "answer": "platelet plug",
+            "accepted_synonyms": [
+              "platelet plugs"
+            ],
+            "explanation": "Formation of the platelet plug is the second of the three steps of hemostasis, temporarily sealing a small opening in a blood vessel."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-14",
+          "question": {
+            "stem": "Platelets are not whole cells but fragments of cytoplasm released by a large bone marrow cell called a ____________.",
+            "answer": "megakaryocyte",
+            "accepted_synonyms": [
+              "megakaryocytes"
+            ],
+            "explanation": "Each megakaryocyte, descended from a myeloid stem cell, releases 2000–3000 platelets during its lifespan."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-15",
+          "question": {
+            "stem": "The most common leukocyte, making up 50–70% of the leukocyte count and acting as a rapid-responding phagocyte with a preference for bacteria, is the ____________.",
+            "answer": "neutrophil",
+            "accepted_synonyms": [
+              "neutrophils"
+            ],
+            "explanation": "Neutrophils are the most abundant leukocyte and are efficient phagocytes that rapidly respond to bacterial infection."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-16",
+          "question": {
+            "stem": "All leukocytes except the lymphocytes arise from the ____________ lineage of the red bone marrow.",
+            "answer": "myeloid stem cell",
+            "accepted_synonyms": [
+              "myeloid stem cells",
+              "myeloid stem cell line",
+              "myeloid"
+            ],
+            "explanation": "Hematopoiesis produces two lineages; granulocytes and monocytes arise from the myeloid stem cell line, whereas lymphocytes arise from the lymphoid stem cell line."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-17",
+          "question": {
+            "stem": "The large iron-containing protein inside erythrocytes that binds up to four oxygen molecules and also carries carbon dioxide at a separate site is ____________.",
+            "answer": "hemoglobin",
+            "accepted_synonyms": [
+              "haemoglobin"
+            ],
+            "explanation": "Hemoglobin consists of four globin units, each with a heme group whose iron can bind one oxygen; it also binds CO2 at a different site."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-18",
+          "question": {
+            "stem": "A condition caused by an overproduction of erythrocytes, detected by an elevated hematocrit and raising blood viscosity, is called ____________.",
+            "answer": "polycythemia",
+            "accepted_synonyms": [
+              "polycythaemia"
+            ],
+            "explanation": "Polycythemia is an excess of erythrocytes, which increases blood viscosity and makes it harder for the heart to circulate blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-19",
+          "question": {
+            "stem": "The coagulation pathway whose clotting factors are all present within the bloodstream, is triggered by damage to the vessel wall or arterial disease, and takes minutes to complete is the ____________.",
+            "answer": "intrinsic pathway",
+            "accepted_synonyms": [
+              "intrinsic",
+              "contact activation pathway"
+            ],
+            "explanation": "The intrinsic (contact activation) pathway uses factors intrinsic to the blood and is slower (minutes) than the extrinsic pathway."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-20",
+          "question": {
+            "stem": "The single type of formed element whose biconcave, nearly organelle-free structure maximizes surface area and interior space for gas transport is the ____________.",
+            "answer": "erythrocyte",
+            "accepted_synonyms": [
+              "erythrocytes",
+              "red blood cell",
+              "red blood cells",
+              "RBC",
+              "RBCs"
+            ],
+            "explanation": "The erythrocyte's biconcave shape and lack of a nucleus and most organelles match its function of efficient gas transport."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-21",
+          "question": {
+            "stem": "The slower-responding clotting pathway, in which all the clotting factors are already present within the bloodstream and which is triggered by damage to the wall of the vessel, is called the ____________.",
+            "answer": "intrinsic pathway",
+            "accepted_synonyms": [
+              "intrinsic",
+              "contact activation pathway"
+            ],
+            "explanation": "The intrinsic (contact activation) pathway uses factors already in the blood and responds in minutes to vessel-wall damage, in contrast to the faster extrinsic pathway."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-22",
+          "question": {
+            "stem": "A broken-off piece of a thrombus that travels through the bloodstream and becomes lodged in a small vessel, blocking blood flow, causes a condition called an ____________.",
+            "answer": "embolism",
+            "accepted_synonyms": [
+              "embolism"
+            ],
+            "explanation": "When a dislodged embolus becomes trapped in a vessel it is called an embolism, as defined in the clotting-disorders terminology."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-23",
+          "question": {
+            "stem": "When an activated B cell is cloned, some copies actively combat the pathogen while others become dormant memory cells ready to respond upon re-exposure; the type of leukocyte to which B cells belong is the ____________.",
+            "answer": "lymphocyte",
+            "accepted_synonyms": [
+              "lymphocytes",
+              "lymphocyte"
+            ],
+            "explanation": "B cells (and T cells) are lymphocytes, the agranular leukocytes responsible for adaptive immunity that form memory cells when cloned."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-24",
+          "question": {
+            "stem": "The most common leukocyte, making up 50–70% of the total leukocyte count and acting as a rapid-responding phagocyte with a preference for bacteria, is the ____________.",
+            "answer": "neutrophil",
+            "accepted_synonyms": [
+              "neutrophils",
+              "neutrophil"
+            ],
+            "explanation": "Neutrophils are the most prevalent leukocyte (50–70%) and are rapid-responding bacterial phagocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-25",
+          "question": {
+            "stem": "Lymphocytes are the only formed element of blood that arise from the ____________, whereas all the other leukocytes arise from the myeloid lineage.",
+            "answer": "lymphoid stem cell",
+            "accepted_synonyms": [
+              "lymphoid stem cells",
+              "lymphoid stem cell"
+            ],
+            "explanation": "Hematopoiesis produces two main lineages; lymphocytes alone come from the lymphoid stem cell line, the rest from myeloid stem cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-26",
+          "question": {
+            "stem": "Because erythrocytes lack a nucleus and most organelles, there is more interior space available for molecules of ____________, the oxygen-transporting protein.",
+            "answer": "hemoglobin",
+            "accepted_synonyms": [
+              "haemoglobin",
+              "hemoglobin"
+            ],
+            "explanation": "The biconcave, organelle-free structure of the erythrocyte maximizes room for hemoglobin, matching its gas-transport function."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-27",
+          "question": {
+            "stem": "Platelets are not whole cells but rather cytoplasmic fragments released from a large bone-marrow cell called a ____________.",
+            "answer": "megakaryocyte",
+            "accepted_synonyms": [
+              "megakaryocytes",
+              "megakaryocyte"
+            ],
+            "explanation": "Megakaryocytes, descended from myeloid stem cells, release thousands of platelets while remaining in the bone marrow."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-28",
+          "question": {
+            "stem": "During clot retraction in the common pathway, contractile proteins within platelets tighten the clot and squeeze out a fluid called ____________, which is plasma without its clotting factors.",
+            "answer": "serum",
+            "accepted_synonyms": [
+              "serum"
+            ],
+            "explanation": "Serum is the fluid wrung out during clot retraction; it is blood plasma lacking its clotting factors."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-29",
+          "question": {
+            "stem": "After blood is centrifuged, the pale, thin layer located between the plasma and the packed erythrocytes, containing the leukocytes and platelets and making up less than 1% of the sample, is called the ____________.",
+            "answer": "buffy coat",
+            "accepted_synonyms": [
+              "buffy coat",
+              "buffy-coat"
+            ],
+            "explanation": "The buffy coat is the thin middle layer of centrifuged blood that holds the leukocytes and platelets (<1%)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fitb-30",
+          "question": {
+            "stem": "Each heme unit of hemoglobin contains an iron (Fe²⁺) core that can bind one molecule of ____________, the gas that hemoglobin picks up in the lungs for delivery to the tissues.",
+            "answer": "oxygen",
+            "accepted_synonyms": [
+              "oxygen",
+              "O2",
+              "O₂"
+            ],
+            "explanation": "Each of the four iron-containing heme groups binds one oxygen molecule, so each hemoglobin carries up to four oxygens; carbon dioxide binds at a different site, not the Fe²⁺."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u7-basic-fr-01",
+          "question": {
+            "prompt": "Name the three steps of hemostasis in the order they occur, and briefly state what happens in each step.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Vascular spasm: the smooth muscle in the vessel wall contracts to constrict/reduce blood flow."
+              },
+              {
+                "points": 1,
+                "criterion": "Platelet plug formation: platelets become sticky, clump together, and bind to exposed collagen to seal the opening."
+              },
+              {
+                "points": 1,
+                "criterion": "Coagulation (blood clotting): a fibrin mesh forms to create a durable clot that traps blood cells."
+              }
+            ],
+            "model_answer": "The first step is vascular spasm, in which the smooth muscle in the vessel wall contracts to constrict the vessel and reduce blood flow. The second step is formation of a platelet plug, in which platelets become spiked and sticky, clump together, and bind to the exposed collagen fibres to temporarily seal the opening. The third step is coagulation, in which a mesh of insoluble fibrin forms a robust clot that traps platelets and blood cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fr-02",
+          "question": {
+            "prompt": "Erythropoietin (EPO) is a hemopoietic growth factor. Identify which organ secretes it, and explain what stimulus causes its release and what effect it has on the blood.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "EPO is secreted by the kidneys."
+              },
+              {
+                "points": 1,
+                "criterion": "It is released in response to low oxygen levels."
+              },
+              {
+                "points": 1,
+                "criterion": "It stimulates increased production of erythrocytes (RBCs)."
+              }
+            ],
+            "model_answer": "EPO is secreted by the kidneys. It is released in response to low oxygen levels in the blood, and it stimulates the red bone marrow to increase production of erythrocytes, thereby raising the blood's oxygen-carrying capacity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fr-03",
+          "question": {
+            "prompt": "Define the terms 'antigen' and 'antibody' as used in this unit, and briefly state how the two are related.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Antigen is a chemical structure on the surface of a pathogen (or a pathogen's soluble product/toxin) that binds to lymphocyte receptors."
+              },
+              {
+                "points": 1,
+                "criterion": "Antibody (immunoglobulin) is a protein that binds specifically to an antigen."
+              },
+              {
+                "points": 1,
+                "criterion": "States the relationship: an antibody binds to/recognizes its specific antigen."
+              }
+            ],
+            "model_answer": "An antigen is a chemical structure on the surface of a pathogen, or a soluble product of a pathogen such as a toxin, that binds to T or B lymphocyte receptors. An antibody (immunoglobulin) is a protein that binds specifically to a particular antigen. The two are related in that each antibody is produced to match and bind its specific antigen, targeting that pathogen for destruction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fr-04",
+          "question": {
+            "prompt": "In adults, where does most hematopoiesis occur? Also name the two main stem cell lineages that formed elements arise from.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Most hematopoiesis in adults occurs in the red bone marrow (of spongy/cancellous bone)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the myeloid stem cell lineage."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the lymphoid stem cell lineage."
+              }
+            ],
+            "model_answer": "In adults, most hematopoiesis occurs in the red bone marrow found in the spongy (cancellous) bone of sites such as the vertebrae, sternum, pelvis, cranial bones, and proximal epiphyses of the femur and humerus. All formed elements arise from two main stem cell lineages: the myeloid stem cell line and the lymphoid stem cell line."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fr-05",
+          "question": {
+            "prompt": "When a blood sample is centrifuged, it separates into three layers. Name each of the three layers and state its approximate proportion of the blood sample.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Erythrocytes/packed cell volume (hematocrit) at the bottom, ~45%."
+              },
+              {
+                "points": 1,
+                "criterion": "Buffy coat (leukocytes and platelets) in the middle, <1%."
+              },
+              {
+                "points": 1,
+                "criterion": "Plasma on top, ~54% (≈55%)."
+              }
+            ],
+            "model_answer": "The bottom layer is the erythrocytes (the hematocrit or packed cell volume), making up about 45% of the sample. The thin middle layer is the buffy coat, containing leukocytes and platelets, which is less than 1% of the sample. The top layer is the plasma, making up about 54% of the sample."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fr-06",
+          "question": {
+            "prompt": "Describe the basic structure of a hemoglobin molecule (its subunits and the iron component), and state which two gases it can bind.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Hemoglobin consists of four globin (protein) chains/subunits."
+              },
+              {
+                "points": 1,
+                "criterion": "Each globin subunit contains a heme group with an iron (Fe2+) ion."
+              },
+              {
+                "points": 1,
+                "criterion": "Binds oxygen (at the iron)."
+              },
+              {
+                "points": 1,
+                "criterion": "Binds carbon dioxide (at a different site than the iron)."
+              }
+            ],
+            "model_answer": "Hemoglobin is a large protein made up of four folded globin chains. Each globin subunit contains a heme pigment with an iron (Fe2+) ion at its core. Each iron can bind one oxygen molecule, so each hemoglobin carries up to four oxygen molecules. Hemoglobin also binds carbon dioxide, but at a different site than the iron, so CO2 does not compete with oxygen for binding."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fr-07",
+          "question": {
+            "prompt": "Platelets are not whole cells. Explain which cell platelets are derived from and how they are produced, and briefly state their primary function.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Platelets are fragments of the cytoplasm of a megakaryocyte."
+              },
+              {
+                "points": 1,
+                "criterion": "The megakaryocyte (in the bone marrow) releases/sheds thousands of these cytoplasmic fragments into circulation as platelets."
+              },
+              {
+                "points": 1,
+                "criterion": "Their primary function is to help stop bleeding / hemostasis (limit blood loss)."
+              }
+            ],
+            "model_answer": "Platelets are fragments of the cytoplasm of a large cell called a megakaryocyte, each surrounded by a bit of plasma membrane. Megakaryocytes remain in the bone marrow and shed thousands of these cytoplasmic fragments into the circulation (2000–3000 per megakaryocyte). The primary function of platelets is to help stop bleeding from damaged blood vessels, i.e., to participate in hemostasis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fr-08",
+          "question": {
+            "prompt": "During formation of the platelet plug, activated platelets release chemicals from their granules. Name ADP and serotonin and state the function of each in this step.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "ADP (adenosine diphosphate) is released by platelets."
+              },
+              {
+                "points": 1,
+                "criterion": "ADP helps additional platelets adhere to the injury site (reinforces/expands the plug)."
+              },
+              {
+                "points": 1,
+                "criterion": "Serotonin is released by platelets."
+              },
+              {
+                "points": 1,
+                "criterion": "Serotonin maintains vasoconstriction."
+              }
+            ],
+            "model_answer": "Activated platelets release ADP (adenosine diphosphate), which helps additional platelets adhere to the injury site, reinforcing and expanding the platelet plug. They also release serotonin, which maintains vasoconstriction, keeping the vessel narrowed to limit blood loss."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fr-09",
+          "question": {
+            "prompt": "Erythrocytes are biconcave discs that lack a nucleus and most organelles. Explain how these two structural features suit the red blood cell's function of gas transport. In your answer, explain how the lack of a nucleus/organelles relates to hemoglobin content, how the biconcave shape affects surface area for gas exchange, and how the shape allows cells to pass through narrow capillaries.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Lacking a nucleus/organelles leaves more internal space for hemoglobin (so more gas can be carried)."
+              },
+              {
+                "points": 1,
+                "criterion": "The biconcave shape increases surface area relative to volume for efficient gas exchange/diffusion."
+              },
+              {
+                "points": 1,
+                "criterion": "The flexible/biconcave shape allows cells to bend or fold to pass through narrow capillaries."
+              }
+            ],
+            "model_answer": "Because erythrocytes lack a nucleus and most organelles, there is more interior space available to pack with hemoglobin, allowing each cell to carry more oxygen. The biconcave disc shape increases the cell's surface area relative to its volume, which makes gas exchange by diffusion more efficient. The shape also allows the cells to bend and fold so they can squeeze through narrow capillaries during gas exchange."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-basic-fr-10",
+          "question": {
+            "prompt": "Neutrophils and lymphocytes are two types of leukocyte. For each, state its approximate relative prevalence among leukocytes and its primary function.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Neutrophils are the most common leukocyte (~50–70%)."
+              },
+              {
+                "points": 1,
+                "criterion": "Neutrophils are rapid-responding phagocytes, primarily attacking bacteria."
+              },
+              {
+                "points": 1,
+                "criterion": "Lymphocytes are the second most common (~20–30%)."
+              },
+              {
+                "points": 1,
+                "criterion": "Lymphocytes are responsible for the adaptive/specific immune response (B and T cells)."
+              }
+            ],
+            "model_answer": "Neutrophils are the most common leukocyte, making up about 50–70% of leukocytes; they are rapid responders and efficient phagocytes with a preference for bacteria. Lymphocytes are the second most common, about 20–30% of leukocytes; they are the primary cells of the adaptive (specific) immune response and include B cells and T cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    },
+    "advanced": {
+      "mc": [
+        {
+          "id": "u7-advanced-mc-01",
+          "question": {
+            "stem": "Carbon monoxide (CO) is deadly because of how it interacts with hemoglobin. Based on where the different gases bind, why does CO poisoning reduce oxygen transport while carbon dioxide (CO2) transport does not directly block oxygen loading?",
+            "options": [
+              "CO2 binds the iron and displaces oxygen, while CO binds a separate site",
+              "CO binds the globin protein while oxygen binds the iron, so they never compete",
+              "Both CO and CO2 bind the iron, but CO binds more weakly",
+              "CO and oxygen both bind the globin, while CO2 binds the iron core",
+              "CO binds the iron (Fe2+) of heme, the same site oxygen uses, while CO2 binds a different site on the globin chains"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** CO competes with oxygen for the Fe2+ binding site of heme, whereas CO2 binds a different site on the globin, so CO blocks oxygen loading but CO2 does not.\n\n**Why the other options are wrong:**\n- **(A)** CO2 does not bind the iron; it binds the globin at a separate site.\n- **(B)** Oxygen binds the iron, and CO competes at that same iron site, so they do compete.\n- **(C)** CO2 does not bind the iron, and CO actually binds the iron more strongly than oxygen.\n- **(D)** Oxygen and CO both bind the iron, not the globin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-02",
+          "question": {
+            "stem": "A patient's blood sample appears bright red and is noticeably more viscous than a reference water sample. Which combination of factors best explains these two observations?",
+            "options": [
+              "The slightly acidic pH produces the bright red colour; albumin alone increases viscosity",
+              "Oxygenated hemoglobin produces the bright red colour; plasma proteins and formed elements increase viscosity",
+              "The elevated blood temperature produces the bright red colour; low erythrocyte count increases viscosity",
+              "A low hematocrit produces the bright red colour; dissolved gases increase viscosity",
+              "Deoxygenated hemoglobin produces the bright red colour; the high water content increases viscosity"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Hemoglobin is a pigment that is bright red when oxygenated, and viscosity is raised by plasma proteins (especially albumin) and formed elements (mainly erythrocytes).\n\n**Why the other options are wrong:**\n- **(A)** Blood pH (~7.4) is slightly alkaline and does not determine colour, and albumin is not the only viscosity contributor.\n- **(C)** Temperature does not set colour, and a low erythrocyte count would decrease viscosity.\n- **(D)** Colour comes from hemoglobin oxygen saturation, not hematocrit, and a low hematocrit would reduce viscosity.\n- **(E)** Deoxygenated blood is dark red, not bright, and high water content would lower viscosity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-03",
+          "question": {
+            "stem": "A deep laceration damages the tissues surrounding a vessel, and clotting begins almost immediately. A separate injury damages only the inner lining of a vessel wall and begins clotting more slowly. Which statement correctly distinguishes these coagulation pathways?",
+            "options": [
+              "Both cases trigger the extrinsic pathway, which bypasses the common pathway",
+              "Both pathways act independently and never converge",
+              "The tissue-damage case triggers the extrinsic pathway (seconds); the vessel-wall case triggers the intrinsic pathway (minutes)",
+              "The tissue-damage case triggers the common pathway directly; the vessel-wall case triggers the extrinsic pathway",
+              "The tissue-damage case triggers the intrinsic pathway (minutes); the vessel-wall case triggers the extrinsic pathway (seconds)"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The extrinsic (tissue factor) pathway is triggered by damage to extravascular tissue and completes in seconds, while the intrinsic (contact activation) pathway is triggered by vessel-wall damage and takes minutes.\n\n**Why the other options are wrong:**\n- **(A)** Only tissue damage triggers the extrinsic pathway, and both pathways feed into the common pathway.\n- **(B)** Both pathways converge on the common pathway.\n- **(D)** The common pathway is reached after a cascade, not triggered directly by tissue damage alone.\n- **(E)** The pathway labels are reversed; tissue damage is extrinsic and vessel-wall damage is intrinsic."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-04",
+          "question": {
+            "stem": "All formed elements arise from stem cells of the red bone marrow, but they split into two main lineages. Which cell type is produced from the LYMPHOID stem cell line rather than the myeloid line?",
+            "options": [
+              "Lymphocytes",
+              "Neutrophils",
+              "Megakaryocytes (platelets)",
+              "Monocytes",
+              "Erythrocytes"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Lymphocytes are the only formed element that arises from the lymphoid stem cell line; the rest come from myeloid stem cells.\n\n**Why the other options are wrong:**\n- **(B)** Neutrophils are granular leukocytes from the myeloid line.\n- **(C)** Megakaryocytes, which release platelets, descend from myeloid stem cells.\n- **(D)** Monocytes originate from myeloid stem cells.\n- **(E)** Erythrocytes develop from the myeloid lineage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-05",
+          "question": {
+            "stem": "A single-celled organism such as a paramecium survives without any circulatory system, whereas the human body cannot. What is the fundamental reason the human body requires blood?",
+            "options": [
+              "Single-celled organisms store all their nutrients internally and never exchange with their environment",
+              "Our large, multicellular bodies cannot directly exchange nutrients and wastes between every cell and the external environment",
+              "Humans produce too much heat for cells to survive without cooling by blood only",
+              "Single-celled organisms lack a plasma membrane, so they do not need transport",
+              "Human cells cannot perform cellular respiration without blood proteins"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** A single cell can exchange nutrients and wastes directly with its surroundings, but a large multicellular body needs blood to bring the external environment to its trillions of deep cells.\n\n**Why the other options are wrong:**\n- **(A)** Single-celled organisms exchange nutrients and wastes directly with their environment.\n- **(C)** Heat redistribution is one blood function, but it is not the fundamental reason blood is required.\n- **(D)** Single-celled organisms do have plasma membranes; that is how they exchange with their environment.\n- **(E)** Cells perform cellular respiration using mitochondria, not blood proteins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-06",
+          "question": {
+            "stem": "A student must distinguish three closely related clotting terms. If a fragment breaks off a stationary clot inside a vessel and becomes lodged in a small vessel of the lung, which term applies to this lodged obstruction?",
+            "options": [
+              "Coagulation",
+              "Thrombus",
+              "Hemostasis",
+              "Embolism",
+              "Hemorrhage"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** A broken-off piece of a thrombus is an embolus, and when it becomes trapped in a vessel it is called an embolism.\n\n**Why the other options are wrong:**\n- **(A)** Coagulation is the clot-forming process itself, not the lodged fragment.\n- **(B)** A thrombus is the stationary clot that formed in the vessel, not the lodged travelling fragment.\n- **(C)** Hemostasis is the normal process of stopping blood loss, not an obstruction.\n- **(E)** Hemorrhage is excessive bleeding, the opposite of a blockage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-07",
+          "question": {
+            "stem": "A differential count shows one leukocyte type making up 50–70% of the total, acting as a rapid-responding phagocyte with antimicrobial granules that prefer bacteria. A second type is the least common (<1%) and releases histamines and heparin. Which pairing correctly identifies these two cells?",
+            "options": [
+              "Basophil (most abundant phagocyte) and neutrophil (rarest, histamine/heparin)",
+              "Lymphocyte (most abundant phagocyte) and eosinophil (rarest, histamine/heparin)",
+              "Eosinophil (most abundant phagocyte) and basophil (rarest, histamine/heparin)",
+              "Neutrophil (most abundant phagocyte) and basophil (rarest, histamine/heparin)",
+              "Monocyte (most abundant phagocyte) and neutrophil (rarest, histamine/heparin)"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Neutrophils are the most abundant leukocyte (50–70%) and rapid bacterial phagocytes, while basophils are the rarest (<1%) and release histamines and heparin.\n\n**Why the other options are wrong:**\n- **(A)** Basophils are the rarest, not the most abundant, and neutrophils are the most abundant, not the rarest.\n- **(B)** Lymphocytes are 20–30% and are not the main phagocytes; eosinophils are 2–4%, not the rarest.\n- **(C)** Eosinophils are only 2–4% and are not the most abundant leukocyte.\n- **(E)** Monocytes are 2–8%, not the most abundant, and neutrophils are the most common, not the rarest."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-08",
+          "question": {
+            "stem": "Erythrocytes lack a nucleus and most organelles and have a biconcave disk shape. Which statement best explains how these structural features support the cell's gas-transport function?",
+            "options": [
+              "Lacking organelles frees interior space for more hemoglobin, and the biconcave shape increases surface-area-to-volume ratio for diffusion",
+              "Lacking organelles lets the cell divide rapidly, and the biconcave shape stores extra oxygen in the central pit",
+              "The biconcave shape lowers surface area relative to volume, which speeds oxygen loading",
+              "Lacking organelles makes the cell heavier so it sinks during hematocrit testing, improving gas exchange",
+              "The nucleus is retained to regulate hemoglobin synthesis, and the biconcave shape reduces surface area for protection"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Expelling the nucleus and organelles leaves more room for hemoglobin, and the biconcave disk maximizes surface area relative to volume for efficient gas diffusion.\n\n**Why the other options are wrong:**\n- **(B)** Erythrocytes lack a nucleus and cannot divide, and the shape is for surface area, not oxygen storage.\n- **(C)** The biconcave shape raises, not lowers, the surface-area-to-volume ratio.\n- **(D)** Being heavier during centrifugation does not improve gas exchange.\n- **(E)** Mature erythrocytes have no nucleus, and the biconcave shape increases rather than reduces surface area."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-09",
+          "question": {
+            "stem": "Platelets are described as cell fragments rather than true cells. Which statement correctly describes both their production and a key function?",
+            "options": [
+              "They are fragments of basophils that release histamine to start inflammation",
+              "They are whole cells released by the spleen that engulf bacteria",
+              "They are small nucleated cells produced by lymphoid stem cells that produce antibodies",
+              "They are fragments of erythrocytes that carry oxygen to healing tissue",
+              "They are cytoplasmic fragments shed by megakaryocytes and help limit blood loss during hemostasis"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Platelets are fragments of megakaryocyte cytoplasm, and their primary function is to limit blood loss as a key component of hemostasis.\n\n**Why the other options are wrong:**\n- **(A)** Platelets come from megakaryocytes, not basophils, and are not primarily inflammatory histamine sources.\n- **(B)** Platelets are fragments, not whole cells, and are stored (not produced) in the spleen.\n- **(C)** Platelets are not nucleated cells and do not come from lymphoid stem cells or make antibodies.\n- **(D)** Platelets derive from megakaryocytes, not erythrocytes, and do not carry oxygen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-10",
+          "question": {
+            "stem": "After a tube of whole blood is centrifuged, three layers are visible. Which description of the layers and their approximate proportions is correct?",
+            "options": [
+              "Plasma (~45%) on top, erythrocytes (~54%) in the middle, buffy coat (<1%) on the bottom",
+              "Buffy coat (~45%) on top, plasma (~54%) in the middle, erythrocytes (<1%) on the bottom",
+              "Plasma (~54%) on top, buffy coat of leukocytes and platelets (<1%) in the middle, erythrocytes (~45%) on the bottom",
+              "Erythrocytes (~54%) on top, plasma (~45%) in the middle, buffy coat (<1%) on the bottom",
+              "Leukocytes (~54%) on top, platelets (~45%) in the middle, erythrocytes (<1%) on the bottom"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Erythrocytes are heaviest and settle at the bottom (~45%, the hematocrit), the buffy coat of leukocytes and platelets forms the thin middle layer (<1%), and plasma (~54%) is on top.\n\n**Why the other options are wrong:**\n- **(A)** Plasma is the lightest and is on top, while erythrocytes settle to the bottom.\n- **(B)** The buffy coat is less than 1% and sits in the middle, not the top at 45%.\n- **(D)** Erythrocytes are heaviest and sink to the bottom, not the top.\n- **(E)** Leukocytes and platelets together make up less than 1%, not the majority of the sample."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-11",
+          "question": {
+            "stem": "An erythrocyte lacks a nucleus and most organelles and has a biconcave disk shape. How do these two structural features together support its primary function of gas transport?",
+            "options": [
+              "The missing organelles make room for more hemoglobin, while the biconcave shape increases surface area relative to volume for efficient diffusion",
+              "The missing nucleus lets the cell divide rapidly, while the biconcave shape stores extra iron",
+              "The missing organelles allow the cell to synthesize antibodies, while the biconcave shape helps it phagocytose debris",
+              "Both features exist only to let the cell produce clotting factors during hemostasis",
+              "The missing organelles reduce the cell's weight, while the biconcave shape allows it to leave blood vessels easily"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Expelling the nucleus and organelles frees interior space for hemoglobin, and the biconcave disk shape maximizes surface-area-to-volume ratio for rapid gas exchange.\n\n**Why the other options are wrong:**\n- **(B)** Mature erythrocytes cannot divide because they lack a nucleus.\n- **(C)** Erythrocytes do not make antibodies or phagocytose; those are leukocyte functions.\n- **(D)** Clotting factors are produced by the liver and platelets, not erythrocytes.\n- **(E)** Normal erythrocytes remain within vessels; movement out of vessels is abnormal."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-12",
+          "question": {
+            "stem": "A clinician is asked where most hematopoiesis occurs in a healthy adult versus a young child. Which statement correctly contrasts these sites?",
+            "options": [
+              "In children it occurs in the liver and spleen, while in adults it occurs in yellow bone marrow",
+              "In adults it occurs only in the epiphyses of all long bones, while in children it occurs in cartilage",
+              "In children it occurs in the thymus, while in adults it shifts to the kidneys",
+              "In children it can occur in the medullary cavity of long bones, while in adults it is largely restricted to red marrow of certain flat and spongy bones such as the sternum, vertebrae, and pelvis",
+              "In both children and adults it occurs exclusively in the medullary cavity of long bones"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** In children the medullary cavity of long bones is active, whereas in adults hematopoiesis is largely restricted to the red marrow of the cranial and pelvic bones, vertebrae, sternum, and proximal epiphyses of the femur and humerus.\n\n**Why the other options are wrong:**\n- **(A)** Fetal, not postnatal child, hematopoiesis uses liver/spleen; yellow marrow is fatty and not the main adult site.\n- **(B)** Adult hematopoiesis is limited to specific bones, only the proximal epiphyses of the femur and humerus, not all long bones.\n- **(C)** The thymus is where T cells mature, and kidneys secrete EPO but do not perform hematopoiesis.\n- **(E)** Long-bone medullary cavities are not the exclusive adult site."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-13",
+          "question": {
+            "stem": "A blood sample is left to clot completely and the solid clot is then removed. The remaining fluid is best described by which term, and why?",
+            "options": [
+              "Plasma, because clotting does not change the fluid's protein composition",
+              "Interstitial fluid, because it has left the vessels",
+              "Serum, because it is plasma that has had its fibrinogen and other clotting factors removed during clotting",
+              "Fibrinogen, because this protein is released when the clot forms",
+              "Buffy coat, because it contains the concentrated leukocytes"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Serum is blood plasma that has lost its fibrinogen and other clotting factors because they were consumed in forming the clot that was removed.\n\n**Why the other options are wrong:**\n- **(A)** Plasma still contains fibrinogen; serum does not, so clotting does change composition.\n- **(B)** Interstitial fluid is tissue fluid, unrelated to a clotted blood sample.\n- **(D)** Fibrinogen is converted into insoluble fibrin during clotting, so it is removed, not released as fluid.\n- **(E)** The buffy coat is the leukocyte/platelet layer from centrifugation, not clotted-blood fluid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-14",
+          "question": {
+            "stem": "Blood, the heart, and blood vessels together form one organ system. Which statement best explains why multicellular humans require this system while single-celled organisms do not?",
+            "options": [
+              "Single-celled organisms use blood internally, but humans replaced it with lymph",
+              "Single-celled organisms have no need for oxygen, so they require no transport system",
+              "Blood is needed in humans solely to distribute hormones, a function single cells perform by diffusion alone",
+              "A single cell can directly exchange nutrients and wastes with its environment, but the trillions of cells in a large body need blood to bring the external environment to them",
+              "Humans require blood only to regulate pH, not to transport nutrients"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Single-celled organisms exchange materials directly with their surroundings, whereas a large multicellular body needs blood to deliver nutrients to and remove wastes from distant cells.\n\n**Why the other options are wrong:**\n- **(A)** Single-celled organisms have no circulatory blood at all.\n- **(B)** Many single-celled organisms do use oxygen; the issue is distance, not need.\n- **(C)** Blood transports many substances, not solely hormones, and single cells rely on direct diffusion.\n- **(E)** Blood's primary role is transport of oxygen and nutrients, not only pH regulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-15",
+          "question": {
+            "stem": "A single hemoglobin molecule contains four heme groups, each with an iron ion. Which statement correctly describes how different gases bind hemoglobin?",
+            "options": [
+              "Each iron can bind one O2 molecule, CO2 can bind the globin at a site separate from iron, and CO competes with O2 for the iron binding site",
+              "CO binds the globin harmlessly while O2 and CO2 share the iron site",
+              "Each hemoglobin can carry only one oxygen molecule total across all four hemes",
+              "CO2 binds the iron while O2 binds the globin chains",
+              "O2 and CO2 both compete for the same iron site, so they cannot be carried at the same time"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Each of the four hemes' iron ions binds one O2, CO2 binds at a different site on the globin so it does not compete with oxygen, and carbon monoxide is dangerous because it competes for the iron site.\n\n**Why the other options are wrong:**\n- **(B)** CO is deadly precisely because it binds the iron and competes with O2, not harmlessly at the globin.\n- **(C)** Each hemoglobin carries up to four oxygen molecules, one per heme.\n- **(D)** It is reversed: O2 binds the iron and CO2 binds the globin.\n- **(E)** CO2 binds a different site than O2, so they do not compete."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-16",
+          "question": {
+            "stem": "All formed elements arise from stem cells of the red bone marrow, which divide into two main lineages. Which option correctly matches a lineage to a cell it produces?",
+            "options": [
+              "Lymphoid stem cells give rise to erythrocytes, while myeloid stem cells give rise to lymphocytes only",
+              "Myeloid stem cells give rise to lymphocytes, while lymphoid stem cells give rise to platelets",
+              "Lymphoid stem cells give rise to megakaryocytes, while myeloid stem cells give rise to NK cells",
+              "Lymphoid stem cells give rise to lymphocytes, while myeloid stem cells give rise to erythrocytes, megakaryocytes, and most other leukocytes",
+              "Both lineages give rise exclusively to lymphocytes"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Lymphocytes are the only formed element arising from the lymphoid stem cell line, while erythrocytes, megakaryocytes, and the other leukocytes arise from myeloid stem cells.\n\n**Why the other options are wrong:**\n- **(A)** Erythrocytes come from the myeloid line, and lymphocytes come from the lymphoid line, the reverse of this statement.\n- **(B)** Lymphocytes come from the lymphoid line and platelets (via megakaryocytes) from the myeloid line.\n- **(C)** Megakaryocytes derive from myeloid stem cells, so this is reversed.\n- **(E)** Only one lineage produces lymphocytes; the other produces diverse cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-17",
+          "question": {
+            "stem": "Platelets are described as cell fragments rather than true cells. Which statement correctly describes their production and function?",
+            "options": [
+              "They are small nucleated cells produced directly from lymphoid stem cells and secrete antibodies",
+              "They are fragments of megakaryocyte cytoplasm; once activated at an injury they become spiked and sticky and release ADP, serotonin, and prostaglandins",
+              "They are fragments that mainly engulf bacteria by phagocytosis",
+              "They are produced by the kidney and primarily transport oxygen",
+              "They are whole megakaryocytes that leave the marrow and circulate intact"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Platelets are cytoplasmic fragments shed by megakaryocytes, and when activated they become spiked and sticky and release ADP, serotonin, and prostaglandins to promote hemostasis.\n\n**Why the other options are wrong:**\n- **(A)** Platelets are not cells, come from the myeloid line, and do not secrete antibodies.\n- **(C)** Platelet function is hemostasis, not bacterial phagocytosis.\n- **(D)** The kidney secretes EPO for erythrocyte production; platelets do not carry oxygen.\n- **(E)** Megakaryocytes remain in the marrow and shed platelets rather than circulating intact."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-18",
+          "question": {
+            "stem": "The extrinsic and intrinsic coagulation pathways both lead to the common pathway. Which statement correctly distinguishes the two initiating pathways?",
+            "options": [
+              "The extrinsic pathway uses only factors inside the blood, while the intrinsic pathway is triggered by external tissue damage",
+              "The extrinsic pathway produces the platelet plug and the intrinsic pathway produces vascular spasm",
+              "The extrinsic pathway is triggered by damage to tissues external to the vessel and responds in seconds, while the intrinsic pathway involves factors within the bloodstream and takes minutes",
+              "The intrinsic pathway is faster because it does not require any clotting factors",
+              "Both pathways bypass fibrinogen entirely and act in seconds"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The extrinsic (tissue factor) pathway is set off by damage to extravascular cells and completes in seconds, while the intrinsic (contact activation) pathway uses factors present in the bloodstream and completes in minutes.\n\n**Why the other options are wrong:**\n- **(A)** The descriptions are reversed; extrinsic involves external tissue, intrinsic involves blood-borne factors.\n- **(B)** The platelet plug and vascular spasm are earlier hemostasis steps, not products of these clotting pathways.\n- **(D)** Both pathways depend on clotting factors, and the intrinsic one is actually slower.\n- **(E)** Both converge on the common pathway where fibrinogen is converted to fibrin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-19",
+          "question": {
+            "stem": "A differential count shows one leukocyte type making up about 60% of the total and acting as a rapid phagocyte against bacteria. A second type makes up 20–30% and drives adaptive immunity. Which pairing correctly names these two cells?",
+            "options": [
+              "Lymphocytes (most abundant, bacterial phagocytes) and neutrophils (adaptive immunity)",
+              "Monocytes (most abundant, bacterial phagocytes) and eosinophils (adaptive immunity)",
+              "Eosinophils (most abundant, bacterial phagocytes) and basophils (adaptive immunity)",
+              "Basophils (most abundant, bacterial phagocytes) and monocytes (adaptive immunity)",
+              "Neutrophils (most abundant, bacterial phagocytes) and lymphocytes (adaptive immunity)"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Neutrophils are the most abundant leukocyte (50–70%) and are rapid bacterial phagocytes, while lymphocytes (20–30%) are the primary cells of adaptive immunity.\n\n**Why the other options are wrong:**\n- **(A)** The roles are reversed; lymphocytes are not phagocytes and neutrophils are not adaptive-immunity cells.\n- **(B)** Monocytes are only 2–8%, and eosinophils are not the main adaptive-immunity cell.\n- **(C)** Eosinophils are only 2–4% and target parasites; basophils (<1%) drive inflammation, not adaptive immunity.\n- **(D)** Basophils are the least common leukocyte, not the most abundant."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-20",
+          "question": {
+            "stem": "After a blood sample is centrifuged, three layers appear. Which option correctly orders them from the bottom of the tube upward with their approximate proportions?",
+            "options": [
+              "Erythrocytes (~45%, hematocrit) on the bottom, buffy coat of leukocytes and platelets (<1%) in the middle, plasma (~54%) on top",
+              "Plasma (~45%) on the bottom, buffy coat (~45%) in the middle, erythrocytes (<1%) on top",
+              "Buffy coat (~54%) on the bottom, plasma (<1%) in the middle, erythrocytes (~45%) on top",
+              "Plasma (~92%) on the bottom, erythrocytes (~7%) in the middle, buffy coat (~1%) on top",
+              "Erythrocytes (<1%) on the bottom, plasma (~45%) in the middle, buffy coat (~54%) on top"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The heaviest erythrocytes settle to the bottom (~45%, the hematocrit), the thin buffy coat of leukocytes and platelets (<1%) sits in the middle, and the lightweight plasma (~54%) is on top.\n\n**Why the other options are wrong:**\n- **(B)** Plasma is lightest and rises to the top, not the bottom, and erythrocytes are ~45%, not <1%.\n- **(C)** Erythrocytes are heaviest and sit on the bottom, not on top.\n- **(D)** The 92%/7% figures describe plasma's internal water/protein composition, not the centrifuged whole-blood layers.\n- **(E)** The proportions and order are scrambled; erythrocytes are ~45% and sit at the bottom."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-21",
+          "question": {
+            "stem": "A blood sample is centrifuged and separates into layers. Which statement correctly pairs a layer with its approximate proportion and contents?",
+            "options": [
+              "The buffy coat occupies ~45% at the top and consists of plasma proteins",
+              "The plasma occupies ~45% at the bottom and consists mainly of erythrocytes",
+              "The hematocrit (packed erythrocytes) occupies ~45% at the bottom, below the buffy coat",
+              "The plasma occupies <1% on top and consists of leukocytes and platelets",
+              "The buffy coat occupies ~54% in the centre and consists of leukocytes and platelets"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Erythrocytes are the heaviest formed elements, so they settle at the bottom (~45%, the hematocrit), with the thin buffy coat of leukocytes and platelets above them.\n\n**Why the other options are wrong:**\n- **(A)** The buffy coat is a thin central layer (<1%) of leukocytes and platelets, not ~45% of plasma proteins.\n- **(B)** Plasma is the liquid top layer (~54%), not the bottom, and erythrocytes form the bottom layer.\n- **(D)** Plasma is ~54% on top and contains water and proteins, not leukocytes and platelets.\n- **(E)** The buffy coat is <1% of the sample, not ~54%."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-22",
+          "question": {
+            "stem": "Which feature of an erythrocyte's structure most directly increases its capacity to carry oxygen rather than just improving its ability to squeeze through capillaries?",
+            "options": [
+              "Its ability to form stacks called rouleaux",
+              "Its biconcave shape allowing it to fold in on itself",
+              "Its amoeboid movement through tissues",
+              "Its small 7–8 µm diameter",
+              "Its lack of a nucleus and most organelles, leaving interior space for hemoglobin"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** By expelling the nucleus and most organelles, the erythrocyte has more internal volume packed with hemoglobin, directly raising its oxygen-carrying capacity.\n\n**Why the other options are wrong:**\n- **(A)** Rouleaux stacking aids movement through tight spaces, not gas binding capacity.\n- **(B)** Folding helps passage through narrow capillaries, not oxygen capacity directly.\n- **(C)** Erythrocytes do not use amoeboid movement; that describes leukocytes.\n- **(D)** Small diameter aids diffusion distance and capillary passage, not hemoglobin quantity per cell."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-23",
+          "question": {
+            "stem": "A student claims platelets are a type of cell produced by mitosis of a stem cell. What is the most accurate correction?",
+            "options": [
+              "Platelets are fragments of neutrophils released during infection",
+              "Platelets are cytoplasmic fragments shed from megakaryocytes, which arise from myeloid stem cells",
+              "Platelets are mature erythrocytes that have lost their hemoglobin",
+              "Platelets are complete cells produced in the spleen from monocytes",
+              "Platelets are whole cells released directly from lymphoid stem cells"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Platelets are not cells but membrane-bound cytoplasmic fragments shed from megakaryocytes, which descend from myeloid stem cells.\n\n**Why the other options are wrong:**\n- **(A)** Platelets come from megakaryocytes, not from neutrophils.\n- **(C)** Platelets have no relationship to mature erythrocytes losing hemoglobin.\n- **(D)** Platelets are made from megakaryocytes in bone marrow; the spleen only stores about one-third of them.\n- **(E)** Megakaryocytes derive from myeloid, not lymphoid, stem cells, and platelets are fragments, not whole cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-24",
+          "question": {
+            "stem": "Carbon dioxide and carbon monoxide both interact with hemoglobin, but in different ways. Which statement correctly describes their binding?",
+            "options": [
+              "Both CO2 and CO bind the globin chain away from the Fe2+ site",
+              "Neither CO2 nor CO can bind hemoglobin; only oxygen binds",
+              "Both CO2 and CO bind the iron (Fe2+) and compete directly with oxygen",
+              "CO2 competes with oxygen for the Fe2+ site, while CO binds the globin harmlessly",
+              "CO2 binds the globin chain at a site separate from Fe2+, while CO competes with oxygen for the Fe2+ site"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** CO2 binds hemoglobin at a globin site distinct from the iron, so it does not compete with oxygen, whereas CO competes with oxygen for the Fe2+ binding site, making it dangerous.\n\n**Why the other options are wrong:**\n- **(A)** CO binds the iron site, not a globin site away from the iron.\n- **(B)** Both CO2 and CO can bind hemoglobin, just at different sites.\n- **(C)** CO2 does not bind at the iron, so it does not compete with oxygen.\n- **(D)** This reverses the two: CO (not CO2) competes at the iron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-25",
+          "question": {
+            "stem": "A patient's blood test shows an elevated hematocrit caused by overproduction of erythrocytes. Which single term best names this condition, and what is its main danger?",
+            "options": [
+              "Thrombocytopenia — too few platelets cause bleeding",
+              "Hemophilia — missing clotting factors cause bleeding",
+              "Embolism — a dislodged clot blocks a vessel",
+              "Anemia — too few red cells reduce oxygen delivery",
+              "Polycythemia — increased blood viscosity makes it harder for the heart to circulate blood"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Polycythemia is an overproduction of erythrocytes detected by elevated hematocrit; its chief danger is increased blood viscosity, making circulation harder for the heart.\n\n**Why the other options are wrong:**\n- **(A)** Thrombocytopenia refers to too few platelets, not excess red cells.\n- **(B)** Hemophilia is a genetic clotting-factor disorder, unrelated to red cell count.\n- **(C)** Embolism describes a lodged dislodged clot, not red cell overproduction.\n- **(D)** Anemia involves too few red cells or too little hemoglobin, the opposite situation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-26",
+          "question": {
+            "stem": "During hemostasis, a clinician notes that the first durable clotting response in a deep tissue wound was initiated within seconds. Which pathway and trigger best explain this?",
+            "options": [
+              "Vascular spasm, triggered by fibrinogen release",
+              "The extrinsic (tissue factor) pathway, triggered by damage to extravascular tissue cells, completed in seconds",
+              "The intrinsic pathway, triggered by damage to the vessel wall, completed in minutes",
+              "The common pathway, triggered independently of both the intrinsic and extrinsic pathways",
+              "Platelet plug formation, triggered by serotonin binding collagen"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The extrinsic (tissue factor) pathway is the quicker responder, triggered by damaged extravascular tissue cells, and is completed in seconds.\n\n**Why the other options are wrong:**\n- **(A)** Vascular spasm is a muscle contraction, not a clotting pathway, and is triggered by endothelins/nociceptors, not fibrinogen.\n- **(C)** The intrinsic pathway is slower (minutes) and triggered by vessel-wall damage, not matching a seconds-fast response.\n- **(D)** The common pathway is activated by the intrinsic or extrinsic pathways, not independently.\n- **(E)** Platelet plug formation precedes coagulation and is not initiated by serotonin binding collagen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-27",
+          "question": {
+            "stem": "If clotted blood is removed from a blood sample, what remains of the liquid portion?",
+            "options": [
+              "Plasma, which still contains fibrinogen",
+              "Fibrinogen alone",
+              "Interstitial fluid",
+              "Serum, which is plasma lacking its clotting factors",
+              "Whole blood minus the leukocytes"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Once clotting has occurred and the clot is removed, the remaining fluid is serum — plasma minus the consumed clotting factors such as fibrinogen.\n\n**Why the other options are wrong:**\n- **(A)** Plasma still contains fibrinogen; after clotting, fibrinogen has been converted/consumed.\n- **(B)** Fibrinogen is used up during clotting, not what remains.\n- **(C)** Interstitial fluid is the fluid between tissue cells, not a blood fraction.\n- **(E)** Removing the clot does not simply remove leukocytes; it removes clotting factors, yielding serum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-28",
+          "question": {
+            "stem": "During platelet plug formation, platelets release several granule chemicals. Which molecule's primary role is to recruit additional platelets to adhere at the injury site?",
+            "options": [
+              "Adenosine diphosphate (ADP), which helps additional platelets adhere",
+              "Fibrin, which forms the structural mesh",
+              "Endothelin, which triggers vascular spasm",
+              "Heparin, which opposes clotting",
+              "Serotonin, which maintains vasoconstriction"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** ADP released from platelet granules acts as a ligand that helps additional platelets adhere, reinforcing and expanding the platelet plug.\n\n**Why the other options are wrong:**\n- **(B)** Fibrin forms the clot mesh during coagulation, a later step, and is not a granule signalling molecule.\n- **(C)** Endothelin triggers vascular spasm and is released by endothelial cells, not for platelet recruitment.\n- **(D)** Heparin opposes clotting and is released by basophils, not for plug reinforcement.\n- **(E)** Serotonin's main role is maintaining vasoconstriction, not recruiting platelets."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-29",
+          "question": {
+            "stem": "In an adult, where does most hematopoiesis occur, and which two stem cell lineages give rise to the formed elements?",
+            "options": [
+              "In yellow bone marrow; from monocyte and lymphocyte lineages",
+              "In the medullary cavity of long bones; from erythroid and platelet lineages",
+              "In red bone marrow of spongy bone; from myeloid and lymphoid stem cell lineages",
+              "In the thymus and spleen; from granular and agranular lineages",
+              "In the liver; from alpha and beta globulin lineages"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** In adults hematopoiesis is largely restricted to red bone marrow in spongy bone, and all formed elements arise from myeloid and lymphoid stem cell lines.\n\n**Why the other options are wrong:**\n- **(A)** Yellow marrow stores fat and is not the main hematopoietic site; monocyte/lymphocyte are not the two parent lineages.\n- **(B)** The long-bone medullary cavity is a childhood site, not the main adult site, and erythroid/platelet are not the two primary lineages named.\n- **(D)** The thymus and spleen are sites of lymphocyte maturation/storage, not the main site of production.\n- **(E)** The liver is a prenatal site, and globulins are plasma proteins, not stem cell lineages."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-mc-30",
+          "question": {
+            "stem": "A differential count reports a sharp rise in the most abundant leukocyte, a rapid-responding phagocyte with a lobed nucleus. Which cell is this, and roughly what fraction of leukocytes does it normally represent?",
+            "options": [
+              "Eosinophil; 2–4% of leukocytes",
+              "Neutrophil; 50–70% of leukocytes",
+              "Basophil; <1% of leukocytes",
+              "Lymphocyte; 20–30% of leukocytes",
+              "Monocyte; 2–8% of leukocytes"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Neutrophils are the most abundant leukocyte (50–70%), are rapid-responding phagocytes that prefer bacteria, and have a 2–5 lobed nucleus.\n\n**Why the other options are wrong:**\n- **(A)** Eosinophils (2–4%) target parasites and allergy, not the most abundant phagocyte.\n- **(C)** Basophils (<1%) are the rarest leukocyte and release histamine/heparin, not rapid phagocytosis.\n- **(D)** Lymphocytes (20–30%) are adaptive immune cells, not rapid-responding phagocytes.\n- **(E)** Monocytes (2–8%) become macrophages but are not the most abundant leukocyte."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u7-advanced-tf-01",
+          "question": {
+            "stem": "Platelets are whole cells that divide by mitosis to produce more platelets at the site of injury.",
+            "correct": false,
+            "explanation": "Platelets are not cells; they are fragments of the cytoplasm of megakaryocytes, surrounded by a plasma membrane. Because they lack a nucleus, they cannot divide. New platelets are produced when megakaryocytes in the bone marrow release 2000–3000 fragments each."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-02",
+          "question": {
+            "stem": "A lymphocyte and a neutrophil arise from different stem cell lineages, with the lymphocyte derived from a lymphoid stem cell and the neutrophil from a myeloid stem cell.",
+            "correct": true,
+            "explanation": "Lymphocytes are the only formed element that arises from the lymphoid stem cell line. Neutrophils (like other granulocytes, monocytes, erythrocytes, and megakaryocytes) arise from the myeloid stem cell line."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-03",
+          "question": {
+            "stem": "The absence of a nucleus and most organelles in a mature erythrocyte creates more internal space for hemoglobin, enhancing its gas-transport capacity.",
+            "correct": true,
+            "explanation": "Mature RBCs expel their nucleus and most organelles, which frees interior space to pack in hemoglobin molecules (about 300 million per cell). This structural feature directly supports the cell's function of oxygen and carbon dioxide transport."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-04",
+          "question": {
+            "stem": "Serum is blood plasma that still contains all its clotting factors, including fibrinogen.",
+            "correct": false,
+            "explanation": "Serum is plasma WITHOUT its clotting factors. When blood clots, fibrinogen is converted to fibrin, and the fluid wrung out during clot retraction is serum — plasma minus the clotting proteins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-05",
+          "question": {
+            "stem": "The extrinsic (tissue factor) pathway is triggered by damage to cells in the tissues external to the blood vessel and is completed in a matter of seconds.",
+            "correct": true,
+            "explanation": "The extrinsic pathway begins when damaged extravascular cells (extrinsic to the bloodstream) contact blood plasma, initiating the clotting cascade. It is the quicker, more direct pathway, completing in seconds, compared to the intrinsic pathway's minutes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-06",
+          "question": {
+            "stem": "During the formation of the platelet plug, platelets release serotonin, which maintains vasoconstriction, and ADP, which recruits additional platelets to the injury site.",
+            "correct": true,
+            "explanation": "Activated platelets release chemicals from their granules: ADP helps additional platelets adhere and expand the plug, while serotonin maintains vasoconstriction. Prostaglandins also maintain vasoconstriction and activate further clotting chemicals."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-07",
+          "question": {
+            "stem": "A helper T cell is a component of the innate immune system.",
+            "correct": false,
+            "explanation": "Helper T cells (and cytotoxic T cells and plasma cells) are part of the adaptive immune response. Among the listed cell types, the monocyte belongs to the innate immune system. Natural killer cells also contribute to innate immunity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-08",
+          "question": {
+            "stem": "In a centrifuged blood sample, the buffy coat lies between the packed erythrocytes and the plasma and normally makes up less than 1% of the total volume.",
+            "correct": true,
+            "explanation": "After centrifugation, heavy erythrocytes settle on the bottom (~45%), plasma rises to the top (~54%), and the thin buffy coat of leukocytes and platelets sits in between, constituting less than 1% of the sample."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-09",
+          "question": {
+            "stem": "Neutrophils are the most abundant leukocyte and specialize in phagocytosing bacteria, whereas eosinophils are less common and target parasitic worms.",
+            "correct": true,
+            "explanation": "Neutrophils make up 50–70% of leukocytes and are rapid-responding phagocytes with a preference for bacteria. Eosinophils, at only 2–4%, contain granules with antihistamines and toxins effective against parasitic worms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-10",
+          "question": {
+            "stem": "Carbon dioxide binds to the same iron site on hemoglobin as oxygen, so the two gases directly compete for that binding location.",
+            "correct": false,
+            "explanation": "Carbon dioxide binds to a subunit of hemoglobin at a site DIFFERENT from the iron (Fe2+), so it does not compete with oxygen. Carbon monoxide, however, DOES compete with oxygen for the iron binding site, which is why it is deadly."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-11",
+          "question": {
+            "stem": "In a centrifuged blood sample, the buffy coat normally makes up a larger percentage of the total volume than either the plasma or the erythrocyte (hematocrit) layer.",
+            "correct": false,
+            "explanation": "False. The buffy coat (leukocytes and platelets) is the smallest layer, normally less than 1% of blood volume. Plasma makes up roughly 55% and erythrocytes about 45%, so both are far larger than the buffy coat."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-12",
+          "question": {
+            "stem": "A single megakaryocyte releases thousands of platelets, and the megakaryocyte itself remains within the bone marrow rather than entering the circulation.",
+            "correct": true,
+            "explanation": "True. Megakaryocytes stay within bone marrow tissue and each releases about 2000–3000 platelets over its lifespan; the cytoplasmic fragments (platelets) enter circulation while the megakaryocyte remnant is phagocytosed by macrophages."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-13",
+          "question": {
+            "stem": "When carbon dioxide binds to hemoglobin, it occupies the same iron (Fe2+) site that oxygen uses, so it directly competes with oxygen for that binding site.",
+            "correct": false,
+            "explanation": "False. Carbon dioxide binds to the globin portion of hemoglobin at a site different from the iron, so it does not compete with oxygen. It is carbon monoxide that competes with oxygen for the Fe2+ binding site."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-14",
+          "question": {
+            "stem": "Activated platelets release adenosine diphosphate (ADP), which recruits additional platelets to adhere to the injury site and expand the platelet plug.",
+            "correct": true,
+            "explanation": "True. During platelet plug formation, activated platelets release ADP from their granules, which helps additional platelets adhere, along with serotonin and prostaglandins that maintain vasoconstriction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-15",
+          "question": {
+            "stem": "Neutrophils are the most abundant leukocyte and act as rapid-responding phagocytes against bacteria, whereas lymphocytes are the second most abundant and drive the adaptive immune response.",
+            "correct": true,
+            "explanation": "True. Neutrophils make up 50–70% of leukocytes and are rapid phagocytes preferring bacteria, while lymphocytes make up 20–30% and are the primary cells of adaptive immunity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-16",
+          "question": {
+            "stem": "The extrinsic pathway of coagulation is triggered by damage to tissues external to the vessel and is completed in seconds, while the intrinsic pathway is triggered by damage within the vessel wall and takes longer (minutes).",
+            "correct": true,
+            "explanation": "True. The extrinsic (tissue factor) pathway responds quickly, in seconds, to damage of extravascular tissue, whereas the slower intrinsic (contact activation) pathway, triggered by vessel-wall damage, takes minutes; both converge on the common pathway."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-17",
+          "question": {
+            "stem": "The biconcave shape of erythrocytes and their lack of a nucleus both increase the space available for hemoglobin and improve gas exchange efficiency.",
+            "correct": true,
+            "explanation": "True. Lacking a nucleus and most organelles leaves more interior room for hemoglobin, and the biconcave shape increases surface-area-to-volume ratio, both of which enhance gas exchange."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-18",
+          "question": {
+            "stem": "In addition to destroying pathogens and cancerous cells, leukocytes clean up extracellular debris and release signals that enhance tissue healing and repair.",
+            "correct": true,
+            "explanation": "True. Leukocytes defend against pathogens and potentially cancerous cells, but they also clean up extracellular debris and provide immune signalling that enhances healing and repair."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-19",
+          "question": {
+            "stem": "All leukocytes arise from the lymphoid stem cell line, while erythrocytes and platelets arise from the myeloid line.",
+            "correct": false,
+            "explanation": "False. Only lymphocytes arise from the lymphoid stem cell line. The other leukocytes (neutrophils, eosinophils, basophils, monocytes) arise from myeloid stem cells, as do erythrocytes and platelets (via megakaryocytes)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-20",
+          "question": {
+            "stem": "Serum is blood plasma that has had its clotting factors (including fibrinogen) removed, whereas plasma still contains these clotting proteins.",
+            "correct": true,
+            "explanation": "True. Serum is what remains after clotting, i.e., plasma without its clotting factors such as fibrinogen; plasma retains the fibrinogen and other clotting proteins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-21",
+          "question": {
+            "stem": "A single megakaryocyte breaks apart into one platelet before being consumed by macrophages.",
+            "correct": false,
+            "explanation": "False. Each megakaryocyte releases roughly 2000–3000 platelets (cytoplasmic fragments) during its lifespan, not just one. After releasing these platelets, the megakaryocyte remnant (mostly its nucleus) is phagocytosed by macrophages."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-22",
+          "question": {
+            "stem": "The biconcave shape of an erythrocyte increases its surface-area-to-volume ratio compared to a sphere of equal diameter, favouring gas exchange.",
+            "correct": true,
+            "explanation": "True. The biconcave disk shape (thin in the centre, plump at the periphery) gives a greater surface area relative to volume than a sphere of similar diameter, which improves the efficiency of oxygen and carbon dioxide diffusion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-23",
+          "question": {
+            "stem": "Blood is more viscous and warmer than pure water largely because of its plasma proteins and formed elements and the friction it generates flowing through vessels.",
+            "correct": true,
+            "explanation": "True. Blood's viscosity (about 5x that of water) is influenced mainly by albumin concentration and the number of erythrocytes, and its temperature (~38 °C) is slightly above core body temperature due to friction and resistance as it flows through vessels."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-24",
+          "question": {
+            "stem": "Carbon dioxide and carbon monoxide both bind hemoglobin at the same site, which is why carbon monoxide reduces oxygen transport.",
+            "correct": false,
+            "explanation": "False. Carbon dioxide binds a globin subunit at a site different from the iron (Fe2+), so it does not compete with oxygen. Carbon monoxide, however, competes with oxygen for the Fe2+ binding site, which is why it is deadly."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-25",
+          "question": {
+            "stem": "If any one of the three steps of hemostasis fails, the result can be hemorrhage.",
+            "correct": true,
+            "explanation": "True. Hemostasis consists of vascular spasm, platelet plug formation, and coagulation. Failure of any one of these steps can lead to hemorrhage, or excessive bleeding."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-26",
+          "question": {
+            "stem": "Neutrophils are more abundant than lymphocytes in normal blood, and both are more abundant than basophils.",
+            "correct": true,
+            "explanation": "True. Neutrophils make up 50–70% of leukocytes and lymphocytes 20–30%, so neutrophils are the most common. Basophils are the least common, at less than 1%, so both neutrophils and lymphocytes exceed basophils in prevalence."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-27",
+          "question": {
+            "stem": "The extrinsic (tissue factor) pathway of coagulation is triggered by damage to tissues outside the vessel and completes more quickly than the intrinsic pathway.",
+            "correct": true,
+            "explanation": "True. The extrinsic pathway is triggered by damage to extravascular cells and completes in seconds, whereas the intrinsic (contact activation) pathway, triggered by damage to the vessel wall, is longer and completes in minutes. Both converge on the common pathway."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-28",
+          "question": {
+            "stem": "In a centrifuged blood sample, plasma makes up the largest proportion, while the buffy coat (leukocytes and platelets) makes up less than 1%.",
+            "correct": true,
+            "explanation": "True. After centrifugation, plasma (~54%) sits on top, erythrocytes (~45%, the hematocrit) settle on the bottom, and the buffy coat of leukocytes and platelets in the middle normally constitutes less than 1% of the sample."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-29",
+          "question": {
+            "stem": "An antigen is a protein secreted by plasma cells that binds to and marks a pathogen for destruction.",
+            "correct": false,
+            "explanation": "False. That describes an antibody (immunoglobulin), which is secreted by plasma cells. An antigen is the chemical structure on a pathogen's surface (or its soluble product, like a toxin) that binds to lymphocyte receptors and triggers the immune response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-tf-30",
+          "question": {
+            "stem": "In adults, hematopoiesis is largely restricted to red bone marrow in sites such as the vertebrae, sternum, and pelvic bones, and all formed elements arise from either myeloid or lymphoid stem cell lineages.",
+            "correct": true,
+            "explanation": "True. In adults, hematopoiesis occurs mainly in red marrow of the cranial and pelvic bones, vertebrae, sternum, and proximal epiphyses of the femur and humerus. Lymphocytes arise from lymphoid stem cells; all other formed elements arise from the myeloid stem cell line."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u7-advanced-fitb-01",
+          "question": {
+            "stem": "Lymphocytes are the only formed element that develops from the ____________, whereas all other leukocytes, erythrocytes, and megakaryocytes arise from the other major lineage.",
+            "answer": "lymphoid stem cell",
+            "accepted_synonyms": [
+              "lymphoid stem cells",
+              "lymphoid stem cell line"
+            ],
+            "explanation": "The slides specify that lymphocytes arise from lymphoid stem cells, while the other formed elements descend from the myeloid stem cell line."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-02",
+          "question": {
+            "stem": "Comprising 50–70% of all leukocytes, the ____________ is the most abundant white blood cell and acts as a rapid-responding phagocyte with a preference for bacteria.",
+            "answer": "neutrophil",
+            "accepted_synonyms": [
+              "neutrophils"
+            ],
+            "explanation": "Neutrophils are the most prevalent leukocyte and are described as rapid-responding phagocytes targeting bacteria."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-03",
+          "question": {
+            "stem": "Because carbon dioxide binds to a subunit of ____________ at a site separate from the iron, its binding does not compete with oxygen, unlike carbon monoxide, which does occupy the Fe²⁺ site.",
+            "answer": "hemoglobin",
+            "accepted_synonyms": [
+              "haemoglobin"
+            ],
+            "explanation": "Hemoglobin binds oxygen at the iron and carbon dioxide at a different site; carbon monoxide competes with oxygen at the iron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-04",
+          "question": {
+            "stem": "A chemical structure on the surface of a pathogen that first binds to a lymphocyte receptor is called an ____________, which is distinct from the soluble protein secreted to target it.",
+            "answer": "antigen",
+            "accepted_synonyms": [
+              "antigens"
+            ],
+            "explanation": "An antigen is the pathogen-associated marker bound by receptors; the antibody is the secreted protein that targets it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-05",
+          "question": {
+            "stem": "Because it is triggered by damaged extravascular cells external to the bloodstream and is completed in a matter of seconds, this clotting route is called the ____________.",
+            "answer": "extrinsic pathway",
+            "accepted_synonyms": [
+              "extrinsic pathway",
+              "tissue factor pathway",
+              "extrinsic"
+            ],
+            "explanation": "The extrinsic (tissue factor) pathway is triggered by damaged extravascular tissue and responds within seconds."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-06",
+          "question": {
+            "stem": "At high altitude, reduced oxygen availability causes the kidneys to release more ____________, increasing erythrocyte production and producing a mild, chronic form of polycythemia.",
+            "answer": "erythropoietin (EPO)",
+            "accepted_synonyms": [
+              "erythropoietin",
+              "EPO"
+            ],
+            "explanation": "EPO is released by the kidneys in response to low oxygen and drives increased red blood cell production at altitude."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-07",
+          "question": {
+            "stem": "After blood is centrifuged, the pale, thin middle layer that contains the leukocytes and platelets and normally makes up less than 1% of the sample is called the ____________.",
+            "answer": "buffy coat",
+            "accepted_synonyms": [
+              "buffy coat",
+              "buffy layer"
+            ],
+            "explanation": "The buffy coat is the thin central layer of leukocytes and platelets, below the plasma and above the erythrocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-08",
+          "question": {
+            "stem": "During clot retraction in the common pathway, contractile proteins pull the fibrin threads together and wring out a fluid called ____________, which is plasma without its clotting factors.",
+            "answer": "serum",
+            "accepted_synonyms": [
+              "serum"
+            ],
+            "explanation": "Serum is blood plasma minus clotting factors, squeezed out of the clot during retraction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-09",
+          "question": {
+            "stem": "Platelets are not whole cells but cytoplasmic fragments released by a large bone-marrow cell called the ____________, which can shed 2000–3000 of them during its lifespan.",
+            "answer": "megakaryocyte",
+            "accepted_synonyms": [
+              "megakaryocytes"
+            ],
+            "explanation": "Megakaryocytes are the myeloid-derived bone marrow cells that fragment to produce platelets."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-10",
+          "question": {
+            "stem": "The biconcave, nucleus-free shape of the ____________ maximizes its surface-area-to-volume ratio and leaves interior space packed with hemoglobin for efficient gas transport.",
+            "answer": "erythrocyte",
+            "accepted_synonyms": [
+              "erythrocytes",
+              "red blood cell",
+              "red blood cells",
+              "RBC",
+              "RBCs"
+            ],
+            "explanation": "The erythrocyte's biconcave, anucleate structure matches its oxygen- and CO₂-transport function."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-11",
+          "question": {
+            "stem": "A leukocyte that comprises 50–70% of all white blood cells and acts as a rapid-responding phagocyte with a preference for bacteria is the ____________.",
+            "answer": "neutrophil",
+            "accepted_synonyms": [
+              "neutrophils"
+            ],
+            "explanation": "Neutrophils are the most abundant leukocyte and are rapid-responding bacterial phagocytes, distinguishing them from the much rarer eosinophils and basophils."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-12",
+          "question": {
+            "stem": "After a blood sample has fully clotted, the straw-coloured fluid that remains—essentially plasma minus its clotting factors—is called ____________.",
+            "answer": "serum",
+            "accepted_synonyms": [],
+            "explanation": "Serum is plasma that has had its clotting factors (like fibrinogen) removed through coagulation, distinguishing it from plasma."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-13",
+          "question": {
+            "stem": "During the second step of hemostasis, activated platelets become spiked and sticky, clump together, and bind to exposed collagen to form a temporary seal known as the ____________.",
+            "answer": "platelet plug",
+            "accepted_synonyms": [
+              "platelet plugs"
+            ],
+            "explanation": "The second step of hemostasis (after vascular spasm) is formation of the platelet plug, which temporarily seals the vessel before coagulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-14",
+          "question": {
+            "stem": "Neutrophils, basophils, and monocytes all arise from the same progenitor cell lineage, called the ____________.",
+            "answer": "myeloid stem cell",
+            "accepted_synonyms": [
+              "myeloid stem cells",
+              "myeloid stem cell line"
+            ],
+            "explanation": "All leukocytes except lymphocytes (which come from lymphoid stem cells) arise from myeloid stem cells, as do erythrocytes and megakaryocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-15",
+          "question": {
+            "stem": "The thin pale layer in centrifuged blood that lies between the packed erythrocytes and the plasma, containing the leukocytes and platelets, is the ____________.",
+            "answer": "buffy coat",
+            "accepted_synonyms": [
+              "buffy coats"
+            ],
+            "explanation": "The buffy coat is the <1% middle layer of centrifuged blood containing leukocytes and platelets, between the heavier erythrocytes and lighter plasma."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-16",
+          "question": {
+            "stem": "When carbon dioxide binds to a subunit of ____________, it attaches at a site different from the iron, so it does not directly compete with oxygen for the same binding location.",
+            "answer": "hemoglobin",
+            "accepted_synonyms": [
+              "haemoglobin"
+            ],
+            "explanation": "Hemoglobin binds O2 at the iron of heme but CO2 at a different site, so the two gases do not directly compete (unlike carbon monoxide, which does compete at the iron)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-17",
+          "question": {
+            "stem": "Platelets are not whole cells but fragments of the cytoplasm of a large bone-marrow cell called a ____________.",
+            "answer": "megakaryocyte",
+            "accepted_synonyms": [
+              "megakaryocytes"
+            ],
+            "explanation": "Platelets are cytoplasmic fragments released from megakaryocytes, each of which produces 2000–3000 platelets."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-18",
+          "question": {
+            "stem": "Because it recognizes cells lacking normal 'self' markers and participates in the innate immune response, the natural killer cell is classified as a type of ____________.",
+            "answer": "lymphocyte",
+            "accepted_synonyms": [
+              "lymphocytes"
+            ],
+            "explanation": "Natural killer cells are a type of lymphocyte that contributes to innate immunity, unlike plasma cells and T cells (adaptive) which are the distractors on slide 35."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-19",
+          "question": {
+            "stem": "The only formed element of blood that arises from the lymphoid stem cell line, and the primary cell of adaptive immunity, is the ____________.",
+            "answer": "lymphocyte",
+            "accepted_synonyms": [
+              "lymphocytes"
+            ],
+            "explanation": "Lymphocytes are the sole formed element derived from lymphoid stem cells; all other leukocytes come from myeloid stem cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-20",
+          "question": {
+            "stem": "The biconcave shape and the loss of a nucleus and most organelles both maximize the internal space available for ____________, the gas-transport protein, within each red blood cell.",
+            "answer": "hemoglobin",
+            "accepted_synonyms": [
+              "haemoglobin"
+            ],
+            "explanation": "The biconcave, anucleate structure of erythrocytes increases interior space for hemoglobin and raises surface area for gas diffusion, matching structure to function."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-21",
+          "question": {
+            "stem": "The oxygen-binding pigment that consists of four globin subunits, each with an iron-containing heme, and whose colour changes with oxygen saturation is ____________.",
+            "answer": "hemoglobin",
+            "accepted_synonyms": [
+              "haemoglobin"
+            ],
+            "explanation": "Hemoglobin is the four-globin protein whose heme iron (Fe2+) binds oxygen; carbon dioxide binds at a separate site on the subunit."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-22",
+          "question": {
+            "stem": "After blood is centrifuged, the thin pale layer located between the packed erythrocytes and the plasma — containing the leukocytes and platelets — is called the ____________.",
+            "answer": "buffy coat",
+            "accepted_synonyms": [
+              "buffy layer",
+              "buffy-coat"
+            ],
+            "explanation": "The buffy coat is the <1% middle layer of centrifuged blood holding the leukocytes and platelets."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-23",
+          "question": {
+            "stem": "Platelets are not whole cells; they are cytoplasmic fragments released by a large, lobed bone-marrow cell called a ____________.",
+            "answer": "megakaryocyte",
+            "accepted_synonyms": [
+              "megakaryocytes"
+            ],
+            "explanation": "Each megakaryocyte releases 2000–3000 platelets as fragments of its cytoplasm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-24",
+          "question": {
+            "stem": "The most abundant leukocyte, comprising 50–70% of the total count and acting as a rapid-responding phagocyte with a preference for bacteria, is the ____________.",
+            "answer": "neutrophil",
+            "accepted_synonyms": [
+              "neutrophils"
+            ],
+            "explanation": "Neutrophils are the most common leukocyte and the first-responding bacterial phagocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-25",
+          "question": {
+            "stem": "A chemical structure on the surface of a pathogen that binds to T or B lymphocyte receptors and triggers an immune response is called a(n) ____________.",
+            "answer": "antigen",
+            "accepted_synonyms": [
+              "antigens"
+            ],
+            "explanation": "An antigen is the pathogen-associated molecule recognized by lymphocyte receptors, distinct from the antibody that binds it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-26",
+          "question": {
+            "stem": "Lymphocytes are the only formed element of blood that arise from the ____________ line rather than the myeloid line.",
+            "answer": "lymphoid stem cell",
+            "accepted_synonyms": [
+              "lymphoid stem cells",
+              "lymphoid stem-cell"
+            ],
+            "explanation": "All leukocytes except lymphocytes arise from myeloid stem cells; lymphocytes derive from the lymphoid stem cell."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-27",
+          "question": {
+            "stem": "Lymphocytes are the only leukocyte that develops from the ____________ line; all other leukocytes, including monocytes and the granular cells, arise from myeloid stem cells.",
+            "answer": "lymphoid stem cell",
+            "accepted_synonyms": [
+              "lymphoid stem cells",
+              "lymphoid stem cell line",
+              "lymphoid line"
+            ],
+            "explanation": "The slides specify that lymphocytes arise from lymphoid stem cells, while all other leukocytes come from the myeloid lineage—the two main lineages produced during hematopoiesis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-28",
+          "question": {
+            "stem": "The biconcave, organelle-lacking shape of a(n) ____________ maximizes its surface-area-to-volume ratio and leaves more internal space for gas-carrying hemoglobin.",
+            "answer": "erythrocyte",
+            "accepted_synonyms": [
+              "erythrocytes",
+              "red blood cell",
+              "RBC"
+            ],
+            "explanation": "The erythrocyte's biconcave disk shape and lack of organelles suit its gas-transport function."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-29",
+          "question": {
+            "stem": "During the second step of hemostasis, activated platelets become spiked and sticky and bind to exposed collagen fibres, forming a temporary ____________ that seals a small opening in the vessel.",
+            "answer": "platelet plug",
+            "accepted_synonyms": [
+              "platelet-plug",
+              "platelet plugs"
+            ],
+            "explanation": "Platelet plug formation is the second hemostatic step, following vascular spasm and preceding coagulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fitb-30",
+          "question": {
+            "stem": "When an activated B or T cell is cloned, the copies that become dormant and remain ready to respond rapidly upon future re-exposure to the same pathogen are a subtype of ____________.",
+            "answer": "lymphocyte",
+            "accepted_synonyms": [
+              "lymphocytes"
+            ],
+            "explanation": "Memory cells are lymphocytes (B or T cells) that remain dormant after activation, as described on slide 31."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u7-advanced-fr-01",
+          "question": {
+            "prompt": "Explain how structural features of the erythrocyte contribute to its gas-transport function. Name the biconcave disk shape and state the functional advantage it provides (including how its surface-area-to-volume ratio aids gas exchange, and how its flexibility lets the cell pass through narrow capillaries). Name the lack of a nucleus and most organelles and state the functional advantage it provides.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies the biconcave disk shape as a structural feature."
+              },
+              {
+                "points": 1,
+                "criterion": "States the biconcave shape increases surface area relative to volume, improving gas diffusion/exchange."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the lack of a nucleus and most organelles as a structural feature."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the absence of organelles leaves more interior space for hemoglobin."
+              },
+              {
+                "points": 1,
+                "criterion": "States the flexible shape allows erythrocytes to bend/fold (e.g. form rouleaux) to pass through narrow capillaries where exchange occurs."
+              }
+            ],
+            "model_answer": "Erythrocytes are biconcave disks, which gives them a high surface-area-to-volume ratio and thus more surface across which oxygen and carbon dioxide can diffuse. They also lack a nucleus and most organelles, freeing interior space to be packed with hemoglobin for maximal gas carriage. Their flexible biconcave shape also lets them fold in on themselves and stack into rouleaux to squeeze through the narrow capillaries where gas exchange takes place."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fr-02",
+          "question": {
+            "prompt": "Describe the three sequential steps of hemostasis in order. For each step, name it and briefly state what happens. Then state the key difference between the intrinsic and extrinsic clotting pathways, including what triggers each pathway and which of the two is faster.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names vascular spasm as the first step and states the vessel smooth muscle contracts to constrict blood flow."
+              },
+              {
+                "points": 1,
+                "criterion": "Names platelet plug formation as the second step and states platelets become sticky and clump/adhere to exposed collagen."
+              },
+              {
+                "points": 1,
+                "criterion": "Names coagulation/blood clotting as the third step and states fibrin forms a mesh/clot."
+              },
+              {
+                "points": 1,
+                "criterion": "States the extrinsic pathway is triggered by tissue damage (external/extravascular cells)."
+              },
+              {
+                "points": 1,
+                "criterion": "States the intrinsic pathway is triggered by damage to the vessel wall, with factors already present in the bloodstream."
+              },
+              {
+                "points": 1,
+                "criterion": "States the extrinsic pathway is faster (seconds) while the intrinsic is slower (minutes)."
+              }
+            ],
+            "model_answer": "The three steps in order are: (1) vascular spasm, in which the smooth muscle in the vessel wall contracts dramatically to constrict and reduce blood flow; (2) platelet plug formation, in which platelets contact exposed collagen, become spiked and sticky, and clump together to seal the opening; and (3) coagulation, in which a cascade converts fibrinogen to insoluble fibrin strands that mesh and trap cells to form a durable clot. The extrinsic pathway is triggered by damage to surrounding tissues (extravascular cells) and is fast, completing in seconds, whereas the intrinsic pathway is triggered by damage to the vessel wall using factors already present in the bloodstream and is slower, completing in minutes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fr-03",
+          "question": {
+            "prompt": "Compare neutrophils and lymphocytes. For each, state its approximate percentage of total leukocytes and its primary function.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States neutrophils are the most common leukocyte / ~50–70% of leukocytes."
+              },
+              {
+                "points": 1,
+                "criterion": "States neutrophils are rapid-responding phagocytes that primarily target bacteria."
+              },
+              {
+                "points": 1,
+                "criterion": "States lymphocytes make up ~20–30% of leukocytes."
+              },
+              {
+                "points": 1,
+                "criterion": "States lymphocytes are the primary cells of adaptive/specific immunity."
+              }
+            ],
+            "model_answer": "Neutrophils are the most common leukocyte, comprising roughly 50–70% of the total leukocyte count, and they function as rapid-responding phagocytes with a preference for bacteria. Lymphocytes are the second most common, making up about 20–30% of leukocytes, and they are the primary cells of the adaptive (specific) immune response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fr-04",
+          "question": {
+            "prompt": "State the main site of hematopoiesis in an adult, and describe the two main stem-cell lineages produced in the bone marrow, giving one example of a formed element derived from each lineage.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States hematopoiesis in adults occurs mainly in the red bone marrow of spongy/cancellous bone (e.g. sternum, vertebrae, pelvis)."
+              },
+              {
+                "points": 1,
+                "criterion": "Names the myeloid stem cell lineage."
+              },
+              {
+                "points": 1,
+                "criterion": "Names the lymphoid stem cell lineage."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct example from each lineage (e.g. erythrocytes/neutrophils/monocytes/platelets from myeloid; lymphocytes from lymphoid)."
+              }
+            ],
+            "model_answer": "In adults, hematopoiesis occurs mainly in the red bone marrow found in spongy (cancellous) bone, such as the sternum, vertebrae, pelvic bones, and proximal epiphyses of the femur and humerus. The two main lineages are the myeloid stem cell line, which produces erythrocytes, platelets (via megakaryocytes), monocytes, and the granular leukocytes such as neutrophils, and the lymphoid stem cell line, which produces lymphocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fr-05",
+          "question": {
+            "prompt": "Leukocytes move differently from erythrocytes. Explain what diapedesis is, define positive chemotaxis, and explain the relationship between the two in bringing leukocytes to a site of infection.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Defines diapedesis as leukocytes leaving the bloodstream and moving through tissue spaces (amoeba-like movement), unlike erythrocytes which stay in vessels."
+              },
+              {
+                "points": 2,
+                "criterion": "Defines positive chemotaxis as movement toward (attraction by) chemical signals released by injured/infected cells."
+              },
+              {
+                "points": 1,
+                "criterion": "Connects the two: chemotaxis directs the diapedesing leukocytes toward the injury/infection site."
+              }
+            ],
+            "model_answer": "Diapedesis is the process by which leukocytes leave the bloodstream and move through the tissue spaces, continuously extending their plasma membranes in an amoeba-like fashion; this contrasts with erythrocytes, which normally remain within the blood vessels. Positive chemotaxis is movement in response to chemicals — leukocytes are drawn toward chemical signals emitted by injured or infected cells. The two work together: injured or infected cells release chemical signals (a chemical '911 call'), and chemotaxis directs the leukocytes that have exited the vessels by diapedesis to travel toward and accumulate at the site of injury or infection."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fr-06",
+          "question": {
+            "prompt": "A tube of blood is centrifuged and separates into three layers. Name each of the three layers, state what each is composed of, and give the approximate percentage of total blood volume each represents.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names the bottom layer as the erythrocytes (hematocrit/packed cells) and states ~45%."
+              },
+              {
+                "points": 1,
+                "criterion": "States the bottom layer is composed of erythrocytes (red blood cells)."
+              },
+              {
+                "points": 1,
+                "criterion": "Names the buffy coat and states <1%."
+              },
+              {
+                "points": 1,
+                "criterion": "States the buffy coat is composed of leukocytes and platelets."
+              },
+              {
+                "points": 1,
+                "criterion": "Names the top layer as plasma and states ~54–55%."
+              },
+              {
+                "points": 1,
+                "criterion": "States plasma is composed mostly of water (plus proteins, ions, etc.)."
+              }
+            ],
+            "model_answer": "The bottom layer is the erythrocytes (the hematocrit or packed cell volume), composed of red blood cells, making up about 45% of the sample. The thin middle layer is the buffy coat, composed of the leukocytes and platelets, which is less than 1% of the sample. The top layer is the plasma, composed mostly of water (about 92% water, with proteins, ions, and other solutes), making up about 54–55% of the sample."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fr-07",
+          "question": {
+            "prompt": "Describe the anatomy of a hemoglobin molecule (its subunits and what binds oxygen, including how many oxygen molecules each hemoglobin can carry), state which two respiratory gases it carries, and explain why carbon dioxide binding does not compete with oxygen binding (referring to where CO2 binds) whereas carbon monoxide does (referring to where CO binds).",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States hemoglobin has four globin chains, each with a heme group containing an iron (Fe2+) ion."
+              },
+              {
+                "points": 1,
+                "criterion": "States each iron binds one oxygen, so each hemoglobin carries up to four oxygen molecules."
+              },
+              {
+                "points": 1,
+                "criterion": "States hemoglobin carries both oxygen and carbon dioxide."
+              },
+              {
+                "points": 1,
+                "criterion": "States CO2 binds at a different site (on the globin, not the iron), so it does not compete with oxygen."
+              },
+              {
+                "points": 1,
+                "criterion": "States carbon monoxide competes with oxygen for the iron (Fe2+) binding site."
+              }
+            ],
+            "model_answer": "Hemoglobin consists of four folded globin protein chains, each bound to a heme pigment that contains an iron ion (Fe2+). Each iron ion binds one oxygen molecule, so one hemoglobin can carry up to four oxygen molecules. Hemoglobin transports both oxygen and carbon dioxide. Carbon dioxide binds to a site on the globin portion, which is different from the iron site, so it does not compete with oxygen. Carbon monoxide, however, binds to the same Fe2+ iron site as oxygen and therefore competes directly with it, which is why it is dangerous."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fr-08",
+          "question": {
+            "prompt": "After a blood clot is removed from a blood sample, the remaining fluid is serum, not plasma. Define plasma and define serum, and explain the single compositional difference between them.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines plasma as the liquid extracellular matrix of blood (mostly water with proteins, ions, etc.)."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines serum as the fluid remaining after blood has clotted / after clotting factors are removed."
+              },
+              {
+                "points": 2,
+                "criterion": "States the difference: serum is plasma without its clotting factors (e.g. fibrinogen)."
+              }
+            ],
+            "model_answer": "Plasma is the liquid extracellular matrix of blood — about 92% water with dissolved proteins, ions, nutrients, gases, and wastes — that suspends the formed elements. Serum is the fluid that remains after blood has clotted (it is wrung out of the clot during clot retraction). The key difference is that serum is essentially plasma that lacks its clotting factors, such as fibrinogen, because these were consumed in forming the clot."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fr-09",
+          "question": {
+            "prompt": "Explain how platelets are produced, including the cell they come from and its lineage, and describe two ways platelets function in response to a vessel injury.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States platelets are fragments of the cytoplasm of megakaryocytes (surrounded by plasma membrane)."
+              },
+              {
+                "points": 1,
+                "criterion": "States megakaryocytes derive from myeloid stem cells / reside in red bone marrow."
+              },
+              {
+                "points": 1,
+                "criterion": "States platelets help stop bleeding / participate in hemostasis by forming a platelet plug."
+              },
+              {
+                "points": 1,
+                "criterion": "States activated platelets release chemicals (e.g. ADP, serotonin, prostaglandins) that reinforce the plug / maintain vasoconstriction."
+              },
+              {
+                "points": 1,
+                "criterion": "States platelets release growth factors that signal for tissue healing and repair."
+              }
+            ],
+            "model_answer": "Platelets are not whole cells but fragments of the cytoplasm of megakaryocytes, each enclosed by a bit of plasma membrane. Megakaryocytes derive from myeloid stem cells and remain in the red bone marrow, where each releases 2000–3000 platelets. When a vessel is injured, platelets become activated, turn sticky and spiked, and clump together to form a platelet plug that helps stop bleeding (hemostasis). As they aggregate they release chemicals such as ADP (to recruit more platelets), serotonin, and prostaglandins (to maintain vasoconstriction). Platelets also secrete growth factors that signal for tissue healing and repair."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u7-advanced-fr-10",
+          "question": {
+            "prompt": "Leukocytes are classified as granular or agranular based on their appearance under stain. State the basis of this classification, name the three granular leukocytes, and name the two agranular leukocytes.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States the classification is based on the presence/visibility of cytoplasmic granules under stain."
+              },
+              {
+                "points": 1,
+                "criterion": "Names all three granular leukocytes: neutrophils, eosinophils, basophils."
+              },
+              {
+                "points": 1,
+                "criterion": "Names monocytes as one agranular leukocyte."
+              },
+              {
+                "points": 1,
+                "criterion": "Names lymphocytes as the other agranular leukocyte."
+              }
+            ],
+            "model_answer": "Leukocytes are classified as granular or agranular based on whether their cytoplasm contains abundant, highly visible granules when stained (agranular cells have far fewer, less obvious granules). The three granular leukocytes are neutrophils, eosinophils, and basophils. The two agranular leukocytes are monocytes (which mature into macrophages and dendritic cells) and lymphocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    }
+  }
+}

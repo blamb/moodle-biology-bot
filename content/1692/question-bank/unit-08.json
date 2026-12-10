@@ -1,0 +1,3015 @@
+{
+  "unit_no": 8,
+  "generated_at": "2026-12-10T17:55:39.229Z",
+  "levels": {
+    "basic": {
+      "mc": [
+        {
+          "id": "u8-basic-mc-01",
+          "question": {
+            "stem": "Which of the following correctly lists the three timing phases of the immune response in order?",
+            "options": [
+              "Innate immune response → adaptive immune response → barrier defenses",
+              "Adaptive immune response → innate immune response → barrier defenses",
+              "Barrier defenses → innate immune response → adaptive immune response",
+              "Barrier defenses → adaptive immune response → innate immune response",
+              "Innate immune response → barrier defenses → adaptive immune response"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Barrier defenses act instantaneously, the innate response is rapid but nonspecific, and the adaptive response is slower but highly specific — in that temporal order.\n\n**Why the other options are wrong:**\n- **(A)** Barrier defenses are instantaneous and come first, not last.\n- **(B)** This reverses the correct order entirely; adaptive is the last phase, not the first.\n- **(D)** The adaptive response is slower and comes last, not before the innate response.\n- **(E)** Barrier defenses are instantaneous and come before the innate response, not after."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-02",
+          "question": {
+            "stem": "Where do B lymphocytes complete nearly all of their maturation?",
+            "options": [
+              "Red bone marrow",
+              "Lymph nodes",
+              "Thymus gland",
+              "Spleen",
+              "Tonsils"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** B cells undergo nearly all of their development and maturation in the red bone marrow, a primary lymphoid organ.\n\n**Why the other options are wrong:**\n- **(B)** Lymph nodes are secondary lymphoid organs for immune responses, not B cell maturation.\n- **(C)** The thymus is where T cells, not B cells, mature.\n- **(D)** The spleen is a secondary lymphoid organ where lymphocytes mount responses, not mature.\n- **(E)** Tonsils are secondary lymphoid nodules, not sites of lymphocyte maturation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-03",
+          "question": {
+            "stem": "Which of the following immune cells is NOT a phagocyte?",
+            "options": [
+              "Neutrophil",
+              "Dendritic cell",
+              "Natural killer cell",
+              "Monocyte-derived macrophage",
+              "Macrophage"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Natural killer cells are cytotoxic lymphocytes that release cytotoxic enzymes; they are non-phagocytic.\n\n**Why the other options are wrong:**\n- **(A)** Neutrophils are phagocytic cells and the primary pathogen-killing cell of inflammation.\n- **(B)** Dendritic cells are phagocytic cells that also act as antigen-presenting cells.\n- **(D)** Macrophages derived from monocytes are phagocytes.\n- **(E)** Macrophages are major phagocytes that engulf and destroy pathogens."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-04",
+          "question": {
+            "stem": "Which of the following is a defining characteristic of the adaptive immune system?",
+            "options": [
+              "It is rapid but cannot change its response to specific pathogens",
+              "It is highly specific and generates immunological memory",
+              "It acts instantaneously as a physical barrier",
+              "It works only through phagocytosis by neutrophils",
+              "It relies entirely on skin and mucous membranes"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The adaptive immune response is highly specific for individual antigens and produces memory cells that allow a faster, stronger secondary response.\n\n**Why the other options are wrong:**\n- **(A)** Being rapid but unable to change its response describes the innate immune system.\n- **(C)** Instantaneous physical barriers describe barrier defenses of the innate system.\n- **(D)** Phagocytosis by neutrophils is part of the innate response, not the specific adaptive response.\n- **(E)** Skin and mucous membranes are innate barrier defenses, not adaptive immunity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-05",
+          "question": {
+            "stem": "A patient has type O− blood. Which statement about transfusing their red blood cells is correct?",
+            "options": [
+              "They can receive any ABO/Rh blood type safely",
+              "They are the universal donor for red blood cells",
+              "They are the universal recipient for red blood cells",
+              "Their erythrocytes carry both A and B antigens",
+              "Their erythrocytes carry the Rh D antigen"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Type O− erythrocytes lack A, B, and Rh D antigens, so they will not provoke anti-A, anti-B, or anti-D antibodies in any recipient, making them the universal donor.\n\n**Why the other options are wrong:**\n- **(A)** The universal recipient is AB+, not O−.\n- **(C)** The universal recipient is AB+, not O−.\n- **(D)** Type O erythrocytes lack both A and B antigens.\n- **(E)** Rh-negative blood lacks the Rh D antigen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-06",
+          "question": {
+            "stem": "Compared to the primary immune response, the secondary immune response is:",
+            "options": [
+              "Identical in speed but produces less antibody",
+              "Delayed by several days and weaker",
+              "Slower and produces less antibody",
+              "Slower but produces more antibody",
+              "Faster and produces more antibody"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Because memory cells are already present, the secondary response has no time delay and produces larger amounts of antibody than the primary response.\n\n**Why the other options are wrong:**\n- **(A)** The secondary response is faster, and produces more antibody.\n- **(B)** The delay of several days characterizes the primary response, not the secondary.\n- **(C)** The secondary response is faster and produces more, not less, antibody.\n- **(D)** The secondary response is faster, not slower, than the primary."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-07",
+          "question": {
+            "stem": "What is the term for the clumping together of whole cells caused by antibodies binding to surface antigens?",
+            "options": [
+              "Hemolysis",
+              "Opsonization",
+              "Agglutination",
+              "Apoptosis",
+              "Neutralization"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Agglutination is the clumping of whole cells when antibodies with multiple binding sites link them together.\n\n**Why the other options are wrong:**\n- **(A)** Hemolysis is the breakdown of red blood cells and release of hemoglobin.\n- **(B)** Opsonization refers to tagging antigens to enhance phagocytosis, not clumping cells.\n- **(D)** Apoptosis is programmed cell death, not antibody-mediated clumping.\n- **(E)** Neutralization refers to antibodies covering dangerous parts of pathogens or toxins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-08",
+          "question": {
+            "stem": "Which tonsil is located at the back of the throat and is referred to as the adenoid when swollen?",
+            "options": [
+              "Pharyngeal tonsil",
+              "Thymic tonsil",
+              "Lingual tonsil",
+              "Splenic tonsil",
+              "Palatine tonsil"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The pharyngeal tonsil is located at the back of the throat and is called the adenoid when it becomes swollen.\n\n**Why the other options are wrong:**\n- **(B)** 'Thymic tonsil' is not a real structure.\n- **(C)** The lingual tonsil is located at the base of the tongue.\n- **(D)** 'Splenic tonsil' is not a real structure.\n- **(E)** The palatine tonsils are located on either side of the throat, not at the back."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-09",
+          "question": {
+            "stem": "Which antibody class is the first responder, produced quickly and able to activate the complement system?",
+            "options": [
+              "IgG",
+              "IgM",
+              "IgA",
+              "IgE",
+              "IgD"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** IgM is the first responder produced quickly during an infection and can activate the complement system.\n\n**Why the other options are wrong:**\n- **(A)** IgG is the most common type but is produced more slowly initially and dominates the secondary response.\n- **(C)** IgA is found in body secretions like tears, mucus, and saliva.\n- **(D)** IgE attaches to basophils and mast cells and triggers histamine release in allergies.\n- **(E)** IgD is attached to B cells and helps activate naïve B cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-10",
+          "question": {
+            "stem": "A T cell receptor is described as a dimer with an inner constant region and an outer variable region. What does the variable region determine?",
+            "options": [
+              "The amount of histamine the cell releases",
+              "Whether the cell presents MHC I or MHC II",
+              "The rate at which the T cell divides",
+              "Which specific antigen the T cell can recognize",
+              "Whether the T cell is phagocytic"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Each T cell has a different variable region, which determines the single specific antigen that cell can recognize.\n\n**Why the other options are wrong:**\n- **(A)** Histamine is released by mast cells and basophils, not determined by the T cell receptor.\n- **(B)** MHC class markers are displayed by other cells, not determined by the T cell receptor's variable region.\n- **(C)** The variable region determines antigen specificity, not division rate.\n- **(E)** T cells are not phagocytic; the variable region does not confer phagocytosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-11",
+          "question": {
+            "stem": "Which group of immune cells functions as phagocytes AND can act as antigen-presenting cells bearing MHC II proteins?",
+            "options": [
+              "Natural killer cells",
+              "Cytotoxic T cells",
+              "Mast cells",
+              "Plasma cells",
+              "Macrophages and dendritic cells"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Macrophages and dendritic cells both engulf pathogens by phagocytosis and, as professional antigen-presenting cells, display antigen on MHC II proteins to activate helper T cells.\n\n**Why the other options are wrong:**\n- **(A)** Natural killer cells release cytotoxic granules but are non-phagocytic.\n- **(B)** Cytotoxic T cells kill infected cells but do not phagocytose or carry MHC II.\n- **(C)** Mast cells release histamine during inflammation and are not phagocytic APCs.\n- **(D)** Plasma cells secrete antibodies and are not phagocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-12",
+          "question": {
+            "stem": "During the inflammatory response, histamine-induced vasodilation of local capillaries is directly responsible for which two cardinal signs of inflammation?",
+            "options": [
+              "Swelling and loss of function",
+              "Heat and redness",
+              "Redness and pain",
+              "Swelling and heat",
+              "Pain and swelling"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Vasodilation increases blood flow to the area, producing the heat (from increased metabolism/friction of flow) and redness (from the greater volume of blood) of inflamed tissue.\n\n**Why the other options are wrong:**\n- **(A)** Swelling results from increased vascular permeability, not vasodilation alone.\n- **(C)** Redness fits vasodilation but pain does not.\n- **(D)** Heat fits vasodilation but swelling is caused by increased vascular permeability.\n- **(E)** Pain and swelling arise from other mechanisms, not primarily from vasodilation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-13",
+          "question": {
+            "stem": "According to the lecture, the body can develop as many as 10^11 different B and T cells, each bearing a unique surface receptor. What key benefit of the adaptive immune response does this diversity provide?",
+            "options": [
+              "Specificity — the ability to recognize nearly any individual antigen",
+              "Rapid, nonspecific killing of all pathogens",
+              "Instantaneous barrier protection",
+              "Production of interferons by infected cells",
+              "Prevention of agglutination during transfusion"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Because each lymphocyte's receptor recognizes only a single antigen, this vast repertoire gives the adaptive response its hallmark specificity, allowing it to respond to nearly any pathogen.\n\n**Why the other options are wrong:**\n- **(B)** Rapid nonspecific killing describes the innate response, not adaptive specificity.\n- **(C)** Barrier defenses are physical and instantaneous, unrelated to lymphocyte diversity.\n- **(D)** Interferon production is an innate antiviral function.\n- **(E)** Preventing agglutination is not a function of lymphocyte receptor diversity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-14",
+          "question": {
+            "stem": "Which statement correctly describes the cause of the immunodeficiency produced by HIV?",
+            "options": [
+              "It destroys CD4+ helper T cells, crippling both cell-mediated and humoral responses",
+              "It only affects cytotoxic T cells, leaving antibody responses intact",
+              "It is caused by a build-up of self-antibodies attacking the body",
+              "It is inherited from a gene mutation affecting complement proteins",
+              "It results from the absence of barrier defenses in the skin"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** HIV uses CD4 to enter and destroy helper T cells; because helper T cells activate both cytotoxic T cells and B cells, their loss compromises the entire adaptive immune system (AIDS).\n\n**Why the other options are wrong:**\n- **(B)** HIV cripples helper T cells, which impairs humoral responses too.\n- **(C)** Self-antibodies attacking the body describes autoimmunity, not HIV.\n- **(D)** HIV is an acquired, not inherited, immunodeficiency.\n- **(E)** HIV does not act by removing skin barrier defenses."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-15",
+          "question": {
+            "stem": "Compared with a primary immune response, a secondary immune response to the same pathogen is:",
+            "options": [
+              "Slower and produces less antibody",
+              "Slower but produces more antibody",
+              "Faster and produces a larger amount of antibody",
+              "Faster but produces less antibody",
+              "Identical in speed but produces fewer memory cells"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Memory cells formed during the primary response respond immediately on re-exposure, so the secondary response is both faster and produces a much larger amount of antibody.\n\n**Why the other options are wrong:**\n- **(A)** The secondary response is faster, not slower, and makes more antibody.\n- **(B)** It is faster, not slower.\n- **(D)** It produces more antibody, not less.\n- **(E)** The secondary response is faster, not identical in speed."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-16",
+          "question": {
+            "stem": "Which antibody class is the first responder produced quickly during infection and also targets the A and B markers of the ABO blood group, but cannot cross the placenta?",
+            "options": [
+              "IgA",
+              "IgG",
+              "IgE",
+              "IgM",
+              "IgD"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** IgM is produced quickly as the first responder, activates complement, targets ABO blood type markers, and does not cross the placenta.\n\n**Why the other options are wrong:**\n- **(A)** IgA is found in secretions like tears, mucus, and saliva.\n- **(B)** IgG is the most common type, crosses the placenta, and reacts to Rh factor.\n- **(C)** IgE attaches to mast cells and triggers histamine release in allergies.\n- **(E)** IgD is attached to B cells and helps activate naïve B cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-17",
+          "question": {
+            "stem": "Based on antibody structure, which statement about the two types of polypeptide chains in an antibody is correct?",
+            "options": [
+              "The heavy chains are shorter than the light chains",
+              "An antibody has four heavy chains and no light chains",
+              "Antibodies are composed entirely of a single chain type",
+              "An antibody has one heavy chain and three light chains",
+              "An antibody has two heavy chains and two light chains"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** A generic antibody is a glycoprotein made of two longer heavy chains and two shorter light chains, forming its Y-shaped structure.\n\n**Why the other options are wrong:**\n- **(A)** Heavy chains are the longer chains, not shorter.\n- **(B)** Antibodies do have light chains; they are not four heavy chains alone.\n- **(C)** Antibodies contain two distinct chain types, not a single type.\n- **(D)** An antibody has two of each chain type, not one and three."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-18",
+          "question": {
+            "stem": "Where do T lymphocytes complete their maturation before entering a secondary lymphoid organ?",
+            "options": [
+              "Spleen",
+              "Lymph node",
+              "Red bone marrow",
+              "Thymus gland",
+              "Tonsils"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Immature T cells are produced in the red bone marrow but travel to the thymus gland, a primary lymphoid organ, where they mature.\n\n**Why the other options are wrong:**\n- **(A)** The spleen is a secondary lymphoid organ, not a site of T cell maturation.\n- **(B)** Lymph nodes are secondary organs where mature lymphocytes mount responses, not mature.\n- **(C)** The red bone marrow produces T cells and matures B cells, but T cells mature in the thymus.\n- **(E)** Tonsils are secondary lymphoid nodules, not maturation sites."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-19",
+          "question": {
+            "stem": "Which term is correctly matched with its definition as used in this unit?",
+            "options": [
+              "Hemolysis — the formation of memory cells after infection",
+              "Agglutination — the clumping together of cells by antibodies binding multiple sites",
+              "Opsonization — the direct killing of a pathogen by antibodies",
+              "Apoptosis — the leakage of fluid into tissues causing swelling",
+              "Anaphylaxis — the maturation of T cells in the thymus"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Agglutination is the clumping of whole cells caused by antibodies with two or more binding sites linking multiple cells together.\n\n**Why the other options are wrong:**\n- **(A)** Hemolysis is the breakdown of red blood cells, not memory cell formation.\n- **(C)** Opsonization is the enhancement of phagocytosis, not direct killing by antibodies.\n- **(D)** Apoptosis is programmed cell death, not fluid leakage (that is edema).\n- **(E)** Anaphylaxis is a whole-body allergic reaction, not T cell maturation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-20",
+          "question": {
+            "stem": "A newborn receives protective antibodies from its mother through the placenta and breast milk. This is an example of which type of immunity?",
+            "options": [
+              "Naturally acquired active immunity",
+              "Artificially acquired passive immunity",
+              "Naturally acquired passive immunity",
+              "Artificially acquired active immunity",
+              "Inherited active immunity"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Transfer of pre-formed antibodies from mother to baby through the placenta or breast milk is passive (no memory cells made by the baby) and naturally acquired.\n\n**Why the other options are wrong:**\n- **(A)** Naturally acquired active immunity comes from the baby fighting its own infection.\n- **(B)** Artificially acquired passive immunity involves medical antibody injections, not breast milk.\n- **(D)** Artificially acquired active immunity comes from vaccines, which trigger the baby's own response.\n- **(E)** There is no category called inherited active immunity in this scheme."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-21",
+          "question": {
+            "stem": "Which of the following is a primary function of the lymphatic system?",
+            "options": [
+              "Producing digestive enzymes for the small intestine",
+              "Generating action potentials along motor neurons",
+              "Pumping oxygenated blood to the body tissues",
+              "Draining excess interstitial fluid and returning it to the bloodstream",
+              "Secreting hormones that regulate metabolism"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** A major function of the lymphatic system is to drain excess interstitial fluid (about 3 L per day) and empty it back into the bloodstream via vessels, trunks, and ducts.\n\n**Why the other options are wrong:**\n- **(A)** Digestive enzymes are made by the pancreas and intestinal glands, not lymphatic vessels.\n- **(B)** Action potentials are generated by neurons, not the lymphatic system.\n- **(C)** The heart, not the lymphatic system, pumps oxygenated blood.\n- **(E)** Hormone secretion is the job of endocrine glands, not lymphatic vessels."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-22",
+          "question": {
+            "stem": "During the innate immune response, what is the role of the complement protein function called opsonization?",
+            "options": [
+              "Lowering body temperature to slow microbial growth",
+              "Directly denaturing the DNA of a pathogen",
+              "Blocking histamine release from mast cells",
+              "Labeling pathogens so phagocytes are more likely to engulf them",
+              "Producing antibodies against a specific antigen"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Opsonization is the complement-mediated labeling of pathogens that enhances the likelihood that phagocytic cells will engulf them.\n\n**Why the other options are wrong:**\n- **(A)** Fever raises body temperature; complement does not lower it.\n- **(B)** Complement damages the plasma membrane via membrane attack complexes, not pathogen DNA.\n- **(C)** Complement proteins actually intensify inflammation rather than block histamine.\n- **(E)** Antibody production is a function of plasma cells, not complement opsonization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-23",
+          "question": {
+            "stem": "Which antibody class is the first responder that is produced quickly, activates the complement system, and targets ABO blood type markers but does not cross the placenta?",
+            "options": [
+              "IgG",
+              "IgE",
+              "IgM",
+              "IgA",
+              "IgD"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** IgM is the first responder produced quickly, activates complement, targets ABO markers, and does not cross the placenta.\n\n**Why the other options are wrong:**\n- **(A)** IgG is the most common antibody, is produced more slowly, and can cross the placenta.\n- **(B)** IgE attaches to mast cells and basophils, triggering histamine release in allergies.\n- **(D)** IgA is found in secretions like tears, mucus, and saliva.\n- **(E)** IgD is attached to B cells and helps activate naïve B cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-24",
+          "question": {
+            "stem": "Which of the following is a defining characteristic of the adaptive immune response?",
+            "options": [
+              "It is highly specific for particular antigens and generates immunological memory",
+              "It acts instantaneously as a physical barrier at the skin",
+              "It consists only of phagocytic cells of the innate system",
+              "It is unable to distinguish one antigen from another",
+              "It responds identically to every pathogen it encounters"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The adaptive immune response is highly specific for antigens and produces memory cells that enable a faster, stronger secondary response.\n\n**Why the other options are wrong:**\n- **(B)** Instantaneous barrier defense is a feature of the innate, not adaptive, system.\n- **(C)** The adaptive response is primarily controlled by lymphocytes, not only phagocytes.\n- **(D)** The ability to distinguish antigens is the great strength of adaptive immunity, not a limitation.\n- **(E)** Responding identically to every pathogen describes the nonspecific innate response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-25",
+          "question": {
+            "stem": "A patient with type O− blood is considered the universal donor primarily because their erythrocytes:",
+            "options": [
+              "Carry only the A antigen",
+              "Produce no anti-A or anti-B antibodies in the plasma",
+              "Carry the Rh D antigen but lack A and B antigens",
+              "Carry both A and B antigens but no Rh antigen",
+              "Carry no A, B, or Rh D antigens on their surface"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Type O− erythrocytes display neither A, B, nor Rh D antigens, so a recipient's anti-A, anti-B, or anti-D antibodies find no surface antigens to attack.\n\n**Why the other options are wrong:**\n- **(A)** Type O cells lack the A antigen.\n- **(B)** Universal donor status depends on the donor's cell antigens, not the donor's plasma antibodies.\n- **(C)** The negative designation means the Rh D antigen is absent, not present.\n- **(D)** Type O cells carry neither A nor B antigens, and O− lacks Rh D as well."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-26",
+          "question": {
+            "stem": "In this unit, the term 'agglutination' refers to which process?",
+            "options": [
+              "The engulfing and digestion of a pathogen by a phagocyte",
+              "The programmed cell death induced in an infected cell",
+              "The leakage of fluid into the interstitial space",
+              "The clumping together of cells caused by antibodies binding to them",
+              "The breakdown of red blood cells releasing hemoglobin"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Agglutination is the clumping of whole cells caused when antibodies, having two or more binding sites, link them together.\n\n**Why the other options are wrong:**\n- **(A)** Engulfing and digesting a pathogen is phagocytosis.\n- **(B)** Programmed cell death is apoptosis.\n- **(C)** Leakage of fluid into the interstitial space produces edema.\n- **(E)** Breakdown of red blood cells releasing hemoglobin is hemolysis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-27",
+          "question": {
+            "stem": "When a naïve B or T cell receptor first recognizes its matching antigen, the process that selects that cell for proliferation is called:",
+            "options": [
+              "Hemolysis",
+              "Sensitization",
+              "Opsonization",
+              "Neutralization",
+              "Clonal selection"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Clonal selection is the receptor-mediated selection of the lymphocyte whose receptor matches the antigen, leading to its proliferation (clonal expansion).\n\n**Why the other options are wrong:**\n- **(A)** Hemolysis is the breakdown of red blood cells.\n- **(B)** Sensitization is the first exposure of an Rh− individual to the Rh antigen.\n- **(C)** Opsonization is the labeling of pathogens to enhance phagocytosis.\n- **(D)** Neutralization is antibodies covering up dangerous parts of a pathogen or toxin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-28",
+          "question": {
+            "stem": "During the inflammatory response, histamine released from mast cells causes vasodilation, which directly produces which two of the four characteristics of inflammation?",
+            "options": [
+              "Redness and swelling",
+              "Heat and redness",
+              "Pain and swelling",
+              "Heat and pain",
+              "Swelling and pain"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Vasodilation increases local blood flow, which is responsible for the heat and redness of inflamed tissue.\n\n**Why the other options are wrong:**\n- **(A)** Swelling is due to increased permeability rather than increased blood flow.\n- **(C)** Swelling is caused by fluid leakage into the interstitial space, not vasodilation.\n- **(D)** Pain is not the characteristic directly produced by vasodilation increasing blood flow.\n- **(E)** Swelling results from increased vascular permeability, not vasodilation alone."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-29",
+          "question": {
+            "stem": "Which group of cells listed below are all phagocytes of the immune system?",
+            "options": [
+              "Macrophages, dendritic cells, and neutrophils",
+              "Mast cells, plasma cells, and erythrocytes",
+              "Plasma cells, B cells, and natural killer cells",
+              "Helper T cells, cytotoxic T cells, and memory B cells",
+              "Natural killer cells, cytotoxic T cells, and plasma cells"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Macrophages, dendritic cells, and neutrophils are the major phagocytes that engulf and digest pathogens using lysosomal enzymes.\n\n**Why the other options are wrong:**\n- **(B)** Mast cells release histamine, plasma cells make antibodies, and erythrocytes carry oxygen.\n- **(C)** Plasma cells secrete antibodies and natural killer cells release cytotoxic granules; neither phagocytoses.\n- **(D)** T cells and memory B cells do not engulf pathogens by phagocytosis.\n- **(E)** Natural killer and cytotoxic T cells kill by inducing apoptosis, and plasma cells secrete antibodies, none being phagocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-mc-30",
+          "question": {
+            "stem": "Which immunoglobulin class is the first responder produced quickly during an infection and targets the A and B markers of the ABO blood group?",
+            "options": [
+              "IgD",
+              "IgA",
+              "IgE",
+              "IgG",
+              "IgM"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** IgM is produced quickly as a first responder, can activate the complement system, and targets ABO blood type markers.\n\n**Why the other options are wrong:**\n- **(A)** IgD is attached to B cell membranes and helps activate naïve B cells.\n- **(B)** IgA is found in body secretions like tears, mucus, and saliva, not acting as the first responder to ABO antigens.\n- **(C)** IgE attaches to basophils and mast cells to trigger histamine release during allergic responses.\n- **(D)** IgG is the most common type, is produced more slowly, crosses the placenta, and reacts to Rh factor rather than ABO markers."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u8-basic-tf-01",
+          "question": {
+            "stem": "IgG is the only antibody class capable of crossing the placenta.",
+            "correct": true,
+            "explanation": "Of the five antibody classes, only IgG can cross the placenta, providing a fetus with naturally acquired passive immunity. IgM, by contrast, targets ABO blood markers but cannot cross the placenta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-02",
+          "question": {
+            "stem": "The three timing phases of the immune response, in order, are the adaptive immune response, the innate immune response, and finally the barrier defenses.",
+            "correct": false,
+            "explanation": "The correct order is barrier defenses (instantaneous), then the innate immune response (rapid but nonspecific), and finally the adaptive immune response (slower but specific). The statement reverses the sequence."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-03",
+          "question": {
+            "stem": "A secondary immune response is faster and produces more antibody than the primary response because of memory cells generated during the first exposure.",
+            "correct": true,
+            "explanation": "Memory B and T cells formed during the primary response allow a secondary response that is both quicker and stronger, often eliminating the pathogen before symptoms appear."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-04",
+          "question": {
+            "stem": "Receiving a vaccine is an example of artificially acquired active immunity.",
+            "correct": true,
+            "explanation": "A vaccine exposes the body to a killed, weakened, or subunit pathogen, prompting the individual to mount their own immune response and form memory cells — this is active immunity, and because it is delivered artificially, it is artificially acquired."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-05",
+          "question": {
+            "stem": "Macrophages, neutrophils, and dendritic cells are all phagocytes of the immune system.",
+            "correct": true,
+            "explanation": "These three cell types engulf and digest pathogens by phagocytosis, making them the major phagocytes of the innate immune response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-06",
+          "question": {
+            "stem": "T lymphocytes complete their maturation in the red bone marrow, the same organ where they are produced.",
+            "correct": false,
+            "explanation": "T cells are produced in the red bone marrow but then travel to the thymus gland to mature. B cells complete nearly all of their development in the bone marrow."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-07",
+          "question": {
+            "stem": "The redness and heat of inflammation are caused by vasodilation that increases local blood flow.",
+            "correct": true,
+            "explanation": "Inflammatory mediators such as histamine dilate local capillaries, increasing blood flow; this greater flow produces the redness and heat associated with inflamed tissue."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-08",
+          "question": {
+            "stem": "An individual with type O- blood is considered the universal recipient and can receive any blood type.",
+            "correct": false,
+            "explanation": "O- is the universal donor, not recipient, because its red cells lack A, B, and Rh D antigens. AB+ is the universal recipient, since that person makes no anti-A, anti-B, or anti-D antibodies."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-09",
+          "question": {
+            "stem": "The swelling (edema) of inflammation results from increased vascular permeability that allows fluid to leak into the interstitial space.",
+            "correct": true,
+            "explanation": "Histamine and some complement proteins increase capillary permeability, allowing fluid, immune cells, and clotting factors to exit the blood and enter the tissue, which produces the swelling of inflammation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-10",
+          "question": {
+            "stem": "CD8 molecules found on cytotoxic T cells bind to MHC class I proteins.",
+            "correct": true,
+            "explanation": "Clusters of differentiation are cell-adhesion molecules on T cells: cytotoxic T cells bear CD8, which binds MHC I, while helper T cells bear CD4, which binds MHC II (both number pairs multiply to 8)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-11",
+          "question": {
+            "stem": "Barrier defenses, such as the skin and mucous membranes, are continuously working to protect against pathogens rather than being triggered as a response to a specific infection.",
+            "correct": true,
+            "explanation": "Barrier defenses are part of the body's most basic defense mechanisms and operate constantly to prevent, destroy, or flush out pathogens; they are not a response to any particular infection."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-12",
+          "question": {
+            "stem": "IgG is the only antibody class that can cross the placenta.",
+            "correct": true,
+            "explanation": "Among the immunoglobulin classes, IgG is the one that can cross the placenta (and reacts to the Rh factor on blood cells); IgM, for example, cannot cross the placenta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-13",
+          "question": {
+            "stem": "Receiving pre-formed antibodies through breast milk is an example of naturally acquired passive immunity.",
+            "correct": true,
+            "explanation": "Passive immunity involves the transfer of pre-formed antibodies rather than producing one's own. Breast milk transfer is natural (not from a medical procedure), making it naturally acquired passive immunity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-14",
+          "question": {
+            "stem": "The redness and heat of inflammation are caused primarily by vasoconstriction of local capillaries.",
+            "correct": false,
+            "explanation": "Redness and heat are caused by vasodilation of local capillaries (driven by histamine and other mediators), which increases blood flow to the area—not vasoconstriction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-15",
+          "question": {
+            "stem": "A major function of the lymphatic system is to drain excess interstitial fluid and return it to the bloodstream.",
+            "correct": true,
+            "explanation": "Of the roughly 20 litres of plasma filtered into tissues daily, about 3 litres drain into the lymphatic system as lymph and are returned to the bloodstream via vessels, trunks, and ducts."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-16",
+          "question": {
+            "stem": "B cells can be initially activated by binding directly to intact pathogens or soluble foreign material in the extracellular fluid.",
+            "correct": true,
+            "explanation": "Unlike T cells, B cells respond to antigens present in extracellular fluids—such as intact bacteria, viruses, or soluble foreign material—by binding them directly, which begins the process of becoming a plasma cell."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-17",
+          "question": {
+            "stem": "Opsonization refers to the process by which antibody or complement binding enhances the likelihood that a phagocyte will engulf a pathogen.",
+            "correct": true,
+            "explanation": "Opsonization is the tagging of pathogens (via antibodies or complement) to enhance phagocytosis—neutralization, agglutination, and precipitation all contribute to this enhancement of engulfment."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-18",
+          "question": {
+            "stem": "Clusters of differentiation (CD) are MHC proteins found on the surface of infected body cells.",
+            "correct": false,
+            "explanation": "Clusters of differentiation (such as CD4 and CD8) are cell-adhesion molecules on T cells that bind to MHC proteins—CD4 binds MHC II and CD8 binds MHC I. They are not themselves MHC proteins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-19",
+          "question": {
+            "stem": "T cells are produced in the red bone marrow but mature in the thymus gland.",
+            "correct": true,
+            "explanation": "Immature T lymphocytes are produced in the red bone marrow but then travel to the thymus gland to mature, whereas B cells undergo nearly all their development in the red bone marrow."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-20",
+          "question": {
+            "stem": "Macrophages, dendritic cells, and neutrophils are all phagocytes that engulf and destroy pathogens.",
+            "correct": true,
+            "explanation": "True. The major phagocytes of the innate immune system are macrophages, dendritic cells, and neutrophils, which engulf pathogens and destroy them using lysosomal enzymes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-21",
+          "question": {
+            "stem": "IgG antibodies can cross the placenta, whereas IgM antibodies cannot.",
+            "correct": true,
+            "explanation": "True. IgG is the most common antibody class and can cross the placenta (reacting to Rh factor), while IgM, the first-responder antibody that targets ABO markers, does not cross the placenta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-22",
+          "question": {
+            "stem": "An individual with type O- blood is considered the universal donor for red blood cell transfusions.",
+            "correct": true,
+            "explanation": "True. Type O erythrocytes display neither A nor B antigens, and Rh- blood lacks the D antigen, so there are no surface antigens to provoke the recipient's anti-A, anti-B, or anti-D antibodies."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-23",
+          "question": {
+            "stem": "The lymphatic system is one of the three parts covered in this unit, alongside the immune system and blood typing.",
+            "correct": true,
+            "explanation": "True. Unit 8 is organized into Part 1: The Lymphatic System, Part 2: The Immune System, and Part 3: Blood Typing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-24",
+          "question": {
+            "stem": "Receiving pre-formed antibodies through an injection or breast milk is an example of active immunity.",
+            "correct": false,
+            "explanation": "False. Receiving pre-formed antibodies made by someone else (or an animal) is passive immunity. Active immunity requires the individual to mount their own immune response and form their own memory cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-25",
+          "question": {
+            "stem": "During inflammation, histamine causes vasodilation, which produces the heat and redness of inflamed tissue.",
+            "correct": true,
+            "explanation": "True. Histamine released from mast cells is a vasodilator that increases local capillary diameter, raising blood flow and causing the characteristic heat and redness of inflammation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-26",
+          "question": {
+            "stem": "Unlike blood in the cardiovascular system, lymph is actively pumped by the heart through the lymphatic vessels.",
+            "correct": false,
+            "explanation": "False. Lymph is NOT pumped by the heart. It is moved by contraction of skeletal muscles and body movements, with one-way valves keeping it flowing toward the heart, similar to veins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-27",
+          "question": {
+            "stem": "B lymphocytes mature in the red bone marrow, whereas T lymphocytes mature in the thymus gland.",
+            "correct": true,
+            "explanation": "True. Both B and T cells originate in the red bone marrow via hematopoiesis; B cells mature there, while immature T cells travel to the thymus gland to mature."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-28",
+          "question": {
+            "stem": "Cytokines released by helper T cells can activate cells of both the humoral and cell-mediated immune responses.",
+            "correct": true,
+            "explanation": "True. As summarized for the adaptive immune response, activated helper T cells secrete cytokines that stimulate B cells (humoral), other T cells (cell-mediated), and even innate immune cells like macrophages."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-29",
+          "question": {
+            "stem": "HIV causes an acquired immunodeficiency by destroying CD4+ helper T cells, which cripples both cell-mediated and humoral immune responses.",
+            "correct": true,
+            "explanation": "True. HIV uses CD4 to enter and destroy helper T cells. Because helper T cells activate both cytotoxic T cells and B cells, their loss compromises the entire adaptive immune system, producing AIDS."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-tf-30",
+          "question": {
+            "stem": "Lysozyme, an enzyme found in saliva, destroys bacteria by digesting their cell walls.",
+            "correct": true,
+            "explanation": "Saliva is rich in lysozyme, an enzyme that destroys bacteria by digesting their cell walls, making it one of the chemical barrier defenses."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u8-basic-fitb-01",
+          "question": {
+            "stem": "In an Rh− mother, exposure to an Rh+ baby's erythrocytes triggers ____________, the production of anti-Rh antibodies that can threaten a subsequent pregnancy.",
+            "answer": "sensitization",
+            "accepted_synonyms": [
+              "sensitisation"
+            ],
+            "explanation": "Sensitization is the process by which an Rh− individual produces anti-Rh antibodies after first exposure to the Rh antigen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-02",
+          "question": {
+            "stem": "The term ____________ refers to interstitial fluid once it has entered the lymphatic system.",
+            "answer": "lymph",
+            "accepted_synonyms": [],
+            "explanation": "Interstitial fluid that enters the lymphatic capillaries is called lymph."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-03",
+          "question": {
+            "stem": "A weakened immune system resulting from a problem with leukocytes or immune signals, which may be inherited or acquired (as in HIV infection), is called an ____________.",
+            "answer": "immunodeficiency",
+            "accepted_synonyms": [
+              "immunodeficiencies",
+              "immune deficiency"
+            ],
+            "explanation": "Slide 52 defines immunodeficiencies as a weakened immune system due to problems with leukocytes or signals, arising from gene mutations (inherited) or other causes such as HIV (acquired)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-04",
+          "question": {
+            "stem": "The process by which a cell such as a macrophage or neutrophil surrounds, engulfs, and internally digests a pathogen is called ____________.",
+            "answer": "phagocytosis",
+            "accepted_synonyms": [],
+            "explanation": "Phagocytosis is the engulfment and internal digestion of pathogens by phagocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-05",
+          "question": {
+            "stem": "During inflammation, increased vascular permeability causes fluid to leak into the interstitial space, producing the swelling known as ____________.",
+            "answer": "edema",
+            "accepted_synonyms": [
+              "oedema"
+            ],
+            "explanation": "Edema is the swelling that results from fluid leaking out of permeable capillaries during inflammation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-06",
+          "question": {
+            "stem": "Immature T lymphocytes produced in the red bone marrow leave and travel to the ____________, where they mature.",
+            "answer": "thymus",
+            "accepted_synonyms": [
+              "thymus gland"
+            ],
+            "explanation": "T cells mature in the thymus gland after originating in the red bone marrow."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-07",
+          "question": {
+            "stem": "On the right side of the body, lymph from the right side of the head, thorax, and right upper limb drains into the right subclavian vein via the ____________.",
+            "answer": "right lymphatic duct",
+            "accepted_synonyms": [
+              "right lymph duct"
+            ],
+            "explanation": "The right lymphatic duct drains the right upper quadrant into the right subclavian vein."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-08",
+          "question": {
+            "stem": "The ____________ cytotoxic, non-phagocytic cell scans body cells' MHC I markers and can also target 'incognito' cells that lack MHC I markers altogether.",
+            "answer": "natural killer cell",
+            "accepted_synonyms": [
+              "natural killer cells",
+              "NK cell",
+              "NK cells"
+            ],
+            "explanation": "Natural killer cells release cytotoxic enzymes and can target cells lacking MHC I markers, unlike cytotoxic T cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-09",
+          "question": {
+            "stem": "A weakened immune system resulting from a problem with leukocytes or immune signals, which may be inherited or acquired (as with HIV), is called an ____________.",
+            "answer": "immunodeficiency",
+            "accepted_synonyms": [
+              "immunodeficiencies",
+              "immune deficiency"
+            ],
+            "explanation": "An immunodeficiency is a weakened immune system; HIV causes an acquired immunodeficiency."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-10",
+          "question": {
+            "stem": "A helper T cell bears the cell-adhesion molecule ____________, which binds specifically to MHC II proteins on antigen-presenting cells.",
+            "answer": "CD4",
+            "accepted_synonyms": [
+              "CD4 molecule"
+            ],
+            "explanation": "CD4 is the cluster of differentiation on helper T cells that binds MHC II proteins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-11",
+          "question": {
+            "stem": "During inflammation, the chemical released by mast cells that causes vasodilation and increased capillary permeability, producing the heat, redness, and swelling of inflamed tissue, is ____________.",
+            "answer": "histamine",
+            "accepted_synonyms": [],
+            "explanation": "Histamine is the mast-cell mediator responsible for the vasodilation and increased vascular permeability underlying the four characteristics of inflammation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-12",
+          "question": {
+            "stem": "The cell adhesion molecule found on helper T cells that binds to MHC class II proteins on antigen-presenting cells is ____________.",
+            "answer": "CD4",
+            "accepted_synonyms": [
+              "CD-4",
+              "CD 4"
+            ],
+            "explanation": "CD4 is the cluster of differentiation on helper T cells, which binds MHC class II (remember 4 × 2 = 8)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-13",
+          "question": {
+            "stem": "The faster, stronger secondary immune response upon re-exposure to a pathogen is possible because the primary response produced long-lived ____________.",
+            "answer": "memory cells",
+            "accepted_synonyms": [
+              "memory cell",
+              "memory B cells",
+              "memory T cells"
+            ],
+            "explanation": "Memory cells (B and T) persist after the primary response and allow the rapid, larger secondary response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-14",
+          "question": {
+            "stem": "The administration of pre-formed antibodies, such as those transferred in breast milk or injected after a rabies exposure, confers ____________.",
+            "answer": "passive immunity",
+            "accepted_synonyms": [
+              "passive immunization"
+            ],
+            "explanation": "Passive immunity results from receiving pre-formed antibodies rather than mounting one's own response; no memory cells are formed."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-15",
+          "question": {
+            "stem": "Once interstitial fluid enters the lymphatic capillaries, it is referred to as ____________.",
+            "answer": "lymph",
+            "accepted_synonyms": [
+              "lymph fluid"
+            ],
+            "explanation": "Lymph is the term for interstitial fluid after it enters the lymphatic system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-16",
+          "question": {
+            "stem": "Immature T lymphocytes leave the red bone marrow and travel to the ____________ to complete their maturation.",
+            "answer": "thymus",
+            "accepted_synonyms": [
+              "thymus gland"
+            ],
+            "explanation": "The thymus is the primary lymphoid organ where T cells mature."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-17",
+          "question": {
+            "stem": "The stronger, faster secondary immune response is possible because the primary exposure to a pathogen produced long-lived ____________ that remain ready to respond upon re-exposure.",
+            "answer": "memory cells",
+            "accepted_synonyms": [
+              "memory cell",
+              "memory B and T cells",
+              "memory B cells and memory T cells"
+            ],
+            "explanation": "Memory cells generated during the primary response allow the faster, larger secondary response upon re-exposure to the same antigen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-18",
+          "question": {
+            "stem": "The engulfing and internal digestion of a pathogen by a macrophage, neutrophil, or dendritic cell is a process called ____________.",
+            "answer": "phagocytosis",
+            "accepted_synonyms": [
+              "phagocytose",
+              "phagocytosing"
+            ],
+            "explanation": "Macrophages, neutrophils, and dendritic cells are the major phagocytes; they surround, engulf, and digest pathogens internally in the process of phagocytosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-19",
+          "question": {
+            "stem": "The enzyme-rich fluid that washes the mouth and teeth and contains lysozyme, which destroys bacteria by digesting their cell walls, is part of the body's ____________.",
+            "answer": "barrier defenses",
+            "accepted_synonyms": [
+              "barrier defences",
+              "barrier defense",
+              "barrier defence"
+            ],
+            "explanation": "Saliva with its lysozyme is a continuously-working barrier defense of the innate immune system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-20",
+          "question": {
+            "stem": "When a naive B or T cell receptor first recognizes its specific antigen, that cell is selected for proliferation in a process called ____________.",
+            "answer": "clonal selection",
+            "accepted_synonyms": [
+              "clonal selection and expansion"
+            ],
+            "explanation": "Clonal selection is the antigen-driven selection of the matching lymphocyte, leading to clonal expansion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-21",
+          "question": {
+            "stem": "A cytotoxic T cell bears the ____________ cell adhesion molecule, which binds specifically to MHC class I proteins presented on the surface of infected or cancerous body cells.",
+            "answer": "CD8",
+            "accepted_synonyms": [
+              "CD-8",
+              "CD 8"
+            ],
+            "explanation": "Cytotoxic T cells carry the CD8 cluster of differentiation, which pairs with MHC class I (1 × 8 = 8)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-22",
+          "question": {
+            "stem": "Immature T lymphocytes are produced in the red bone marrow but then travel to and mature within the ____________ gland.",
+            "answer": "thymus",
+            "accepted_synonyms": [
+              "thymus gland"
+            ],
+            "explanation": "The thymus is the primary lymphoid organ where T cells complete their maturation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-23",
+          "question": {
+            "stem": "The clumping together of erythrocytes caused by antibodies binding to surface antigens on more than one cell is called ____________.",
+            "answer": "agglutination",
+            "accepted_synonyms": [
+              "agglutinate",
+              "agglutinating"
+            ],
+            "explanation": "Agglutination is the antibody-mediated clumping of whole cells, such as incompatible transfused red blood cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-24",
+          "question": {
+            "stem": "During the inflammatory response, histamine and complement proteins increase vascular permeability, causing fluid to leak into the interstitial space and producing the swelling known as ____________.",
+            "answer": "edema",
+            "accepted_synonyms": [
+              "oedema"
+            ],
+            "explanation": "Increased vascular permeability during inflammation causes fluid leakage, resulting in edema (swelling)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-25",
+          "question": {
+            "stem": "The clinically important Rh antigen, designated D, determines whether a person is Rh positive or Rh negative; this erythrocyte marker is collectively called the ____________.",
+            "answer": "Rh factor",
+            "accepted_synonyms": [
+              "Rh",
+              "rhesus factor"
+            ],
+            "explanation": "The Rh factor refers to the Rh (D) antigen on erythrocytes, added to the ABO type (e.g., AB+ or O−)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-26",
+          "question": {
+            "stem": "Because type O− erythrocytes display neither A nor B antigens nor the RhD antigen, a person with this blood type is referred to as the universal donor, whereas transfusing incompatible blood cells causes ____________, the clumping of erythrocytes by antibodies.",
+            "answer": "agglutination",
+            "accepted_synonyms": [
+              "agglutinate",
+              "agglutinating"
+            ],
+            "explanation": "Antibodies binding foreign erythrocyte antigens clump the cells together in agglutination, blocking small vessels."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-27",
+          "question": {
+            "stem": "In the inflammatory response, neutrophils are recruited from the blood by chemotaxis to carry out ____________, the engulfing and internal digestion of pathogens.",
+            "answer": "phagocytosis",
+            "accepted_synonyms": [
+              "phagocytose"
+            ],
+            "explanation": "Neutrophils and macrophages destroy pathogens by phagocytosis during the recruitment-of-phagocytes stage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-28",
+          "question": {
+            "stem": "A weakened immune system resulting from a problem with leukocytes or immune signals — whether inherited from gene mutations or acquired through infection such as HIV — is called an ____________.",
+            "answer": "immunodeficiency",
+            "accepted_synonyms": [
+              "immunodeficiencies",
+              "immune deficiency"
+            ],
+            "explanation": "Immunodeficiencies are weakened immune responses, which may be inherited or acquired (e.g., HIV/AIDS)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-29",
+          "question": {
+            "stem": "The great strength of the ____________ immune response is its specificity, targeting particular pathogens by their antigens and forming immunological memory for faster future responses.",
+            "answer": "adaptive immunity",
+            "accepted_synonyms": [
+              "adaptive immune response",
+              "adaptive",
+              "acquired immunity"
+            ],
+            "explanation": "Adaptive immunity is slow but highly specific and generates memory, unlike the rapid nonspecific innate response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fitb-30",
+          "question": {
+            "stem": "The very first timing phase of the immune response consists of the ____________, such as the skin and mucous membranes, which act instantaneously to prevent pathogens from entering the body tissues.",
+            "answer": "barrier defenses",
+            "accepted_synonyms": [
+              "barrier defences",
+              "barrier defense",
+              "barrier defence"
+            ],
+            "explanation": "Barrier defenses (skin, mucous membranes) are the instantaneous first phase, preceding the innate and adaptive responses."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u8-basic-fr-01",
+          "question": {
+            "prompt": "The immune system is organized into three timing phases based on when their effects occur. List the three phases in the correct order from first-acting to last-acting, and give one example component of each phase.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies barrier defenses as the first (instantaneous) phase, with an example (e.g., skin or mucous membranes)."
+              },
+              {
+                "points": 1,
+                "criterion": "States the barrier defense example correctly belongs to that phase (skin/mucus/stomach acid/saliva etc.)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the innate immune response as the second (rapid but nonspecific) phase."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct innate component (e.g., phagocytes/macrophages/neutrophils, complement, interferons, inflammation)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the adaptive immune response as the third (slower but specific) phase."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct adaptive component (e.g., lymphocytes/T cells/B cells/antibodies)."
+              }
+            ],
+            "model_answer": "The three phases in order are: (1) barrier defenses, which act instantaneously, for example the skin and mucous membranes that prevent pathogens from entering; (2) the innate immune response, which is rapid but nonspecific, including phagocytes such as macrophages and neutrophils, along with complement and interferons; and (3) the adaptive immune response, which is slower but highly specific, controlled primarily by lymphocytes (T cells and B cells) that produce antibodies."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fr-02",
+          "question": {
+            "prompt": "Explain the difference between active immunity and passive immunity. In your answer, state which type leads to the formation of memory cells, and give one example of each.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that active immunity involves the individual mounting their own immune response."
+              },
+              {
+                "points": 1,
+                "criterion": "States that passive immunity involves receiving pre-formed antibodies made by someone/something else."
+              },
+              {
+                "points": 1,
+                "criterion": "Correctly notes that active immunity produces memory cells while passive immunity does not."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives one valid example of each (e.g., active: infection or vaccination; passive: antibodies via breast milk/placenta or antibody injection)."
+              }
+            ],
+            "model_answer": "In active immunity the individual's own adaptive immune system is activated and produces its own response, which leads to the formation of memory cells (for example, from an actual infection or from a vaccine). In passive immunity, pre-formed antibodies made by another person or animal are administered, so no memory cells of the recipient's own are formed (for example, antibodies passed in breast milk or across the placenta, or an antibody injection such as anti-rabies immunoglobulin)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fr-03",
+          "question": {
+            "prompt": "Two of the four characteristics of inflammation are heat and swelling. For each of these two signs, name the inflammatory mediator and the change in the blood vessels that causes it, and briefly state why that change is beneficial.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that heat (and redness) is caused by vasodilation, driven by histamine, increasing local blood flow."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains the benefit of vasodilation: increased blood flow brings immune components to the site."
+              },
+              {
+                "points": 1,
+                "criterion": "States that swelling (edema) is caused by increased vascular permeability (endothelial cells pulling apart), driven by histamine/complement proteins, causing fluid leakage."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains the benefit of increased permeability: allows immune cells and clotting factors to leave the blood and enter the site of injury/infection."
+              }
+            ],
+            "model_answer": "Heat is caused by vasodilation: histamine widens the local capillaries, increasing blood flow, which brings more immune components of the blood to the site. Swelling (edema) is caused by increased vascular permeability: histamine and complement proteins cause the endothelial cells to contract and pull apart, allowing fluid to leak into the interstitial space. This permeability is beneficial because it lets immune cells and clotting factors exit the bloodstream and enter the site of injury or infection."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fr-04",
+          "question": {
+            "prompt": "Antibodies that bind antigens on a pathogen do not directly destroy that pathogen. Explain what role antibodies play instead (including how they mark pathogens and that this recruits other components of the immune system), and name one of the immune system components that antibodies activate or recruit to actually eliminate the pathogen.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that antibodies do not destroy pathogens themselves but tag/label/mark them for removal or destruction."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies that the tagging recruits other components, especially the innate immune system."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a valid component that eliminates the tagged pathogen (e.g., phagocytes via opsonization, or the complement system)."
+              }
+            ],
+            "model_answer": "Antibodies do not destroy pathogens themselves; instead they bind to and tag pathogens, marking them for removal or destruction by other parts of the immune system, particularly the innate immune response. For example, antibody binding enhances phagocytosis (opsonization) so that phagocytes engulf the pathogen, and IgM and IgG can activate the complement system to help lyse the pathogen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fr-05",
+          "question": {
+            "prompt": "A patient has type O− blood. Explain why type O− is called the \"universal donor\" of red blood cells, referring to the antigens present on type O− erythrocytes.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that type O erythrocytes have neither A nor B antigens on their surface."
+              },
+              {
+                "points": 1,
+                "criterion": "States that O− (Rh negative) erythrocytes also lack the Rh (D) antigen."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that because there are no surface antigens, a recipient's anti-A, anti-B, or anti-D antibodies will not react/agglutinate, so it can be given to anyone."
+              }
+            ],
+            "model_answer": "Type O erythrocytes display neither the A nor the B antigen on their surface, and being Rh negative they also lack the Rh (D) antigen. Because the donated cells carry none of these surface antigens, any anti-A, anti-B, or anti-D antibodies circulating in a recipient's plasma have nothing to bind to, so no agglutination occurs. This means O− red blood cells can safely be transfused into any recipient, making it the universal donor."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fr-06",
+          "question": {
+            "prompt": "Compare the secondary immune response to the primary immune response. State two ways the secondary response differs, and identify the cell type responsible for this difference.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that the secondary response is faster (shorter/no time delay) than the primary response."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the secondary response is larger/stronger (produces more antibody) than the primary response."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies memory cells (memory B and/or T cells) as responsible for the enhanced secondary response."
+              }
+            ],
+            "model_answer": "The secondary immune response is faster than the primary response — there is little or no time delay before antibody is produced — and it is larger/stronger, producing much higher levels of antibody. This improved response is due to memory cells (memory B and T cells) formed during the primary response, which can rapidly differentiate into plasma cells upon re-exposure to the same antigen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fr-07",
+          "question": {
+            "prompt": "Clusters of differentiation (CD) molecules on T cells pair with specific MHC proteins. State which CD molecule the helper T cell carries and which MHC class it binds, and state which CD molecule the cytotoxic T cell carries and which MHC class it binds.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that helper T cells carry CD4."
+              },
+              {
+                "points": 1,
+                "criterion": "States that CD4 binds to MHC class II proteins."
+              },
+              {
+                "points": 1,
+                "criterion": "States that cytotoxic T cells carry CD8."
+              },
+              {
+                "points": 1,
+                "criterion": "States that CD8 binds to MHC class I proteins."
+              }
+            ],
+            "model_answer": "Helper T cells carry the CD4 molecule, which binds to MHC class II proteins (found on professional antigen-presenting cells). Cytotoxic T cells carry the CD8 molecule, which binds to MHC class I proteins (found on nearly all body cells). These CD molecules act as adhesion molecules that ensure the correct pairing between the T cell and the MHC-bearing cell."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fr-08",
+          "question": {
+            "prompt": "A patient visits the doctor with swollen lymph nodes in the neck and armpits. Explain what lymph nodes do and why their swelling is a sign of infection.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that lymph nodes filter the lymph / remove debris and pathogens from the lymph."
+              },
+              {
+                "points": 1,
+                "criterion": "States that immune cells (e.g., macrophages, dendritic cells, lymphocytes) are stationed in the node and screen/respond to pathogens."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that swelling reflects an active immune response as cells proliferate/respond to pathogens brought to the node."
+              }
+            ],
+            "model_answer": "Lymph nodes act as filters of the lymph: pathogens from the interstitial fluid are carried to the node, where stationed immune cells screen the lymph. Macrophages phagocytose pathogens, dendritic cells help recruit other cells, and lymphocytes (T and B cells) mount adaptive responses. The swelling occurs because the node is actively responding to pathogens — immune cells proliferate — so swollen lymph nodes are a sign of an active immune response to infection."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fr-09",
+          "question": {
+            "prompt": "Of the immune cell types covered in this unit, identify which cells are phagocytes (name at least two) and briefly describe how phagocytes destroy pathogens. Then name one cell type that destroys target cells by releasing cytotoxic (cell-killing) granules rather than by phagocytosis.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names at least two phagocytes (from: macrophages, dendritic cells, neutrophils)."
+              },
+              {
+                "points": 1,
+                "criterion": "Correctly describes these cells as engulfing/phagocytosing pathogens."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a cytotoxic (non-phagocytic, granule-releasing) cell: cytotoxic T cell or natural killer cell."
+              }
+            ],
+            "model_answer": "The phagocytes include macrophages, dendritic cells, and neutrophils; these cells surround and engulf pathogens and destroy them internally using lysosomal enzymes. In contrast, cytotoxic T cells (and natural killer cells) do not phagocytose — they kill target cells by releasing cytotoxic granules that induce apoptosis in infected or abnormal cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-basic-fr-10",
+          "question": {
+            "prompt": "Define the terms \"antigen\" and \"antibody,\" and briefly state how the two are related in an immune response.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines antigen as a chemical group/molecule (often on a pathogen) recognized by lymphocytes / that triggers an immune response."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines antibody (immunoglobulin) as a protein produced/secreted by plasma cells (activated B cells)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that an antibody binds specifically to its matching antigen."
+              }
+            ],
+            "model_answer": "An antigen is a small chemical group or molecule, often associated with a pathogen, that is recognized by lymphocytes and triggers an immune response. An antibody (immunoglobulin) is a glycoprotein produced and secreted by plasma cells (activated B cells). The two are related because each antibody has a specific binding site that recognizes and binds to its matching antigen, tagging it for destruction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    },
+    "advanced": {
+      "mc": [
+        {
+          "id": "u8-advanced-mc-01",
+          "question": {
+            "stem": "A pathogen penetrates a cut in the skin. Which sequence correctly orders the three timing stages of the immune response that this pathogen would encounter, from first to last?",
+            "options": [
+              "Barrier defenses → adaptive immune response → innate immune response",
+              "Innate immune response → barrier defenses → adaptive immune response",
+              "Innate immune response → adaptive immune response → barrier defenses",
+              "Barrier defenses → innate immune response → adaptive immune response",
+              "Adaptive immune response → innate immune response → barrier defenses"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The three timing phases are the instantaneous barrier defenses, then the rapid but nonspecific innate response, and finally the slower but highly specific adaptive response.\n\n**Why the other options are wrong:**\n- **(A)** The innate response develops before the adaptive response, not after it.\n- **(B)** Barrier defenses act instantaneously and must precede the innate cellular response, not follow it.\n- **(C)** Barrier defenses act first and cannot be the final stage.\n- **(E)** The adaptive response is the slowest to develop, so it cannot be first."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-02",
+          "question": {
+            "stem": "An immature T lymphocyte is produced in the red bone marrow but is not yet functional. Which statement correctly describes where it matures and what it becomes upon activation?",
+            "options": [
+              "It matures in the spleen, then on activation becomes an antibody-secreting cell",
+              "It matures in a lymph node, then on activation becomes a natural killer cell",
+              "It matures in the thymus, then on activation becomes a cytotoxic or helper T cell",
+              "It matures in the red bone marrow, then on activation becomes a plasma cell",
+              "It matures in the thymus, then on activation becomes a dendritic cell"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** T cells are produced in red bone marrow but travel to the thymus to mature, and upon activation they differentiate into cytotoxic, helper, or memory T cells.\n\n**Why the other options are wrong:**\n- **(A)** Antibody-secreting plasma cells arise from B cells, and the spleen is a secondary (not maturation) organ.\n- **(B)** T cells mature in the thymus, not a lymph node, and do not become NK cells.\n- **(D)** B cells, not T cells, mature in bone marrow and become plasma cells.\n- **(E)** Dendritic cells derive from monocytes, not from maturing T lymphocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-03",
+          "question": {
+            "stem": "Which of the following is correctly classified as a PRIMARY lymphoid organ?",
+            "options": [
+              "None of the above",
+              "Tonsil",
+              "Thymus",
+              "Lymph node",
+              "Spleen"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Primary lymphoid organs produce and/or mature lymphocytes; the thymus matures T cells (and bone marrow is the other primary organ).\n\n**Why the other options are wrong:**\n- **(A)** The thymus is a correct answer, so 'none of the above' is wrong.\n- **(B)** Tonsils are lymphoid nodules and are secondary lymphoid tissue.\n- **(D)** The lymph node is a secondary lymphoid organ where lymphocytes mount responses.\n- **(E)** The spleen is a secondary lymphoid organ (the 'filter of the blood')."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-04",
+          "question": {
+            "stem": "A newborn receives protective antibodies through its mother's colostrum. How is this form of immunity best classified?",
+            "options": [
+              "Naturally acquired passive immunity",
+              "This does not confer any immunity because no antibodies are involved",
+              "Artificially acquired passive immunity",
+              "Artificially acquired active immunity",
+              "Naturally acquired active immunity"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The infant receives pre-formed antibodies (passive) through a natural route (breast milk), without producing its own memory cells.\n\n**Why the other options are wrong:**\n- **(B)** Colostrum is specifically enriched in antibodies, so immunity is conferred.\n- **(C)** Transfer via breast milk is natural, not artificial (an injection would be artificial).\n- **(D)** This is not active, and no vaccine is involved.\n- **(E)** Active immunity requires the individual to mount its own response and form memory cells, which does not occur here."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-05",
+          "question": {
+            "stem": "A researcher labels immune cells by the antigen-presenting proteins they carry. Which group of cells would be labeled as possessing MHC class II proteins (professional antigen-presenting cells)?",
+            "options": [
+              "All nucleated body cells of the human body",
+              "Cytotoxic T cells, natural killer cells, and neutrophils",
+              "Helper T cells, mast cells, and basophils",
+              "Red blood cells, platelets, and plasma cells only",
+              "Macrophages, dendritic cells, and B cells"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Professional antigen-presenting cells — macrophages, dendritic cells, and B cells — carry MHC II proteins to display antigen to helper T cells.\n\n**Why the other options are wrong:**\n- **(A)** All nucleated cells carry MHC I, not MHC II; MHC II is restricted to professional APCs.\n- **(B)** These cells are not professional APCs; cytotoxic T cells and NK cells read MHC I, and neutrophils are phagocytes without MHC II presentation.\n- **(C)** Helper T cells read MHC II via CD4 but do not themselves act as the professional APCs listed.\n- **(D)** Red blood cells and platelets are not nucleated and do not present on MHC II."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-06",
+          "question": {
+            "stem": "Upon binding antigen on an antigen-presenting cell, an activated helper T cell (CD4) exerts its effects largely by which mechanism?",
+            "options": [
+              "Directly inducing apoptosis in virus-infected cells using cytotoxic granules",
+              "Phagocytosing pathogens and digesting them with lysosomal enzymes",
+              "Forming the membrane attack complex to lyse the pathogen's plasma membrane",
+              "Secreting cytokines that activate T cells, differentiate monocytes to macrophages, and drive B cells to become plasma cells",
+              "Secreting large quantities of antibodies into the blood and lymph"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Activated helper T cells secrete cytokines that enhance other immune responses — activating T cells, promoting monocyte-to-macrophage differentiation, and driving B-cell differentiation into plasma cells.\n\n**Why the other options are wrong:**\n- **(A)** Inducing apoptosis with cytotoxic granules is the role of cytotoxic T cells and NK cells.\n- **(B)** Phagocytosis is performed by macrophages, neutrophils, and dendritic cells.\n- **(C)** The membrane attack complex is formed by complement proteins, not helper T cells.\n- **(E)** Antibody secretion is done by plasma cells, not helper T cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-07",
+          "question": {
+            "stem": "A clinician wants to know which antibody class could cross the placenta and react to Rh factor on fetal red blood cells. Which immunoglobulin class fits this description?",
+            "options": [
+              "IgG",
+              "IgE",
+              "IgM",
+              "IgD",
+              "IgA"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** IgG is the most common class, can cross the placenta, and reacts to Rh factor on red blood cells.\n\n**Why the other options are wrong:**\n- **(B)** IgE attaches to mast cells and basophils to trigger histamine release in allergies.\n- **(C)** IgM is a first responder that targets ABO markers and does not cross the placenta.\n- **(D)** IgD is membrane-bound on B cells and helps activate naïve B cells.\n- **(E)** IgA is found in secretions like tears, mucus, and saliva, not acting on Rh in this way."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-08",
+          "question": {
+            "stem": "Which pair of features best captures the defining characteristics of the adaptive immune system compared with the innate system?",
+            "options": [
+              "Instantaneous action and inability to change its response",
+              "High specificity for particular antigens and immunological memory",
+              "Complete independence from the innate immune system",
+              "Reliance solely on physical barriers such as skin and mucus",
+              "Nonspecific response and no capacity to improve on re-exposure"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The adaptive system's great strengths are its specificity (targeting particular antigens) and its immunological memory, which produces a faster secondary response.\n\n**Why the other options are wrong:**\n- **(A)** Instantaneous, unchangeable action describes barrier/innate defenses, not adaptive immunity.\n- **(C)** The adaptive system depends on innate signals (e.g., antigen presentation) to mount responses.\n- **(D)** Barrier defenses belong to the innate system, not the adaptive system.\n- **(E)** Nonspecificity and no improvement on re-exposure characterize the innate response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-09",
+          "question": {
+            "stem": "Compared to the primary immune response, how does the secondary immune response to the same pathogen differ, and why?",
+            "options": [
+              "It is identical in timing and magnitude because antigen specificity is unchanged",
+              "It is faster and larger because memory cells quickly differentiate into effector cells",
+              "It is slower but larger because new naïve lymphocytes must be generated each time",
+              "It is faster but smaller because memory cells produce fewer antibodies",
+              "It is weaker because memory cells are consumed during the primary response"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Long-lived memory B and T cells formed during the primary response rapidly differentiate into effector cells on re-exposure, giving a faster and larger secondary response.\n\n**Why the other options are wrong:**\n- **(A)** The secondary response is stronger and quicker, not identical.\n- **(C)** The secondary response is faster, not slower, because memory cells already exist.\n- **(D)** Secondary antibody levels are higher, not smaller, than the primary response.\n- **(E)** Memory cells persist long-term and strengthen, not weaken, the secondary response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-10",
+          "question": {
+            "stem": "A patient infected with HIV progressively loses CD4 helper T cells. Why does this lead to a broad immunodeficiency (AIDS) affecting both arms of the adaptive response?",
+            "options": [
+              "Helper T cells form the physical barrier of the skin, so their loss allows pathogens to enter freely",
+              "Helper T cells are the only phagocytes in the body, so their loss removes all innate defense",
+              "Helper T cells activate both cytotoxic T cells and B cells, so losing them cripples cell-mediated and humoral immunity",
+              "Helper T cells produce all circulating antibodies directly, so their loss eliminates humoral immunity only",
+              "Helper T cells are inherited immunodeficiency cells that normally suppress all immune responses"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** CD4 helper T cells orchestrate activation of cytotoxic T cells (cell-mediated) and B cells (humoral), so their depletion compromises both arms of adaptive immunity.\n\n**Why the other options are wrong:**\n- **(A)** The skin barrier is formed by keratinized epithelium, not helper T cells.\n- **(B)** Helper T cells are lymphocytes, not phagocytes, and the innate system is not the main loss in AIDS.\n- **(D)** Antibodies are secreted by plasma cells; helper T cells assist both humoral and cell-mediated arms.\n- **(E)** HIV causes an acquired (not inherited) immunodeficiency, and helper T cells enhance rather than suppress immunity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-11",
+          "question": {
+            "stem": "A patient suffers a blockage of the thoracic duct. Based on its drainage territory, which region of the body would retain lymph that can no longer drain properly?",
+            "options": [
+              "The right side of the head and the right upper limb",
+              "The left upper limb and the entire lower body",
+              "Only the right subclavian vein territory",
+              "The right side of the thorax only",
+              "The right lymphatic duct region exclusively"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The thoracic duct drains the left upper body and the entire lower body into the left subclavian vein, so a blockage would affect those regions.\n\n**Why the other options are wrong:**\n- **(A)** The right head and right upper limb drain via the right lymphatic duct, not the thoracic duct.\n- **(C)** The right subclavian vein receives the right lymphatic duct, not the thoracic duct.\n- **(D)** The right thorax drains through the right lymphatic duct.\n- **(E)** The right lymphatic duct is a separate vessel, not drained by the thoracic duct."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-12",
+          "question": {
+            "stem": "A student is distinguishing the terms 'antigen' and 'antibody.' Which statement correctly applies these terms?",
+            "options": [
+              "An antibody is produced by macrophages to present self markers",
+              "An antigen is a glycoprotein secreted by plasma cells to tag pathogens",
+              "An antibody is a small chemical group on a pathogen that is recognized by lymphocytes",
+              "An antigen is a small chemical group recognized by B and T cells, while an antibody is a protein secreted by plasma cells that binds that group",
+              "Antigens and antibodies are two names for the same molecule"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Antigens are the chemical groups recognized by lymphocytes, and antibodies are the glycoproteins secreted by plasma cells that bind those antigens.\n\n**Why the other options are wrong:**\n- **(A)** Antibodies are made by plasma cells, and self markers are MHC proteins, not antibodies.\n- **(B)** The antibody, not the antigen, is secreted by plasma cells.\n- **(C)** This reverses the definitions of antibody and antigen.\n- **(E)** They are distinct molecules with distinct roles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-13",
+          "question": {
+            "stem": "Why does HIV infection ultimately cripple BOTH the cell-mediated and humoral arms of adaptive immunity?",
+            "options": [
+              "It mutates the MHC I markers on all body cells",
+              "It targets neutrophils, the primary phagocytes of inflammation",
+              "It blocks hematopoiesis in the red bone marrow",
+              "It directly destroys all circulating antibodies in the plasma",
+              "It depletes CD4 helper T cells, which are needed to activate both cytotoxic T cells and B cells"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** HIV uses CD4 to enter and destroy helper T cells, and because helper T cells activate both cytotoxic T cells and B cells, both arms collapse.\n\n**Why the other options are wrong:**\n- **(A)** HIV targets CD4 helper T cells, not the MHC I markers of all cells.\n- **(B)** Neutrophils are innate cells; HIV's key target is the CD4 helper T cell.\n- **(C)** HIV does not primarily block bone marrow hematopoiesis.\n- **(D)** HIV does not degrade existing antibodies directly; it undermines their production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-14",
+          "question": {
+            "stem": "A hospital has run out of type-matched blood for an O− patient during an emergency. Based on ABO/Rh compatibility, which donor red blood cells can this O− patient safely receive?",
+            "options": [
+              "O+ and O−",
+              "A− and B−",
+              "O− only",
+              "AB+ only",
+              "Any type, since O individuals are universal recipients"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** An O− recipient has anti-A, anti-B, and anti-D antibodies, so only O− cells (lacking A, B, and D antigens) will not be attacked.\n\n**Why the other options are wrong:**\n- **(A)** O+ cells carry the Rh D antigen, which O− anti-D antibodies would attack.\n- **(B)** A− and B− cells carry A or B antigens that O− plasma antibodies would attack.\n- **(D)** AB+ cells carry A, B, and D antigens that would all be attacked.\n- **(E)** O is the universal donor, not recipient; AB+ is the universal recipient."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-15",
+          "question": {
+            "stem": "Besides draining excess interstitial fluid back to the bloodstream, which additional transport function did the lymphatic vessels evolve to perform?",
+            "options": [
+              "Filtration of nitrogenous wastes from the blood",
+              "Transport of oxygen from the lungs to tissues",
+              "Active pumping of blood through the arterial system",
+              "Production of red blood cells via hematopoiesis",
+              "Transport of dietary lipids and fat-soluble vitamins absorbed in the gut"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The lymphatic vessels evolved to transport dietary lipids and fat-soluble vitamins absorbed in the gut, in addition to transporting immune cells and fluid.\n\n**Why the other options are wrong:**\n- **(A)** Filtration of nitrogenous wastes is a function of the kidneys.\n- **(B)** Oxygen transport is a function of the blood (erythrocytes), not lymph.\n- **(C)** Lymph is not actively pumped by the heart; it relies on muscle contraction and valves.\n- **(D)** Hematopoiesis occurs in red bone marrow, not in the lymphatic vessels."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-16",
+          "question": {
+            "stem": "During inflammation, histamine released by mast cells increases vascular permeability. What is the direct consequence of this increased permeability, and why is it beneficial?",
+            "options": [
+              "It increases the set-point of the body's thermostat to produce fever",
+              "It directly phagocytoses pathogens at the wound",
+              "It denatures microbial proteins through elevated temperature",
+              "It causes heat and redness by increasing blood flow through dilated capillaries",
+              "It causes fluid leakage (edema), allowing immune cells and clotting factors to exit the blood at the injury site"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Increased vascular permeability causes fluid leakage (swelling/edema), which lets immune cells and clotting factors move from the blood into the site of injury.\n\n**Why the other options are wrong:**\n- **(A)** Raising the body's thermostat set-point describes fever, a systemic response.\n- **(B)** Phagocytosis is performed by neutrophils and macrophages, not by permeability itself.\n- **(C)** Protein denaturation of microbes is associated with high fever, not local permeability.\n- **(D)** Heat and redness result from vasodilation (increased blood flow), a separate effect."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-17",
+          "question": {
+            "stem": "A naïve B lymphocyte completes its maturation and then becomes activated upon binding its matching antigen. Where does maturation occur, and into which cell types does it differentiate upon activation?",
+            "options": [
+              "Matures in the thymus; differentiates into plasma cells and neutrophils",
+              "Matures in the red bone marrow; differentiates into plasma cells and memory cells",
+              "Matures in a lymph node; differentiates into macrophages and dendritic cells",
+              "Matures in the spleen; differentiates into natural killer cells",
+              "Matures in the thymus; differentiates into cytotoxic T cells and helper T cells"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** B cells mature in the red bone marrow and, when activated, differentiate into antibody-secreting plasma cells and long-lived memory B cells.\n\n**Why the other options are wrong:**\n- **(A)** B cells mature in bone marrow, not the thymus, and do not become neutrophils.\n- **(C)** B cells are activated in lymph nodes but do not mature there or become phagocytes.\n- **(D)** The spleen is a secondary lymphoid organ; B cells do not become NK cells.\n- **(E)** The thymus matures T cells, not B cells, and B cells do not become T cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-18",
+          "question": {
+            "stem": "A clinician explains that immunodeficiencies have two broad causes. Which pairing of cause and example is correct?",
+            "options": [
+              "Inherited — gene mutations affecting immune components; acquired — HIV infection",
+              "Acquired immunodeficiencies are always caused by overactive histamine release",
+              "Inherited — HIV infection; acquired — gene mutation",
+              "Both inherited and acquired immunodeficiencies result only from gene mutations",
+              "Inherited — allergic sensitization; acquired — autoimmune attack"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Inherited immunodeficiencies arise from gene mutations affecting immune components, while acquired ones stem from other causes such as HIV infection.\n\n**Why the other options are wrong:**\n- **(B)** Histamine release relates to allergy/inflammation, not to immunodeficiency.\n- **(C)** This reverses the two categories.\n- **(D)** Acquired immunodeficiencies result from causes other than inheritance, not from mutations.\n- **(E)** Allergic sensitization and autoimmunity are overactive responses, not immunodeficiencies."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-19",
+          "question": {
+            "stem": "A student is sorting immune cells by function. Which statement correctly matches a cell to its described activity?",
+            "options": [
+              "Helper T cells (CD4) release cytokines that activate other immune cells",
+              "Natural killer cells present antigens on MHC II proteins to helper T cells",
+              "Neutrophils release antibodies into the blood plasma",
+              "B cells release perforins to directly lyse virus-infected cells",
+              "Plasma cells are phagocytes that engulf pathogens with lysosomal enzymes"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Activated helper T cells (CD4) secrete cytokines that activate T cells, drive B cell differentiation, and stimulate macrophages.\n\n**Why the other options are wrong:**\n- **(B)** Professional antigen-presenting cells with MHC II are dendritic cells, macrophages, and B cells, not NK cells.\n- **(C)** Antibodies are secreted by plasma cells, not by neutrophils.\n- **(D)** Cytotoxic T cells and NK cells use cytotoxic granules; B cells make antibodies.\n- **(E)** Plasma cells secrete antibodies; the phagocytes are macrophages, neutrophils, and dendritic cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-20",
+          "question": {
+            "stem": "Clusters of differentiation (CD) molecules on T cells ensure proper pairing with antigen-presenting cells. Which pairing correctly matches the CD molecule, the T cell type, and the MHC class it binds?",
+            "options": [
+              "CD8 on helper T cells binds MHC II",
+              "CD4 on helper T cells binds MHC I",
+              "CD4 on helper T cells binds MHC II",
+              "CD8 on cytotoxic T cells binds MHC II",
+              "CD4 on cytotoxic T cells binds MHC I"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** CD4 is found on helper T cells and binds MHC class II proteins (recall 2 × 4 = 8).\n\n**Why the other options are wrong:**\n- **(A)** CD8 is on cytotoxic T cells, not helper T cells, and binds MHC I.\n- **(B)** CD4 binds MHC II, not MHC I.\n- **(D)** CD8 on cytotoxic T cells binds MHC I, not MHC II.\n- **(E)** CD4 is on helper T cells, not cytotoxic T cells, and binds MHC II."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-21",
+          "question": {
+            "stem": "During inflammation, histamine increases the permeability of local capillaries. Which characteristic of inflammation is a DIRECT result of this increased permeability?",
+            "options": [
+              "Pus formation, because neutrophils accumulate and die",
+              "Swelling (edema), because fluid leaks into the interstitial space",
+              "Redness, because more blood flows to the area",
+              "Heat, because of increased metabolic activity",
+              "Pain, because of pressure on local nerve endings alone"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Increased vascular permeability causes fluid to leak out of the capillaries into the interstitial space, producing the swelling (edema) of inflammation.\n\n**Why the other options are wrong:**\n- **(A)** Pus is the accumulation of dead neutrophils, a result of phagocyte recruitment, not permeability itself.\n- **(C)** Redness results from increased blood flow due to vasodilation, not increased permeability.\n- **(D)** Heat results from increased blood flow (and metabolism) via vasodilation, not permeability.\n- **(E)** Pain is a separate effect and is not caused directly by capillary permeability."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-22",
+          "question": {
+            "stem": "A naïve T lymphocyte is produced in one organ but completes maturation in another. Which sequence correctly describes where this cell is produced, matured, and ultimately activated?",
+            "options": [
+              "Produced in red bone marrow → matured in thymus → activated in a lymph node",
+              "Produced in thymus → matured in bone marrow → activated in spleen",
+              "Produced in the thymus → matured in a lymph node → activated in the thymus",
+              "Produced in a lymph node → matured in the spleen → activated in bone marrow",
+              "Produced in the spleen → matured in red bone marrow → activated in the thymus"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Immature T cells are produced in the red bone marrow, travel to the thymus to mature, and become activated when they encounter antigen in a secondary lymphoid organ such as a lymph node.\n\n**Why the other options are wrong:**\n- **(B)** T cells are produced in bone marrow, not the thymus, and mature in the thymus, not bone marrow.\n- **(C)** T cells mature in the thymus, not a lymph node, and are activated in secondary organs.\n- **(D)** Lymph nodes and spleen are secondary organs for activation, not production/maturation.\n- **(E)** The spleen is a secondary lymphoid organ, not a site of lymphocyte production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-23",
+          "question": {
+            "stem": "A student reads that antibodies cause pathogens to 'clump together' and that this clumping makes phagocytosis more likely. Which pairing of terms correctly matches these two concepts?",
+            "options": [
+              "Clumping = opsonization; enhanced phagocytosis = agglutination",
+              "Clumping = neutralization; enhanced phagocytosis = hemolysis",
+              "Clumping = sensitization; enhanced phagocytosis = apoptosis",
+              "Clumping = agglutination; enhanced phagocytosis = opsonization",
+              "Clumping = complement activation; enhanced phagocytosis = interferon release"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Agglutination is the clumping of cells by antibodies, and opsonization is the enhancement of phagocytosis that results from neutralization, agglutination, and precipitation.\n\n**Why the other options are wrong:**\n- **(A)** The terms are reversed; agglutination is the clumping and opsonization is the enhanced phagocytosis.\n- **(B)** Neutralization is covering up dangerous parts, and hemolysis is the breakdown of red blood cells.\n- **(C)** Sensitization refers to first exposure producing antibodies, and apoptosis is programmed cell death.\n- **(E)** Complement activation and interferon release are distinct processes not defined by these terms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-24",
+          "question": {
+            "stem": "An Rh− mother is given RhoGAM, and a nursing infant receives antibodies in colostrum. In both the fetal/maternal and the ABO-transfusion contexts, which immunoglobulin class is responsible for crossing the placenta and reacting to the Rh factor?",
+            "options": [
+              "IgM, because it is the fastest first responder",
+              "IgA, because it is found in body secretions like breast milk",
+              "IgE, because it triggers histamine release",
+              "IgG, because it can cross the placenta and reacts to Rh factor",
+              "IgD, because it is attached to B cell membranes"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** IgG is the antibody class that can cross the placenta and reacts to the Rh (C) factor on erythrocytes, which is why it is relevant to hemolytic disease of the newborn and RhoGAM.\n\n**Why the other options are wrong:**\n- **(A)** IgM is the first responder but does NOT cross the placenta; it targets ABO markers instead.\n- **(B)** IgA is found in secretions and breast milk but does not cross the placenta or react to Rh.\n- **(C)** IgE binds mast cells/basophils to trigger histamine during allergic responses.\n- **(E)** IgD is attached to B cells to help detect antigen, not to cross the placenta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-25",
+          "question": {
+            "stem": "A traveler receives an injection of pre-formed anti-rabies antibodies after being bitten by an animal. How should this immunity be classified, and what is its key limitation?",
+            "options": [
+              "Artificially acquired active immunity; it requires repeated vaccination",
+              "Naturally acquired active immunity; it is slow to develop",
+              "Artificially acquired active immunity; it produces no memory cells",
+              "Artificially acquired passive immunity; it produces no memory cells and is temporary",
+              "Naturally acquired passive immunity; it lasts a lifetime"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Receiving pre-formed antibodies via injection is artificially acquired passive immunity, which gives temporary protection without generating the recipient's own memory cells.\n\n**Why the other options are wrong:**\n- **(A)** It is passive, not active; vaccines (which build memory) are active immunity.\n- **(B)** This is passive, not active, since no personal immune response is mounted.\n- **(C)** Active immunity requires the individual to mount their own response; receiving antibodies is passive.\n- **(E)** This is artificially (injected), not naturally, acquired, and passive immunity does not last a lifetime."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-26",
+          "question": {
+            "stem": "Compared with a primary immune response to a given pathogen, a secondary response to that same pathogen is characterized by which combination of features?",
+            "options": [
+              "Faster onset but lower antibody levels, because memory cells are short-lived",
+              "Identical timing and antibody levels, because the pathogen is the same",
+              "Slower onset but higher antibody levels, because of complement activation",
+              "Slower onset and lower antibody levels, because new B cells must be made",
+              "Faster onset and higher antibody levels, because of memory cells"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Memory B and T cells allow the secondary response to be both faster and larger, often eliminating the pathogen before symptoms appear.\n\n**Why the other options are wrong:**\n- **(A)** Memory cells are long-lived and the antibody level is higher, not lower.\n- **(B)** The responses differ markedly in timing and magnitude due to memory cells.\n- **(C)** The secondary response has a faster onset, not slower.\n- **(D)** The secondary response is faster, not slower, and produces more antibody."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-27",
+          "question": {
+            "stem": "A virus-infected body cell displays altered MHC I markers on its surface. Which immune cell is activated to kill this cell by recognizing those abnormal MHC I markers?",
+            "options": [
+              "Neutrophil via phagocytosis",
+              "Cytotoxic T cell via its CD8 molecule",
+              "B cell via direct binding to the pathogen",
+              "Plasma cell via secreted antibodies",
+              "Helper T cell via its CD4 molecule"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Cytotoxic T cells bear CD8, which binds MHC I; when an infected cell displays abnormal MHC I, the cytotoxic T cell induces its apoptosis.\n\n**Why the other options are wrong:**\n- **(A)** Neutrophils phagocytose extracellular pathogens, not MHC I-displaying host cells.\n- **(C)** B cells bind free extracellular antigen, not MHC I markers on infected cells.\n- **(D)** Plasma cells secrete antibodies into fluids; they do not recognize MHC I markers directly.\n- **(E)** Helper T cells use CD4 to bind MHC II on professional antigen-presenting cells, not altered MHC I."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-28",
+          "question": {
+            "stem": "A patient has a tumor that blocks the lymphatic vessels draining one arm, and the arm swells with protein-rich fluid. Which statement best explains why this occurs?",
+            "options": [
+              "Interstitial fluid that normally drains into the lymphatic system accumulates in the tissue spaces",
+              "Antibodies accumulate because the spleen cannot filter the blood",
+              "Excess red blood cells leak into the interstitial space",
+              "The heart stops pumping lymph through the blocked vessels",
+              "Blood pressure in the arteries drops, so plasma cannot reach the tissue"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** When lymphatic vessels are blocked, protein-rich interstitial fluid that would normally drain into them backs up in the tissue, producing lymphedema.\n\n**Why the other options are wrong:**\n- **(B)** The swelling is due to fluid accumulation, not antibody buildup from spleen failure.\n- **(C)** The accumulated fluid is protein-rich interstitial fluid, not leaked red blood cells.\n- **(D)** The heart does not pump lymph; lymph moves by muscle contraction and valves.\n- **(E)** Arterial pressure dropping is not the cause; the problem is impaired drainage of fluid already in the tissue."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-29",
+          "question": {
+            "stem": "Which pair of features best captures why the adaptive immune response is considered more powerful against a wide range of threats than the innate response, despite being slower to develop?",
+            "options": [
+              "Reliance on physical barriers and lysozyme",
+              "Phagocytosis and complement activation only",
+              "Specificity for particular antigens and immunological memory",
+              "Nonspecificity and immediate action",
+              "Fever and localized inflammation"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The two hallmark characteristics of adaptive immunity are specificity (recognizing particular antigens) and memory (faster, stronger responses on re-exposure).\n\n**Why the other options are wrong:**\n- **(A)** Barriers and lysozyme are innate barrier defenses, not adaptive features.\n- **(B)** Phagocytosis and complement are components of the innate response.\n- **(D)** Nonspecificity and immediate action describe the innate response, not the adaptive one.\n- **(E)** Fever and inflammation are innate responses, not the defining adaptive features."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-mc-30",
+          "question": {
+            "stem": "The immune system is organized into three temporal phases. Which option correctly lists these phases in the order their effects begin after a pathogen contacts the body?",
+            "options": [
+              "Barrier defenses → adaptive immune response → innate immune response",
+              "Adaptive immune response → innate immune response → barrier defenses",
+              "Innate immune response → barrier defenses → adaptive immune response",
+              "Innate immune response → adaptive immune response → barrier defenses",
+              "Barrier defenses → innate immune response → adaptive immune response"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Barrier defenses act instantaneously, the innate response is rapid but nonspecific, and the adaptive response develops more slowly but is highly specific.\n\n**Why the other options are wrong:**\n- **(A)** The adaptive response develops after, not before, the innate response.\n- **(B)** The adaptive response is the slowest, so it cannot come first.\n- **(C)** Barrier defenses act before (not after) the innate cellular response.\n- **(D)** Barrier defenses are the instantaneous first phase, not the last."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u8-advanced-tf-01",
+          "question": {
+            "stem": "T cells provide cell-mediated immunity, whereas B cells provide humoral immunity by producing antibodies.",
+            "correct": true,
+            "explanation": "T cells provide cell-mediated immunity (attacking abnormal cells directly or releasing cytokines), and B cells provide humoral (body fluid) immunity by producing antibodies that tag pathogens in the blood and lymph."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-02",
+          "question": {
+            "stem": "An mRNA COVID-19 vaccine is an example of artificially acquired active immunity because it triggers the recipient to develop their own immune response and memory cells.",
+            "correct": true,
+            "explanation": "Vaccines produce artificially acquired active immunity: the body mounts its own adaptive response and forms memory cells, without causing significant disease symptoms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-03",
+          "question": {
+            "stem": "IgG antibodies can cross the placenta, whereas IgM antibodies cannot.",
+            "correct": true,
+            "explanation": "IgG is able to cross the placenta (and reacts to Rh factor), while IgM does not cross the placenta — which is why maternal and fetal ABO types need not match."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-04",
+          "question": {
+            "stem": "A person with type O− blood is the universal recipient because their erythrocytes display no A, B, or Rh antigens.",
+            "correct": false,
+            "explanation": "O− is the universal DONOR, not recipient. Because O− cells lack A, B, and Rh D antigens, they won't be attacked by a recipient's antibodies. The universal recipient is AB+."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-05",
+          "question": {
+            "stem": "Receiving antibodies through the placenta or breast milk is a form of naturally acquired passive immunity.",
+            "correct": true,
+            "explanation": "Passive immunity involves pre-formed antibodies without developing one's own memory cells. Transfer of antibodies across the placenta or in breast milk occurs naturally, making it naturally acquired passive immunity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-06",
+          "question": {
+            "stem": "HIV causes an acquired immunodeficiency by destroying CD8 cytotoxic T cells, leaving humoral immunity intact.",
+            "correct": false,
+            "explanation": "HIV targets CD4 helper T cells, not CD8 cytotoxic T cells. Because helper T cells activate both cytotoxic T cells and B cells, both cell-mediated and humoral immunity are eventually compromised."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-07",
+          "question": {
+            "stem": "In the correct temporal order, the three phases of immune function are barrier defenses, the innate immune response, and then the adaptive immune response.",
+            "correct": true,
+            "explanation": "The three timing phases are: barrier defenses (instantaneous), the innate immune response (rapid but nonspecific), and the adaptive immune response (slower but specific and effective)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-08",
+          "question": {
+            "stem": "Macrophages, dendritic cells, and B cells all possess MHC II proteins, making them professional antigen-presenting cells.",
+            "correct": true,
+            "explanation": "Professional antigen-presenting cells — macrophages, dendritic cells, and B cells — possess MHC II proteins (in addition to MHC I) and display antigens to activate helper T cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-09",
+          "question": {
+            "stem": "The redness and heat of inflammation are caused primarily by increased vascular permeability, while swelling (edema) is caused by vasodilation.",
+            "correct": false,
+            "explanation": "This reverses the mechanisms. Vasodilation (via histamine) increases blood flow, causing heat and redness; increased vascular permeability causes fluid leakage into the interstitial space, producing swelling (edema)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-10",
+          "question": {
+            "stem": "B cells complete their maturation in the red bone marrow, whereas T cells are produced in the red bone marrow but mature in the thymus.",
+            "correct": true,
+            "explanation": "The B lymphocyte undergoes nearly all its development in red bone marrow, while immature T lymphocytes are produced in red bone marrow but travel to the thymus gland to mature."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-11",
+          "question": {
+            "stem": "The redness and heat of inflammation are caused by vasodilation, in which mediators such as histamine increase the diameter of local capillaries and increase blood flow to the area.",
+            "correct": true,
+            "explanation": "Histamine and other inflammatory mediators are vasodilators that widen local capillaries. The resulting increase in blood flow produces both the heat and the redness of inflamed tissue."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-12",
+          "question": {
+            "stem": "The CD8 molecule on cytotoxic T cells binds to MHC class II proteins.",
+            "correct": false,
+            "explanation": "CD8 binds MHC class I proteins (recall 1 × 8 = 8). It is CD4 on helper T cells that binds MHC class II proteins (2 × 4 = 8)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-13",
+          "question": {
+            "stem": "A person with type O− blood is considered the universal donor because their erythrocytes lack A, B, and RhD antigens.",
+            "correct": true,
+            "explanation": "Type O− red cells display no A, B, or RhD surface antigens, so a recipient's anti-A, anti-B, or anti-D antibodies find no antigens to react against, making O− the universal donor of red blood cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-14",
+          "question": {
+            "stem": "Neutrophils, macrophages, and dendritic cells are all phagocytes of the innate immune system.",
+            "correct": true,
+            "explanation": "All three are listed as the major phagocytes that engulf and destroy pathogens via lysosomal enzymes. (Macrophages and dendritic cells additionally serve as antigen-presenting cells.)"
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-15",
+          "question": {
+            "stem": "The innate immune response is more specific to particular pathogens than the adaptive immune response.",
+            "correct": false,
+            "explanation": "It is the reverse: the innate response is rapid but nonspecific, while the adaptive response is slower to develop but highly specific, targeting particular pathogens by their antigens."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-16",
+          "question": {
+            "stem": "Immunological memory, a feature of the adaptive immune system, allows a secondary response to be faster and stronger than the primary response to the same pathogen.",
+            "correct": true,
+            "explanation": "The primary response generates memory B and T cells. On re-exposure to the same pathogen, these memory cells produce a secondary response that is both faster and larger, often eliminating the pathogen before symptoms appear."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-17",
+          "question": {
+            "stem": "T lymphocytes complete their maturation in the thymus gland, even though they originate in the red bone marrow.",
+            "correct": true,
+            "explanation": "Both B and T cells are produced in the red bone marrow via hematopoiesis, but immature T cells leave and travel to the thymus to mature, while B cells mature in the bone marrow."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-18",
+          "question": {
+            "stem": "Lymph is actively pumped through lymphatic vessels by contraction of the heart.",
+            "correct": false,
+            "explanation": "Unlike blood, lymph is not pumped by the heart. It is moved by skeletal muscle contraction, body movements, and breathing, with one-way valves keeping it flowing toward the subclavian veins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-19",
+          "question": {
+            "stem": "In an incompatible blood transfusion, foreign surface antigens on the donor erythrocytes trigger antibody-mediated agglutination, which can block small vessels and lead to hemolysis.",
+            "correct": true,
+            "explanation": "Foreign antigens on infused erythrocytes provoke antibodies that clump the cells (agglutination), blocking small vessels. As the clumps break down (hemolysis), released hemoglobin can overwhelm the kidneys."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-20",
+          "question": {
+            "stem": "In HIV infection, the virus specifically targets and depletes CD4+ helper T cells, which compromises both cell-mediated and humoral immune responses.",
+            "correct": true,
+            "explanation": "True. HIV uses CD4 to enter helper T cells. Because helper T cells activate both cytotoxic T cells and B cells, their loss cripples both arms of the adaptive immune response, leading to AIDS."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-21",
+          "question": {
+            "stem": "Inherited immunodeficiencies always result from infection by a pathogen such as HIV, whereas acquired immunodeficiencies arise from gene mutations.",
+            "correct": false,
+            "explanation": "False — this is reversed. Inherited immunodeficiencies arise from gene mutations affecting components of the immune response, while acquired immunodeficiencies (such as HIV/AIDS) result from causes other than inheritance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-22",
+          "question": {
+            "stem": "Receiving an injection of pre-formed anti-rabies antibodies after a bite is an example of artificially acquired passive immunity, and it does not generate the recipient's own memory cells.",
+            "correct": true,
+            "explanation": "True. Passive immunity involves administration of pre-formed antibodies rather than developing one's own response, so no memory cells form. Because it is delivered via injection rather than natural transfer, it is artificially acquired."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-23",
+          "question": {
+            "stem": "The lymphatic vessels evolved only to drain excess interstitial fluid and play no role in absorbing dietary lipids or fat-soluble vitamins from the gut.",
+            "correct": false,
+            "explanation": "False. In addition to draining excess interstitial fluid, lymphatic vessels also evolved to transport leukocytes and to carry dietary lipids and fat-soluble vitamins absorbed in the gut to the bloodstream."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-24",
+          "question": {
+            "stem": "A secondary immune response to a given pathogen is both faster and produces larger amounts of antibody than the primary response because of memory cells generated during the first exposure.",
+            "correct": true,
+            "explanation": "True. During the primary response, memory B and T cells are formed. Upon re-exposure, these memory cells rapidly differentiate into effector cells, eliminating the lag and producing a stronger, faster response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-25",
+          "question": {
+            "stem": "In the graph comparing a secondary response to antigen A against a primary response to antigen B administered at the same time, the response to antigen B rises faster and higher because it is a repeat exposure.",
+            "correct": false,
+            "explanation": "False. The secondary response (to antigen A, previously encountered) rises faster and higher due to memory cells, while antigen B produces a slower, lower primary response because it is a first exposure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-26",
+          "question": {
+            "stem": "An individual with type O- blood is considered the universal donor because their erythrocytes display neither A, B, nor RhD antigens to provoke the recipient's antibodies.",
+            "correct": true,
+            "explanation": "True. Type O erythrocytes lack A and B antigens and Rh-negative cells lack the RhD antigen, so a recipient's anti-A, anti-B, and anti-D antibodies find no surface antigens to react against."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-27",
+          "question": {
+            "stem": "During inflammation, histamine released from mast cells causes vasodilation and increased vascular permeability, which produce the heat, redness, and swelling of the inflamed tissue.",
+            "correct": true,
+            "explanation": "True. Histamine-driven vasodilation increases blood flow (causing heat and redness), while increased vascular permeability allows fluid leakage into tissue (causing edema/swelling)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-28",
+          "question": {
+            "stem": "A key characteristic distinguishing the adaptive immune response from the innate response is its specificity and its ability to form immunological memory.",
+            "correct": true,
+            "explanation": "True. The adaptive immune response targets specific antigens via unique receptors and generates memory cells, giving it specificity and memory — features the rapid but nonspecific innate response lacks."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-29",
+          "question": {
+            "stem": "Of the three timing phases of the immune response, barrier defenses act instantaneously, the adaptive immune response acts most rapidly, and the innate response is slowest to develop.",
+            "correct": false,
+            "explanation": "False. The correct order is: barrier defenses act instantaneously, the innate response is rapid but nonspecific, and the adaptive response is the slowest to develop but the most specific and effective."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-tf-30",
+          "question": {
+            "stem": "B lymphocytes complete nearly all of their maturation in the thymus gland, whereas T lymphocytes mature in the red bone marrow.",
+            "correct": false,
+            "explanation": "This is reversed. B cells undergo nearly all of their development and maturation in the red bone marrow, while immature T cells are produced in the red bone marrow but then travel to the thymus to mature. Both cell types originate from hematopoiesis in the red bone marrow and become activated in secondary lymphoid organs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u8-advanced-fitb-01",
+          "question": {
+            "stem": "The very first temporal phase of the immune response — acting instantaneously to keep pathogens from ever entering the body tissues — consists of the ____________ , such as the skin and mucous membranes.",
+            "answer": "barrier defenses",
+            "accepted_synonyms": [
+              "barrier defense",
+              "barrier defences",
+              "barrier defence"
+            ],
+            "explanation": "The three timing stages are barrier defenses (instantaneous), the innate immune response (rapid but nonspecific), and the adaptive immune response (slower but specific). The skin and mucous membranes acting instantaneously are the barrier defenses."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-02",
+          "question": {
+            "stem": "B cells mount their attack by secreting antibodies into the blood and lymph, so B cells are said to provide ____________ immunity, in contrast to the cell-mediated immunity provided by T cells.",
+            "answer": "humoral",
+            "accepted_synonyms": [
+              "humoural"
+            ],
+            "explanation": "Slide 30 contrasts T cells (cell-mediated) with B cells, which provide humoral (body-fluid) immunity by producing antibodies."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-03",
+          "question": {
+            "stem": "During inflammation, the redness and heat of the injured tissue are caused by vasodilation, whereas the swelling results from increased vascular permeability that lets fluid leak into the interstitial space — this fluid accumulation is specifically termed ____________ .",
+            "answer": "edema",
+            "accepted_synonyms": [
+              "oedema"
+            ],
+            "explanation": "One of the four characteristics of inflammation is swelling, which the slides identify as edema caused by increased vascular permeability."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-04",
+          "question": {
+            "stem": "A key hallmark of the adaptive immune system is that, upon a first exposure to a pathogen, it generates long-lived ____________ that produce a faster, stronger response if the same pathogen is encountered again.",
+            "answer": "memory cells",
+            "accepted_synonyms": [
+              "memory cell",
+              "memory B cells",
+              "memory T cells"
+            ],
+            "explanation": "Immunological memory, provided by memory cells (both B and T), is a defining characteristic of adaptive immunity that enables the secondary response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-05",
+          "question": {
+            "stem": "After interstitial fluid enters the lymphatic capillaries, most of it travels through a series of vessels and trunks before draining into the left subclavian vein via the largest lymphatic vessel, the ____________ .",
+            "answer": "thoracic duct",
+            "accepted_synonyms": [
+              "thoracic ducts"
+            ],
+            "explanation": "The left upper body and the entire lower body drain lymph into the larger thoracic duct, which empties into the left subclavian vein."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-06",
+          "question": {
+            "stem": "The small chemical groups often associated with pathogens that B and T lymphocytes specifically recognize and bind are called ____________ .",
+            "answer": "antigen",
+            "accepted_synonyms": [
+              "antigens"
+            ],
+            "explanation": "Antigens are the small chemical markers recognized by lymphocyte receptors; distinguishing antigen from antibody is key unit terminology."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-07",
+          "question": {
+            "stem": "During an allergic reaction, IgE antibodies attach to mast cells and basophils, triggering the release of ____________ , which produces inflammation and, if widespread, can cause system-wide vasodilation.",
+            "answer": "histamine",
+            "accepted_synonyms": [
+              "histamines"
+            ],
+            "explanation": "Slide 43 notes IgE binds basophils and mast cells, causing histamine release and inflammation during an allergic response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-08",
+          "question": {
+            "stem": "The inappropriate accumulation of protein-rich interstitial fluid in the tissues that results when lymphatic vessels are blocked by cancer cells or destroyed by injury is called ____________.",
+            "answer": "lymphedema",
+            "accepted_synonyms": [
+              "lymph edema"
+            ],
+            "explanation": "Lymphedema is the specific term for tissue fluid buildup due to lymphatic blockage or damage; general edema is not tied to lymphatic failure and is not the intended term here."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-09",
+          "question": {
+            "stem": "The cell-adhesion marker ____________ , found on cytotoxic T cells, binds specifically to MHC class I proteins, ensuring these T cells pair with and inspect virtually every body cell for abnormal 'self' markers.",
+            "answer": "CD8",
+            "accepted_synonyms": [
+              "CD-8",
+              "CD 8"
+            ],
+            "explanation": "Cytotoxic T cells bear the CD8 cluster of differentiation, which binds MHC I (recall 1 × 8 = 8)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-10",
+          "question": {
+            "stem": "Because type O erythrocytes display neither A nor B antigens, a transfusion of incompatible blood into another type cannot trigger clumping of these donor cells; this clumping of erythrocytes coated by antibodies is called ____________ .",
+            "answer": "agglutination",
+            "accepted_synonyms": [
+              "agglutinate",
+              "agglutinating"
+            ],
+            "explanation": "Incompatible transfusion causes antibodies to clump erythrocytes together in agglutination, which can then block vessels and lead to hemolysis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-11",
+          "question": {
+            "stem": "The very first timing stage of the immune response, which acts instantaneously using structures like the skin and mucous membranes to prevent pathogens from entering body tissues, is collectively called the ____________.",
+            "answer": "barrier defenses",
+            "accepted_synonyms": [
+              "barrier defense",
+              "barrier defence",
+              "barrier defences"
+            ],
+            "explanation": "The three timing phases are barrier defenses (instantaneous), the innate immune response (rapid but nonspecific), and the adaptive immune response (slower but specific). Skin and mucous membranes are barrier defenses."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-12",
+          "question": {
+            "stem": "After an activated B cell has differentiated and begun secreting large quantities of antibodies, it presents antigen from the destroyed pathogen on its MHC II proteins so that a helper T cell can bind it; this antibody-secreting effector cell is called a ____________.",
+            "answer": "plasma cell",
+            "accepted_synonyms": [
+              "plasma cells",
+              "plasmacyte"
+            ],
+            "explanation": "Slide 39 describes the activated B cell turning into a plasma cell that presents antigen on MHC II to receive further activation from a helper T cell."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-13",
+          "question": {
+            "stem": "A newborn receiving pre-formed antibodies through its mother's breast milk acquires protection without producing its own memory cells; this is an example of naturally acquired ____________.",
+            "answer": "passive immunity",
+            "accepted_synonyms": [
+              "passive immunization",
+              "passive immunisation"
+            ],
+            "explanation": "Passive immunity involves transfer of pre-formed antibodies with no development of the recipient's own memory cells; breast milk transfer is the naturally acquired form."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-14",
+          "question": {
+            "stem": "A patient with type O− blood can donate red blood cells to recipients of any ABO type because their erythrocytes lack both A and B antigens; type O− is therefore called the universal donor of the ____________.",
+            "answer": "ABO blood group",
+            "accepted_synonyms": [
+              "ABO blood groups",
+              "ABO group",
+              "ABO blood type",
+              "ABO system"
+            ],
+            "explanation": "ABO blood group typing designates the presence or absence of A and B antigens; O− erythrocytes lack these antigens, making O− the universal donor within the ABO blood group."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-15",
+          "question": {
+            "stem": "Although it filters pathogens from the blood like the lymph nodes filter lymph, the ____________ is unique in also removing dying red blood cells and is attached to the lateral border of the stomach.",
+            "answer": "spleen",
+            "accepted_synonyms": [],
+            "explanation": "The spleen is a secondary lymphoid organ that filters the blood and destroys dying erythrocytes; it is attached to the lateral border of the stomach."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-16",
+          "question": {
+            "stem": "Among the leukocytes, the cells that surround, engulf, and internally digest pathogens using lysosomal enzymes — the macrophages, neutrophils, and dendritic cells — accomplish this destruction through a process called ____________.",
+            "answer": "phagocytosis",
+            "accepted_synonyms": [
+              "phagocytose",
+              "phagocytic engulfment"
+            ],
+            "explanation": "Macrophages, neutrophils, and dendritic cells are the major phagocytes; they engulf and digest pathogens internally via phagocytosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-17",
+          "question": {
+            "stem": "The virus HIV destroys CD4 helper T cells, and because these cells are needed to activate both cytotoxic T cells and B cells, their loss cripples the entire adaptive response, producing an acquired ____________.",
+            "answer": "immunodeficiency",
+            "accepted_synonyms": [
+              "immune deficiency",
+              "immunodeficiencies"
+            ],
+            "explanation": "HIV causes an acquired immunodeficiency (AIDS) by depleting CD4 helper T cells, which are required to activate both arms of the adaptive immune response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-18",
+          "question": {
+            "stem": "The arm of the immune system that is relatively rapid but nonspecific and cannot change its response to a particular pathogen is called ____________.",
+            "answer": "innate immunity",
+            "accepted_synonyms": [
+              "innate immune system",
+              "innate immune response",
+              "innate immunity"
+            ],
+            "explanation": "Slide 16 introduces the immune system, which is divided into innate immunity (rapid but nonspecific) and adaptive immunity (slower but specific)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-19",
+          "question": {
+            "stem": "A macrophage that has engulfed and digested a bacterium displays a fragment of that bacterium to a helper T cell using its ____________ class II proteins.",
+            "answer": "major histocompatibility complex (MHC)",
+            "accepted_synonyms": [
+              "MHC",
+              "major histocompatibility complex",
+              "MHC II",
+              "MHC class II"
+            ],
+            "explanation": "Professional antigen-presenting cells such as macrophages, dendritic cells, and B cells possess MHC class II proteins, which they use to present antigen fragments to helper T cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-20",
+          "question": {
+            "stem": "A cytotoxic T cell bears a cell adhesion molecule, designated ____________, that binds to the MHC class I proteins displayed on infected or cancerous body cells, ensuring proper pairing before the T cell attacks.",
+            "answer": "CD8",
+            "accepted_synonyms": [
+              "CD-8",
+              "CD 8"
+            ],
+            "explanation": "Cytotoxic T cells carry the CD8 cluster of differentiation molecule, which binds to MHC class I proteins (recall 1 × 8 = 8)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-21",
+          "question": {
+            "stem": "The clumping together of erythrocytes caused by antibodies binding to surface antigens on incompatible transfused blood is called ____________.",
+            "answer": "agglutination",
+            "accepted_synonyms": [
+              "agglutinate"
+            ],
+            "explanation": "Antibodies with two or more binding sites link cells together, forming visible clumps called agglutination, which is the basis of blood typing and transfusion reactions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-22",
+          "question": {
+            "stem": "If a drop of unknown blood is placed in a well containing anti-D antibody and the cells clump, the sample is positive for the ____________.",
+            "answer": "Rh factor",
+            "accepted_synonyms": [
+              "Rh",
+              "rhesus factor",
+              "Rh antigen",
+              "Rh D antigen",
+              "RhD"
+            ],
+            "explanation": "The D antigen is the clinically significant Rh marker; agglutination with anti-D antibody indicates the blood is Rh positive."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-23",
+          "question": {
+            "stem": "Macrophages, neutrophils, and dendritic cells all destroy engulfed pathogens internally with lysosomal enzymes in a process called ____________.",
+            "answer": "phagocytosis",
+            "accepted_synonyms": [
+              "phagocytose",
+              "phagocytosing"
+            ],
+            "explanation": "These three cell types are the major phagocytes of the innate immune system, engulfing and digesting pathogens via phagocytosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-24",
+          "question": {
+            "stem": "A cytotoxic T cell bears a cell-adhesion marker that binds specifically to the MHC class I protein; this marker is ____________.",
+            "answer": "CD8",
+            "accepted_synonyms": [
+              "CD-8",
+              "CD8 molecule"
+            ],
+            "explanation": "CD8 molecules on cytotoxic T cells bind MHC class I (1 × 8 = 8), ensuring proper pairing with target cells displaying antigen on MHC I."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-25",
+          "question": {
+            "stem": "Lymph from the left side of the body and the entire lower body empties into the left subclavian vein via the larger ____________.",
+            "answer": "thoracic duct",
+            "accepted_synonyms": [
+              "thoracic lymphatic duct"
+            ],
+            "explanation": "Unlike the right lymphatic duct, which drains only the right upper body, the thoracic duct drains most of the body into the left subclavian vein."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-26",
+          "question": {
+            "stem": "The first temporal phase of immune function, which acts instantaneously and includes the skin and mucous membranes, is the ____________.",
+            "answer": "barrier defenses",
+            "accepted_synonyms": [
+              "barrier defences",
+              "barrier defense",
+              "barrier defence"
+            ],
+            "explanation": "The three timing phases are barrier defenses (instantaneous), the innate response (rapid, nonspecific), and the adaptive response (slow, specific); the skin and mucous membranes belong to the first."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-27",
+          "question": {
+            "stem": "A newborn protected against pathogens by antibodies received through the placenta and breast milk, without making any memory cells of its own, has ____________.",
+            "answer": "passive immunity",
+            "accepted_synonyms": [
+              "passive immune",
+              "naturally acquired passive immunity"
+            ],
+            "explanation": "Receiving pre-formed antibodies from the mother confers passive immunity; because the infant does not mount its own response, no memory cells form."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-28",
+          "question": {
+            "stem": "The adaptive immune system can respond to nearly any pathogen because each B and T lymphocyte bears a unique receptor that recognizes only a single type of ____________.",
+            "answer": "antigen",
+            "accepted_synonyms": [
+              "antigens"
+            ],
+            "explanation": "Specificity is a defining characteristic of adaptive immunity: each lymphocyte receptor binds one specific antigen, enabling the system to target particular pathogens."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-29",
+          "question": {
+            "stem": "A secondary immune response is faster and larger than a primary response because, upon re-exposure to the same pathogen, long-lived ____________ rapidly differentiate into plasma cells.",
+            "answer": "memory cells",
+            "accepted_synonyms": [
+              "memory cell",
+              "memory B cells",
+              "memory lymphocytes"
+            ],
+            "explanation": "Memory cells generated during the primary response persist and respond quickly on re-exposure, producing the stronger, faster secondary response."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fitb-30",
+          "question": {
+            "stem": "After activated helper T cells recognize antigen on an antigen-presenting cell, they secrete signaling proteins called ____________ that drive B cells to become plasma cells and differentiate monocytes into macrophages.",
+            "answer": "cytokine",
+            "accepted_synonyms": [
+              "cytokines"
+            ],
+            "explanation": "Helper T cells (CD4) release cytokines that enhance both innate and adaptive responses, including B cell activation and macrophage differentiation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u8-advanced-fr-01",
+          "question": {
+            "prompt": "A patient is exposed to a pathogen for the second time. Explain how the secondary immune response differs from the primary response in terms of (a) speed of onset, (b) the magnitude/amount of antibody produced, and (c) the cell type responsible for the improved response.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that the secondary response has a faster onset (little/no time delay) compared to the primary response."
+              },
+              {
+                "points": 2,
+                "criterion": "States that the secondary response produces a larger amount of antibody than the primary response, which is lower/delayed."
+              },
+              {
+                "points": 2,
+                "criterion": "Identifies memory cells (memory B and/or T cells) as responsible for the faster, stronger secondary response, noting they quickly differentiate into plasma cells."
+              }
+            ],
+            "model_answer": "In the primary response there is a delay of several days while B cell clones expand and differentiate into plasma cells, and antibody levels produced are low. In the secondary response there is essentially no time delay — it is much faster. The amount of antibody produced is also much higher. This improvement is due to long-lived memory cells (memory B and T cells) formed during the primary response; upon re-exposure, memory cells quickly bind antigen and differentiate into plasma cells that efficiently produce large amounts of antibody, often overwhelming the pathogen before symptoms appear."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fr-02",
+          "question": {
+            "prompt": "Trace the development of lymphocytes by answering: (a) in which organ are both B and T cells produced, (b) where does each lineage mature, and (c) upon activation, what effector cell does a B cell differentiate into and what is that cell's role?",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies red bone marrow as the site of production (hematopoiesis) of both B and T cells."
+              },
+              {
+                "points": 2,
+                "criterion": "States that B cells mature in the (red) bone marrow and T cells mature in the thymus."
+              },
+              {
+                "points": 2,
+                "criterion": "States that an activated B cell differentiates into a plasma cell whose role is to secrete antibodies (humoral immunity)."
+              }
+            ],
+            "model_answer": "Both B and T cells are produced in the red bone marrow through hematopoiesis. B cells complete their maturation in the red bone marrow, whereas immature T cells leave the bone marrow and travel to the thymus gland to mature. Upon activation by its matching antigen, a B cell undergoes clonal selection and differentiates into a plasma cell, whose role is to secrete antibodies that tag pathogens for destruction in the blood and lymph (humoral immunity)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fr-03",
+          "question": {
+            "prompt": "Explain the processes of clonal selection and clonal expansion that occur when a naïve lymphocyte first encounters its matching antigen. In your answer, state what triggers clonal selection and identify the TWO types of cells that the proliferating clones differentiate into, with the role of each.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Explains that clonal selection occurs when the antigen binds the specific surface receptor of a naïve lymphocyte, selecting that cell for further development."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that clonal expansion is the rapid proliferation of that selected clone to generate large numbers of identical lymphocytes."
+              },
+              {
+                "points": 2,
+                "criterion": "Identifies effector/activated cells and states their role is to fight the current infection."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies memory cells and states their role is to respond to future/subsequent exposures."
+              }
+            ],
+            "model_answer": "When an antigen binds the specific surface receptor of a naïve B or T cell, it selects that particular cell for further development — this is clonal selection. Only clones whose receptors match the antigen are stimulated. That selected cell then proliferates rapidly, producing many identical copies, a process called clonal expansion, which generates enough specific lymphocytes to control the pathogen. The clones differentiate into effector (activated) cells, which fight the current infection, and memory cells, which are long-lived and respond rapidly in subsequent exposures to the same pathogen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fr-04",
+          "question": {
+            "prompt": "A patient with type O-negative blood needs a transfusion of red blood cells, and separately a patient is to receive donated plasma. (a) Explain why O-negative is called the universal donor for red blood cells. (b) Explain why the compatibility logic for transfusing plasma antibodies is reversed compared to transfusing red cells.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that type O erythrocytes display neither A nor B antigens on their surface."
+              },
+              {
+                "points": 1,
+                "criterion": "States that Rh-negative (O−) cells also lack the Rh D antigen."
+              },
+              {
+                "points": 1,
+                "criterion": "Concludes that because the donated cells carry no A, B, or D antigens, the recipient's anti-A/anti-B/anti-D antibodies find nothing to attack, so no reaction occurs."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that plasma transfusion transfers antibodies (not antigens), so the concern is the donor's antibodies reacting against the recipient's red cell antigens — the reverse of red-cell transfusion where the concern is the recipient's antibodies against donor antigens."
+              }
+            ],
+            "model_answer": "Type O erythrocytes display neither A nor B antigens on their surface, and O-negative cells also lack the Rh D antigen. Because the donated red cells carry no A, B, or D antigens, any anti-A, anti-B, or anti-D antibodies circulating in the recipient's plasma have nothing to bind, so no agglutination or hemolysis occurs — making O-negative the universal red-cell donor. When transfusing plasma, however, it is the antibodies that are being transferred rather than cell-surface antigens. The risk is now the donor's antibodies reacting against the recipient's own red-cell antigens, which reverses the compatibility logic compared to transfusing red cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fr-05",
+          "question": {
+            "prompt": "The adaptive immune system is distinguished from the innate system by two key characteristics: specificity and memory. Explain what each of these characteristics means and give the structural/cellular basis of each.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines specificity as the ability to recognize and respond to one particular antigen out of many possible pathogens."
+              },
+              {
+                "points": 2,
+                "criterion": "States the basis of specificity: each B/T cell bears a unique receptor recognizing a single antigen, with the body generating a huge diversity (~10^11) of different lymphocytes."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines memory as the ability to mount a faster/stronger response upon re-exposure to the same pathogen."
+              },
+              {
+                "points": 2,
+                "criterion": "States the basis of memory: long-lived memory B and T cells formed during the primary response."
+              }
+            ],
+            "model_answer": "Specificity means the adaptive system can recognize and respond to one particular antigen out of a vast array of possible pathogens. Its basis is that each B and T cell bears a unique surface receptor that recognizes only a single type of antigen, and the body generates an enormous diversity (as many as 10^11) of different lymphocytes so that some cell can respond to almost any antigen encountered. Memory means that on re-exposure to the same pathogen the system responds faster and more strongly than the first time. Its basis is the long-lived memory B and T cells produced during the primary response, which persist and rapidly generate effector cells when the pathogen is encountered again."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fr-06",
+          "question": {
+            "prompt": "Compare IgM and IgG by stating (a) which responds first during an infection, (b) which is more effective during the large secondary response, and (c) which can cross the placenta. Then describe TWO distinct mechanisms by which antibodies in general help defend the body.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that IgM is the first responder (produced quickly) during an infection."
+              },
+              {
+                "points": 1,
+                "criterion": "States that IgG is more effective / produced in large numbers during the secondary response."
+              },
+              {
+                "points": 1,
+                "criterion": "States that IgG (not IgM) can cross the placenta."
+              },
+              {
+                "points": 2,
+                "criterion": "Describes neutralization: antibodies physically cover/block antigens on pathogens or toxins to prevent them harming body cells."
+              },
+              {
+                "points": 1,
+                "criterion": "Describes a second mechanism — e.g. agglutination (clumping cells via multiple binding sites) OR complement activation OR opsonization enhancing phagocytosis."
+              }
+            ],
+            "model_answer": "IgM is the first responder, produced quickly early in an infection, but is less effective than the later IgG. IgG is produced a bit more slowly at first but dominates the large secondary response and is the most effective at combating pathogens; unlike IgM, IgG can cross the placenta. Antibodies help defend the body by neutralization — physically binding and covering the dangerous parts of viruses or bacterial toxins so they cannot affect body cells — and by agglutination, where their multiple binding sites clump whole cells together (which, along with neutralization and precipitation, enhances phagocytosis/opsonization). IgM and IgG can also activate the complement system, leading to enhanced phagocytosis, inflammation, and lysis of the pathogen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fr-07",
+          "question": {
+            "prompt": "Classify the following immune cells by their functional properties: macrophages, neutrophils, dendritic cells, cytotoxic T cells, and helper T cells. For each cell listed, state whether it is a phagocyte, and state which MHC class protein(s) it uses to interact with other cells (MHC I only, MHC II, or both).",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies macrophages, neutrophils, and dendritic cells as phagocytes."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies cytotoxic T cells and helper T cells as NOT phagocytes."
+              },
+              {
+                "points": 1,
+                "criterion": "States that essentially all body cells (including cytotoxic T cells recognizing targets) use/present MHC I, and that cytotoxic T cells (CD8) interact with MHC I."
+              },
+              {
+                "points": 2,
+                "criterion": "States that professional antigen-presenting cells — macrophages, dendritic cells (and B cells) — possess MHC II, and helper T cells (CD4) interact with MHC II."
+              },
+              {
+                "points": 1,
+                "criterion": "Notes that dendritic cells can present antigen on both MHC I and MHC II."
+              }
+            ],
+            "model_answer": "Macrophages, neutrophils, and dendritic cells are phagocytes; cytotoxic T cells and helper T cells are not phagocytes. All nucleated body cells carry MHC I markers of 'self,' and cytotoxic T cells (bearing CD8) interact with MHC I — recognizing abnormal MHC I on infected/cancerous cells. Professional antigen-presenting cells — macrophages, dendritic cells, and B cells — additionally possess MHC II, and helper T cells (bearing CD4) interact with MHC II. Dendritic cells are notable in that they can present antigen on both MHC I and MHC II, thereby activating both cytotoxic and helper T cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fr-08",
+          "question": {
+            "prompt": "Describe how the lymphatic system returns fluid to the bloodstream. In your answer, explain (a) how interstitial fluid enters the system, (b) how lymph is propelled through the vessels given that it is not pumped by the heart, and (c) one consequence of a blockage in the lymphatic vessels.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Explains that excess interstitial fluid enters blind-ended lymphatic capillaries (which are more permeable than blood capillaries) to become lymph."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that lymph is moved by skeletal muscle contraction (and body movement/breathing) together with one-way valves that keep lymph flowing toward the heart."
+              },
+              {
+                "points": 1,
+                "criterion": "States that blockage causes lymphedema — accumulation of protein-rich interstitial fluid/swelling in the tissues."
+              }
+            ],
+            "model_answer": "Excess interstitial fluid (the ~3 L/day not reabsorbed by blood vessels) enters the lymphatic system through blind-ended lymphatic capillaries, which are larger and more permeable than blood capillaries; once inside, the fluid is called lymph. Because lymph is not pumped by the heart, it is propelled by the contraction of skeletal muscles during body movement and breathing, aided by one-way valves spaced along the vessels that prevent backflow and keep lymph moving toward the heart. If the lymphatic vessels become blocked (for example by cancer cells), protein-rich interstitial fluid accumulates in the tissue spaces, producing swelling called lymphedema."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fr-09",
+          "question": {
+            "prompt": "The immune response is organized into three timing stages. List the three stages in the correct order, and for each stage name one representative component. Also state the general trade-off between the speed and specificity of the stages.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Lists the three stages in correct order: (1) barrier defenses, (2) innate immune response, (3) adaptive immune response."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a valid barrier-defense component (e.g. skin / mucous membranes / stomach acid / lysozyme)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a valid innate-response component (e.g. phagocytes/macrophages/neutrophils, complement, interferons, inflammation)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a valid adaptive-response component (e.g. lymphocytes / T cells / B cells / antibodies)."
+              },
+              {
+                "points": 1,
+                "criterion": "States the trade-off: earlier stages are faster but nonspecific, while the adaptive stage is slower but highly specific."
+              }
+            ],
+            "model_answer": "The three stages in order are: (1) barrier defenses of the innate immune system — e.g. the skin and mucous membranes (or stomach acid/lysozyme); (2) the innate immune response — e.g. phagocytes such as macrophages and neutrophils, the complement system, or interferons; and (3) the adaptive immune response — e.g. lymphocytes such as T and B cells, which produce antibodies. The trade-off is that the earlier stages act quickly (barrier defenses instantaneously, innate rapidly) but are nonspecific, whereas the adaptive response is slower to develop but is highly specific and more effective against a wide variety of pathogens."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u8-advanced-fr-10",
+          "question": {
+            "prompt": "Compare the two main arms of the adaptive immune response by explaining how T cells and B cells each contribute. For T cells, state the branch of immunity they provide and how they act; for B cells, state the branch of immunity they provide and how they act.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that T cells provide cell-mediated immunity."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains T cell action: directly attacking abnormal/diseased/infected body cells (cytotoxic) and/or indirectly releasing cytokines to enhance immune function (helper)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that B cells provide humoral (body fluid) immunity."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains B cell action: producing/secreting antibodies (via plasma cells) that tag pathogens for destruction in the blood and lymph."
+              }
+            ],
+            "model_answer": "T cells provide cell-mediated immunity. They act directly — cytotoxic T cells attack abnormal or diseased body cells such as virus-infected or cancer cells by inducing their apoptosis — and indirectly — helper T cells release cytokines that enhance the activity of other immune cells. B cells provide humoral (body-fluid) immunity. When activated they differentiate into plasma cells that secrete antibodies, which circulate in the blood and lymph and tag pathogens for destruction by other components of the immune system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    }
+  }
+}

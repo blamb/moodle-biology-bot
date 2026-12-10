@@ -1,0 +1,2954 @@
+{
+  "unit_no": 6,
+  "generated_at": "2026-12-10T17:50:19.682Z",
+  "levels": {
+    "basic": {
+      "mc": [
+        {
+          "id": "u6-basic-mc-01",
+          "question": {
+            "stem": "The term for the fluid-filled space surrounding the body's cells, where capillaries exchange nutrients and wastes, is the:",
+            "options": [
+              "interstitial fluid",
+              "colloid",
+              "blood plasma",
+              "filtrate",
+              "lymph"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Interstitial fluid is the tissue fluid that surrounds body cells and exchanges materials with capillary blood.\n\n**Why the other options are wrong:**\n- **(B)** A colloid describes suspended particles like plasma proteins, not a fluid compartment.\n- **(C)** Blood plasma is the liquid portion of blood inside vessels, not the fluid around cells.\n- **(D)** Filtrate is a term used in the kidney, not for general tissue fluid.\n- **(E)** Lymph is excess interstitial fluid that has been collected into lymphatic vessels."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-02",
+          "question": {
+            "stem": "Which mechanism helps return venous blood to the heart by having contracting leg muscles squeeze veins while their one-way valves prevent backflow?",
+            "options": [
+              "myogenic response",
+              "respiratory pump",
+              "venous reserve",
+              "skeletal muscle pump",
+              "cardiac afterload"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The skeletal muscle pump occurs when contracting muscles compress nearby veins, and one-way valves ensure blood moves only toward the heart.\n\n**Why the other options are wrong:**\n- **(A)** The myogenic response regulates arteriole diameter, not venous return.\n- **(B)** The respiratory pump uses pressure changes in the thorax during breathing, not leg muscle contraction.\n- **(C)** Venous reserve is stored blood in reservoir organs, not a pumping action.\n- **(E)** Afterload is resistance the heart pumps against, not a venous return mechanism."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-03",
+          "question": {
+            "stem": "Blood pressure, but not oxygenation status, is sensed by the receptors located in the:",
+            "options": [
+              "carotid sinuses",
+              "right atrium",
+              "pulmonary veins",
+              "medulla oblongata",
+              "aortic sinuses"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The right atrium (and venae cavae) contain low-pressure baroreceptors but not chemoreceptors, so they sense pressure but not oxygenation status.\n\n**Why the other options are wrong:**\n- **(A)** The carotid sinuses contain both baroreceptors and chemoreceptors, so they sense oxygenation too.\n- **(C)** Pulmonary veins are not a recognized site of baroreceptors or chemoreceptors.\n- **(D)** The medulla oblongata is the integration centre, not a peripheral sensor of blood pressure.\n- **(E)** The aortic sinuses contain both baroreceptors and chemoreceptors, so they sense oxygenation too."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-04",
+          "question": {
+            "stem": "Which of the following is one of the five variables that affect blood pressure and blood flow?",
+            "options": [
+              "bile production",
+              "lymph volume",
+              "body temperature of skin",
+              "number of alveoli",
+              "blood viscosity"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Blood viscosity is explicitly listed as one of the five variables (along with cardiac output, compliance, blood volume, and vessel length/diameter).\n\n**Why the other options are wrong:**\n- **(A)** Bile production is a digestive function, not a blood pressure variable.\n- **(B)** Lymph volume is not one of the five listed cardiovascular variables.\n- **(C)** Skin temperature is not one of the five listed variables affecting blood pressure.\n- **(D)** The number of alveoli relates to the lungs, not the five blood pressure variables."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-05",
+          "question": {
+            "stem": "Which hormone is released by the adrenal cortex in response to angiotensin II and increases sodium reabsorption by the kidneys to raise blood volume and pressure?",
+            "options": [
+              "epinephrine",
+              "antidiuretic hormone",
+              "erythropoietin",
+              "atrial natriuretic peptide",
+              "aldosterone"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Aldosterone is produced by the adrenal cortex and increases renal sodium reabsorption; since water follows sodium, blood volume and pressure rise.\n\n**Why the other options are wrong:**\n- **(A)** Epinephrine comes from the adrenal medulla and raises heart rate, not renal sodium reabsorption.\n- **(B)** ADH comes from the posterior pituitary and acts on water reabsorption, not directly on sodium via the adrenal cortex.\n- **(C)** Erythropoietin comes from the kidneys and stimulates erythrocyte production.\n- **(D)** ANP comes from the atria and lowers blood pressure by reducing sodium reabsorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-06",
+          "question": {
+            "stem": "If a patient's blood pressure is recorded as 120/80 mm Hg, what is the pulse pressure?",
+            "options": [
+              "100 mm Hg",
+              "200 mm Hg",
+              "40 mm Hg",
+              "120 mm Hg",
+              "80 mm Hg"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Pulse pressure is the systolic pressure minus the diastolic pressure: 120 − 80 = 40 mm Hg.\n\n**Why the other options are wrong:**\n- **(A)** 100 mm Hg does not correspond to any calculation from these values.\n- **(B)** 200 mm Hg is the sum of the two values, which is not pulse pressure.\n- **(D)** 120 mm Hg is the systolic pressure, not the pulse pressure.\n- **(E)** 80 mm Hg is the diastolic pressure, not the pulse pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-07",
+          "question": {
+            "stem": "At the arterial end of a capillary, net filtration pressure is about +10 mm Hg, which means fluid is undergoing:",
+            "options": [
+              "no net fluid movement",
+              "endocytosis of plasma proteins",
+              "filtration out of the capillary",
+              "diffusion of oxygen only",
+              "reabsorption into the capillary"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** A positive net filtration pressure (+10 mm Hg) means capillary hydrostatic pressure exceeds blood colloid osmotic pressure, driving fluid out of the capillary (filtration).\n\n**Why the other options are wrong:**\n- **(A)** No net movement occurs at the capillary midpoint where NFP is zero, not at the arterial end.\n- **(B)** Endocytosis moves large proteins in vesicles, not the bulk fluid driven by NFP.\n- **(D)** Oxygen diffusion is a separate process and is not what a positive NFP describes.\n- **(E)** Reabsorption occurs at the venous end where net filtration pressure is negative."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-08",
+          "question": {
+            "stem": "In atherosclerosis, the development of vascular plaques stiffens arteries and therefore:",
+            "options": [
+              "eliminates the need for cardiac compensation",
+              "reduces compliance and increases resistance to blood flow",
+              "lowers blood pressure in the affected vessel",
+              "increases compliance and decreases resistance",
+              "widens the vessel lumen permanently"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Stiffened, plaque-laden arteries cannot expand to accommodate blood surges, so compliance falls and resistance (and pressure) rises.\n\n**Why the other options are wrong:**\n- **(A)** The heart must work harder to compensate, so the need for compensation increases.\n- **(C)** Reduced compliance raises pressure within the vessel rather than lowering it.\n- **(D)** Atherosclerosis reduces compliance and raises resistance, not the reverse.\n- **(E)** Plaques narrow the lumen, they do not permanently widen it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-09",
+          "question": {
+            "stem": "In the fetal circulatory system, which shunt directs blood from the right atrium into the left atrium, bypassing the pulmonary trunk?",
+            "options": [
+              "umbilical vein",
+              "foramen ovale",
+              "coronary sinus",
+              "ductus arteriosus",
+              "ligamentum arteriosum"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The foramen ovale is the shunt that connects the right atrium directly to the left atrium, bypassing the nonfunctional fetal pulmonary circuit.\n\n**Why the other options are wrong:**\n- **(A)** The umbilical vein brings oxygenated blood from the placenta, it is not an intracardiac shunt.\n- **(C)** The coronary sinus drains heart muscle blood and is not a fetal bypass shunt.\n- **(D)** The ductus arteriosus diverts blood from the pulmonary trunk to the aorta, not between atria.\n- **(E)** The ligamentum arteriosum is the postnatal remnant of the ductus arteriosus, not a fetal shunt."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-10",
+          "question": {
+            "stem": "During blood pressure measurement, the first Korotkoff sound heard through the stethoscope indicates the:",
+            "options": [
+              "mean arterial pressure",
+              "central venous pressure",
+              "diastolic pressure",
+              "pulse pressure",
+              "systolic pressure"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The first Korotkoff sound occurs when blood first begins to spurt turbulently through the artery, marking the systolic pressure.\n\n**Why the other options are wrong:**\n- **(A)** Mean arterial pressure is calculated, not heard directly as a Korotkoff sound.\n- **(B)** Central venous pressure is not measured with Korotkoff sounds in the brachial artery.\n- **(C)** Diastolic pressure is indicated when the sounds disappear, not by the first sound.\n- **(D)** Pulse pressure is the difference between systolic and diastolic, not a single sound."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-11",
+          "question": {
+            "stem": "During strenuous exercise, skeletal muscle tissue becomes low in oxygen and high in carbon dioxide and lactic acid. In autoregulation, these conditions cause endothelial cells to release which substance that opens the precapillary sphincters?",
+            "options": [
+              "Aldosterone",
+              "Angiotensin II",
+              "Norepinephrine",
+              "Endothelin",
+              "Nitric oxide"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Low oxygen, high carbon dioxide, and metabolic byproducts stimulate endothelial cells to release nitric oxide, a powerful vasodilator that relaxes the precapillary sphincters to increase perfusion.\n\n**Why the other options are wrong:**\n- **(A)** Aldosterone acts on the kidneys to regulate sodium reabsorption, not on precapillary sphincters.\n- **(B)** Angiotensin II is a systemic hormone, not the local autoregulatory signal released by endothelial cells.\n- **(C)** Norepinephrine is a neurotransmitter of neural regulation, not a local chemical autoregulatory signal.\n- **(D)** Endothelin is a vasoconstrictor released under the opposite conditions, causing sphincter contraction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-12",
+          "question": {
+            "stem": "At the arterial end of a capillary, net filtration pressure is about +10 mm Hg because the capillary hydrostatic pressure (~35 mm Hg) exceeds the blood colloid osmotic pressure (~25 mm Hg). What is the direction of net fluid movement here?",
+            "options": [
+              "Fluid moves into lymphatic capillaries directly from blood",
+              "No net movement of fluid occurs",
+              "Fluid moves out of the capillary into the interstitial fluid (filtration)",
+              "Fluid moves into the capillary from the interstitial fluid (reabsorption)",
+              "Fluid moves only by diffusion of gases"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** A positive net filtration pressure means hydrostatic pressure dominates, driving fluid out of the capillary into the interstitial fluid, which is filtration.\n\n**Why the other options are wrong:**\n- **(A)** Lymphatic capillaries collect excess interstitial fluid, not fluid directly from blood capillaries.\n- **(B)** Net movement is zero only in the middle of the capillary where the two pressures are equal.\n- **(D)** Reabsorption occurs at the venous end where net filtration pressure is negative.\n- **(E)** Gas diffusion is a separate process; bulk flow of fluid is being described here."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-13",
+          "question": {
+            "stem": "In the fetal circulatory system, which shunt directly connects the right atrium to the left atrium, allowing blood to bypass the nonfunctional pulmonary circuit?",
+            "options": [
+              "Foramen ovale",
+              "Fossa ovalis",
+              "Ligamentum arteriosum",
+              "Ductus venosus",
+              "Ductus arteriosus"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The foramen ovale is a shunt between the right and left atria that diverts blood away from the pulmonary trunk in the fetus.\n\n**Why the other options are wrong:**\n- **(B)** The fossa ovalis is the fused remnant of the foramen ovale after birth, not a functional shunt.\n- **(C)** The ligamentum arteriosum is the postnatal remnant of the ductus arteriosus.\n- **(D)** The ductus venosus bypasses the fetal liver, not the lungs.\n- **(E)** The ductus arteriosus connects the pulmonary trunk to the aorta, not the two atria."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-14",
+          "question": {
+            "stem": "Cardiac output is calculated as heart rate multiplied by stroke volume. Which of the following would INCREASE cardiac output and therefore raise blood pressure and blood flow?",
+            "options": [
+              "Decreased calcium ion levels",
+              "Acidosis",
+              "Sympathetic nervous system stimulation",
+              "Parasympathetic nervous system stimulation",
+              "Anoxia"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Sympathetic stimulation increases heart rate and stroke volume, raising cardiac output and thus blood pressure and flow.\n\n**Why the other options are wrong:**\n- **(A)** Decreased calcium ion levels reduce cardiac output.\n- **(B)** Acidosis decreases cardiac output.\n- **(D)** Parasympathetic stimulation lowers heart rate and decreases cardiac output.\n- **(E)** Anoxia decreases cardiac output."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-15",
+          "question": {
+            "stem": "The aorta is the largest artery in the body. Which sequence correctly orders its regions from the left ventricle onward?",
+            "options": [
+              "Ascending aorta, thoracic aorta, aortic arch, abdominal aorta",
+              "Abdominal aorta, thoracic aorta, aortic arch, ascending aorta",
+              "Thoracic aorta, abdominal aorta, ascending aorta, aortic arch",
+              "Ascending aorta, aortic arch, thoracic aorta, abdominal aorta",
+              "Aortic arch, ascending aorta, abdominal aorta, thoracic aorta"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Blood leaves the left ventricle through the ascending aorta, curves at the aortic arch, then descends as the thoracic aorta above the diaphragm and the abdominal aorta below it.\n\n**Why the other options are wrong:**\n- **(A)** The aortic arch follows the ascending aorta, not the thoracic aorta.\n- **(B)** This is the complete reverse of the correct anatomical order.\n- **(C)** This reverses the whole order, starting at the descending portions.\n- **(E)** The ascending aorta comes before the arch, and the thoracic aorta precedes the abdominal aorta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-16",
+          "question": {
+            "stem": "In cross-section, which structural feature distinguishes the tunica media as the primary layer that regulates vessel diameter through vasoconstriction and vasodilation?",
+            "options": [
+              "It is the thickest layer in all veins",
+              "It is composed primarily of endothelium",
+              "It contains valves that prevent backflow",
+              "It consists primarily of smooth muscle",
+              "It is made mostly of collagenous fibres"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The tunica media is composed primarily of smooth muscle whose contraction and relaxation narrow or widen the lumen, regulating pressure and flow.\n\n**Why the other options are wrong:**\n- **(A)** The tunica externa, not the media, is typically the thickest layer in veins.\n- **(B)** Endothelium is the lining of the tunica intima, not the tunica media.\n- **(C)** Valves are specialized folds of the tunica intima, not features of the tunica media.\n- **(E)** Collagenous fibres predominate in the tunica externa."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-17",
+          "question": {
+            "stem": "Among the five variables that affect blood pressure and flow, which describes the ability of a vessel to expand to accommodate increased blood content without raising resistance?",
+            "options": [
+              "Compliance",
+              "Viscosity",
+              "Vessel length",
+              "Cardiac output",
+              "Blood volume"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Compliance is the ability of a compartment such as a vessel to stretch and accommodate more blood without increasing resistance; veins are more compliant than arteries.\n\n**Why the other options are wrong:**\n- **(B)** Viscosity is the thickness of the blood, not the vessel's ability to expand.\n- **(C)** Vessel length relates to resistance through surface area, not distensibility.\n- **(D)** Cardiac output is the volume of blood pumped by the heart per minute.\n- **(E)** Blood volume is the total amount of blood, not a vessel property."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-18",
+          "question": {
+            "stem": "When measuring blood pressure with a sphygmomanometer and stethoscope, what does the FIRST Korotkoff sound heard indicate as cuff pressure is gradually released?",
+            "options": [
+              "Mean arterial pressure",
+              "Pulse pressure",
+              "Diastolic pressure",
+              "Systolic pressure",
+              "Pulmonary pressure"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The first Korotkoff sound occurs when turbulent blood first flows through the artery, marking the systolic pressure.\n\n**Why the other options are wrong:**\n- **(A)** Mean arterial pressure is calculated, not directly heard with a stethoscope.\n- **(B)** Pulse pressure is the difference between systolic and diastolic values, not a single sound.\n- **(C)** Diastolic pressure is marked by the disappearance of the Korotkoff sounds, not their first appearance.\n- **(E)** Korotkoff sounds measure systemic arterial pressure in the brachial artery, not pulmonary pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-19",
+          "question": {
+            "stem": "Aldosterone, which raises blood pressure by increasing sodium (and therefore water) reabsorption by the kidneys, is released from which tissue?",
+            "options": [
+              "Adrenal medulla",
+              "Posterior pituitary",
+              "Atria of the heart",
+              "Liver",
+              "Adrenal cortex"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Aldosterone is a hormone produced by the adrenal cortex that increases renal sodium reabsorption, raising blood volume and pressure.\n\n**Why the other options are wrong:**\n- **(A)** The adrenal medulla releases the catecholamines epinephrine and norepinephrine, not aldosterone.\n- **(B)** The posterior pituitary releases antidiuretic hormone (vasopressin), not aldosterone.\n- **(C)** The atria release atrial natriuretic peptide, which lowers blood pressure.\n- **(D)** The liver produces angiotensinogen, not aldosterone."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-20",
+          "question": {
+            "stem": "Which mechanism aids venous return by having contracting leg muscles press on nearby veins, forcing blood upward through one-way valves toward the heart?",
+            "options": [
+              "Skeletal muscle pump",
+              "Respiratory pump",
+              "Precapillary sphincter action",
+              "Baroreceptor reflex",
+              "Myogenic response"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The skeletal muscle pump uses contraction of surrounding muscles to compress veins and push blood upward through one-way valves against gravity.\n\n**Why the other options are wrong:**\n- **(B)** The respiratory pump relies on pressure changes in the thorax during breathing, not muscle contraction around limb veins.\n- **(C)** Precapillary sphincters control blood entry into capillary beds, not venous return.\n- **(D)** The baroreceptor reflex regulates blood pressure neurally, not venous return by muscle compression.\n- **(E)** The myogenic response involves arteriolar smooth muscle responding to stretch, not venous return."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-21",
+          "question": {
+            "stem": "A patient has a blood pressure of 130/85 mm Hg. What is their pulse pressure?",
+            "options": [
+              "100 mm Hg",
+              "45 mm Hg",
+              "215 mm Hg",
+              "130 mm Hg",
+              "85 mm Hg"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Pulse pressure is the systolic pressure minus the diastolic pressure, so 130 − 85 = 45 mm Hg.\n\n**Why the other options are wrong:**\n- **(A)** 100 would be the approximate mean arterial pressure, not the pulse pressure.\n- **(C)** 215 is the sum of the two values, not the difference.\n- **(D)** 130 is the systolic pressure itself.\n- **(E)** 85 is the diastolic pressure itself."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-22",
+          "question": {
+            "stem": "During blood pressure measurement with a sphygmomanometer and stethoscope, what does the first Korotkoff sound heard indicate?",
+            "options": [
+              "Pulse pressure",
+              "Systolic pressure",
+              "The point where blood flow is fully occluded",
+              "Diastolic pressure",
+              "Mean arterial pressure"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The first Korotkoff sound occurs when blood first begins to spurt through the partially compressed artery, marking systolic pressure.\n\n**Why the other options are wrong:**\n- **(A)** Pulse pressure is a calculated difference, not a single sound.\n- **(C)** Full occlusion produces no sound at all, before the cuff is released.\n- **(D)** Diastolic pressure is marked by the disappearance of the sounds, not their first appearance.\n- **(E)** Mean arterial pressure is calculated, not read directly from Korotkoff sounds."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-23",
+          "question": {
+            "stem": "Which type of capillary has extensive intercellular gaps and an incomplete basement membrane, allowing even plasma proteins and whole cells to pass?",
+            "options": [
+              "Venule",
+              "Sinusoid capillary",
+              "Fenestrated capillary",
+              "Arteriole",
+              "Continuous capillary"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Sinusoid capillaries are the leakiest type, with large intercellular gaps and incomplete basement membranes that permit passage of large proteins and blood cells.\n\n**Why the other options are wrong:**\n- **(A)** Venules collect blood from capillaries but are not the leakiest exchange vessels.\n- **(C)** Fenestrated capillaries have pores but a complete basement membrane, allowing only larger molecules, not whole cells.\n- **(D)** Arterioles are resistance vessels, not sites of exchange.\n- **(E)** Continuous capillaries have a complete endothelial lining and only small intercellular clefts."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-24",
+          "question": {
+            "stem": "In neural regulation of blood pressure, the vasomotor centre primarily causes vasoconstriction through which neurotransmitter acting on which receptors?",
+            "options": [
+              "Angiotensin II acting on baroreceptors",
+              "Epinephrine acting on β2-adrenergic receptors",
+              "Nitric oxide acting on muscarinic receptors",
+              "Acetylcholine acting on nicotinic receptors",
+              "Norepinephrine acting on α-adrenergic receptors"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The vasomotor centre's sympathetic neurons release norepinephrine onto α-adrenergic receptors on vascular smooth muscle, causing vasoconstriction.\n\n**Why the other options are wrong:**\n- **(A)** Angiotensin II is an endocrine factor, and baroreceptors are sensors, not effectors.\n- **(B)** Norepinephrine on β2 receptors causes vasodilation, not the primary constriction response.\n- **(C)** Nitric oxide is a vasodilator and does not act on muscarinic receptors.\n- **(D)** Acetylcholine causes vasodilation via nitric oxide, not constriction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-25",
+          "question": {
+            "stem": "As blood travels through the systemic circulation, where is the velocity of blood flow the slowest?",
+            "options": [
+              "In the aorta",
+              "In the arterioles",
+              "In the venae cavae",
+              "In the capillaries",
+              "In the large veins"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Capillaries have the greatest total cross-sectional area, so blood velocity is slowest there, allowing time for exchange.\n\n**Why the other options are wrong:**\n- **(A)** The aorta has a small total cross-sectional area and high velocity.\n- **(B)** Arterioles have faster flow than capillaries though they are the site of greatest resistance.\n- **(C)** Velocity increases again in the venae cavae as cross-sectional area decreases.\n- **(E)** Large veins have higher velocity than capillaries as blood returns to the heart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-26",
+          "question": {
+            "stem": "Which hormone, released by the adrenal cortex, raises blood pressure by increasing sodium (and therefore water) reabsorption by the kidneys?",
+            "options": [
+              "Antidiuretic hormone",
+              "Renin",
+              "Aldosterone",
+              "Atrial natriuretic peptide",
+              "Erythropoietin"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Aldosterone, from the adrenal cortex, increases renal sodium reabsorption; water follows sodium, raising blood volume and pressure.\n\n**Why the other options are wrong:**\n- **(A)** Antidiuretic hormone comes from the posterior pituitary, not the adrenal cortex.\n- **(B)** Renin is an enzyme from the kidneys, not a hormone from the adrenal cortex.\n- **(D)** Atrial natriuretic peptide lowers blood pressure by reducing sodium reabsorption.\n- **(E)** Erythropoietin is from the kidneys and stimulates erythrocyte production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-27",
+          "question": {
+            "stem": "Which mechanism helps return venous blood to the heart by having contracting leg muscles squeeze nearby veins, with one-way valves preventing backflow?",
+            "options": [
+              "Precapillary sphincter action",
+              "Venoconstriction",
+              "Skeletal muscle pump",
+              "Respiratory pump",
+              "Baroreceptor reflex"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The skeletal muscle pump uses contraction of surrounding skeletal muscle to compress veins, and one-way valves ensure blood moves only toward the heart.\n\n**Why the other options are wrong:**\n- **(A)** Precapillary sphincters regulate flow into capillary beds, not venous return.\n- **(B)** Venoconstriction stiffens vein walls via sympathetic stimulation, a different mechanism.\n- **(D)** The respiratory pump relies on pressure changes in the thorax during breathing, not muscle squeezing veins directly.\n- **(E)** The baroreceptor reflex regulates blood pressure neurally, not venous return by muscle contraction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-28",
+          "question": {
+            "stem": "On each side of the body, the subclavian vein joins with the internal and external jugular veins to form which vessel?",
+            "options": [
+              "Brachiocephalic vein",
+              "Superior vena cava",
+              "Vertebral vein",
+              "Common iliac vein",
+              "Axillary vein"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The subclavian vein unites with the external and internal jugular veins to form the brachiocephalic vein on each side.\n\n**Why the other options are wrong:**\n- **(B)** The superior vena cava forms when the left and right brachiocephalic veins combine, one step later.\n- **(C)** The vertebral vein also flows into the brachiocephalic vein but is not formed by the jugular–subclavian junction.\n- **(D)** The common iliac vein is in the lower body, draining into the inferior vena cava.\n- **(E)** The axillary vein becomes the subclavian vein before this junction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-29",
+          "question": {
+            "stem": "Compared with veins, arteries typically have which structural feature that helps maintain blood pressure?",
+            "options": [
+              "Smaller lumens",
+              "Less smooth muscle",
+              "Larger lumens",
+              "Thinner walls",
+              "More valves"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Arteries have smaller lumens than veins, which helps maintain the higher pressure of blood moving through the arterial system.\n\n**Why the other options are wrong:**\n- **(B)** Arteries have more smooth muscle (a thicker tunica media) than veins.\n- **(C)** Veins have larger lumens, not arteries.\n- **(D)** Arteries have thicker walls than veins, not thinner.\n- **(E)** Many veins, not arteries, contain valves to aid return flow."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-mc-30",
+          "question": {
+            "stem": "At the arterial end of a capillary, the capillary hydrostatic pressure (CHP) is about 35 mm Hg and the blood colloid osmotic pressure (BCOP) is about 25 mm Hg. What is the net effect on fluid movement at this end?",
+            "options": [
+              "Net filtration pressure is zero, so no net fluid moves",
+              "Net filtration pressure is +25 mm Hg, so plasma proteins leave the capillary",
+              "Net filtration pressure is −10 mm Hg, so fluid moves into the capillary (reabsorption)",
+              "Net filtration pressure is +10 mm Hg, so fluid moves out of the capillary (filtration)",
+              "Fluid moves out only by diffusion of gases through the endothelium"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** NFP = CHP − BCOP = 35 − 25 = +10 mm Hg, a positive value that drives filtration out of the capillary at the arterial end.\n\n**Why the other options are wrong:**\n- **(A)** Zero NFP occurs near the middle of the capillary, not at the arterial end.\n- **(B)** Plasma proteins remain suspended in the blood and do not cross the capillary wall; BCOP draws water back in.\n- **(C)** A negative NFP (reabsorption) occurs at the venous end, where CHP has dropped to about 18 mm Hg, not at the arterial end.\n- **(E)** Bulk flow of water-soluble substances is driven by hydrostatic and osmotic pressures, not merely diffusion of gases."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u6-basic-tf-01",
+          "question": {
+            "stem": "An anastomosis is a connection between two blood vessels that provides an alternate route for blood flow.",
+            "correct": true,
+            "explanation": "An anastomosis is a cross-connection between vessels. For example, the cerebral arterial circle (circle of Willis) is formed by anastomosed vessels, providing redundancy so the brain remains perfused even if one vessel is blocked."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-02",
+          "question": {
+            "stem": "As blood travels from arteries to arterioles to capillaries, the velocity of blood flow increases steadily.",
+            "correct": false,
+            "explanation": "Velocity actually decreases dramatically from arteries to arterioles to capillaries. This slow flow in capillaries allows time for exchange. Velocity increases again as blood returns toward the heart through venules and veins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-03",
+          "question": {
+            "stem": "Aldosterone, released from the adrenal cortex, increases sodium reabsorption by the kidneys, which raises blood volume and blood pressure.",
+            "correct": true,
+            "explanation": "Aldosterone (from the adrenal cortex) increases renal sodium reabsorption. Since water follows sodium, water reabsorption also increases, raising blood volume and therefore blood pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-04",
+          "question": {
+            "stem": "The tunica media is thicker in arteries than in veins because arteries must withstand higher blood pressure.",
+            "correct": true,
+            "explanation": "The tunica media, made primarily of smooth muscle, is the thickest layer in arteries and is much thicker in arteries than veins, reflecting the higher pressure arteries withstand. In veins, the tunica externa is usually the thickest layer."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-05",
+          "question": {
+            "stem": "Pulse pressure is calculated by subtracting diastolic pressure from systolic pressure.",
+            "correct": true,
+            "explanation": "Pulse pressure is the difference between systolic and diastolic pressure. For a blood pressure of 120/80, pulse pressure equals 120 − 80 = 40 mm Hg. This value is then used, with diastolic pressure, to estimate mean arterial pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-06",
+          "question": {
+            "stem": "The first Korotkoff sound heard while deflating a blood pressure cuff indicates the diastolic pressure.",
+            "correct": false,
+            "explanation": "The first Korotkoff sound indicates the systolic pressure. The diastolic pressure is recorded at the point where the sounds disappear, when blood flows freely through the brachial artery again."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-07",
+          "question": {
+            "stem": "Gases such as oxygen and carbon dioxide can diffuse directly through the membranes of capillary endothelial cells.",
+            "correct": true,
+            "explanation": "Small, lipid-soluble molecules including gases diffuse directly across the endothelial cell membranes. In contrast, water-soluble substances like glucose, amino acids, and ions move by facilitated diffusion through channels, clefts, fenestrations, or gaps."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-08",
+          "question": {
+            "stem": "The skeletal muscle pump and the respiratory pump both help return venous blood to the heart.",
+            "correct": true,
+            "explanation": "Both are physiological pumps that aid venous return. The skeletal muscle pump squeezes veins during muscle contraction, and the respiratory pump uses pressure changes in the thorax during breathing to draw blood toward the heart; one-way valves prevent backflow."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-09",
+          "question": {
+            "stem": "Angiotensin-converting enzyme (ACE) converts angiotensin I into the active hormone angiotensin II, primarily in the lungs.",
+            "correct": true,
+            "explanation": "ACE catalyzes the conversion of angiotensin I to angiotensin II, and this occurs mainly in the lungs. ACE-inhibitor drugs, modeled on Brazilian pit viper venom, block this enzyme to lower blood pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-10",
+          "question": {
+            "stem": "The inferior vena cava generally drains systemic blood from regions below the diaphragm.",
+            "correct": true,
+            "explanation": "The inferior vena cava drains blood from the abdominal and pelvic regions and the lower limbs (below the diaphragm), while the superior vena cava drains most of the body above the diaphragm. Coronary veins drain into the coronary sinus and then the right atrium."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-11",
+          "question": {
+            "stem": "Atrial natriuretic peptide (ANP) raises blood pressure by increasing sodium reabsorption in the kidneys.",
+            "correct": false,
+            "explanation": "ANP LOWERS blood pressure. It decreases sodium reabsorption in the kidneys, so less water is reabsorbed, reducing blood volume and blood pressure. It acts in opposition to hormones like angiotensin II and aldosterone."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-12",
+          "question": {
+            "stem": "In the fetal circulation, the ductus arteriosus diverts blood from the pulmonary trunk directly into the aorta, bypassing the pulmonary circuit.",
+            "correct": true,
+            "explanation": "The ductus arteriosus is a fetal shunt that redirects blood from the pulmonary trunk into the aorta, ensuring only a small volume of blood passes through the nonfunctional fetal lungs. After birth it closes and becomes the ligamentum arteriosum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-13",
+          "question": {
+            "stem": "During blood pressure measurement, the first Korotkoff sound heard through the stethoscope indicates the diastolic pressure.",
+            "correct": false,
+            "explanation": "The first Korotkoff sound indicates the SYSTOLIC pressure. The point at which the sounds disappear (the last sound) indicates the diastolic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-14",
+          "question": {
+            "stem": "In autoregulation, decreased oxygen and increased carbon dioxide in a tissue trigger release of nitric oxide, which relaxes the precapillary sphincter and increases blood flow to that tissue.",
+            "correct": true,
+            "explanation": "Low oxygen, high CO2, and other metabolic byproducts stimulate endothelial cells to release nitric oxide, a vasodilator, which opens the precapillary sphincter and increases perfusion where the tissue needs it most."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-15",
+          "question": {
+            "stem": "Cardiac output, compliance, blood volume, blood viscosity, and blood vessel length and diameter are the five variables that affect blood pressure and flow.",
+            "correct": true,
+            "explanation": "These are exactly the five variables listed in the unit that influence blood flow and blood pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-16",
+          "question": {
+            "stem": "An artery is a blood vessel that carries blood toward the heart, while a vein carries blood away from the heart.",
+            "correct": false,
+            "explanation": "This is reversed. An artery carries blood AWAY from the heart, and a vein returns blood TOWARD the heart. This is true regardless of oxygen content (e.g., pulmonary arteries carry deoxygenated blood away from the heart)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-17",
+          "question": {
+            "stem": "Pulse pressure is calculated as the systolic pressure minus the diastolic pressure.",
+            "correct": true,
+            "explanation": "Pulse pressure is the difference between systolic and diastolic pressures. For example, 120/80 gives a pulse pressure of 40 mm Hg. This value is then used to approximate mean arterial pressure (MAP = diastolic + pulse pressure/3)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-18",
+          "question": {
+            "stem": "Blood flow velocity is slowest in the capillaries, which allows more time for exchange between blood and interstitial fluid.",
+            "correct": true,
+            "explanation": "Although individual capillaries have small diameters, their enormous total cross-sectional area dramatically slows blood velocity. This slow flow allows adequate time for the exchange of gases, nutrients, and wastes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-19",
+          "question": {
+            "stem": "A sphygmomanometer is the stethoscope used to listen for Korotkoff sounds during blood pressure measurement.",
+            "correct": false,
+            "explanation": "A sphygmomanometer is the inflatable blood pressure cuff attached to a measuring device, NOT the stethoscope. The stethoscope is the separate instrument used to listen for the Korotkoff sounds."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-20",
+          "question": {
+            "stem": "Blood flow velocity is slowest in the capillaries because the total cross-sectional area of the capillary beds is greater than that of any other vessel type.",
+            "correct": true,
+            "explanation": "Although each capillary is tiny, there are so many of them that their combined (total) cross-sectional area is the largest in the vascular system. Because flow rate is inversely related to total cross-sectional area, velocity drops to its lowest point in capillaries, allowing time for exchange."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-21",
+          "question": {
+            "stem": "The greatest drop in blood pressure across the systemic circulation occurs at the capillaries.",
+            "correct": false,
+            "explanation": "The most precipitous pressure drop—and the site of greatest resistance—is at the arterioles, not the capillaries. Their small lumens make them the primary resistance vessels, which is why arteriolar vasoconstriction and vasodilation are so important for regulating blood pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-22",
+          "question": {
+            "stem": "In neural regulation of blood pressure, the vasomotor centre's sympathetic neurons primarily release norepinephrine, which binds to alpha-adrenergic receptors on vascular smooth muscle to cause vasoconstriction.",
+            "correct": true,
+            "explanation": "The vasomotor centre controls peripheral resistance mainly by releasing norepinephrine from sympathetic neurons onto alpha-adrenergic receptors in the tunica media, causing vasoconstriction above baseline tone. A smaller population causes vasodilation via beta-2 receptors or NO."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-23",
+          "question": {
+            "stem": "The single vessel exiting the right ventricle in the pulmonary circuit is called a pulmonary artery.",
+            "correct": false,
+            "explanation": "The single vessel exiting the right ventricle is the pulmonary trunk. It then bifurcates into the left and right pulmonary arteries. The term 'pulmonary trunk' is used specifically to avoid confusion with the two pulmonary arteries."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-24",
+          "question": {
+            "stem": "Of the five variables that affect blood pressure and flow, increased blood viscosity raises resistance and therefore decreases blood flow.",
+            "correct": true,
+            "explanation": "Viscosity is directly proportional to resistance and inversely proportional to flow. Thicker (more viscous) blood—due to more formed elements or plasma proteins—increases resistance, raising blood pressure and decreasing flow, like sipping a milkshake versus milk through the same straw."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-25",
+          "question": {
+            "stem": "Veins generally have larger lumens and thinner walls than arteries of comparable size.",
+            "correct": true,
+            "explanation": "Because veins carry blood under much lower pressure, they have thinner walls and correspondingly larger lumens than arteries. The thinner tunica media and larger diameter allow more blood to flow with less resistance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-26",
+          "question": {
+            "stem": "Sinusoid capillaries have a complete, continuous endothelial lining with only small intercellular clefts, making them the least leaky type of capillary.",
+            "correct": false,
+            "explanation": "Sinusoid capillaries are the LEAST common and the MOST leaky. They have extensive intercellular gaps and incomplete basement membranes, allowing passage of large plasma proteins and even whole cells. Continuous capillaries, not sinusoids, have the complete lining with small clefts."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-27",
+          "question": {
+            "stem": "The skeletal muscle pump helps return venous blood to the heart by contracting muscles that squeeze nearby veins, while one-way valves prevent backflow.",
+            "correct": true,
+            "explanation": "As skeletal muscles contract (e.g., during walking), they compress adjacent veins, raising venous pressure and pushing blood upward. Valves superior to the contraction open while those inferior close, ensuring unidirectional flow toward the heart against gravity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-28",
+          "question": {
+            "stem": "The first Korotkoff sound heard through a stethoscope as cuff pressure is released indicates the diastolic blood pressure.",
+            "correct": false,
+            "explanation": "The FIRST Korotkoff sound indicates the SYSTOLIC pressure (when blood first begins to spurt through the partially compressed artery). The diastolic pressure is recorded when the sounds disappear, as blood flows freely and smoothly."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-29",
+          "question": {
+            "stem": "The endothelium of the tunica intima can release chemicals called endothelins that constrict vascular smooth muscle to help increase blood pressure.",
+            "correct": true,
+            "explanation": "The endothelium lining the tunica intima is physiologically active: it releases local chemicals called endothelins that cause the smooth muscle of the vessel wall to constrict, which helps regulate (increase) blood pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-tf-30",
+          "question": {
+            "stem": "Aldosterone is released from the adrenal cortex and increases sodium reabsorption by the kidneys, which raises blood volume and blood pressure.",
+            "correct": true,
+            "explanation": "Aldosterone, produced by the adrenal cortex, increases sodium reabsorption in the kidneys. Because water follows sodium, water reabsorption also increases, raising blood volume and therefore blood pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u6-basic-fitb-01",
+          "question": {
+            "stem": "The outermost layer of a blood vessel wall, composed primarily of collagenous fibres and typically the thickest tunic in veins, is the ____________.",
+            "answer": "tunica externa",
+            "accepted_synonyms": [
+              "tunica adventitia"
+            ],
+            "explanation": "The tunica externa is the tough outer connective-tissue sheath and is the thickest tunic in veins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-02",
+          "question": {
+            "stem": "Chemical signals during autoregulation act on the ____________, a ring of smooth muscle that opens to allow blood into a capillary or closes to shut off flow to that region.",
+            "answer": "precapillary sphincter",
+            "accepted_synonyms": [
+              "precapillary sphincters",
+              "pre-capillary sphincter"
+            ],
+            "explanation": "Chemical autoregulation works at the precapillary sphincters, triggering constriction or relaxation to allocate blood to capillaries."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-03",
+          "question": {
+            "stem": "The adrenal cortex hormone that increases sodium reabsorption by the kidneys, drawing water with it to raise blood volume and pressure, is ____________.",
+            "answer": "aldosterone",
+            "accepted_synonyms": [],
+            "explanation": "Aldosterone, from the adrenal cortex, increases renal sodium (and thus water) reabsorption, raising blood volume and pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-04",
+          "question": {
+            "stem": "The difference between systolic and diastolic blood pressure is called the ____________.",
+            "answer": "pulse pressure",
+            "accepted_synonyms": [
+              "pulse pressures"
+            ],
+            "explanation": "Pulse pressure is systolic pressure minus diastolic pressure (e.g., 120 − 80 = 40 mm Hg)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-05",
+          "question": {
+            "stem": "The turbulent sounds heard through a stethoscope while measuring blood pressure, used to determine systolic and diastolic values, are the ____________.",
+            "answer": "Korotkoff sounds",
+            "accepted_synonyms": [
+              "Korotkoff sound",
+              "korotkoff sounds"
+            ],
+            "explanation": "Korotkoff sounds are the turbulent-flow sounds used to identify systolic (first sound) and diastolic (disappearance) pressures."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-06",
+          "question": {
+            "stem": "In the lower limbs, contraction of surrounding skeletal muscle presses on nearby veins containing one-way valves; this mechanism aiding venous return is the skeletal muscle ____________.",
+            "answer": "pump",
+            "accepted_synonyms": [
+              "pumps"
+            ],
+            "explanation": "The skeletal muscle pump squeezes limb veins during contraction, pushing blood toward the heart through one-way valves."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-07",
+          "question": {
+            "stem": "Specialized stretch receptors in the aortic and carotid sinuses that detect blood pressure changes and signal the cardiovascular centres are called ____________.",
+            "answer": "baroreceptor",
+            "accepted_synonyms": [
+              "baroreceptors"
+            ],
+            "explanation": "Baroreceptors are stretch receptors in the aortic and carotid sinuses that sense blood pressure and trigger reflex adjustments."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-08",
+          "question": {
+            "stem": "If the average arterial pressure falls below 60 mm Hg for an extended time, tissues suffer insufficient blood flow; this \"average\" pressure in the arteries is the ____________.",
+            "answer": "mean arterial pressure",
+            "accepted_synonyms": [
+              "MAP",
+              "mean arterial pressures"
+            ],
+            "explanation": "Mean arterial pressure (MAP), normally 70–110 mm Hg, is the average arterial pressure; below 60 mm Hg it causes ischemia."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-09",
+          "question": {
+            "stem": "In the fetal circulatory system, the shunt within the pulmonary trunk that diverts blood directly into the aorta, bypassing the lungs, is the ____________.",
+            "answer": "ductus arteriosus",
+            "accepted_synonyms": [],
+            "explanation": "The ductus arteriosus connects the pulmonary trunk to the aorta, diverting blood away from the nonfunctional fetal lungs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-10",
+          "question": {
+            "stem": "The mass, pressure-driven movement of small water-soluble substances and fluid into and out of capillary beds, more efficient than diffusion, is called ____________.",
+            "answer": "bulk flow",
+            "accepted_synonyms": [
+              "bulk-flow"
+            ],
+            "explanation": "Bulk flow is the pressure-driven mass movement of fluid at capillaries, comprising filtration and reabsorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-11",
+          "question": {
+            "stem": "The site of greatest resistance and the most precipitous drop in blood pressure in the systemic circulation is the ____________.",
+            "answer": "arteriole",
+            "accepted_synonyms": [
+              "arterioles"
+            ],
+            "explanation": "Due to their small lumens, arterioles are the site of greatest resistance and the largest drop in pressure as blood moves from arteries toward capillaries."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-12",
+          "question": {
+            "stem": "The difference between the systolic pressure and the diastolic pressure (e.g., 120 minus 80 equals 40 mm Hg) is called the ____________.",
+            "answer": "pulse pressure",
+            "accepted_synonyms": [
+              "pulse pressures"
+            ],
+            "explanation": "Pulse pressure is systolic pressure minus diastolic pressure, and is used to calculate mean arterial pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-13",
+          "question": {
+            "stem": "The mass movement of small, water-soluble substances into and out of capillary beds, driven by hydrostatic and osmotic pressures, is referred to as ____________.",
+            "answer": "bulk flow",
+            "accepted_synonyms": [
+              "bulk-flow"
+            ],
+            "explanation": "Bulk flow is the pressure-driven mass movement of fluid, unlike simple diffusion of gases and lipid-soluble substances."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-14",
+          "question": {
+            "stem": "Of the five variables affecting blood pressure and flow, the thickness of the blood that increases with a higher number of erythrocytes is its ____________.",
+            "answer": "viscosity",
+            "accepted_synonyms": [
+              "blood viscosity"
+            ],
+            "explanation": "Viscosity is the thickness of fluids; higher viscosity increases resistance and decreases flow. (Note: 'viscosity' is one of the five listed variables.)"
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-15",
+          "question": {
+            "stem": "A capillary whose endothelial lining has pores, making it permeable to larger molecules, and found in the small intestine and kidneys, is described as a ____________ capillary.",
+            "answer": "fenestrated",
+            "accepted_synonyms": [
+              "fenestrated capillary"
+            ],
+            "explanation": "Fenestrated capillaries have pores (fenestrations) permitting passage of larger molecules, common where filtration and absorption occur."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-16",
+          "question": {
+            "stem": "During exercise, contraction of surrounding leg muscles compresses nearby veins to help move blood toward the heart; this mechanism is known as the skeletal muscle ____________.",
+            "answer": "pump",
+            "accepted_synonyms": [
+              "skeletal muscle pump"
+            ],
+            "explanation": "The skeletal muscle pump raises venous pressure as muscles contract, aiding venous return against gravity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-17",
+          "question": {
+            "stem": "The hormone secreted by the adrenal cortex that increases sodium reabsorption by the kidneys, drawing water with it to raise blood volume, is ____________.",
+            "answer": "aldosterone",
+            "accepted_synonyms": [
+              "aldosterone hormone"
+            ],
+            "explanation": "Aldosterone, released from the adrenal cortex, increases renal sodium (and therefore water) reabsorption, raising blood volume and pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-18",
+          "question": {
+            "stem": "Three homeostatic mechanisms ensure adequate perfusion: endocrine, autoregulatory, and ____________ regulation, the latter involving cardiovascular centres in the medulla.",
+            "answer": "neural",
+            "accepted_synonyms": [
+              "neurological",
+              "nervous"
+            ],
+            "explanation": "Neural regulation uses the cardiovascular centres in the medulla oblongata to control cardiac output and vascular resistance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-19",
+          "question": {
+            "stem": "The least common capillary type, with large intercellular gaps and an incomplete basement membrane that allow plasma proteins and even cells to pass, is the ____________.",
+            "answer": "sinusoid",
+            "accepted_synonyms": [
+              "sinusoids",
+              "sinusoid capillary",
+              "sinusoid capillaries"
+            ],
+            "explanation": "Sinusoid capillaries have the largest openings, found in the liver, spleen, and bone marrow where cells and proteins must cross."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-20",
+          "question": {
+            "stem": "In autoregulation, chemical signals such as low oxygen or rising carbon dioxide act on the ____________ to open and allow blood to flow into a capillary.",
+            "answer": "precapillary sphincter",
+            "accepted_synonyms": [
+              "precapillary sphincters",
+              "pre-capillary sphincter",
+              "pre-capillary sphincters"
+            ],
+            "explanation": "Precapillary sphincters are rings of smooth muscle whose opening and closing regulate blood flow into capillaries in response to local chemical signals."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-21",
+          "question": {
+            "stem": "The site of greatest resistance in the entire systemic vascular network, and the location of the most precipitous drop in blood pressure, is the ____________.",
+            "answer": "arteriole",
+            "accepted_synonyms": [
+              "arterioles"
+            ],
+            "explanation": "Arterioles have small lumens and dramatically slow blood flow, making them the resistance vessels where pressure drops most sharply."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-22",
+          "question": {
+            "stem": "A capillary found in the small intestine and kidneys that has pores in its endothelial lining, allowing larger molecules to pass, is described as ____________.",
+            "answer": "fenestrated",
+            "accepted_synonyms": [
+              "fenestrated capillary",
+              "fenestrated capillaries"
+            ],
+            "explanation": "Fenestrated capillaries have pores (fenestrations) permitting passage of larger molecules, common in sites of nutrient absorption and blood filtration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-23",
+          "question": {
+            "stem": "Many veins, especially in the limbs, contain one-way valves; when surrounding leg muscles contract during walking, they squeeze these veins and push blood toward the heart in a mechanism called the skeletal muscle ____________.",
+            "answer": "pump",
+            "accepted_synonyms": [
+              "pumps",
+              "skeletal muscle pump"
+            ],
+            "explanation": "The skeletal muscle pump uses contraction of surrounding muscle, along with one-way valves, to raise venous pressure and move blood toward the heart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-24",
+          "question": {
+            "stem": "The ability of a blood vessel to expand to accommodate increased blood content without a rise in pressure is called ____________.",
+            "answer": "compliance",
+            "accepted_synonyms": [],
+            "explanation": "Compliance is defined as the ability of any compartment to expand to accommodate increased content; veins are more compliant than arteries."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-25",
+          "question": {
+            "stem": "Specialized stretch receptors located in the aortic and carotid sinuses that detect changes in blood pressure and signal the cardiovascular centres are called ____________.",
+            "answer": "baroreceptor",
+            "accepted_synonyms": [
+              "baroreceptors"
+            ],
+            "explanation": "Baroreceptors sense vessel stretch (pressure) and initiate the reflex adjustments of the cardiovascular centres."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-26",
+          "question": {
+            "stem": "The pressure created by suspended plasma proteins that draws fluid back into the capillary at the venous end, driving reabsorption, is the ____________.",
+            "answer": "blood colloid osmotic pressure",
+            "accepted_synonyms": [
+              "BCOP",
+              "blood colloidal osmotic pressure"
+            ],
+            "explanation": "Plasma proteins form a colloid that creates blood colloid osmotic pressure, which draws water back into the capillary."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-27",
+          "question": {
+            "stem": "During blood pressure measurement, the clinician listens with a stethoscope for the turbulent ____________, the first of which indicates systolic pressure and whose disappearance marks diastolic pressure.",
+            "answer": "Korotkoff sounds",
+            "accepted_synonyms": [
+              "Korotkoff sound",
+              "Korotkoff"
+            ],
+            "explanation": "Korotkoff sounds are the turbulent flow sounds used to determine systolic and diastolic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-28",
+          "question": {
+            "stem": "In autoregulation, opening of the ____________ allows blood to flow into a particular capillary, while its constriction temporarily shuts off blood flow to that region.",
+            "answer": "precapillary sphincter",
+            "accepted_synonyms": [
+              "precapillary sphincters",
+              "pre-capillary sphincter"
+            ],
+            "explanation": "Chemical signals act on precapillary sphincters to open or close blood flow into individual capillaries during autoregulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-29",
+          "question": {
+            "stem": "The difference between systolic and diastolic pressure, which is divided by three and added to the diastolic pressure to approximate mean arterial pressure, is called the ____________.",
+            "answer": "pulse pressure",
+            "accepted_synonyms": [
+              "pulse pressures"
+            ],
+            "explanation": "Pulse pressure is systolic minus diastolic pressure and is used in the MAP calculation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fitb-30",
+          "question": {
+            "stem": "In the fetal circulatory system, the ____________ is a shunt within the pulmonary trunk that diverts blood into the aorta, bypassing the nonfunctional lungs, and later becomes the ligamentum arteriosum after birth.",
+            "answer": "ductus arteriosus",
+            "accepted_synonyms": [
+              "ductus arteriosis"
+            ],
+            "explanation": "The ductus arteriosus diverts blood from the pulmonary trunk to the aorta in the fetus and closes to form the ligamentum arteriosum after birth."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u6-basic-fr-01",
+          "question": {
+            "prompt": "Define the term 'anastomosis' as used in this unit, and give one example of where anastomoses occur in the body and why they are beneficial there.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines anastomosis as a connection/cross-link between two blood vessels."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a valid example (e.g., the cerebral arterial circle / circle of Willis, or arteriovenous anastomoses bypassing a capillary bed)."
+              },
+              {
+                "points": 1,
+                "criterion": "States the benefit, e.g., provides redundancy/alternate route so blood can still reach tissue if one vessel is blocked."
+              }
+            ],
+            "model_answer": "An anastomosis is a point where two blood vessels are interconnected (linked by cross-connections). One example is the cerebral arterial circle (circle of Willis), where the internal carotid and vertebral artery branches interconnect. This provides redundancy, so if one vessel is narrowed or blocked, blood can still reach the brain through the other connected vessels."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fr-02",
+          "question": {
+            "prompt": "Veins return blood to the heart even though venous pressure is very low. Name the two physiological 'pumps' (other than the heart) that aid venous return, and briefly explain how ONE of them increases venous return.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names the skeletal muscle pump."
+              },
+              {
+                "points": 1,
+                "criterion": "Names the respiratory pump."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains how one of them works (skeletal muscle pump: contracting muscles squeeze veins, and one-way valves direct blood toward the heart; OR respiratory pump: inhalation lowers thoracic pressure drawing blood into thoracic veins toward the heart)."
+              }
+            ],
+            "model_answer": "The two pumps are the skeletal muscle pump and the respiratory pump. In the skeletal muscle pump, contraction of muscles (such as leg muscles while walking) squeezes the nearby veins, raising pressure. The numerous one-way valves ensure blood is pushed upward toward the heart while valves below the muscle close to prevent backflow toward the feet."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fr-03",
+          "question": {
+            "prompt": "A patient has lost a significant amount of blood volume, triggering release of antidiuretic hormone (ADH / vasopressin). State which gland releases ADH, name its target organ, and explain one way ADH acts there to help restore blood pressure.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States ADH is released from the posterior pituitary (secreted by hypothalamic cells)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the kidneys as the target organ."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that ADH causes the kidneys to reabsorb more water, preventing fluid loss in urine, which increases blood volume and thus blood pressure."
+              }
+            ],
+            "model_answer": "ADH is released from the posterior pituitary (it is made by hypothalamic cells). Its target is the kidneys, where it signals increased reabsorption of water. By preventing additional water from being lost in the urine, ADH increases overall fluid levels, restoring blood volume and raising blood pressure. (It also constricts peripheral vessels—its vasopressin action.)"
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fr-04",
+          "question": {
+            "prompt": "Blood viscosity is one of the five variables that affect blood flow and blood pressure. Explain how an increase in blood viscosity affects resistance and blood flow, state what viscosity means (the 'thickness' of the blood), and name the main formed element whose quantity determines viscosity.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that increased viscosity increases resistance."
+              },
+              {
+                "points": 1,
+                "criterion": "States that increased viscosity decreases blood flow."
+              },
+              {
+                "points": 2,
+                "criterion": "Identifies erythrocytes (red blood cells) as the main formed element determining viscosity (1 mark), and notes viscosity is the 'thickness' of the blood (1 mark)."
+              }
+            ],
+            "model_answer": "Viscosity is the thickness of the blood. Increased viscosity increases resistance to flow, and because resistance is inversely related to flow, blood flow decreases. The main formed element determining viscosity is the erythrocyte (red blood cell), since they make up the vast majority of formed elements; conditions affecting erythropoiesis can therefore change viscosity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fr-05",
+          "question": {
+            "prompt": "Capillaries are described as the site of exchange between blood and interstitial fluid. Describe the basic structure of a capillary wall, and explain why this structure makes capillaries well suited for exchange.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States the capillary wall is a single endothelial layer (surrounded by a basement membrane)."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that this thin/leaky wall allows exchange of nutrients, gases, and wastes between blood and interstitial fluid (1 mark), and that the very small diameter/thin wall puts blood close to tissue cells for exchange (1 mark)."
+              }
+            ],
+            "model_answer": "A capillary wall consists of a single layer of endothelial cells surrounded by a basement membrane, with no tunica media or externa. This thin, leaky wall allows gases, nutrients, and wastes to pass between the blood and the surrounding interstitial fluid. The very small diameter (barely wider than an erythrocyte) keeps blood in close contact with tissue cells, making exchange efficient."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fr-06",
+          "question": {
+            "prompt": "The respiratory pump helps move blood through the veins of the thorax. Explain what happens to pressure in the thoracic veins during inhalation (including the role of thoracic volume and the diaphragm), and how the resulting pressure gradient between the abdominal and thoracic veins promotes blood flow back toward the heart.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that during inhalation thoracic volume increases (diaphragm contracts downward), lowering pressure in the thorax."
+              },
+              {
+                "points": 1,
+                "criterion": "States that pressure in the thoracic veins decreases (falls below abdominal vein pressure)."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that blood then flows along its pressure gradient from higher-pressure abdominal veins into the lower-pressure thoracic veins, promoting return of blood toward the heart/atria."
+              }
+            ],
+            "model_answer": "During inhalation the diaphragm contracts and moves downward, increasing the volume of the thorax and decreasing the pressure within it. This causes the pressure in the thoracic veins to drop below that of the abdominal veins. Blood then flows along its pressure gradient from the higher-pressure abdominal veins into the lower-pressure thoracic veins, promoting the return of blood to the heart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fr-07",
+          "question": {
+            "prompt": "During a blood pressure measurement, a clinician listens for Korotkoff sounds. Explain what causes Korotkoff sounds, and state what the first sound heard and the disappearance of sound each indicate.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "States that Korotkoff sounds are caused by turbulent blood flow through the (partially compressed) artery."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the first Korotkoff sound indicates systolic pressure."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the disappearance of sound indicates diastolic pressure."
+              }
+            ],
+            "model_answer": "Korotkoff sounds are caused by turbulent blood flow through the brachial artery as the cuff pressure is gradually released and blood squeezes past the compressed vessel. The first Korotkoff sound heard marks the systolic pressure, and the point at which the sounds disappear (blood flows freely again) marks the diastolic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fr-08",
+          "question": {
+            "prompt": "Compare an artery and a vein by identifying two structural differences between them and briefly stating how each difference relates to their function.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Identifies that arteries have thicker walls / thicker tunica media, relating this to withstanding/maintaining higher pressure."
+              },
+              {
+                "points": 2,
+                "criterion": "Identifies that veins have larger lumens and/or valves, relating valves to maintaining one-way flow toward the heart under low pressure (OR larger lumen to allowing more blood flow with less resistance)."
+              }
+            ],
+            "model_answer": "Arteries have thicker walls with a thicker tunica media than veins; this lets them withstand and help maintain the high pressure of blood ejected from the heart. Veins have larger lumens and contain one-way valves; the valves assist unidirectional flow back toward the heart because venous pressure is low and gravity opposes flow in the limbs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fr-09",
+          "question": {
+            "prompt": "As blood travels through the systemic circulation, describe how (a) blood pressure and (b) blood flow velocity change as blood moves from the arteries through the capillaries, and explain why the slow velocity in capillaries is beneficial.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that blood pressure drops/decreases as blood moves from arteries toward capillaries (greatest drop at arterioles)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that blood flow velocity decreases from arteries to capillaries."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that the slow velocity in capillaries allows more time for exchange of gases, nutrients, and wastes."
+              }
+            ],
+            "model_answer": "Blood pressure drops progressively as blood moves from the arteries to arterioles to capillaries, with the steepest drop occurring at the arterioles. Blood flow velocity also decreases dramatically from the arteries to the capillaries. This slow velocity in the capillaries is beneficial because it allows more time for the exchange of gases, nutrients, and wastes between the blood and the tissues."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-basic-fr-10",
+          "question": {
+            "prompt": "In the neural regulation of blood pressure, name the sensors that detect blood pressure changes, state where (in which structure) the information is integrated, and name the neurotransmitter released by sympathetic neurons onto blood vessel smooth muscle to raise blood pressure.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names baroreceptors as the pressure sensors (located in aortic and carotid sinuses, etc.)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the cardiovascular centre(s) in the medulla oblongata as the integration centre."
+              },
+              {
+                "points": 2,
+                "criterion": "Names norepinephrine as the neurotransmitter released by sympathetic neurons onto vascular smooth muscle (causing vasoconstriction / raising pressure)."
+              }
+            ],
+            "model_answer": "The sensors are baroreceptors, specialized stretch receptors found in the aortic and carotid sinuses. The information is integrated by the cardiovascular centres (including the vasomotor centre) in the medulla oblongata. To raise blood pressure, sympathetic neurons release norepinephrine onto the smooth muscle of the tunica media (acting on α-adrenergic receptors), causing vasoconstriction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    },
+    "advanced": {
+      "mc": [
+        {
+          "id": "u6-advanced-mc-01",
+          "question": {
+            "stem": "At the venous end of a capillary, capillary hydrostatic pressure has dropped to about 18 mm Hg while blood colloid osmotic pressure remains about 25 mm Hg. Compared to the arterial end, how does fluid movement here differ, and why?",
+            "options": [
+              "Net filtration pressure is −7 mm Hg, so reabsorption dominates because osmotic pressure now exceeds hydrostatic pressure",
+              "Net filtration pressure is +10 mm Hg, so filtration dominates because hydrostatic pressure still exceeds osmotic pressure",
+              "Lipid-soluble gases stop diffusing because hydrostatic pressure has fallen",
+              "Osmotic pressure has risen above its arterial value, pulling water out of the capillary",
+              "Net filtration pressure is zero, so there is no net fluid movement at either end"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** NFP = CHP − BCOP = 18 − 25 = −7 mm Hg; a negative value means osmotic pressure now exceeds hydrostatic pressure, so water is reabsorbed into the capillary.\n\n**Why the other options are wrong:**\n- **(B)** +10 mm Hg describes the arterial end (35 − 25), not the venous end.\n- **(C)** Lipid-soluble gases diffuse down their partial-pressure gradients independent of hydrostatic pressure.\n- **(D)** BCOP stays fairly constant at ~25 mm Hg; it does not rise above its arterial value.\n- **(E)** Zero NFP occurs only at the middle of the capillary where CHP ≈ BCOP."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-02",
+          "question": {
+            "stem": "A patient suffers a significant drop in blood volume. Which endocrine response correctly pairs the hormone's tissue of origin with its blood-pressure-raising effect?",
+            "options": [
+              "Atrial natriuretic peptide is released from the atria and raises pressure by increasing sodium reabsorption",
+              "Renin is released from the lungs and directly constricts arterioles",
+              "Antidiuretic hormone is secreted by hypothalamic cells (released from the posterior pituitary) and raises pressure by increasing renal water reabsorption and constricting vessels",
+              "Angiotensin II is produced by the liver and lowers pressure by dilating peripheral vessels",
+              "Aldosterone is released from the adrenal medulla and lowers pressure by promoting water loss"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** ADH is made in the hypothalamus, stored/released from the posterior pituitary, and raises pressure by promoting renal water reabsorption and acting as a vasoconstrictor (vasopressin).\n\n**Why the other options are wrong:**\n- **(A)** ANP lowers pressure by reducing sodium (and thus water) reabsorption.\n- **(B)** Renin is released by the kidneys and is an enzyme, not a direct vasoconstrictor.\n- **(D)** Angiotensin II is a potent vasoconstrictor that raises pressure; angiotensinogen (not angiotensin II) comes from the liver.\n- **(E)** Aldosterone comes from the adrenal cortex and raises pressure by increasing sodium/water reabsorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-03",
+          "question": {
+            "stem": "During blood pressure measurement with a sphygmomanometer and stethoscope, what do the first and last Korotkoff sounds indicate, and what produces them?",
+            "options": [
+              "The first sound = systolic pressure; the last = mean arterial pressure; both result from smooth laminar flow",
+              "The sounds are heart murmurs caused by backflow through incompetent heart valves",
+              "Both sounds reflect the closing of the atrioventricular valves during the cardiac cycle",
+              "The first sound = diastolic pressure; the last = systolic pressure; both are produced by valve closure",
+              "The first sound = systolic pressure; the disappearance of sound = diastolic pressure; the sounds result from turbulent blood flow through the partially compressed artery"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The first Korotkoff sound marks systolic pressure and the point where sounds disappear marks diastolic pressure, and these sounds arise from turbulent flow through the artery as cuff pressure is released.\n\n**Why the other options are wrong:**\n- **(A)** The last sound marks diastolic, not mean arterial, pressure; and the sounds are turbulent, not laminar.\n- **(B)** Murmurs are distinct abnormal heart sounds, not Korotkoff sounds measured at the arm.\n- **(C)** Korotkoff sounds come from blood flow in the brachial artery, not AV valve closure.\n- **(D)** The order is reversed and Korotkoff sounds are not from valve closure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-04",
+          "question": {
+            "stem": "A physiologist wants to study a site that senses blood pressure but NOT the oxygen/carbon dioxide status of the blood. Which location best fits?",
+            "options": [
+              "The aortic sinus, which contains both baroreceptors and chemoreceptors",
+              "The low-pressure baroreceptors in the wall of the right atrium",
+              "The medulla oblongata, which integrates signals but does not directly sense stretch",
+              "The precapillary sphincters of skeletal muscle capillary beds",
+              "The carotid sinus, which contains both baroreceptors and chemoreceptors"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The right atrium (and venae cavae) contain low-pressure baroreceptors that monitor blood pressure/stretch but have no associated chemoreceptors for oxygenation status.\n\n**Why the other options are wrong:**\n- **(A)** The aortic sinus has both baroreceptors and chemoreceptors, so it also senses oxygenation.\n- **(C)** The medulla is the integration center, not a peripheral pressure sensor.\n- **(D)** Precapillary sphincters respond to local chemical signals, not as blood pressure sensors.\n- **(E)** The carotid sinus also houses both baroreceptors and chemoreceptors."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-05",
+          "question": {
+            "stem": "Why does blood flow more effectively back to the heart through the thoracic veins during inhalation?",
+            "options": [
+              "Contraction of skeletal muscle in the limbs squeezes the thoracic veins directly",
+              "Thoracic pressure falls below abdominal pressure, drawing blood from higher-pressure abdominal veins into the thorax",
+              "The heart's atrial pressure rises above venous pressure, pulling blood inward",
+              "Venous valves close in the thorax, trapping blood until exhalation",
+              "Thoracic pressure rises, pushing blood out of the thorax into the abdominal veins"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** During inhalation the thorax expands and its pressure drops below abdominal pressure, so blood flows down the pressure gradient from abdominal veins into thoracic veins and toward the heart (the respiratory pump).\n\n**Why the other options are wrong:**\n- **(A)** That describes the skeletal muscle pump, not the inhalation effect on thoracic veins.\n- **(C)** Atrial pressure during diastole approaches zero, remaining below venous pressure to allow return.\n- **(D)** Valves prevent backflow but do not simply trap blood until exhalation.\n- **(E)** Rising thoracic pressure occurs during exhalation, and the respiratory pump moves blood toward the heart, not back to the abdomen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-06",
+          "question": {
+            "stem": "A histologist examines two capillary types: one from the small intestine (nutrient absorption) and one from the liver (processing plasma proteins and releasing new blood cells). Which structural difference best distinguishes them?",
+            "options": [
+              "The intestinal capillary is a sinusoid, while the liver capillary is fenestrated",
+              "The intestinal capillary is a sinusoid with large intercellular gaps, while the liver capillary is continuous with tight junctions",
+              "Both are continuous capillaries, differing only in diameter",
+              "The liver capillary has a thick tunica media allowing vasoconstriction, unlike the intestinal capillary",
+              "The intestinal capillary is fenestrated with pores, while the liver capillary is a sinusoid with extensive gaps and an incomplete basement membrane"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Fenestrated capillaries (with pores) are found in the small intestine for nutrient absorption, whereas sinusoids (with large gaps and incomplete basement membranes) occur in the liver to pass plasma proteins and cells.\n\n**Why the other options are wrong:**\n- **(A)** The types are reversed relative to their locations.\n- **(B)** The two types are swapped and neither is a continuous capillary here.\n- **(C)** Neither is a continuous capillary; both are specialized for exchange.\n- **(D)** Capillaries have only an endothelial layer and basement membrane, not a tunica media."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-07",
+          "question": {
+            "stem": "A patient has a systemic blood pressure of 130/85 mm Hg. What is the pulse pressure, and what is the approximate mean arterial pressure?",
+            "options": [
+              "Pulse pressure = 45 mm Hg; MAP ≈ 85 mm Hg",
+              "Pulse pressure = 45 mm Hg; MAP ≈ 100 mm Hg",
+              "Pulse pressure = 45 mm Hg; MAP ≈ 115 mm Hg",
+              "Pulse pressure = 215 mm Hg; MAP ≈ 107 mm Hg",
+              "Pulse pressure = 85 mm Hg; MAP ≈ 108 mm Hg"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Pulse pressure = systolic − diastolic = 130 − 85 = 45 mm Hg; MAP = diastolic + (pulse pressure/3) = 85 + 45/3 = 85 + 15 = 100 mm Hg.\n\n**Why the other options are wrong:**\n- **(A)** 85 is the diastolic pressure, not the MAP.\n- **(C)** MAP of 115 would require adding the full pulse pressure, not one-third of it.\n- **(D)** 215 adds the two values instead of subtracting, giving an impossible pulse pressure.\n- **(E)** 85 is the diastolic value, not the pulse pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-08",
+          "question": {
+            "stem": "In the fetus, a shunt diverts blood from the pulmonary trunk directly into the aorta, and after birth this structure closes. Which statement correctly names the shunt and its postnatal fate?",
+            "options": [
+              "The ductus arteriosus, which constricts due to rising oxygen levels and becomes the ligamentum arteriosum",
+              "The foramen ovale, which becomes the ligamentum arteriosum after birth",
+              "The ductus arteriosus, which becomes the fossa ovalis after the first breath",
+              "The umbilical vein, which becomes the ligamentum arteriosum",
+              "The foramen ovale, which becomes the fossa ovalis after birth"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The ductus arteriosus shunts blood from the pulmonary trunk to the aorta and, after birth, constricts due to increased oxygen concentration to become the ligamentum arteriosum.\n\n**Why the other options are wrong:**\n- **(B)** The foramen ovale becomes the fossa ovalis, not the ligamentum arteriosum.\n- **(C)** The ductus arteriosus does not become the fossa ovalis.\n- **(D)** The umbilical vein carries oxygenated blood from the placenta and is not this shunt.\n- **(E)** The foramen ovale connects the two atria, not the pulmonary trunk to the aorta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-09",
+          "question": {
+            "stem": "During vigorous exercise, tissues produce more carbon dioxide and hydrogen ions (falling pH). How do the chemoreceptors respond to adjust cardiac output and vessel diameter?",
+            "options": [
+              "They have no effect because chemoreceptors only sense oxygen, not carbon dioxide or pH",
+              "They trigger vasodilation of all vessels and a drop in cardiac output",
+              "They stimulate only the cardioinhibitory centre, slowing the heart to conserve oxygen",
+              "They stimulate the cardioacceleratory and vasomotor centres, increasing cardiac output and constricting peripheral vessels, while the cardioinhibitory centre is suppressed",
+              "They suppress the cardioacceleratory and vasomotor centres, lowering cardiac output and dilating peripheral vessels"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Rising CO₂ and hydrogen ion levels (falling pH) stimulate the cardioacceleratory and vasomotor centres, raising cardiac output and causing peripheral vasoconstriction, while the cardioinhibitory centre is suppressed.\n\n**Why the other options are wrong:**\n- **(A)** Chemoreceptors monitor oxygen, carbon dioxide, and hydrogen ions (pH).\n- **(B)** Chemoreceptors cause peripheral vasoconstriction and increased cardiac output here, not system-wide dilation and reduced output.\n- **(C)** Stimulating only the cardioinhibitory centre would slow the heart when it needs to speed up.\n- **(E)** This describes the response to falling CO₂/rising pH, the opposite condition."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-10",
+          "question": {
+            "stem": "Which pairing of a unit term with its correct definition is accurate?",
+            "options": [
+              "Compliance — the thickness of blood that resists flow",
+              "Fenestration — a one-way valve that prevents backflow in veins",
+              "Venous reserve — the pressure difference between systolic and diastolic readings",
+              "Anastomosis — a cross-connection between vessels that provides alternate blood flow routes",
+              "Afterload — the degree of ventricular filling before contraction"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** An anastomosis is an interconnection between vessels (such as those forming the circle of Willis) that provides redundant pathways for blood flow if one vessel is blocked.\n\n**Why the other options are wrong:**\n- **(A)** That defines viscosity; compliance is the ability of a vessel to expand to accommodate increased volume.\n- **(B)** A fenestration is a pore in a capillary endothelium, not a venous valve.\n- **(C)** That defines pulse pressure; venous reserve is the ~21% of venous blood stored in the liver, bone marrow, and skin.\n- **(E)** That defines preload; afterload is the resistance the ventricle pumps against."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-11",
+          "question": {
+            "stem": "A patient develops polycythemia (an elevated erythrocyte count) following chronic high-altitude exposure. Considering the five variables that affect blood pressure and flow, what is the predicted effect on resistance and blood flow?",
+            "options": [
+              "Decreased viscosity, decreased resistance, increased flow",
+              "No change in viscosity because erythrocytes do not affect blood thickness",
+              "Increased viscosity, decreased resistance, increased flow",
+              "Increased viscosity, increased resistance, decreased flow",
+              "Decreased viscosity, increased resistance, decreased flow"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Erythrocytes are the major formed element determining blood viscosity, so more of them raises viscosity, which is directly proportional to resistance and inversely proportional to flow—thus flow decreases.\n\n**Why the other options are wrong:**\n- **(A)** Both the viscosity and resistance directions are incorrect.\n- **(B)** Erythrocytes are the primary determinant of viscosity, so they very much affect it.\n- **(C)** Increased viscosity raises resistance rather than lowering it.\n- **(E)** More erythrocytes increase, not decrease, viscosity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-12",
+          "question": {
+            "stem": "A surgeon needs to describe which structures receive blood from the subclavian arteries. Which region is NOT supplied by the subclavian arteries?",
+            "options": [
+              "The abdominal organs below the diaphragm",
+              "The chest",
+              "The arms",
+              "The central nervous system",
+              "The shoulders and back"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The subclavian arteries supply the arms, chest, shoulders, back, and central nervous system; abdominal organs below the diaphragm are supplied by branches of the abdominal aorta instead.\n\n**Why the other options are wrong:**\n- **(B)** The chest is supplied by the subclavian arteries.\n- **(C)** The arms are explicitly supplied by the subclavian arteries.\n- **(D)** The CNS is supplied via the subclavian (including the vertebral artery branch).\n- **(E)** The shoulders and back are supplied by the subclavian arteries."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-13",
+          "question": {
+            "stem": "When measuring blood pressure, a clinician hears the first Korotkoff sound at 118 mm Hg and the last sound disappears at 76 mm Hg. What produces these sounds, and what does the disappearance indicate?",
+            "options": [
+              "Laminar (smooth) blood flow; the disappearance marks systolic pressure",
+              "Vibration of the cuff; the disappearance marks mean arterial pressure",
+              "Turbulent blood flow through the partially compressed artery; the disappearance marks diastolic pressure",
+              "Valve closure in the heart; the disappearance marks systolic pressure",
+              "Opening of the semilunar valves; the disappearance marks pulse pressure"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Korotkoff sounds arise from turbulent blood flow as the cuff partially compresses the brachial artery; when all sounds disappear, blood flows freely (laminar) and that point is recorded as diastolic pressure.\n\n**Why the other options are wrong:**\n- **(A)** Korotkoff sounds are from turbulent, not laminar, flow, and disappearance is diastolic.\n- **(B)** The sounds come from blood flow, not cuff vibration.\n- **(D)** Heart valve closures produce heart sounds (lub-dub), not Korotkoff sounds, and disappearance marks diastolic not systolic.\n- **(E)** Semilunar valve opening does not produce Korotkoff sounds and disappearance is not pulse pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-14",
+          "question": {
+            "stem": "During intense exercise, a skeletal muscle's capillary bed shows increased perfusion. By the autoregulatory chemical-signal mechanism, which local change directly triggers the opening of precapillary sphincters?",
+            "options": [
+              "Sympathetic norepinephrine release onto alpha-adrenergic receptors in the sphincter",
+              "Increased oxygen and rising pH, prompting nitric oxide release",
+              "Increased endothelin secretion from platelets, causing sphincter relaxation",
+              "Increased carbon dioxide, lactic acid, and hydrogen ions, prompting nitric oxide release from endothelial cells",
+              "Decreased carbon dioxide and increased oxygen, prompting endothelin release"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Falling oxygen with rising CO2, lactic acid, and hydrogen ions (falling pH) stimulates endothelial cells to release nitric oxide, a vasodilator that opens precapillary sphincters.\n\n**Why the other options are wrong:**\n- **(A)** Autoregulation is a local mechanism independent of neural sympathetic input.\n- **(B)** Rising pH and more oxygen favor sphincter closure, not opening.\n- **(C)** Endothelins cause constriction, and they are secreted by endothelial cells, not platelets, for relaxation.\n- **(E)** These conditions (more O2, less CO2) and endothelin trigger constriction, not opening."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-15",
+          "question": {
+            "stem": "At the venous end of a capillary, the capillary hydrostatic pressure (CHP) is about 18 mm Hg and the blood colloid osmotic pressure (BCOP) is about 25 mm Hg. What is the net filtration pressure and the resulting net fluid movement for water-soluble substances via bulk flow?",
+            "options": [
+              "−43 mm Hg; net reabsorption into the capillary",
+              "+43 mm Hg; net filtration out of the capillary",
+              "+7 mm Hg; net filtration out of the capillary",
+              "0 mm Hg; no net movement",
+              "−7 mm Hg; net reabsorption into the capillary"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** NFP = CHP − BCOP = 18 − 25 = −7 mm Hg; a negative value means osmotic pressure dominates and fluid is drawn back in (reabsorption).\n\n**Why the other options are wrong:**\n- **(A)** −43 incorrectly adds the magnitudes rather than subtracting.\n- **(B)** You cannot add the two pressures; NFP is their difference.\n- **(C)** The sign is wrong; 18 − 25 is negative, indicating reabsorption not filtration.\n- **(D)** Zero NFP occurs in the middle of the capillary, not at the venous end."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-16",
+          "question": {
+            "stem": "A healthy young adult has a systemic blood pressure of 120/80 mm Hg. Using the standard formulas, what are the pulse pressure and the approximate mean arterial pressure (MAP)?",
+            "options": [
+              "Pulse pressure 200 mm Hg; MAP ≈ 100 mm Hg",
+              "Pulse pressure 120 mm Hg; MAP ≈ 80 mm Hg",
+              "Pulse pressure 80 mm Hg; MAP ≈ 93 mm Hg",
+              "Pulse pressure 40 mm Hg; MAP ≈ 107 mm Hg",
+              "Pulse pressure 40 mm Hg; MAP ≈ 93 mm Hg"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Pulse pressure = systolic − diastolic = 120 − 80 = 40 mm Hg, and MAP = diastolic + (pulse pressure/3) = 80 + 40/3 ≈ 93 mm Hg.\n\n**Why the other options are wrong:**\n- **(A)** Pulse pressure is the difference, 40, not the sum.\n- **(B)** Pulse pressure is 40, and MAP is not simply the diastolic value.\n- **(C)** Pulse pressure is 40, not 80.\n- **(D)** MAP adds one-third of 40 (≈13) to 80, giving ≈93, not 107."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-17",
+          "question": {
+            "stem": "Following significant blood loss, the kidneys release renin to raise blood pressure through the renin-angiotensin-aldosterone pathway. Which statement correctly describes where aldosterone originates and acts, and its effect on blood pressure?",
+            "options": [
+              "It is released by the kidneys and acts on the lungs to convert angiotensin I to II",
+              "It is released by the adrenal medulla and causes vasoconstriction only",
+              "It is released by the posterior pituitary and increases water reabsorption directly",
+              "It is released by the adrenal cortex and increases sodium reabsorption by the kidneys, raising blood volume and pressure",
+              "It is released by the atria and promotes sodium loss, lowering pressure"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Aldosterone is secreted by the adrenal cortex and increases renal sodium reabsorption; because water follows sodium, blood volume and pressure rise.\n\n**Why the other options are wrong:**\n- **(A)** ACE in the lungs converts angiotensin I to II; aldosterone is not from the kidneys.\n- **(B)** Catecholamines from the adrenal medulla cause vasoconstriction; aldosterone acts on sodium handling.\n- **(C)** ADH (from the posterior pituitary) increases water reabsorption; this describes ADH, not aldosterone.\n- **(E)** Atrial natriuretic peptide promotes sodium loss and lowers pressure—the opposite of aldosterone."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-18",
+          "question": {
+            "stem": "A military recruit standing rigidly at attention for a long period begins to feel faint. Which venous return mechanism was impaired, and how would flexing the leg muscles correct it?",
+            "options": [
+              "The respiratory pump; leg flexion increases thoracic volume",
+              "Capillary reabsorption; leg flexion raises blood colloid osmotic pressure",
+              "The skeletal muscle pump; contracting leg muscles compress veins and push blood upward past one-way valves",
+              "Baroreceptor firing; leg flexion stretches aortic baroreceptors",
+              "Venoconstriction; leg flexion causes the vasomotor centre to dilate veins"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Standing still disables the skeletal muscle pump, allowing blood to pool in the lower limbs; contracting the leg muscles compresses the veins and forces blood upward while one-way valves prevent backflow.\n\n**Why the other options are wrong:**\n- **(A)** The respiratory pump involves thoracic/abdominal pressure changes from breathing, not leg flexion.\n- **(B)** Capillary reabsorption pressures are unrelated to venous return from the legs.\n- **(D)** Baroreceptors sense arterial stretch and are not corrected by leg flexion.\n- **(E)** Venoconstriction is a sympathetic venous-tone adjustment, not driven by muscle flexion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-19",
+          "question": {
+            "stem": "When arterial blood pressure rises too high, the baroreceptor reflex restores homeostasis. Which sequence correctly traces the sensor, integration centre, and effector responses?",
+            "options": [
+              "Carotid/aortic baroreceptors fire more → medulla oblongata → increased sympathetic output causing vasoconstriction and higher cardiac output",
+              "Carotid/aortic baroreceptors fire more → medulla oblongata → increased parasympathetic stimulation of the heart (lower CO) plus decreased sympathetic drive to arterioles (vasodilation)",
+              "Carotid/aortic baroreceptors fire less → spinal cord → vasodilation",
+              "Baroreceptors fire more → adrenal medulla → aldosterone release",
+              "Chemoreceptors fire more → hypothalamus → decreased heart rate only"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Elevated pressure increases baroreceptor firing; the medulla oblongata responds with parasympathetic (vagal) slowing of the heart and reduced sympathetic drive to arterioles causing vasodilation, both lowering pressure.\n\n**Why the other options are wrong:**\n- **(A)** Increasing sympathetic output and CO would raise pressure further, the wrong direction.\n- **(C)** High pressure increases baroreceptor firing, and the integration centre is the medulla, not the spinal cord.\n- **(D)** Baroreceptors signal the medulla, not the adrenal medulla for aldosterone (which is from the adrenal cortex).\n- **(E)** Baroreceptors, not chemoreceptors, sense pressure, and the integration centre is the medulla, not the hypothalamus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-20",
+          "question": {
+            "stem": "A histologist examines two vessels and notes that one has a thin wall consisting of only a single endothelial layer surrounded by a basement membrane, while the other is a larger vessel returning blood toward the heart. Which identification and functional distinction is correct?",
+            "options": [
+              "The thin single-layer vessel is a capillary where exchange with interstitial fluid occurs; the return vessel is a vein",
+              "The thin single-layer vessel is a venule; the return vessel is a capillary",
+              "The thin single-layer vessel is an arteriole; the return vessel is an artery",
+              "Both vessels are capillaries because both have endothelium",
+              "The thin single-layer vessel is an artery carrying blood away from the heart; the return vessel is a venule"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Capillaries are the smallest vessels, with just a single endothelial layer and basement membrane, and are the site of exchange between blood and interstitial fluid; veins are the larger vessels that return blood toward the heart.\n\n**Why the other options are wrong:**\n- **(B)** Venules collect blood from capillaries but have more than a single endothelial layer; the return vessel described is a vein, not a capillary.\n- **(C)** Arterioles have three tunics (including smooth muscle), not a single endothelial layer, and arteries carry blood away from the heart.\n- **(D)** Only the thin single-layer vessel is a capillary; the larger return vessel is a vein.\n- **(E)** Arteries carry blood away from the heart and have thick walls, not a single endothelial layer."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-21",
+          "question": {
+            "stem": "A patient develops cirrhosis of the liver, reducing its production of plasma proteins and clotting factors but also reducing erythrocyte breakdown abnormally so that red cell count rises sharply. Considering only the effect of the increased erythrocyte count on one of the five variables affecting blood flow, what would you predict?",
+            "options": [
+              "Blood viscosity decreases, lowering resistance and increasing flow",
+              "Cardiac output falls directly because of fewer erythrocytes",
+              "Blood viscosity increases, raising resistance and reducing flow",
+              "Vessel length increases, raising resistance",
+              "Vessel compliance increases, lowering resistance"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Erythrocytes are the major formed element, so a higher red cell count increases blood viscosity, which is directly proportional to resistance and inversely proportional to flow.\n\n**Why the other options are wrong:**\n- **(A)** More erythrocytes raise, not lower, viscosity.\n- **(B)** The scenario describes more, not fewer, erythrocytes, and red cell count does not directly set cardiac output.\n- **(D)** Vessel length is fairly constant and is unrelated to erythrocyte count.\n- **(E)** Erythrocyte count does not change vessel compliance, which depends on vessel wall properties."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-22",
+          "question": {
+            "stem": "During vigorous exercise, an active skeletal muscle accumulates carbon dioxide, hydrogen ions, and lactic acid while oxygen levels fall. Through autoregulation by chemical signals, what is the most direct local response at the precapillary sphincters?",
+            "options": [
+              "Aldosterone directly opens the sphincters to deliver more sodium",
+              "Endothelial cells release endothelins, constricting the sphincters and reducing flow",
+              "Endothelial cells release nitric oxide, relaxing the sphincters and increasing flow",
+              "Sympathetic neurons release norepinephrine onto the sphincters",
+              "The medulla oblongata signals the sphincters to close"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Low oxygen plus rising CO2, H+, and lactic acid stimulate endothelial cells to release nitric oxide, a vasodilator that relaxes precapillary sphincters and increases perfusion.\n\n**Why the other options are wrong:**\n- **(A)** Aldosterone acts on the kidney and does not open sphincters.\n- **(B)** Endothelins and sphincter constriction occur under the opposite chemical conditions.\n- **(D)** Autoregulation is a local mechanism that requires neither sympathetic nor endocrine input.\n- **(E)** Chemical autoregulation acts locally, not via the medulla."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-23",
+          "question": {
+            "stem": "Blood flow is initiated by ventricular contraction and travels along a pressure gradient. Which statement best captures the relationship that drives blood through the vessels of the systemic circuit?",
+            "options": [
+              "Blood flows from regions of higher pressure toward regions of lower pressure as it meets resistance",
+              "Resistance increases blood flow by accelerating it through narrow vessels",
+              "Flow velocity is highest in the capillaries because their diameter is smallest",
+              "Blood flows from regions of lower pressure toward regions of higher pressure",
+              "Blood flow is independent of pressure once it leaves the ventricle"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Ventricular contraction ejects blood into the arteries at high pressure, and blood moves from higher to lower pressure while encountering resistance in progressively smaller vessels.\n\n**Why the other options are wrong:**\n- **(B)** Resistance impedes and slows flow, it does not accelerate it.\n- **(C)** Velocity is lowest in capillaries because their enormous total cross-sectional area slows flow.\n- **(D)** Blood moves down, not up, its pressure gradient.\n- **(E)** Flow depends entirely on the pressure gradient throughout the circuit."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-24",
+          "question": {
+            "stem": "When blood pressure drops too low, the baroreceptor reflex restores it. Which sequence correctly pairs the sensor, integration centre, and effector response?",
+            "options": [
+              "Baroreceptors fire less, the spinal cord releases acetylcholine onto arterioles to constrict them",
+              "Carotid and aortic sinus baroreceptors fire more, the medulla increases parasympathetic output, and arterioles vasodilate",
+              "Baroreceptors in the lungs fire less, the hypothalamus increases sympathetic output, and arterioles vasodilate",
+              "Baroreceptors fire more, the medulla decreases sympathetic output, and the heart slows",
+              "Carotid and aortic sinus baroreceptors fire less, the medulla increases sympathetic output, and peripheral arterioles vasoconstrict"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Low pressure stretches the baroreceptors less so they fire at a lower rate; the medullary cardiovascular centres respond with increased sympathetic stimulation that raises cardiac output and constricts arterioles to raise pressure.\n\n**Why the other options are wrong:**\n- **(A)** Sympathetic vasoconstriction is mediated by norepinephrine on alpha receptors, not acetylcholine.\n- **(B)** Increased firing and parasympathetic output occur when pressure is too high, not too low.\n- **(C)** The vascular baroreceptors are in the aortic and carotid sinuses, and the medulla (not the hypothalamus) is the integration centre.\n- **(D)** Increased firing and reduced sympathetic output would lower pressure further."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-25",
+          "question": {
+            "stem": "A person loses a significant volume of blood. Which combination of endocrine responses would most effectively raise blood pressure back toward normal?",
+            "options": [
+              "Antidiuretic hormone from the posterior pituitary and aldosterone from the adrenal cortex, both increasing water retention",
+              "Atrial natriuretic peptide and erythropoietin, both promoting water loss",
+              "ADH decreasing water reabsorption and renin lowering sodium reabsorption",
+              "Angiotensin II causing vasodilation and ANP increasing blood volume",
+              "Atrial natriuretic peptide from the atria and aldosterone from the adrenal cortex, both increasing sodium loss"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** ADH (from the posterior pituitary) drives renal water reabsorption and vasoconstriction, while aldosterone (from the adrenal cortex) drives sodium and thus water reabsorption; both expand blood volume and raise pressure after hemorrhage.\n\n**Why the other options are wrong:**\n- **(B)** ANP promotes fluid loss, which would worsen low pressure.\n- **(C)** ADH increases, not decreases, water reabsorption.\n- **(D)** Angiotensin II is a vasoconstrictor, and ANP lowers blood volume.\n- **(E)** ANP lowers blood pressure by promoting sodium and water loss, opposing recovery."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-26",
+          "question": {
+            "stem": "At the arterial end of a capillary the capillary hydrostatic pressure is about 35 mm Hg and the blood colloid osmotic pressure is about 25 mm Hg, while at the venous end CHP falls to about 18 mm Hg. Which statement correctly describes bulk flow across this capillary?",
+            "options": [
+              "No net movement occurs anywhere because BCOP is constant",
+              "Gases and lipid-soluble substances move by bulk flow while water moves by facilitated diffusion",
+              "Reabsorption occurs at the arterial end because BCOP exceeds CHP there",
+              "Filtration dominates at the arterial end and reabsorption at the venous end, with excess fluid collected by lymphatic capillaries",
+              "Filtration occurs at the venous end because CHP there exceeds BCOP"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** At the arterial end net filtration pressure is +10 mm Hg driving fluid out, at the venous end it is −7 mm Hg driving reabsorption in, and because filtration exceeds reabsorption the lymphatic capillaries pick up the surplus.\n\n**Why the other options are wrong:**\n- **(A)** Net movement does occur; it is only zero near the midpoint where CHP equals BCOP.\n- **(B)** Gases and lipid-soluble substances diffuse across membranes, while water moves by bulk flow (osmosis), reversing the claim.\n- **(C)** At the arterial end CHP (35) exceeds BCOP (25), so filtration occurs.\n- **(E)** At the venous end CHP (18) is below BCOP (25), so reabsorption, not filtration, occurs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-27",
+          "question": {
+            "stem": "A clinician measures blood pressure using a sphygmomanometer and stethoscope. The first Korotkoff sound appears, then the sounds disappear as cuff pressure is lowered. What produces the Korotkoff sounds, and what do the first and last sounds indicate?",
+            "options": [
+              "They are valve closures; the first marks diastolic and the last marks systolic pressure",
+              "They are turbulent blood flow; the first marks systolic and the disappearance marks diastolic pressure",
+              "They are murmurs caused by regurgitation through the aortic valve",
+              "They are smooth laminar flow; the first marks mean arterial pressure and the last marks pulse pressure",
+              "They are heart sounds from the cardiac valves transmitted to the brachial artery"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Korotkoff sounds are produced by turbulent blood flow through the partially compressed brachial artery; the first sound marks systolic pressure and their disappearance marks diastolic pressure.\n\n**Why the other options are wrong:**\n- **(A)** The sounds come from turbulent flow, not valve closures, and the first indicates systolic (not diastolic) pressure.\n- **(C)** Murmurs result from abnormal valve flow, not from cuff-induced turbulence in the brachial artery.\n- **(D)** Smooth laminar flow is silent; the sounds arise from turbulence.\n- **(E)** Heart sounds come from valve closures in the heart, which are distinct from Korotkoff sounds in the arm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-28",
+          "question": {
+            "stem": "In fetal circulation, oxygenated blood arrives from the placenta via the umbilical vein, and a shunt within the pulmonary trunk diverts blood from the right side into the aorta so the lungs are bypassed. After the first breath, what becomes of this shunt?",
+            "options": [
+              "The pulmonary trunk fuses with the aorta permanently",
+              "The umbilical vein becomes the ligamentum arteriosum",
+              "The ductus arteriosus constricts due to increased oxygen and becomes the ligamentum arteriosum",
+              "The ductus arteriosus remains open to oxygenate blood in the newborn lungs",
+              "The foramen ovale closes and becomes the fossa ovalis"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The ductus arteriosus is the shunt from the pulmonary trunk to the aorta; after birth, rising oxygen causes it to constrict and become the ligamentum arteriosum.\n\n**Why the other options are wrong:**\n- **(A)** The pulmonary trunk and aorta never fuse.\n- **(B)** The umbilical vein does not form the ligamentum arteriosum; the ductus arteriosus does.\n- **(D)** The ductus arteriosus closes so all pulmonary blood is oxygenated by the lungs.\n- **(E)** The foramen ovale connects the two atria, not the pulmonary trunk to the aorta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-29",
+          "question": {
+            "stem": "ACE-inhibitor drugs used to treat high blood pressure were developed from studying the venom of the Brazilian pit viper. Based on where angiotensin-converting enzyme acts, how do these drugs lower blood pressure?",
+            "options": [
+              "They block renin so angiotensinogen is never converted to angiotensin I",
+              "They block conversion of angiotensin I to angiotensin II, reducing vasoconstriction and aldosterone release",
+              "They block aldosterone receptors in the adrenal cortex",
+              "They directly dilate arterioles by releasing nitric oxide",
+              "They stimulate ANP release to promote sodium loss"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** ACE converts angiotensin I into the active angiotensin II in the lungs, so inhibiting ACE reduces angiotensin II, limiting its vasoconstriction and its stimulation of aldosterone and ADH, thereby lowering pressure.\n\n**Why the other options are wrong:**\n- **(A)** ACE inhibitors act on ACE, not on renin, which catalyzes the earlier step.\n- **(C)** They block the enzyme upstream, not aldosterone receptors directly.\n- **(D)** They lower angiotensin II rather than directly releasing nitric oxide to dilate vessels.\n- **(E)** They do not act through ANP."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-mc-30",
+          "question": {
+            "stem": "Several unit terms describe how vessels shunt or bypass blood flow. Which pairing of a term with its correct definition is accurate?",
+            "options": [
+              "A fenestration is a one-way valve found only in lymphatic vessels",
+              "Compliance is the force blood exerts against vessel walls",
+              "A metarteriole is the thickened middle layer of an artery wall",
+              "An anastomosis is a valve that prevents backflow in veins",
+              "A thoroughfare channel carries blood directly from the metarteriole to the venous circulation when precapillary sphincters are closed"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** When precapillary sphincters close, blood bypasses the capillary bed by flowing from the metarteriole directly into the thoroughfare channel and on to the venous circulation, creating a vascular shunt.\n\n**Why the other options are wrong:**\n- **(A)** A fenestration is a pore in a capillary endothelium, not a lymphatic valve.\n- **(B)** Compliance is the ability of a vessel to expand to accommodate increased volume, not the pressure against the wall.\n- **(C)** A metarteriole is a vessel linking an arteriole to a capillary bed, not a wall layer.\n- **(D)** An anastomosis is a cross-connection between vessels, not a venous valve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u6-advanced-tf-01",
+          "question": {
+            "stem": "When the vasomotor centre increases sympathetic firing to arteriolar smooth muscle, the resulting norepinephrine acts on α-adrenergic receptors to cause vasoconstriction and raise blood pressure.",
+            "correct": true,
+            "explanation": "The majority of vasomotor sympathetic neurons release norepinephrine onto α-adrenergic receptors of tunica media smooth muscle, causing vasoconstriction. (A smaller population causes vasodilation via β2 receptors, ACh/NO, or direct NO.)"
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-02",
+          "question": {
+            "stem": "Of the five variables affecting blood flow and pressure, increasing blood viscosity and increasing vessel diameter both decrease resistance and therefore increase flow.",
+            "correct": false,
+            "explanation": "Increasing diameter does decrease resistance and increase flow, but increasing viscosity increases resistance and decreases flow. Viscosity is directly proportional to resistance, whereas diameter is inversely related to resistance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-03",
+          "question": {
+            "stem": "According to the unit outline, capillary exchange is covered as a separate topic from the structure and function of blood vessels and from circulatory pathways.",
+            "correct": true,
+            "explanation": "The unit outline lists Part 1 (structure and function of blood vessels), Part 2 (capillary exchange), and Part 5 (circulatory pathways) as distinct sections, confirming capillary exchange is treated separately."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-04",
+          "question": {
+            "stem": "During blood pressure measurement, the first Korotkoff sound heard through the stethoscope corresponds to diastolic pressure, and the point where sounds disappear corresponds to systolic pressure.",
+            "correct": false,
+            "explanation": "This is reversed. The FIRST Korotkoff sound indicates SYSTOLIC pressure (blood begins to spurt through), and the DISAPPEARANCE of sounds indicates DIASTOLIC pressure (blood flows freely without turbulence)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-05",
+          "question": {
+            "stem": "Sinusoid capillaries permit the passage of plasma proteins and whole blood cells because they have large intercellular gaps and incomplete basement membranes, whereas continuous capillaries exchange only water and small molecules through intercellular clefts.",
+            "correct": true,
+            "explanation": "Sinusoids are the leakiest capillaries, with gaps and incomplete basement membranes allowing proteins and cells through. Continuous capillaries have a complete endothelium with incomplete tight junctions (clefts) permitting only water and very small molecules."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-06",
+          "question": {
+            "stem": "When the precapillary sphincters of a capillary bed are closed, blood is diverted from the metarteriole through the thoroughfare channel into the venous circulation, bypassing the capillary bed as a vascular shunt.",
+            "correct": true,
+            "explanation": "With precapillary sphincters closed, blood flows from metarteriole directly into the thoroughfare channel and on to the venous circulation, bypassing the capillaries—this is a vascular shunt. Arteriovenous anastomoses can also bypass the bed."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-07",
+          "question": {
+            "stem": "At the venous end of a systemic capillary, the capillary hydrostatic pressure (~18 mm Hg) is lower than the blood colloid osmotic pressure (~25 mm Hg), producing a negative net filtration pressure that drives reabsorption.",
+            "correct": true,
+            "explanation": "At the venous end, CHP (18) minus BCOP (25) = -7 mm Hg. A negative NFP means fluid moves inward (reabsorption), because BCOP now exceeds the diminished hydrostatic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-08",
+          "question": {
+            "stem": "In autoregulation, rising carbon dioxide and lactic acid levels in a tissue trigger endothelial cells to release endothelins, closing the precapillary sphincters and reducing local blood flow.",
+            "correct": false,
+            "explanation": "Rising CO2 and lactic acid signal increased metabolic demand and trigger release of NO (a vasodilator), OPENING precapillary sphincters to increase flow. Endothelins are released under the opposite conditions to cause constriction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-09",
+          "question": {
+            "stem": "The respiratory pump aids venous return because, during inhalation, decreased thoracic pressure lowers pressure in thoracic veins below that in abdominal veins, drawing blood toward the heart.",
+            "correct": true,
+            "explanation": "During inhalation the thorax expands, dropping thoracic pressure (including in thoracic veins). Blood then flows down its pressure gradient from higher-pressure abdominal veins into the thoracic region, promoting return to the heart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-10",
+          "question": {
+            "stem": "An anastomosis is a point where blood vessels interconnect, so an arteriovenous anastomosis provides a route by which blood can flow from an arteriole directly into the venous system without passing through a capillary bed.",
+            "correct": true,
+            "explanation": "An anastomosis is a cross-connection between vessels. An arteriovenous anastomosis links an arteriole to the venous system, allowing blood to bypass the capillary bed entirely—consistent with the key-term usage in this unit."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-11",
+          "question": {
+            "stem": "Blood pressure reaches its lowest value in the pulmonary circuit during ventricular diastole.",
+            "correct": true,
+            "explanation": "The pulmonary circuit operates at a much lower pressure than the systemic circuit throughout, and within any circuit pressure is lowest during diastole (ventricular relaxation). Therefore the pulmonary circuit during diastole represents the lowest blood pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-12",
+          "question": {
+            "stem": "As blood moves from the aorta into the capillary beds, the total cross-sectional area of the vessels increases while the velocity of blood flow decreases.",
+            "correct": true,
+            "explanation": "Although individual capillaries are tiny, their enormous number gives the capillary network by far the largest total cross-sectional area. Because flow velocity is inversely related to total cross-sectional area, velocity drops to its slowest in the capillaries, allowing time for exchange."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-13",
+          "question": {
+            "stem": "In the myogenic response, when blood flow into an arteriole is excessive, the stretched smooth muscle relaxes and dilates the vessel to further increase flow.",
+            "correct": false,
+            "explanation": "The reverse is true. When flow/pressure is too high, the stretch opens cation channels, increasing Ca2+ entry and causing the smooth muscle to contract (vasoconstrict), reducing flow. Relaxation and dilation occur when flow is too low."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-14",
+          "question": {
+            "stem": "At the venous end of a capillary, the capillary hydrostatic pressure has dropped below the blood colloid osmotic pressure, producing a negative net filtration pressure that favours reabsorption.",
+            "correct": true,
+            "explanation": "At the venous end CHP falls to about 18 mm Hg while BCOP remains steady near 25 mm Hg, giving an NFP of about -7 mm Hg. A negative NFP means fluid is drawn back into the capillary, i.e. reabsorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-15",
+          "question": {
+            "stem": "In the fetal circulation, the ductus arteriosus diverts blood from the pulmonary trunk into the aorta, whereas after birth the foramen ovale becomes the ligamentum arteriosum.",
+            "correct": false,
+            "explanation": "The ductus arteriosus does divert blood from the pulmonary trunk to the aorta, but after birth it becomes the ligamentum arteriosum. The foramen ovale (atrial shunt) becomes the fossa ovalis, not the ligamentum arteriosum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-16",
+          "question": {
+            "stem": "Both arteries and veins carry blood away from the heart, while capillaries are the only vessels where exchange with interstitial fluid occurs.",
+            "correct": false,
+            "explanation": "Arteries carry blood away from the heart, but veins carry blood toward the heart. The claim that capillaries are the site of exchange with interstitial fluid is correct, but the statement as a whole is false because of the error about veins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-17",
+          "question": {
+            "stem": "During blood pressure measurement, the first Korotkoff sound marks systolic pressure and the disappearance of all sounds marks diastolic pressure.",
+            "correct": true,
+            "explanation": "Korotkoff sounds arise from turbulent flow as the cuff deflates. The first sound heard indicates systolic pressure, and the point where sounds disappear (blood flows freely again) indicates diastolic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-18",
+          "question": {
+            "stem": "When baroreceptors in the carotid sinuses detect a rise in blood pressure, the cardiovascular centres respond by increasing sympathetic firing to produce vasoconstriction.",
+            "correct": false,
+            "explanation": "A rise in blood pressure increases baroreceptor firing, triggering parasympathetic stimulation of the heart (lowering cardiac output) and reduced sympathetic stimulation of arterioles (causing vasodilation). Increased sympathetic firing and vasoconstriction occur in response to a drop in blood pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-19",
+          "question": {
+            "stem": "For a blood pressure of 120/80 mm Hg, the pulse pressure is 40 mm Hg and the mean arterial pressure is approximately 93 mm Hg.",
+            "correct": true,
+            "explanation": "Pulse pressure = systolic - diastolic = 120 - 80 = 40 mm Hg. MAP = diastolic + (pulse pressure/3) = 80 + (40/3) = 80 + 13.3 ≈ 93 mm Hg."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-20",
+          "question": {
+            "stem": "An anastomosis refers to an interconnection between blood vessels, such as the cross-connections forming the cerebral arterial circle (circle of Willis).",
+            "correct": true,
+            "explanation": "Anastomoses are linkages between vessels that provide alternative routes for blood flow. The circle of Willis is an example of anastomosed vessels providing redundancy so that blockage of one vessel does not cut off brain perfusion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-21",
+          "question": {
+            "stem": "An increase in blood viscosity and a decrease in vessel diameter both increase resistance and therefore reduce blood flow.",
+            "correct": true,
+            "explanation": "Among the five variables affecting blood pressure and flow, viscosity is directly proportional to resistance, and vessel diameter is inversely related to resistance (smaller diameter means more blood contacts the wall, increasing friction). Both changes raise resistance and reduce flow."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-22",
+          "question": {
+            "stem": "Perfusion refers to the mass movement of fluid out of a capillary driven by hydrostatic pressure.",
+            "correct": false,
+            "explanation": "Perfusion is the supplying of blood to a tissue by capillaries. The mass movement of fluid out of a capillary driven by hydrostatic pressure is called filtration, part of bulk flow; perfusion and filtration are distinct terms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-23",
+          "question": {
+            "stem": "Aldosterone and antidiuretic hormone both ultimately raise blood pressure by increasing water retention at the kidneys, even though aldosterone acts by increasing sodium reabsorption while ADH directly promotes water reabsorption.",
+            "correct": true,
+            "explanation": "Aldosterone (from the adrenal cortex) increases sodium reabsorption, and water follows sodium; ADH (from the posterior pituitary) directly signals the kidneys to reabsorb more water. Both increase blood volume and thus blood pressure, by different mechanisms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-24",
+          "question": {
+            "stem": "The first Korotkoff sound heard as cuff pressure is released corresponds to diastolic pressure, and the disappearance of sounds corresponds to systolic pressure.",
+            "correct": false,
+            "explanation": "This is reversed. The first Korotkoff sound marks systolic pressure (blood just begins to spurt through), and the disappearance of sounds marks diastolic pressure (blood flows freely without turbulence)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-25",
+          "question": {
+            "stem": "Oxygen and carbon dioxide cross the capillary wall by diffusing directly through endothelial cell membranes, whereas glucose and ions require transporters or intercellular clefts.",
+            "correct": true,
+            "explanation": "Gases and lipid-soluble substances diffuse directly through the endothelial cell membranes. Water-soluble substances like glucose, amino acids, and ions move by facilitated diffusion through channels/transporters or pass through intercellular clefts and fenestrations."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-26",
+          "question": {
+            "stem": "For a blood pressure of 120/80, the pulse pressure is 40 mm Hg and the mean arterial pressure is approximately 93 mm Hg.",
+            "correct": true,
+            "explanation": "Pulse pressure = systolic − diastolic = 120 − 80 = 40 mm Hg. MAP = diastolic + (pulse pressure/3) = 80 + 40/3 ≈ 80 + 13.3 ≈ 93 mm Hg."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-27",
+          "question": {
+            "stem": "During exercise, blood flow to the skeletal muscles increases while flow to the GI tract decreases, but flow to the brain remains relatively constant.",
+            "correct": true,
+            "explanation": "The cardiovascular system engages in resource allocation: during exercise more blood is directed to active skeletal muscles and away from the digestive tract, but the brain receives a tightly controlled, nearly constant blood supply regardless of activity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-28",
+          "question": {
+            "stem": "The circulatory system contributes to immune defense by transporting leukocytes and antibodies, and it also aids regulation of body temperature and acid-base balance.",
+            "correct": true,
+            "explanation": "Beyond transport of nutrients and wastes, the circulatory system interacts with nearly every body system, including transporting leukocytes and immunoglobulins (antibodies) for immune defense, regulating body temperature, and helping maintain acid-base balance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-29",
+          "question": {
+            "stem": "In the fetus, the ductus arteriosus shunts blood from the pulmonary trunk to the aorta, and after birth it constricts and becomes the ligamentum arteriosum.",
+            "correct": true,
+            "explanation": "The ductus arteriosus diverts blood from the pulmonary trunk into the aorta, bypassing the nonfunctional fetal lungs. After birth, increased oxygen concentration causes it to constrict, and it becomes the ligamentum arteriosum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-tf-30",
+          "question": {
+            "stem": "As blood moves from arteries to capillaries, both blood flow velocity and total cross-sectional area decrease.",
+            "correct": false,
+            "explanation": "As blood moves from arteries to capillaries, the total cross-sectional area greatly increases (there are vastly more capillaries), which causes flow velocity to decrease. Velocity and total cross-sectional area change in opposite directions, so velocity falls while area rises."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u6-advanced-fitb-01",
+          "question": {
+            "stem": "A hormone released by specialized cells in the atrial wall when blood volume rises reduces sodium reabsorption by the kidneys, lowering blood volume and pressure; this hormone is ____________.",
+            "answer": "atrial natriuretic peptide",
+            "accepted_synonyms": [
+              "ANP",
+              "atrial natriuretic hormone"
+            ],
+            "explanation": "ANP is secreted by stretched atrial cells and opposes pressure-raising hormones by promoting sodium and water loss."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-02",
+          "question": {
+            "stem": "In the fetus, a shunt within the pulmonary trunk diverts blood directly into the aorta, bypassing the nonfunctional lungs; this vessel is the ____________.",
+            "answer": "ductus arteriosus",
+            "accepted_synonyms": [
+              "ductus arteriosis"
+            ],
+            "explanation": "The ductus arteriosus connects the pulmonary trunk to the aorta in fetal circulation, later becoming the ligamentum arteriosum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-03",
+          "question": {
+            "stem": "The vascular stretch receptors located in the aortic and carotid sinuses that detect changes in blood pressure and relay this information to the cardiovascular centres are the ____________.",
+            "answer": "baroreceptor",
+            "accepted_synonyms": [
+              "baroreceptors"
+            ],
+            "explanation": "Baroreceptors are the pressure sensors in the neural reflex arc; they fire at a higher rate when blood pressure rises and signal the medullary cardiovascular centres."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-04",
+          "question": {
+            "stem": "The circulatory system transports immunoglobulins, which are also known as ____________, to help maintain health and defend against pathogens.",
+            "answer": "antibodies",
+            "accepted_synonyms": [
+              "antibody",
+              "immunoglobulins",
+              "immunoglobulin"
+            ],
+            "explanation": "Slide 64/Part 5 notes that the circulatory system transports leukocytes and various immunoglobulins (antibodies) to maintain health."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-05",
+          "question": {
+            "stem": "A stretch-sensitive receptor in the carotid sinus that fires more rapidly when arterial pressure rises and signals the cardiovascular centres to trigger a compensatory reflex is a ____________.",
+            "answer": "baroreceptor",
+            "accepted_synonyms": [
+              "baroreceptors",
+              "baroreceptor reflex"
+            ],
+            "explanation": "Baroreceptors respond to vessel stretch (pressure) and initiate the reflex; chemoreceptors respond instead to O2, CO2, and pH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-06",
+          "question": {
+            "stem": "A capillary type with pores in its endothelial lining that permits more exchange of larger molecules—found in the small intestine and kidney—is described as ____________.",
+            "answer": "fenestrated",
+            "accepted_synonyms": [
+              "fenestrated capillary",
+              "fenestrated capillaries"
+            ],
+            "explanation": "Fenestrated capillaries have pores (fenestrations) allowing larger molecules through, unlike continuous capillaries, and are common in nutrient-absorbing and filtering organs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-07",
+          "question": {
+            "stem": "The ability of a compartment such as a vein to expand and store a large volume of blood at low pressure without increasing resistance is called ____________.",
+            "answer": "compliance",
+            "accepted_synonyms": [
+              "compliant"
+            ],
+            "explanation": "Compliance is the terminology for a vessel's distensibility; veins are more compliant than arteries, giving them high capacitance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-08",
+          "question": {
+            "stem": "Although each of these vessels has a tiny individual lumen, their enormous total cross-sectional area produces the slowest blood flow velocity in the systemic circuit, allowing time for exchange; this vessel is the ____________.",
+            "answer": "capillary",
+            "accepted_synonyms": [
+              "capillaries"
+            ],
+            "explanation": "Capillaries have the greatest total cross-sectional area and therefore the lowest flow velocity, which favours exchange."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-09",
+          "question": {
+            "stem": "At the arterial end of a capillary, the capillary hydrostatic pressure exceeds the blood colloid osmotic pressure, driving fluid out of the capillary into the interstitial fluid by the process of ____________.",
+            "answer": "filtration",
+            "accepted_synonyms": [
+              "filtration"
+            ],
+            "explanation": "Filtration is the net outward bulk-flow movement at the arterial end; reabsorption is the inward movement at the venous end."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-10",
+          "question": {
+            "stem": "In autoregulation by chemical signals, constriction or relaxation that opens or closes blood flow into an individual capillary occurs at the ring of smooth muscle called the ____________.",
+            "answer": "precapillary sphincter",
+            "accepted_synonyms": [
+              "precapillary sphincters",
+              "pre-capillary sphincter"
+            ],
+            "explanation": "Chemical autoregulation acts at the precapillary sphincters to open or close flow into specific capillaries based on local metabolic conditions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-11",
+          "question": {
+            "stem": "In the fetal heart, the shunt that directly connects the right atrium to the left atrium, allowing blood to bypass the nonfunctional lungs, is the ____________.",
+            "answer": "foramen ovale",
+            "accepted_synonyms": [
+              "foramen ovalis"
+            ],
+            "explanation": "The foramen ovale is the interatrial shunt that diverts blood from the right atrium to the left atrium in fetal circulation, bypassing the pulmonary circuit."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-12",
+          "question": {
+            "stem": "Of the five variables affecting blood pressure, the one defined as the ability of a vessel to expand to accommodate increased blood content without raising resistance is ____________.",
+            "answer": "compliance",
+            "accepted_synonyms": [
+              "compliant"
+            ],
+            "explanation": "Compliance is the distensibility of a vessel; veins have higher compliance than arteries, and reduced compliance (e.g., in atherosclerosis) raises resistance and pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-13",
+          "question": {
+            "stem": "As the right subclavian artery passes through the body wall into the axillary region, it changes name; both the right subclavian and right common carotid arteries branch from a single vessel called the ____________.",
+            "answer": "brachiocephalic trunk",
+            "accepted_synonyms": [
+              "brachiocephalic artery",
+              "brachiocephalic",
+              "brachiocephalic trunk/artery"
+            ],
+            "explanation": "The brachiocephalic trunk arises only on the right side of the aortic arch and branches into the right subclavian and right common carotid arteries."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-14",
+          "question": {
+            "stem": "A specialized stretch receptor in the aortic and carotid sinuses that senses blood pressure (degree of stretch) but not blood oxygen status is a ____________.",
+            "answer": "baroreceptor",
+            "accepted_synonyms": [
+              "baroreceptors",
+              "baroceptor"
+            ],
+            "explanation": "Baroreceptors respond to stretch and signal blood pressure; chemoreceptors, by contrast, monitor oxygen, carbon dioxide, and pH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-15",
+          "question": {
+            "stem": "At the venous end of a capillary, the capillary hydrostatic pressure has dropped below the blood colloid osmotic pressure, producing a net inward movement of water called ____________.",
+            "answer": "reabsorption",
+            "accepted_synonyms": [
+              "re-absorption"
+            ],
+            "explanation": "When BCOP exceeds CHP (net filtration pressure is negative) near the venous end, fluid moves from interstitial fluid back into the capillary — reabsorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-16",
+          "question": {
+            "stem": "The least common capillary type, found in the liver and spleen, has such large intercellular gaps and incomplete basement membranes that whole plasma proteins and even cells can cross; this is a ____________ capillary.",
+            "answer": "sinusoid",
+            "accepted_synonyms": [
+              "sinusoidal",
+              "sinusoids",
+              "sinusoid capillary"
+            ],
+            "explanation": "Sinusoid capillaries have the greatest leakiness, permitting passage of large proteins and cells, unlike continuous or fenestrated capillaries."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-17",
+          "question": {
+            "stem": "During inhalation, the drop in thoracic pressure pulls blood from abdominal veins into the thorax and heart; this venous-return mechanism, distinct from the skeletal muscle pump, is the ____________ pump.",
+            "answer": "respiratory",
+            "accepted_synonyms": [
+              "respiratory pump"
+            ],
+            "explanation": "The respiratory pump uses pressure changes during breathing to aid venous return through thoracic and abdominal veins, in addition to the skeletal muscle pump."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-18",
+          "question": {
+            "stem": "During autoregulation, chemical signals such as low oxygen and rising lactic acid act at the ring of smooth muscle guarding the entrance to each capillary — the ____________ — to open and admit blood flow.",
+            "answer": "precapillary sphincter",
+            "accepted_synonyms": [
+              "precapillary sphincters",
+              "pre-capillary sphincter",
+              "pre-capillary sphincters"
+            ],
+            "explanation": "Precapillary sphincters open or close in response to local chemical signals, directing blood into or away from a capillary bed during autoregulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-19",
+          "question": {
+            "stem": "The total opposition to blood flow throughout the systemic circulation, largely set by the collective diameter of the arterioles, is termed ____________.",
+            "answer": "total peripheral resistance",
+            "accepted_synonyms": [
+              "peripheral resistance",
+              "total peripheral resistance (TPR)",
+              "TPR"
+            ],
+            "explanation": "Total peripheral resistance is the summed resistance of the systemic vessels, dominated by arteriolar diameter, and is a key determinant of blood pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-20",
+          "question": {
+            "stem": "When measuring blood pressure, the turbulent-flow sounds first heard through the stethoscope as cuff pressure falls — indicating systolic pressure — are the ____________.",
+            "answer": "Korotkoff sounds",
+            "accepted_synonyms": [
+              "Korotkoff sound",
+              "korotkoff sounds"
+            ],
+            "explanation": "Korotkoff sounds are produced by turbulent blood flow as the cuff deflates; the first sound marks systolic and their disappearance marks diastolic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-21",
+          "question": {
+            "stem": "When atherosclerotic plaques stiffen arterial walls, the vessel's ____________ is reduced, so the artery can no longer expand to absorb surges in blood flow, raising pressure and increasing the heart's workload.",
+            "answer": "compliance",
+            "accepted_synonyms": [
+              "vascular compliance"
+            ],
+            "explanation": "Compliance is one of the five variables; reduced compliance from stiffened arteries raises resistance and pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-22",
+          "question": {
+            "stem": "At the arterial end of a capillary, capillary hydrostatic pressure (about 35 mm Hg) exceeds blood colloid osmotic pressure, so the net movement of fluid out of the capillary into the tissues is called ____________.",
+            "answer": "filtration",
+            "accepted_synonyms": [],
+            "explanation": "Filtration is the outward bulk-flow movement driven by hydrostatic pressure at the arterial end of the capillary."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-23",
+          "question": {
+            "stem": "In the fetal heart, deoxygenated blood is prevented from flooding the nonfunctional lungs because the ____________ shunts blood directly from the right atrium into the left atrium, bypassing the pulmonary circuit.",
+            "answer": "foramen ovale",
+            "accepted_synonyms": [
+              "the foramen ovale"
+            ],
+            "explanation": "The foramen ovale is the atrial shunt connecting the right and left atria in fetal circulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-24",
+          "question": {
+            "stem": "During autoregulation, rising carbon dioxide, lactic acid, and hydrogen ion levels in active tissue trigger endothelial cells to release nitric oxide, which relaxes the ____________ and lets blood flow into that capillary bed.",
+            "answer": "precapillary sphincter",
+            "accepted_synonyms": [
+              "precapillary sphincters",
+              "pre-capillary sphincter",
+              "pre-capillary sphincters"
+            ],
+            "explanation": "Chemical autoregulation acts at the precapillary sphincters to open or close flow into individual capillaries."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-25",
+          "question": {
+            "stem": "If a patient has a blood pressure of 120/80, subtracting the diastolic value from the systolic value gives a ____________ of 40 mm Hg.",
+            "answer": "pulse pressure",
+            "accepted_synonyms": [],
+            "explanation": "Pulse pressure is the difference between systolic and diastolic pressures (120 − 80 = 40 mm Hg)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-26",
+          "question": {
+            "stem": "Although they arise from the same aortic arch branches, the vessels that supply blood to the arms, chest, shoulders, back, and central nervous system are the ____________ arteries.",
+            "answer": "subclavian",
+            "accepted_synonyms": [
+              "subclavian artery",
+              "subclavian arteries"
+            ],
+            "explanation": "Slide 71 states the subclavian arteries supply the arms, chest, shoulders, back, and CNS."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-27",
+          "question": {
+            "stem": "A rise in arterial blood pressure stretches the stretch-sensitive ____________ in the aortic and carotid sinuses, which fire faster and trigger a reflex that lowers cardiac output and causes vasodilation.",
+            "answer": "baroreceptor",
+            "accepted_synonyms": [
+              "baroreceptors"
+            ],
+            "explanation": "Baroreceptors are the pressure sensors of neural regulation, distinct from chemoreceptors which sense gases/pH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-28",
+          "question": {
+            "stem": "Because blood arriving at the fetal heart has just come from the placenta, the ____________ is the one umbilical vessel that carries oxygen-rich blood toward the inferior vena cava.",
+            "answer": "umbilical vein",
+            "accepted_synonyms": [
+              "the umbilical vein"
+            ],
+            "explanation": "The single umbilical vein carries oxygenated blood from the placenta; the umbilical arteries carry deoxygenated blood away."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-29",
+          "question": {
+            "stem": "The soft ticking sounds of turbulent blood flow that a clinician listens for while gradually releasing cuff pressure are known as ____________.",
+            "answer": "Korotkoff sounds",
+            "accepted_synonyms": [
+              "Korotkoff sound",
+              "korotkoff sounds"
+            ],
+            "explanation": "Korotkoff sounds mark systolic (first sound) and diastolic (last sound) pressures during a reading."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fitb-30",
+          "question": {
+            "stem": "A capillary found in the liver and spleen that has large intercellular gaps and an incomplete basement membrane, allowing plasma proteins and even whole blood cells to cross, is classified as a ____________ capillary.",
+            "answer": "sinusoid",
+            "accepted_synonyms": [
+              "sinusoidal",
+              "sinusoid capillary"
+            ],
+            "explanation": "Sinusoid capillaries are the leakiest type, permitting passage of large proteins and cells in organs like the liver and spleen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u6-advanced-fr-01",
+          "question": {
+            "prompt": "The renin-angiotensin-aldosterone mechanism raises blood pressure. (a) Identify the tissue that releases renin and the stimulus that triggers its release. (b) Name the enzyme that converts angiotensin I to angiotensin II, and the tissue where this conversion occurs. (c) Angiotensin II stimulates aldosterone release — name the tissue that secretes aldosterone and explain how aldosterone's action on the kidney raises blood pressure.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Renin is released by the kidneys in response to decreased blood flow (or decreased blood pressure)."
+              },
+              {
+                "points": 1,
+                "criterion": "The enzyme converting angiotensin I to angiotensin II is angiotensin-converting enzyme (ACE)."
+              },
+              {
+                "points": 1,
+                "criterion": "This conversion occurs in the lungs."
+              },
+              {
+                "points": 1,
+                "criterion": "Aldosterone is secreted by the adrenal cortex."
+              },
+              {
+                "points": 2,
+                "criterion": "Aldosterone increases sodium reabsorption by the kidneys, and because water follows sodium, water reabsorption increases, raising blood volume and thus blood pressure."
+              }
+            ],
+            "model_answer": "Renin is an enzyme released by the kidneys when blood flow (pressure) decreases. Renin converts angiotensinogen to angiotensin I, which is converted to angiotensin II by angiotensin-converting enzyme (ACE) in the lungs. Angiotensin II stimulates the adrenal cortex to release aldosterone. Aldosterone increases sodium reabsorption by the kidneys; since water follows sodium, water reabsorption also increases, raising blood volume and therefore blood pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fr-02",
+          "question": {
+            "prompt": "Blood in the venous system is under very low pressure, yet it must return to the heart against gravity. Describe the skeletal muscle pump and the respiratory pump, explaining how each generates the pressure needed to move venous blood toward the heart, and state the role that venous valves play in each (including how the valves respond during muscle relaxation/contraction and during exhalation to prevent backflow).",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Skeletal muscle pump: contraction of skeletal muscles surrounding veins compresses them, increasing venous pressure and pushing blood toward the heart."
+              },
+              {
+                "points": 1,
+                "criterion": "In the skeletal muscle pump, one-way valves superior to the muscle open to allow upward flow while valves inferior close, preventing backflow toward the feet."
+              },
+              {
+                "points": 2,
+                "criterion": "Respiratory pump: during inhalation thoracic volume increases and thoracic pressure drops below abdominal pressure, drawing blood from abdominal veins into the thoracic veins and toward the heart."
+              },
+              {
+                "points": 1,
+                "criterion": "Valves in the respiratory pump prevent backflow of blood from thoracic/abdominal veins during exhalation (when thoracic pressure rises)."
+              }
+            ],
+            "model_answer": "The skeletal muscle pump works when skeletal muscles (e.g. in the legs during walking) contract and squeeze nearby veins, increasing pressure and forcing blood toward the heart; one-way valves superior to the contracting muscle open to let blood move up while valves inferior close so blood cannot seep back toward the feet. The respiratory pump aids blood flow in the thorax and abdomen: during inhalation the thorax expands, thoracic pressure falls below abdominal pressure, and blood flows along this gradient from abdominal veins into thoracic veins and into the atria. During exhalation thoracic pressure rises and pushes blood into the heart, while venous valves prevent backflow into the abdominal veins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fr-03",
+          "question": {
+            "prompt": "In the fetus, the foramen ovale and ductus arteriosus shunt blood away from the lungs. (a) State what each shunt connects and the direction blood flows through it. (b) Explain what happens to each shunt after birth and what triggers each change.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Foramen ovale connects the right atrium to the left atrium (bypassing the pulmonary trunk)."
+              },
+              {
+                "points": 1,
+                "criterion": "Ductus arteriosus diverts blood from the pulmonary trunk into the aorta."
+              },
+              {
+                "points": 2,
+                "criterion": "After birth, lung inflation drops pressure in the right atrium so flow reverses through the foramen ovale, closing it with tissue flaps that later fuse into the fossa ovalis."
+              },
+              {
+                "points": 2,
+                "criterion": "After birth, the ductus arteriosus constricts due to increased oxygen concentration and becomes the ligamentum arteriosum."
+              }
+            ],
+            "model_answer": "The foramen ovale is a shunt directly connecting the right atrium to the left atrium, moving blood from right to left and bypassing the pulmonary trunk. The ductus arteriosus connects the pulmonary trunk to the aorta, diverting blood into the aorta. After birth, the first breath inflates the lungs and lowers pressure in the right atrium; blood flow temporarily reverses through the foramen ovale (left to right atrium), pressing two tissue flaps closed, which fuse within about a year into the fossa ovalis. The ductus arteriosus constricts in response to the increased oxygen concentration and becomes the ligamentum arteriosum, ensuring all blood pumped to the pulmonary circuit reaches the newly functional lungs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fr-04",
+          "question": {
+            "prompt": "A clinician palpates a patient's pulse and finds it to be weak. Explain what the pulse is (how arteries produce it), what pulse strength indicates about the heart, and what a weak pulse specifically suggests about the patient's blood pressure.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "The pulse results from elastic fibres in arteries expanding to accommodate blood ejected from the heart, then recoiling."
+              },
+              {
+                "points": 2,
+                "criterion": "Pulse strength indicates the strength of ventricular contraction and cardiac output."
+              },
+              {
+                "points": 1,
+                "criterion": "A weak pulse indicates that systolic pressure has fallen (is low)."
+              }
+            ],
+            "model_answer": "When blood is ejected from the heart, elastic fibres in the arterial walls expand to accommodate the surge of blood and then recoil; this expansion and recoil is the pulse. The strength of the pulse reflects the strength of ventricular contraction and cardiac output. A weak pulse indicates that systolic pressure has fallen (is low), which may warrant medical intervention."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fr-05",
+          "question": {
+            "prompt": "When measuring blood pressure, a clinician listens for Korotkoff sounds with a stethoscope. Explain what produces the Korotkoff sounds, which reading corresponds to the first Korotkoff sound heard, and which reading corresponds to the disappearance of the sounds.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Korotkoff sounds are produced by turbulent blood flow through the (brachial) artery as the cuff pressure is released."
+              },
+              {
+                "points": 2,
+                "criterion": "The first Korotkoff sound heard indicates the systolic pressure."
+              },
+              {
+                "points": 1,
+                "criterion": "The point at which the sounds disappear is recorded as the diastolic pressure."
+              }
+            ],
+            "model_answer": "Korotkoff sounds are the soft ticking produced by turbulent blood flow through the brachial artery as cuff pressure is gradually released. The first Korotkoff sound heard marks the systolic pressure, because that is when blood first spurts through the partially compressed artery. As more air is released, blood flows freely and the sounds disappear; the point at which the last sound is heard is recorded as the diastolic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fr-06",
+          "question": {
+            "prompt": "As blood travels from the arteries through the capillaries to the veins of the systemic circuit, describe how each of the following changes: (a) blood pressure, (b) blood flow velocity, and (c) total cross-sectional area of the vessels. Also explain why the slow velocity in the capillaries is functionally important.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Blood pressure drops progressively from arteries to veins (with the steepest drop at the arterioles)."
+              },
+              {
+                "points": 1,
+                "criterion": "Blood flow velocity decreases dramatically from arteries to capillaries, then increases again in the veins."
+              },
+              {
+                "points": 2,
+                "criterion": "Total cross-sectional area is greatest at the capillaries (far greater than any other vessel type) and decreases again toward the veins."
+              },
+              {
+                "points": 2,
+                "criterion": "The slow capillary velocity allows more time for exchange of gases, nutrients, and wastes between blood and interstitial fluid."
+              }
+            ],
+            "model_answer": "Blood pressure drops progressively from the arteries to the veins, with the most precipitous drop occurring at the arterioles. Blood flow velocity decreases dramatically as blood moves from arteries to arterioles to capillaries, then increases again in the venules and veins as blood returns to the heart. The total cross-sectional area is far greater at the capillary beds than in any other vessel type (because there are so many capillaries), and it decreases again toward the veins. The slow velocity in the capillaries is important because it allows more time for the exchange of gases, nutrients, and wastes between the blood and the interstitial fluid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fr-07",
+          "question": {
+            "prompt": "The cardiovascular centres in the medulla oblongata regulate both cardiac output and vascular resistance. Name the two cardiac centres and the ANS division each uses to influence the heart, and explain what the vasomotor centre controls and the tissue it acts on to do so.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "The cardioacceleratory centre increases cardiac function (heart rate/stroke volume) via sympathetic stimulation."
+              },
+              {
+                "points": 1,
+                "criterion": "The cardioinhibitory centre slows the heart (decreases heart rate) via parasympathetic stimulation (vagus nerve)."
+              },
+              {
+                "points": 2,
+                "criterion": "The vasomotor centre controls peripheral/vascular resistance (vessel tone / vasoconstriction)."
+              },
+              {
+                "points": 2,
+                "criterion": "The vasomotor centre acts on the smooth muscle of the tunica media of blood vessels."
+              }
+            ],
+            "model_answer": "The cardioacceleratory centre stimulates the heart, increasing heart rate and stroke volume via sympathetic stimulation (cardiac accelerator nerve). The cardioinhibitory centre slows the heart by decreasing heart rate via parasympathetic stimulation through the vagus nerve. The vasomotor centre controls peripheral resistance by regulating vessel tone; it does this by acting on the smooth muscle of the tunica media of blood vessels (primarily causing vasoconstriction through norepinephrine release from sympathetic neurons)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fr-08",
+          "question": {
+            "prompt": "Autoregulation adjusts tissue perfusion locally without neural or endocrine input. Compare chemical-signal control and myogenic control: for chemical control, name two local conditions that trigger opening of a precapillary sphincter and name the vasodilator released; for myogenic control, explain how an arteriole responds when blood flow (and therefore stretch) through it becomes too high, and state the effect of this response on blood flow into the tissue.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Names two conditions that open the precapillary sphincter (e.g. decreased oxygen, increased CO2, increased lactic acid, increased H+/K+/falling pH, increased temperature, inflammatory chemicals)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies nitric oxide (NO) as the vasodilator released by endothelial cells."
+              },
+              {
+                "points": 2,
+                "criterion": "Myogenic: when flow/stretch is too high, the arteriole smooth muscle contracts, causing vasoconstriction."
+              },
+              {
+                "points": 1,
+                "criterion": "This vasoconstriction reduces blood flow into the tissue (stabilizing/protecting the capillary network)."
+              }
+            ],
+            "model_answer": "Chemical-signal control acts at the precapillary sphincters. Opening is triggered by local conditions such as decreased oxygen and increased carbon dioxide (also increased lactic acid, falling pH, increased temperature, or inflammatory chemicals), which stimulate endothelial cells to release nitric oxide (NO), a vasodilator that relaxes the sphincter and lets blood into the capillary. Myogenic control is a response to stretch of the arteriole smooth muscle: when blood flow through the arteriole is too high, the increased stretch causes the smooth muscle to contract (vasoconstriction), which reduces blood flow into the tissue and protects the fragile downstream capillaries from excessive perfusion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fr-09",
+          "question": {
+            "prompt": "Define each of the following terms from this unit and distinguish them from one another: (a) filtration versus reabsorption at a capillary, and (b) compliance versus resistance in a blood vessel.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Filtration is the movement of fluid out of the capillary into the interstitial fluid (driven by capillary hydrostatic pressure)."
+              },
+              {
+                "points": 1,
+                "criterion": "Reabsorption is the movement of fluid from the interstitial fluid back into the capillary (driven by blood colloid osmotic pressure)."
+              },
+              {
+                "points": 2,
+                "criterion": "Compliance is the ability of a vessel/compartment to expand (distend) to accommodate increased blood volume."
+              },
+              {
+                "points": 2,
+                "criterion": "Resistance is the impedance to / slowing of blood flow; higher resistance decreases flow (and increasing compliance lowers resistance)."
+              }
+            ],
+            "model_answer": "Filtration is the net movement of fluid out of a capillary into the surrounding interstitial fluid, driven by capillary hydrostatic pressure (dominant at the arterial end). Reabsorption is the opposite — the net movement of fluid from the interstitial fluid back into the capillary, driven by blood colloid osmotic pressure (dominant at the venous end). Compliance is the ability of a vessel to expand or distend to accommodate an increased volume of blood (veins are more compliant than arteries). Resistance is the impediment to blood flow; the greater the resistance, the lower the flow. A more compliant vessel can accommodate blood with less resistance, whereas stiffening (reduced compliance) increases resistance and reduces flow."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u6-advanced-fr-10",
+          "question": {
+            "prompt": "Compare continuous capillaries, fenestrated capillaries, and sinusoid capillaries. For each type, describe one structural feature that distinguishes it and one functional consequence (what can pass through or where it is found).",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Continuous: complete endothelial lining with tight junctions (intercellular clefts) — permits exchange of water and small molecules only."
+              },
+              {
+                "points": 2,
+                "criterion": "Fenestrated: has pores/fenestrations in the endothelium — permits passage of larger molecules; found where filtration/absorption occurs (e.g. kidney, small intestine)."
+              },
+              {
+                "points": 2,
+                "criterion": "Sinusoid: large intercellular gaps and incomplete basement membrane — permits passage of large plasma proteins and even cells; found in liver, spleen, bone marrow."
+              }
+            ],
+            "model_answer": "Continuous capillaries have a complete endothelial lining with tight junctions (though with incomplete intercellular clefts), so only water and very small molecules can be exchanged; they are the most common type. Fenestrated capillaries have pores (fenestrations) in the endothelium, making them permeable to larger molecules; they are found where filtration or nutrient absorption occurs, such as the kidneys and small intestine. Sinusoid capillaries have large intercellular gaps and an incomplete basement membrane, allowing the largest molecules — including plasma proteins and whole cells — to pass; they are found in the liver, spleen, and bone marrow (where new blood cells enter the circulation)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    }
+  }
+}
