@@ -1,14 +1,14 @@
-"""Assemble the final per-unit content store for BIOL 1592.
+"""Assemble the final per-unit content store for the course (see course.py).
 
-For each PPT unit (Units 1–17), combine:
-  - PPT slides + speaker notes (content/units/unit-XX.pptx.json)
-  - Matched Pressbooks chapter from anatomy-i (auto-matched on "Unit N: ...")
-  - Unit-specific key terms (from content/terms.json)
-  - Whole-course exam style anchor (content/exam_style.json) — same for all units
+For each PPT unit, combine (paths under content/<COURSE>/):
+  - PPT slides + speaker notes (units/unit-XX.pptx.json)
+  - Matched Pressbooks chapter from the course textbook (auto-matched on "Unit N: ...")
+  - Unit-specific key terms (terms.json)
+  - Whole-course exam style anchor (exam_style.json) — same for all units
 
 Output:
-  content/units/unit-XX.json — the assembled per-unit blob the server reads.
-  content/unit-mapping.yaml  — auto-generated mapping table for the prof to review.
+  units/unit-XX.json — the assembled per-unit blob the server reads.
+  unit-mapping.yaml  — auto-generated mapping table for the prof to review.
 
 This script is idempotent. Re-run after any of the upstream extractors change.
 
@@ -24,11 +24,17 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-CONTENT = ROOT / "content"
-UNITS_DIR = CONTENT / "units"
-TEXTBOOK_INDEX = CONTENT / "textbooks" / "anatomy-i" / "index.json"
-TEXTBOOK_DIR = CONTENT / "textbooks" / "anatomy-i"
+from course import (
+    CONTENT,
+    COURSE_CODE,
+    COURSE_ID,
+    ROOT,
+    TEXTBOOK_DIR,
+    TEXTBOOK_INDEX,
+    TEXTBOOK_LABEL,
+    UNITS_DIR,
+)
+
 TERMS = CONTENT / "terms.json"
 EXAM = CONTENT / "exam_style.json"
 STUDY_GUIDES = CONTENT / "study_guides.json"
@@ -120,7 +126,7 @@ def main() -> int:
         notes_chars = sum(len(s["notes"]) for s in ppt["slides"])
 
         out = {
-            "course": "BIOL 1592",
+            "course": COURSE_CODE,
             "unit_no": unit_no,
             "ppt_title": ppt["title"],
             "ppt_source_file": ppt["source_file"],
@@ -135,7 +141,7 @@ def main() -> int:
             } if chapter_meta else None,
             "terms": unit_terms,
             "study_guide": unit_study_guide,
-            "exam_style_ref": "see content/exam_style.json — shared style anchor across units",
+            "exam_style_ref": f"see content/{COURSE_ID}/exam_style.json — shared style anchor across units",
         }
 
         out_path = UNITS_DIR / f"unit-{unit_no:02d}.json"
@@ -162,7 +168,7 @@ def main() -> int:
 
     OUT_MAPPING.write_text(
         "# Auto-generated mapping table — review with the professor.\n"
-        "# Each unit pairs the PPT with the matched Pressbooks A&P I chapter.\n"
+        f"# Each unit pairs the PPT with the matched {TEXTBOOK_LABEL} chapter.\n"
         f"# Source: build_units.py against {TEXTBOOK_INDEX.relative_to(ROOT)}\n\n"
         "mapping:\n" + "".join(mapping_rows),
         encoding="utf-8",

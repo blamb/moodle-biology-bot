@@ -45,7 +45,7 @@ pip3 install -r requirements.txt
 npm run ingest:all
 ```
 
-This extracts the PPTs, terms, exam, and Pressbooks chapters into `content/`. Re-run any time the source materials change.
+This extracts the PPTs, terms, exam, and Pressbooks chapters into `content/1592/`. Re-run any time the source materials change. For the other course, prefix with `COURSE=1692` (outputs go to `content/1692/`); set `COURSE=1692` in `.env` to run the dev server against it.
 
 ## Every dev session
 

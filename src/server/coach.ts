@@ -11,6 +11,7 @@
 import type Anthropic from '@anthropic-ai/sdk';
 import { getAnthropic, GEN_MODEL } from './anthropic.js';
 import { getUnit, type UnitContent } from './content.js';
+import { course } from './course.js';
 import { recordApiCall, type Attribution } from './costs.js';
 import type {
   Difficulty,
@@ -42,7 +43,7 @@ function unitGrounding(unit: UnitContent): string {
   ];
   if (unit.textbook) {
     parts.push(
-      `\n## Open textbook chapter (Pressbooks A&P I)`,
+      `\n## Open textbook chapter (${course.textbookLabel})`,
       `Source: ${unit.textbook.url}`,
       unit.textbook.markdown
     );

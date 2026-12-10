@@ -24,6 +24,7 @@ import { z } from 'zod';
 import type Anthropic from '@anthropic-ai/sdk';
 import { getAnthropic, GEN_MODEL, GRADER_MODEL } from './anthropic.js';
 import { getUnit, type UnitContent } from './content.js';
+import { course } from './course.js';
 import { recordApiCall, type Attribution } from './costs.js';
 import { query } from './db.js';
 
@@ -91,7 +92,7 @@ export type QuizKind = 'mc' | 'tf' | 'fitb' | 'fr';
 
 // ─── Prompt building ────────────────────────────────────────────────────────
 
-const SYSTEM_PREAMBLE = `You generate practice questions for an undergraduate Human Anatomy & Physiology course (BIOL 1592, Thompson Rivers University). Your questions must:
+const SYSTEM_PREAMBLE = `You generate practice questions for an undergraduate Human Anatomy & Physiology course (${course.code}, Thompson Rivers University). Your questions must:
 - Match the professor's voice and difficulty profile from the example exam below.
 - Prioritize the instructor's study-guide prompts: most questions should align with the topics they raise. The user prompt assigns each question a specific anchor — a study-guide prompt or a unit slide.
 - Stay anchored in the unit content provided.
@@ -109,10 +110,7 @@ DIVERSITY — this is critical:
 ANATOMICAL PRECISION — self-check every question before finalizing:
 - Any anatomical cue in the stem must uniquely identify the intended answer. If a cue could honestly point to more than one structure or category, rewrite the cue or pick a different question.
 - Common A&P pitfalls to watch for:
-  • The CNS is the brain AND the spinal cord. "Outside the skull" does NOT mean PNS — the spinal cord is outside the skull but is CNS. Use "outside the CNS" or "in a peripheral location" when you mean PNS.
-  • "Inside the brain" / "inside the spinal cord" / "outside the CNS" are precise. "Inside the skull" / "outside the skull" are not.
-  • Be careful with "above"/"below" injury levels — describe the segment explicitly (e.g. "below a T6 lesion") rather than relying on the reader to infer.
-  • For tract/nerve, ganglion/nucleus, and grey/white matter distinctions: the determining factor is CNS vs PNS location, not skull-vs-spine.
+${course.pitfalls.map((p) => `  • ${p}`).join('\n')}
 - Verify the correct answer is unambiguously correct given ONLY the stem (no insider context). Verify each distractor (for MC) is unambiguously wrong.
 
 Output STRICTLY valid JSON. No markdown fences, no preamble, no trailing commentary.
@@ -146,7 +144,7 @@ export function unitGrounding(unit: UnitContent): string {
   );
   if (unit.textbook) {
     parts.push(
-      `\n## Open textbook chapter (Pressbooks A&P I)`,
+      `\n## Open textbook chapter (${course.textbookLabel})`,
       `Source: ${unit.textbook.url}\n`,
       unit.textbook.markdown
     );
@@ -859,7 +857,7 @@ const FrLlmGrade = z.object({
   not_needed: z.string().default(''),
 });
 
-const FR_GRADER_SYSTEM = `You are an experienced TA grading free-response answers for an undergraduate Human Anatomy & Physiology course (BIOL 1592). You grade strictly against the provided rubric — not against your own impression of completeness.
+const FR_GRADER_SYSTEM = `You are an experienced TA grading free-response answers for an undergraduate Human Anatomy & Physiology course (${course.code}). You grade strictly against the provided rubric — not against your own impression of completeness.
 
 How the rubric works in your output:
 - Each rubric item is numbered (1, 2, 3, …) in the user prompt.

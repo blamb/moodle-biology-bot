@@ -55,11 +55,25 @@ Public landing page: [blamb.github.io/moodle-biology-bot](https://blamb.github.i
 - **Cost tracking** — every Anthropic call writes to an `api_call` table with model, tokens, USD cost, and attribution (student / session / course / feature)
 - **Deployment** — Railway production / Docker Compose local dev
 
+## One codebase, one deployment per course
+
+The same code serves BIOL 1592 and BIOL 1692. Each deployment picks its course with the `COURSE` env var (`1592` by default, or `1692`) and has its own database and its own LTI registration in Moodle, so student data and API spend stay separate per course. The ingest and bank scripts take the same variable:
+
+```bash
+COURSE=1692 npm run ingest:all
+COURSE=1692 GEN_MODEL=claude-opus-4-8 npm run bank:build
+```
+
+To add a course: add an entry to `content/courses.json`, drop its source files in the materials folder named there, run the two commands above, and deploy a new service with `COURSE` set.
+
 ## Repo layout
 
 ```
-materials/           Source PPTs / XLSX / DOCX (gitignored — original copyrighted files)
-content/             Per-unit content JSON (committed; deploys need these)
+materials/           BIOL 1592 source PPTs / XLSX / DOCX (gitignored — original copyrighted files)
+materials-1692/      BIOL 1692 source files (gitignored)
+content/courses.json Per-course settings (source file names, textbook, prompt pitfalls)
+content/<COURSE>/    Per-unit content JSON + question bank for one course (committed; deploys need these)
+content/textbooks/   Fetched Pressbooks chapters for both courses
 scripts/ingest/      One-shot Python extractors (PPTX, XLSX, DOCX, Pressbooks REST)
 src/server/          LTI 1.3 + API server (TypeScript)
   ├ lti.ts           ltijs setup, launch handler, role detection, /admin/* serverAddon
@@ -157,7 +171,7 @@ curl -s https://moodle-biology-bot-production.up.railway.app/healthz | jq .
 
 - [ ] CSV export of class data
 - [ ] Gradebook integration via LTI Assignment & Grade Services
-- [ ] 1692 (A&P II) integration once those materials are in hand
+- [ ] 1692 (A&P II): content ingested; build its question bank and deploy its own service
 - [ ] Drawings / image identification (eventual, harder build)
 
 ---
