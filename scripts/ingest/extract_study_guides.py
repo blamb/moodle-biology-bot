@@ -1,16 +1,17 @@
 """Extract the instructor's per-unit study-guide questions.
 
 Input:
-  biol study guides/1592 Unit N Study Guide Questions.docx  (Units 1–17)
+  <study guides folder>/<course> Unit N Study Guide Questions.docx
+  (folder named in content/courses.json)
 
 Each file is a flat list of open-ended study prompts written in the
 instructor's own voice — these are NOT multiple-choice items to copy, but
 *topic/coverage targets* the generated questions should mostly align with.
 
 Output:
-  content/study_guides.json — { "units": { "1": ["...", "..."], ... } }
+  content/<COURSE>/study_guides.json — { "units": { "1": ["...", "..."], ... } }
 
-The raw .docx live under "biol study guides/" (gitignored, like materials/);
+The raw .docx are gitignored, like the rest of the source materials;
 this committed JSON is what build_units.py folds into each unit blob.
 
 Idempotent. Re-run after the instructor revises a study guide.
@@ -25,9 +26,9 @@ from pathlib import Path
 
 from docx import Document
 
-ROOT = Path(__file__).resolve().parents[2]
-SRC_DIR = ROOT / "biol study guides"
-OUT = ROOT / "content" / "study_guides.json"
+from course import CONTENT, ROOT, STUDY_GUIDES_DIR as SRC_DIR
+
+OUT = CONTENT / "study_guides.json"
 
 UNIT_RE = re.compile(r"Unit\s+(\d+)", re.IGNORECASE)
 

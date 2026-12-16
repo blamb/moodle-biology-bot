@@ -1,7 +1,7 @@
-"""Extract text + speaker notes from BIOL 1592 unit PPTs into per-unit JSON.
+"""Extract text + speaker notes from the course's unit PPTs into per-unit JSON.
 
 Each input file is one unit (named like "08 Homeostasis - 2025.pptx").
-Output: content/units/unit-XX.pptx.json — one JSON per unit, keyed by unit number
+Output: content/<COURSE>/units/unit-XX.pptx.json — one JSON per unit, keyed by unit number
 parsed from the filename prefix.
 
 Designed to be re-run idempotently. Skips files that don't match the unit pattern.
@@ -17,14 +17,13 @@ from pathlib import Path
 from pptx import Presentation
 from pptx.util import Emu
 
-ROOT = Path(__file__).resolve().parents[2]
-MATERIALS = ROOT / "materials"
-OUT = ROOT / "content" / "units"
+from course import MATERIALS, ROOT, UNITS_DIR as OUT
 
 # "08 Homeostasis - 2025.pptx" -> (8, "Homeostasis")
 # "00 Intro to BIOL 1592 - 2025.pptx" -> (0, "Intro to BIOL 1592")
 # "07 Body Structures 2025.pptx" -> (7, "Body Structures")  (no dash)
-FILENAME_RE = re.compile(r"^(\d{2})\s+(.*?)\s*(?:-\s*)?\d{4}\.pptx$", re.IGNORECASE)
+# "11 Digestive System.pptx" -> (11, "Digestive System")  (no year)
+FILENAME_RE = re.compile(r"^(\d{2})\s+(.*?)\s*(?:(?:-\s*)?\d{4})?\.pptx$", re.IGNORECASE)
 
 
 def parse_unit_from_filename(name: str) -> tuple[int, str] | None:
@@ -121,14 +120,14 @@ def extract_unit(pptx_path: Path, unit_id: int, unit_title: str) -> dict:
 
 def main() -> int:
     if not MATERIALS.exists():
-        print(f"materials/ not found at {MATERIALS}", file=sys.stderr)
+        print(f"Materials folder not found at {MATERIALS}", file=sys.stderr)
         return 1
 
     OUT.mkdir(parents=True, exist_ok=True)
 
     pptx_files = sorted(MATERIALS.glob("*.pptx"))
     if not pptx_files:
-        print("No .pptx files found in materials/", file=sys.stderr)
+        print(f"No .pptx files found in {MATERIALS}", file=sys.stderr)
         return 1
 
     processed = 0

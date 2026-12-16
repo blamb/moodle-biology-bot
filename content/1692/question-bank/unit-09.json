@@ -1,0 +1,2986 @@
+{
+  "unit_no": 9,
+  "generated_at": "2026-12-10T17:58:21.159Z",
+  "levels": {
+    "basic": {
+      "mc": [
+        {
+          "id": "u9-basic-mc-01",
+          "question": {
+            "stem": "When excess carbon dioxide dissolves in the blood, it lowers blood pH. How does increasing the rate and depth of ventilation help restore pH?",
+            "options": [
+              "It has no effect on blood pH, only on oxygen levels",
+              "It adds more CO2 to the blood, which neutralizes the excess hydrogen ions",
+              "It reduces oxygen delivery, which directly removes hydrogen ions",
+              "It removes CO2 from the blood, reducing carbonic acid and hydrogen ion levels, raising pH",
+              "It increases bicarbonate production, which lowers pH further"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Exhaling more CO2 shifts the carbonic acid equilibrium so fewer hydrogen ions are produced, raising blood pH back toward normal.\n\n**Why the other options are wrong:**\n- **(A)** Ventilation strongly affects blood CO2 and thus pH.\n- **(B)** Adding CO2 would lower pH, not raise it.\n- **(C)** Ventilation adjusts pH through CO2 removal, not oxygen delivery.\n- **(E)** Increased ventilation reduces CO2 and therefore bicarbonate/acid production, not increases it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-02",
+          "question": {
+            "stem": "Which lung capacity is defined as the sum of tidal volume, inspiratory reserve volume, and expiratory reserve volume (all volumes except residual volume)?",
+            "options": [
+              "Inspiratory capacity",
+              "Functional residual capacity",
+              "Total lung capacity",
+              "Residual volume",
+              "Vital capacity"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Vital capacity is the maximum air a person can move in or out of the lungs and equals TV + IRV + ERV.\n\n**Why the other options are wrong:**\n- **(A)** Inspiratory capacity is tidal volume + inspiratory reserve volume only.\n- **(B)** Functional residual capacity is ERV + residual volume only.\n- **(C)** Total lung capacity includes residual volume as well.\n- **(D)** Residual volume is a single volume, not a capacity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-03",
+          "question": {
+            "stem": "Which alveolar cell type secretes pulmonary surfactant to reduce surface tension and prevent alveolar collapse?",
+            "options": [
+              "Alveolar macrophages",
+              "Pseudostratified columnar cells",
+              "Type II alveolar cells",
+              "Type I alveolar cells",
+              "Goblet cells"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Type II alveolar cells (pneumocytes type II) secrete pulmonary surfactant, which lowers surface tension so alveoli do not collapse.\n\n**Why the other options are wrong:**\n- **(A)** Alveolar macrophages are phagocytic immune cells that remove debris.\n- **(B)** Pseudostratified columnar cells line the nasal cavity and airways, not the alveoli.\n- **(D)** Type I alveolar cells are thin squamous cells that facilitate gas diffusion, not surfactant secretion.\n- **(E)** Goblet cells produce mucus in the conducting airways, not surfactant."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-04",
+          "question": {
+            "stem": "Which respiratory disorder is specifically characterized by the breakdown of alveolar walls, reducing surface area and decreasing lung elasticity?",
+            "options": [
+              "Bronchitis",
+              "Hyperventilation",
+              "Asthma",
+              "Pneumonia",
+              "Emphysema"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Emphysema involves the breakdown of alveolar walls, reducing surface area for gas exchange and impairing exhalation due to decreased elasticity.\n\n**Why the other options are wrong:**\n- **(A)** Bronchitis is inflammation and constriction of bronchi and bronchioles.\n- **(B)** Hyperventilation is an abnormal increase in ventilation rate, not a structural disorder.\n- **(C)** Asthma involves bronchospasms and airway inflammation, not alveolar wall destruction.\n- **(D)** Pneumonia is inflammation of the alveoli with fluid or pus accumulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-05",
+          "question": {
+            "stem": "In addition to oxygen, hemoglobin transports carbon dioxide by binding it to form which molecule?",
+            "options": [
+              "Bicarbonate",
+              "Carbaminohemoglobin",
+              "Oxyhemoglobin",
+              "Carbonic acid",
+              "Carbonic anhydrase"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** About 20% of CO2 binds to the protein portion of hemoglobin (not the iron) to form carbaminohemoglobin.\n\n**Why the other options are wrong:**\n- **(A)** Bicarbonate is dissolved in plasma, not bound to hemoglobin.\n- **(C)** Oxyhemoglobin is hemoglobin bound to oxygen, not carbon dioxide.\n- **(D)** Carbonic acid forms when CO2 reacts with water, not by binding hemoglobin.\n- **(E)** Carbonic anhydrase is an enzyme, not a transport form of CO2."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-06",
+          "question": {
+            "stem": "Hyperventilation that lowers blood CO2 and raises blood pH produces which acid-base disturbance?",
+            "options": [
+              "Anoxia",
+              "Respiratory alkalosis",
+              "Respiratory acidosis",
+              "Metabolic acidosis",
+              "Metabolic alkalosis"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Excessive ventilation removes too much CO2, reducing carbonic acid and raising pH, which is respiratory alkalosis (a respiratory, breathing-based cause).\n\n**Why the other options are wrong:**\n- **(A)** Anoxia is complete lack of oxygen in tissues, not an acid-base state.\n- **(C)** Respiratory acidosis is a drop in pH from CO2 retention, the opposite situation.\n- **(D)** Metabolic acidosis is a drop in pH from non-respiratory sources such as ketoacidosis.\n- **(E)** Metabolic alkalosis arises from non-respiratory causes, not from breathing off CO2."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-07",
+          "question": {
+            "stem": "Functional residual capacity is defined as the sum of which two values?",
+            "options": [
+              "Vital capacity and residual volume",
+              "Tidal volume and residual volume",
+              "Expiratory reserve volume and residual volume",
+              "Tidal volume and inspiratory reserve volume",
+              "Inspiratory reserve volume and expiratory reserve volume"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Functional residual capacity is the air remaining in the lungs after a normal tidal expiration, equal to expiratory reserve volume plus residual volume.\n\n**Why the other options are wrong:**\n- **(A)** Vital capacity + residual volume is total lung capacity.\n- **(B)** This is not a defined capacity.\n- **(D)** Tidal volume + inspiratory reserve volume is inspiratory capacity.\n- **(E)** This combination is not a defined capacity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-08",
+          "question": {
+            "stem": "Which of the following is a conducting zone structure that provides a route for air but does NOT participate in gas exchange?",
+            "options": [
+              "Alveolar duct",
+              "Alveolus",
+              "Respiratory bronchiole",
+              "Trachea",
+              "Alveolar sac"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The trachea is a conducting zone structure that provides a passageway for air and warms/humidifies it but does not exchange gases.\n\n**Why the other options are wrong:**\n- **(A)** The alveolar duct opens into alveoli and is part of the respiratory zone.\n- **(B)** The alveolus is the primary site of gas exchange in the respiratory zone.\n- **(C)** The respiratory bronchiole is where the respiratory zone begins.\n- **(E)** The alveolar sac is a cluster of alveoli in the respiratory zone."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-09",
+          "question": {
+            "stem": "Peripheral chemoreceptors in the carotid artery sinus send their afferent signals to the respiratory centre via which cranial nerve?",
+            "options": [
+              "Vagus nerve",
+              "Olfactory nerve",
+              "Trigeminal nerve",
+              "Phrenic nerve",
+              "Glossopharyngeal nerve"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Afferent signals from the carotid artery sinus are carried by the glossopharyngeal nerve to the respiratory centre.\n\n**Why the other options are wrong:**\n- **(A)** The vagus nerve carries afferent signals from the aortic arch sinus, not the carotid sinus.\n- **(B)** The olfactory nerve carries smell information.\n- **(C)** The trigeminal nerve is not involved in chemoreceptor signaling to the respiratory centre.\n- **(D)** The phrenic nerve innervates the diaphragm; it is motor, not a chemoreceptor afferent."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-10",
+          "question": {
+            "stem": "What term describes a reduction in the amount of oxygen reaching body tissues, as opposed to anoxia, which is the complete lack of oxygen?",
+            "options": [
+              "Hyperventilation",
+              "Cyanosis",
+              "Hypoxia",
+              "Hyperpnea",
+              "Eupnea"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Hypoxia is a reduction in oxygen reaching body tissues, whereas anoxia is the complete absence of oxygen in tissues.\n\n**Why the other options are wrong:**\n- **(A)** Hyperventilation is an increased ventilation rate disproportionate to metabolic needs.\n- **(B)** Cyanosis is the bluish skin discoloration that can result from hypoxia, not the oxygen reduction itself.\n- **(D)** Hyperpnea is forced breathing during exercise.\n- **(E)** Eupnea is normal quiet breathing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-11",
+          "question": {
+            "stem": "Afferent signals from the chemoreceptors located in the carotid artery sinus are carried to the respiratory centres by which cranial nerve?",
+            "options": [
+              "Trigeminal nerve",
+              "Vagus nerve",
+              "Olfactory nerve",
+              "Glossopharyngeal nerve",
+              "Phrenic nerve"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The peripheral chemoreceptors in the carotid artery sinus send afferent signals to the respiratory centres via the glossopharyngeal nerve.\n\n**Why the other options are wrong:**\n- **(A)** The trigeminal nerve is not involved in respiratory chemoreception.\n- **(B)** The vagus nerve carries signals from the aortic arch sinus, not the carotid sinus.\n- **(C)** The olfactory nerve carries smell information, not chemoreceptor signals for ventilation.\n- **(E)** The phrenic nerve innervates the diaphragm; it is motor to a breathing muscle, not a chemoreceptor afferent."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-12",
+          "question": {
+            "stem": "When the partial pressure of CO2 in the blood rises, how does the body respond to help regulate blood pH?",
+            "options": [
+              "Ventilation rate and depth decrease to retain CO2",
+              "Ventilation rate and depth increase to expel more CO2",
+              "Hemoglobin releases more O2 into the alveoli",
+              "Breathing stops entirely until CO2 normalizes",
+              "The kidneys immediately stop producing bicarbonate"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Rising CO2 lowers pH (via carbonic acid/H+), stimulating chemoreceptors to increase the rate and depth of ventilation, clearing CO2 and raising pH back toward normal.\n\n**Why the other options are wrong:**\n- **(A)** Decreasing ventilation would retain CO2 and worsen the acidosis, the opposite of the correct response.\n- **(C)** Hemoglobin O2 release does not regulate blood pH in this context.\n- **(D)** Breathing does not stop; it increases to correct the imbalance.\n- **(E)** Bicarbonate production is not the immediate ventilatory response described in this unit."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-13",
+          "question": {
+            "stem": "A patient develops low blood pH because they are retaining too much carbon dioxide due to impaired breathing. This condition is best described as:",
+            "options": [
+              "Metabolic alkalosis",
+              "Respiratory acidosis",
+              "Metabolic acidosis",
+              "Respiratory alkalosis",
+              "Anoxia"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** When low pH results from CO2 retention (a respiratory cause), it is respiratory acidosis.\n\n**Why the other options are wrong:**\n- **(A)** Metabolic alkalosis is high pH, not low pH.\n- **(C)** Metabolic acidosis is low pH from a non-CO2 source such as ketoacidosis.\n- **(D)** Respiratory alkalosis is high pH from excessive CO2 loss (hyperventilation).\n- **(E)** Anoxia is a complete lack of oxygen in tissues, not a pH classification."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-14",
+          "question": {
+            "stem": "In the oxygen–hemoglobin dissociation curve, how does the binding of one oxygen molecule affect hemoglobin's ability to bind additional oxygen?",
+            "options": [
+              "It forces carbon dioxide off the iron atoms",
+              "It causes a conformational change that allows the next oxygen to bind more readily",
+              "It permanently locks oxygen onto all four heme sites",
+              "It has no effect on subsequent oxygen binding",
+              "It prevents any further oxygen from binding"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Binding of the first O2 causes a conformational change in hemoglobin, making it easier for subsequent O2 molecules to bind, producing the sigmoidal curve.\n\n**Why the other options are wrong:**\n- **(A)** CO2 binds to the protein portion, not the iron, so O2 binding does not displace it this way.\n- **(C)** Binding is reversible, not a permanent lock.\n- **(D)** There is a clear cooperative effect, so this is incorrect.\n- **(E)** Binding promotes, rather than prevents, further oxygen loading."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-15",
+          "question": {
+            "stem": "Which of the following structures belongs to the respiratory zone rather than the conducting zone?",
+            "options": [
+              "Larynx",
+              "Primary bronchi",
+              "Terminal bronchioles",
+              "Trachea",
+              "Alveoli"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Alveoli are the site of gas exchange and belong to the respiratory zone.\n\n**Why the other options are wrong:**\n- **(A)** The larynx is a conducting-zone structure that regulates airflow and sound.\n- **(B)** Primary bronchi are conducting-zone passageways.\n- **(C)** Terminal bronchioles are the last conducting-zone structures before the respiratory bronchioles.\n- **(D)** The trachea conducts air but does not exchange gases, making it part of the conducting zone."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-16",
+          "question": {
+            "stem": "During quiet breathing (eupnea), expiration is normally:",
+            "options": [
+              "Driven by the ventral respiratory group of the medulla",
+              "Impossible without accessory neck muscles",
+              "Active, requiring contraction of the internal intercostals",
+              "Active, requiring contraction of the abdominal muscles",
+              "Passive, resulting from relaxation and elastic recoil of the lungs"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Normal expiration is passive, occurring as the diaphragm and external intercostals relax and the elastic lungs recoil, requiring no energy expenditure.\n\n**Why the other options are wrong:**\n- **(A)** The VRG drives active (forced) expiration, not the passive expiration of quiet breathing.\n- **(B)** Accessory neck muscles are used only for forced inspiration.\n- **(C)** Internal intercostals are recruited only during forced expiration, not quiet breathing.\n- **(D)** Abdominal muscle contraction is a feature of forced expiration, not eupnea."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-17",
+          "question": {
+            "stem": "Which respiratory disorder is characterized by the breakdown of alveolar walls, reducing the surface area for gas exchange and decreasing lung elasticity?",
+            "options": [
+              "Pneumonia",
+              "Hyperventilation",
+              "Emphysema",
+              "Asthma",
+              "Bronchitis"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Emphysema involves enlargement of alveoli due to breakdown of alveolar walls, reducing surface area and impairing exhalation due to lost elasticity.\n\n**Why the other options are wrong:**\n- **(A)** Pneumonia is inflammation of alveoli that may fill with fluid or pus.\n- **(B)** Hyperventilation is an increased ventilation rate, not a structural lung disorder.\n- **(D)** Asthma involves bronchospasms and airway inflammation, not alveolar wall destruction.\n- **(E)** Bronchitis is inflammation and constriction of bronchi and bronchioles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-18",
+          "question": {
+            "stem": "Which lung volume represents the amount of air remaining in the lungs after a maximal exhalation and prevents the alveoli from collapsing?",
+            "options": [
+              "Residual volume",
+              "Tidal volume",
+              "Vital capacity",
+              "Inspiratory reserve volume",
+              "Expiratory reserve volume"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Residual volume is the air left in the lungs after maximal exhalation, keeping alveoli from collapsing so they can re-inflate.\n\n**Why the other options are wrong:**\n- **(B)** Tidal volume is the air moved during a normal quiet breath (~500 mL).\n- **(C)** Vital capacity is the sum of TV, IRV, and ERV, excluding residual volume.\n- **(D)** Inspiratory reserve volume is extra air inhaled past a tidal breath.\n- **(E)** Expiratory reserve volume is extra air forcefully exhaled past a tidal breath."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-19",
+          "question": {
+            "stem": "Because the alveoli connect to the atmosphere through the airways, intra-alveolar pressure (Palv) will always eventually:",
+            "options": [
+              "Equal the pressure inside the pleural cavity",
+              "Remain permanently below atmospheric pressure",
+              "Drop to zero regardless of breathing phase",
+              "Equalize with atmospheric pressure",
+              "Remain permanently above atmospheric pressure"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Since the alveoli are open to the atmosphere via the airways, intra-alveolar pressure always equalizes with atmospheric pressure between breaths.\n\n**Why the other options are wrong:**\n- **(A)** Intrapleural pressure is a separate value and remains lower than Palv.\n- **(B)** Palv drops below atmospheric only during inspiration, not permanently.\n- **(C)** Palv does not drop to zero; it fluctuates around atmospheric pressure.\n- **(E)** Palv rises above atmospheric only during expiration, not permanently."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-20",
+          "question": {
+            "stem": "The respiratory zone begins where the terminal bronchioles join which structure?",
+            "options": [
+              "The trachea",
+              "A secondary bronchus",
+              "The larynx",
+              "A respiratory bronchiole",
+              "A tertiary bronchus"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The respiratory zone begins where terminal bronchioles join a respiratory bronchiole, the smallest type of bronchiole, which leads to alveolar ducts and alveoli.\n\n**Why the other options are wrong:**\n- **(A)** The trachea is a large conducting-zone airway, far upstream.\n- **(B)** Secondary bronchi are conducting-zone passageways.\n- **(C)** The larynx is an upper conducting-zone structure that regulates airflow and sound.\n- **(E)** Tertiary bronchi are conducting-zone structures that give rise to bronchioles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-21",
+          "question": {
+            "stem": "Which respiratory volume represents the amount of air that normally enters the lungs during quiet breathing?",
+            "options": [
+              "Vital capacity",
+              "Inspiratory reserve volume",
+              "Residual volume",
+              "Tidal volume",
+              "Expiratory reserve volume"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Tidal volume is the amount of air (~500 mL) that normally moves into or out of the lungs during quiet breathing.\n\n**Why the other options are wrong:**\n- **(A)** Vital capacity is the sum of tidal, inspiratory reserve, and expiratory reserve volumes.\n- **(B)** Inspiratory reserve volume is the extra air inhaled past a tidal inspiration during forced inspiration.\n- **(C)** Residual volume is the air remaining after a maximal exhalation.\n- **(E)** Expiratory reserve volume is the extra air forcefully exhaled past a tidal expiration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-22",
+          "question": {
+            "stem": "Which respiratory disorder is specifically characterized by the breakdown of alveolar walls, reducing surface area for gas exchange and decreasing elasticity?",
+            "options": [
+              "Hyperventilation",
+              "Pneumonia",
+              "Asthma",
+              "Bronchitis",
+              "Emphysema"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Emphysema involves enlargement of alveoli due to breakdown of alveolar walls, reducing surface area and decreasing elasticity, which impairs exhalation.\n\n**Why the other options are wrong:**\n- **(A)** Hyperventilation is an abnormally high ventilation rate, not a structural lung disorder.\n- **(B)** Pneumonia is inflammation of the alveoli, which may fill with fluid or pus.\n- **(C)** Asthma is inflammation, edema, mucus, and bronchospasm in the airways, not alveolar wall breakdown.\n- **(D)** Bronchitis is inflammation and constriction of bronchi and bronchioles due to infection."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-23",
+          "question": {
+            "stem": "When the partial pressure of carbon dioxide in the blood rises, how does the respiratory system respond to help regulate pH?",
+            "options": [
+              "It increases the rate and depth of breathing to expel more CO2",
+              "It converts bicarbonate back into oxygen",
+              "It reduces hydrogen ion production in the kidneys",
+              "It stops the conversion of CO2 to carbonic acid",
+              "It decreases the rate and depth of breathing to retain CO2"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Rising CO2 forms carbonic acid, releasing H+ and lowering pH, which stimulates chemoreceptors to increase the rate and depth of breathing to clear CO2 and raise pH.\n\n**Why the other options are wrong:**\n- **(B)** CO2 is not converted into oxygen.\n- **(C)** The question concerns the respiratory response, not renal hydrogen ion handling.\n- **(D)** CO2 continues to be converted to carbonic acid; this is central to the sensing mechanism.\n- **(E)** Decreasing breathing would retain CO2 and worsen the acidity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-24",
+          "question": {
+            "stem": "In addition to binding oxygen, hemoglobin also transports carbon dioxide. To what part of hemoglobin does carbon dioxide bind to form carbaminohemoglobin?",
+            "options": [
+              "The iron atom at the center of each heme",
+              "The protein (globin) portion of the molecule",
+              "The oxygen-binding site of heme",
+              "The carbonic anhydrase enzyme",
+              "The bicarbonate ion in plasma"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Carbon dioxide binds to the amino acids of the protein portion of hemoglobin, not to iron, forming carbaminohemoglobin.\n\n**Why the other options are wrong:**\n- **(A)** The iron atom binds oxygen, not carbon dioxide.\n- **(C)** The oxygen-binding heme site carries O2, not CO2.\n- **(D)** Carbonic anhydrase is an enzyme that catalyzes carbonic acid formation, not a binding site.\n- **(E)** Bicarbonate is a separate CO2 transport mechanism, not part of carbaminohemoglobin formation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-25",
+          "question": {
+            "stem": "A condition in which excess hydrogen ions accumulate in the blood due to ketone production during diabetes, lowering blood pH independently of CO2 levels, is best described as:",
+            "options": [
+              "Metabolic acidosis",
+              "Respiratory alkalosis",
+              "Metabolic alkalosis",
+              "Anatomical dead space",
+              "Respiratory acidosis"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Metabolic acidosis is a drop in blood pH from H+ not derived from CO2, such as ketoacidosis in diabetes.\n\n**Why the other options are wrong:**\n- **(B)** Respiratory alkalosis results from excessive CO2 removal (e.g., hyperventilation).\n- **(C)** Metabolic alkalosis is an elevated pH, the opposite condition.\n- **(D)** Anatomical dead space is airway volume not involved in gas exchange, unrelated to pH.\n- **(E)** Respiratory acidosis results from CO2 retention, not ketone production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-26",
+          "question": {
+            "stem": "During internal respiration at the body tissues, in which directions do oxygen and carbon dioxide move?",
+            "options": [
+              "O2 moves into the blood and CO2 moves out of the blood",
+              "Both O2 and CO2 move into the blood",
+              "O2 moves out of the blood into tissues and CO2 moves from tissues into the blood",
+              "O2 and CO2 do not move because partial pressures are equal",
+              "Both O2 and CO2 move out of the blood"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** At tissues, O2 is used up (low tissue partial pressure) so it leaves the blood, while CO2 is produced (high tissue partial pressure) so it enters the blood, following partial pressure gradients.\n\n**Why the other options are wrong:**\n- **(A)** That describes external respiration in the lungs, not internal respiration.\n- **(B)** CO2 is produced by tissues and must leave them, not enter the blood from the lungs.\n- **(D)** Partial pressure gradients exist, driving diffusion in both directions.\n- **(E)** O2 must be delivered to tissues, so it leaves the blood, not enters it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-27",
+          "question": {
+            "stem": "Afferent signals from the peripheral chemoreceptors located in the carotid artery sinus are sent to the respiratory centers of the brain via which nerve?",
+            "options": [
+              "Glossopharyngeal nerve",
+              "Trigeminal nerve",
+              "Olfactory nerve",
+              "Phrenic nerve",
+              "Vagus nerve"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Afferent signals from the carotid artery sinus chemoreceptors travel via the glossopharyngeal nerve to the respiratory centers.\n\n**Why the other options are wrong:**\n- **(B)** The trigeminal nerve is not involved in respiratory chemoreception.\n- **(C)** The olfactory nerve carries smell information, not chemoreceptor signals.\n- **(D)** The phrenic nerve controls the diaphragm, an efferent motor pathway.\n- **(E)** The vagus nerve carries signals from the aortic arch sinus, not the carotid sinus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-28",
+          "question": {
+            "stem": "Which of the following structures belongs to the conducting zone rather than the respiratory zone?",
+            "options": [
+              "Terminal bronchiole",
+              "Alveolar sac",
+              "Alveolus",
+              "Respiratory bronchiole",
+              "Alveolar duct"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The terminal bronchiole is part of the conducting zone; the respiratory zone begins where the terminal bronchiole joins a respiratory bronchiole.\n\n**Why the other options are wrong:**\n- **(B)** The alveolar sac is a cluster of alveoli in the respiratory zone.\n- **(C)** The alveolus is a gas-exchange structure of the respiratory zone.\n- **(D)** The respiratory bronchiole marks the start of the respiratory zone.\n- **(E)** The alveolar duct is part of the respiratory zone."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-29",
+          "question": {
+            "stem": "Within the medulla oblongata, which group of neurons stimulates the diaphragm and external intercostals to produce inspiration?",
+            "options": [
+              "Dorsal respiratory group (DRG)",
+              "Pontine respiratory group (PRG)",
+              "Apneustic center",
+              "Ventral respiratory group (VRG)",
+              "Pneumotaxic center"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The dorsal respiratory group stimulates the muscles of inspiration; when it ceases, passive expiration follows.\n\n**Why the other options are wrong:**\n- **(B)** The pontine respiratory group is in the pons and fine-tunes breathing, not the medullary inspiratory driver.\n- **(C)** The apneustic center lengthens breaths and slows the rate.\n- **(D)** The ventral respiratory group drives active (forced) expiration.\n- **(E)** The pneumotaxic center inhibits the apneustic center to shorten breaths."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-mc-30",
+          "question": {
+            "stem": "During forced expiration (hyperpnea), which muscles contract to help push the diaphragm further into the thorax and compress the rib cage?",
+            "options": [
+              "External intercostals and scalenes",
+              "Only the diaphragm",
+              "Abdominal muscles and internal intercostals",
+              "Diaphragm and external intercostals only",
+              "Scalene and pectoral muscles only"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** In forced expiration, abdominal muscles contract to force organs up against the diaphragm, and the internal intercostals compress the rib cage.\n\n**Why the other options are wrong:**\n- **(A)** These muscles are accessory inspiratory muscles.\n- **(B)** The diaphragm alone contracting produces inspiration, not forced expiration.\n- **(D)** The diaphragm and external intercostals drive inspiration, and relax during normal expiration.\n- **(E)** Scalene and pectoral muscles assist forced inspiration, not expiration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u9-basic-tf-01",
+          "question": {
+            "stem": "Carbaminohemoglobin is the molecule formed when carbon dioxide binds to the protein portion of hemoglobin.",
+            "correct": true,
+            "explanation": "Carbaminohemoglobin (HbCO2) forms when CO2 binds to the amino acids of the protein portion of hemoglobin, not to the iron. This is distinct from oxyhemoglobin, which forms when O2 binds to the iron in heme."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-02",
+          "question": {
+            "stem": "During hyperventilation, blood CO2 levels drop and blood pH rises, producing respiratory alkalosis.",
+            "correct": true,
+            "explanation": "Excessive ventilation removes too much CO2, which lowers carbonic acid and hydrogen ion levels, raising blood pH above normal — this is respiratory alkalosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-03",
+          "question": {
+            "stem": "The conducting zone is the site where oxygen and carbon dioxide are exchanged between air and blood.",
+            "correct": false,
+            "explanation": "The conducting zone (trachea, bronchi, bronchioles) only moves, warms, humidifies, and filters air. Gas exchange occurs in the respiratory zone (respiratory bronchioles, alveolar ducts, and alveoli)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-04",
+          "question": {
+            "stem": "During quiet breathing (eupnea), expiration is normally a passive process requiring no muscle contraction.",
+            "correct": true,
+            "explanation": "In eupnea, the diaphragm and external intercostals relax after inspiration, and the elastic recoil of the lungs drives air out passively, without energy expenditure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-05",
+          "question": {
+            "stem": "In internal respiration, oxygen moves out of the capillaries into the tissues while carbon dioxide moves into the capillaries.",
+            "correct": true,
+            "explanation": "At the tissues, O2 partial pressure is low (continuously used) so O2 leaves the blood, and CO2 partial pressure is high (continuously produced) so CO2 enters the blood — the opposite direction of external respiration at the lungs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-06",
+          "question": {
+            "stem": "Emphysema is characterized by the breakdown of alveolar walls, which reduces the surface area available for gas exchange.",
+            "correct": true,
+            "explanation": "Emphysema involves destruction of alveolar walls, enlarging alveoli and reducing surface area; it also decreases elasticity, impairing exhalation. This contrasts with asthma (bronchospasm) and pneumonia (alveolar inflammation/fluid)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-07",
+          "question": {
+            "stem": "The right lung has two lobes and the left lung has three lobes.",
+            "correct": false,
+            "explanation": "It is the reverse: the right lung has three lobes (superior, middle, inferior), and the left lung has two lobes (superior, inferior), being smaller due to the cardiac notch that provides space for the heart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-08",
+          "question": {
+            "stem": "Binding of the first oxygen molecule to hemoglobin makes it easier for additional oxygen molecules to bind.",
+            "correct": true,
+            "explanation": "Binding of the first O2 causes a conformational change that increases hemoglobin's affinity for subsequent O2 molecules — this cooperative binding produces the sigmoidal oxygen–hemoglobin dissociation curve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-09",
+          "question": {
+            "stem": "Vital capacity is the sum of tidal volume, inspiratory reserve volume, and expiratory reserve volume.",
+            "correct": true,
+            "explanation": "Vital capacity (about 4000–5000 mL) equals TV + IRV + ERV — all the volumes a person can move except residual volume. Total lung capacity, by contrast, also includes residual volume."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-10",
+          "question": {
+            "stem": "According to Boyle's law, if the volume of a gas in a confined space increases, its pressure also increases.",
+            "correct": false,
+            "explanation": "Boyle's law states that pressure and volume are inversely related at constant temperature. If volume increases, pressure decreases; if volume decreases, pressure increases. This underlies how thoracic expansion lowers intra-alveolar pressure to draw air in."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-11",
+          "question": {
+            "stem": "The respiratory zone includes the structures directly involved in gas exchange, while the conducting zone warms, humidifies, and filters incoming air.",
+            "correct": true,
+            "explanation": "The conducting zone (nose through terminal bronchioles) routes, warms, humidifies, and cleans air, whereas the respiratory zone (respiratory bronchioles, alveolar ducts, and alveoli) is where gas exchange occurs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-12",
+          "question": {
+            "stem": "The conchae are bony projections on the lateral walls of the nasal cavity that increase surface area and slow airflow so that air can be warmed and moistened.",
+            "correct": true,
+            "explanation": "The three conchae and their underlying meatuses increase nasal surface area and slow airflow, allowing air to be cleaned, warmed, and humidified."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-13",
+          "question": {
+            "stem": "Peripheral chemoreceptors in the carotid arteries send their signals to the respiratory centres via the vagus nerve.",
+            "correct": false,
+            "explanation": "The carotid artery sinus chemoreceptors send signals via the glossopharyngeal nerve. It is the aortic arch chemoreceptors that use the vagus nerve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-14",
+          "question": {
+            "stem": "The nasopharynx serves solely as an airway, whereas the oropharynx and laryngopharynx are passageways for both air and food.",
+            "correct": true,
+            "explanation": "The nasopharynx is only an airway, but the oropharynx and laryngopharynx carry both air and food; at the base of the laryngopharynx, the respiratory and digestive systems diverge into the larynx and esophagus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-15",
+          "question": {
+            "stem": "Anoxia refers to a complete lack of oxygen in tissues, whereas hypoxia refers to a reduction in the amount of oxygen reaching tissues.",
+            "correct": true,
+            "explanation": "Hypoxia is reduced oxygen delivery to tissues; anoxia is the more severe, complete absence of oxygen in tissues."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-16",
+          "question": {
+            "stem": "Emphysema is caused by inflammation of the alveoli that fills them with fluid or pus, whereas pneumonia involves the breakdown of alveolar walls.",
+            "correct": false,
+            "explanation": "The definitions are reversed. Emphysema is the breakdown of alveolar walls (reducing surface area and elasticity), whereas pneumonia is inflammation of the alveoli that may fill them with fluid or pus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-17",
+          "question": {
+            "stem": "During external respiration, oxygen moves from the alveoli into the blood and carbon dioxide moves from the blood into the alveoli.",
+            "correct": true,
+            "explanation": "External respiration occurs at the respiratory membrane: O2 diffuses from alveoli into pulmonary capillary blood and CO2 diffuses from the blood into the alveoli, each following its partial pressure gradient."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-18",
+          "question": {
+            "stem": "When the first oxygen molecule binds to hemoglobin, it makes it harder for subsequent oxygen molecules to bind.",
+            "correct": false,
+            "explanation": "The opposite is true: binding of the first O2 causes a conformational change that makes subsequent O2 molecules bind more readily (cooperative binding), which produces the sigmoidal oxygen–hemoglobin dissociation curve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-19",
+          "question": {
+            "stem": "Respiratory alkalosis can result from hyperventilation, because blowing off excess carbon dioxide lowers carbonic acid levels and raises blood pH.",
+            "correct": true,
+            "explanation": "Hyperventilation removes CO2 faster than it is produced, reducing carbonic acid and raising pH, which is respiratory alkalosis. Metabolic alkalosis/acidosis instead arise from non-respiratory sources of base or acid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-20",
+          "question": {
+            "stem": "External respiration is the gas exchange that occurs at the respiratory membrane in the lungs, where oxygen is picked up and carbon dioxide is released to be exhaled.",
+            "correct": true,
+            "explanation": "External respiration occurs at the lungs: oxygen from inspired air is picked up into the blood and carbon dioxide is released and removed via expiration. Gas exchange at the tissues is internal respiration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-21",
+          "question": {
+            "stem": "Afferent signals from the chemoreceptors in the carotid artery sinus are carried to the respiratory centres by the glossopharyngeal nerve.",
+            "correct": true,
+            "explanation": "Peripheral chemoreceptors in the carotid artery sinus send afferent signals via the glossopharyngeal nerve, while those in the aortic arch sinus send signals via the vagus nerve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-22",
+          "question": {
+            "stem": "During eupnea (quiet breathing), expiration is an active process requiring contraction of the abdominal and internal intercostal muscles.",
+            "correct": false,
+            "explanation": "During quiet breathing (eupnea), expiration is passive, relying on elastic recoil as the diaphragm and external intercostals relax. Active expiration using abdominal and internal intercostal muscles occurs only during forced breathing (hyperpnea)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-23",
+          "question": {
+            "stem": "During internal respiration at the tissues, oxygen moves out of the capillaries into the cells and carbon dioxide moves into the capillaries.",
+            "correct": true,
+            "explanation": "At the tissues, oxygen is continuously consumed by cellular respiration (low tissue PO2), so O2 diffuses out of the blood into cells, while CO2 (produced as waste) diffuses from cells into the blood — the opposite directions from those at the lungs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-24",
+          "question": {
+            "stem": "According to Dalton's law, the total pressure exerted by a mixture of nonreactive gases equals the sum of the partial pressures of the individual gases.",
+            "correct": true,
+            "explanation": "Dalton's law states that each nonreactive gas in a mixture exerts its own partial pressure independently, and the total pressure is the sum of all these partial pressures."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-25",
+          "question": {
+            "stem": "Binding of the first oxygen molecule to hemoglobin makes it harder for additional oxygen molecules to bind to the remaining heme sites.",
+            "correct": false,
+            "explanation": "The opposite is true. Binding of the first O2 causes a conformational change that makes subsequent O2 molecules bind MORE readily, producing the sigmoidal (S-shaped) oxygen–hemoglobin dissociation curve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-26",
+          "question": {
+            "stem": "The conducting zone of the respiratory system includes structures such as the trachea and bronchi that warm, humidify, and filter incoming air but do not perform gas exchange.",
+            "correct": true,
+            "explanation": "The conducting zone (nose, pharynx, larynx, trachea, bronchi, bronchioles) provides a passageway for air and conditions it, but gas exchange occurs only in the respiratory zone (respiratory bronchioles, alveolar ducts, and alveoli)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-27",
+          "question": {
+            "stem": "Anoxia refers to a complete lack of oxygen in the tissues, whereas hypoxia refers to a reduction in the amount of oxygen reaching the tissues.",
+            "correct": true,
+            "explanation": "These terms are distinct: hypoxia is a reduction in oxygen delivery to tissues, while anoxia is the total absence of oxygen in the tissues."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-28",
+          "question": {
+            "stem": "When blood carbon dioxide levels rise, the resulting increase in hydrogen ions stimulates the respiratory centres to increase the rate and depth of breathing, helping to restore normal pH.",
+            "correct": true,
+            "explanation": "Rising CO2 is converted to carbonic acid, which releases H+ and lowers pH. This stimulates chemoreceptors and the respiratory centres to increase ventilation, which expels CO2 and raises pH back toward normal."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-29",
+          "question": {
+            "stem": "Metabolic acidosis is caused by a buildup of carbon dioxide in the blood due to inadequate ventilation.",
+            "correct": false,
+            "explanation": "That describes respiratory acidosis. Metabolic acidosis is caused by increased H+ that is NOT associated with CO2 (for example, ketoacidosis in diabetes). Peripheral chemoreceptors sense this acidity and stimulate ventilation to remove CO2 and raise pH, even though CO2 was not the original source."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-tf-30",
+          "question": {
+            "stem": "Anoxia refers to a complete lack of oxygen in the tissues, whereas hypoxia is a reduction in the amount of oxygen reaching tissues.",
+            "correct": true,
+            "explanation": "The unit terminology distinguishes these: hypoxia is a reduction in oxygen reaching body tissues, while anoxia is the term for a complete lack of oxygen in tissues."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u9-basic-fitb-01",
+          "question": {
+            "stem": "The gas exchange structures where oxygen and carbon dioxide cross the respiratory membrane, called the ____________, begin where terminal bronchioles join a respiratory bronchiole.",
+            "answer": "respiratory zone",
+            "accepted_synonyms": [
+              "respiratory zones"
+            ],
+            "explanation": "The respiratory zone includes the structures directly involved in gas exchange, as opposed to the conducting zone which only routes air."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-02",
+          "question": {
+            "stem": "When blood carbon dioxide rises and lowers blood pH, the central chemoreceptors trigger an increase in the rate and depth of ____________ to expel more carbon dioxide and raise pH.",
+            "answer": "ventilation",
+            "accepted_synonyms": [
+              "pulmonary ventilation",
+              "breathing"
+            ],
+            "explanation": "Increasing ventilation clears CO2, which reduces hydrogen ions and raises pH, linking breathing to acid-base balance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-03",
+          "question": {
+            "stem": "The gas exchange that occurs in the lungs, where oxygen is picked up from the alveoli and carbon dioxide is released, is termed ____________.",
+            "answer": "external respiration",
+            "accepted_synonyms": [
+              "external respirations"
+            ],
+            "explanation": "External respiration occurs at the respiratory membrane in the lungs, in contrast to internal respiration at the tissues."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-04",
+          "question": {
+            "stem": "When oxygen binds to the iron-containing heme groups of hemoglobin, it forms the bright red molecule ____________.",
+            "answer": "oxyhemoglobin",
+            "accepted_synonyms": [
+              "oxy-hemoglobin",
+              "oxyhaemoglobin",
+              "HbO2"
+            ],
+            "explanation": "Oxyhemoglobin is formed when oxygen binds hemoglobin, giving oxygenated blood its bright red colour."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-05",
+          "question": {
+            "stem": "The pressure exerted by a single type of gas within a mixture of gases is called its ____________.",
+            "answer": "partial pressure",
+            "accepted_synonyms": [
+              "partial pressures"
+            ],
+            "explanation": "Partial pressure refers to the pressure of one gas in a mixture, and it determines the direction of gas diffusion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-06",
+          "question": {
+            "stem": "The amount of air that normally moves into or out of the lungs during quiet breathing, about 500 mL, is called the ____________.",
+            "answer": "tidal volume",
+            "accepted_synonyms": [
+              "tidal volumes"
+            ],
+            "explanation": "Tidal volume is the volume of air moved in a single breath during quiet, resting breathing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-07",
+          "question": {
+            "stem": "According to Dalton's law, the total pressure of a gaseous mixture is the sum of each gas's individual ____________.",
+            "answer": "partial pressure",
+            "accepted_synonyms": [
+              "partial pressures"
+            ],
+            "explanation": "Dalton's law states that each nonreactive gas exerts its own pressure and these add up to the total pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-08",
+          "question": {
+            "stem": "Afferent signals from the chemoreceptors in the carotid artery sinus are sent to the brainstem via the ____________ nerve.",
+            "answer": "glossopharyngeal",
+            "accepted_synonyms": [
+              "glossopharyngeal nerve",
+              "cranial nerve IX",
+              "CN IX"
+            ],
+            "explanation": "The carotid sinus chemoreceptors transmit information via the glossopharyngeal nerve, while the aortic arch uses the vagus nerve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-09",
+          "question": {
+            "stem": "The disorder characterized by the breakdown of alveolar walls, which reduces surface area and decreases lung elasticity, is called ____________.",
+            "answer": "emphysema",
+            "accepted_synonyms": [
+              "emphysemas"
+            ],
+            "explanation": "Emphysema involves destruction of alveolar walls, impairing exhalation and gas exchange; it is worsened by smoking."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-10",
+          "question": {
+            "stem": "During normal quiet breathing (eupnea), the dome-shaped muscle at the base of the thoracic cavity, the ____________, contracts and moves inferiorly to enlarge the thoracic cavity.",
+            "answer": "diaphragm",
+            "accepted_synonyms": [
+              "diaphragms"
+            ],
+            "explanation": "The diaphragm is the primary muscle of inspiration; its contraction increases thoracic volume, lowering intra-alveolar pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-11",
+          "question": {
+            "stem": "The maximum amount of air a person can move into or out of the lungs, calculated as tidal volume plus inspiratory reserve volume plus expiratory reserve volume, is called ____________.",
+            "answer": "vital capacity",
+            "accepted_synonyms": [
+              "vital capacities"
+            ],
+            "explanation": "Vital capacity is the sum of all lung volumes except residual volume (TV + IRV + ERV), measurable by spirometry."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-12",
+          "question": {
+            "stem": "The respiratory disorder characterized by the breakdown of alveolar walls, reducing surface area for gas exchange and impairing exhalation due to decreased elasticity, is ____________.",
+            "answer": "emphysema",
+            "accepted_synonyms": [],
+            "explanation": "Emphysema involves destruction of alveolar walls, reducing surface area and lung elasticity, unlike bronchitis or pneumonia."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-13",
+          "question": {
+            "stem": "The slit-like opening between the vocal cords, through which air passes to produce sound, is the ____________.",
+            "answer": "glottis",
+            "accepted_synonyms": [],
+            "explanation": "The glottis is the opening surrounded by the vestibular folds and true vocal cords, as described on slide 12."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-14",
+          "question": {
+            "stem": "Afferent signals from the chemoreceptors in the carotid artery sinus are sent to the respiratory centres via the ____________ nerve.",
+            "answer": "glossopharyngeal",
+            "accepted_synonyms": [
+              "glossopharyngeal nerve"
+            ],
+            "explanation": "The carotid sinus chemoreceptors send signals via the glossopharyngeal nerve, while the aortic arch uses the vagus nerve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-15",
+          "question": {
+            "stem": "During normal quiet breathing (eupnea), the main muscle that contracts and moves inferiorly to enlarge the thoracic cavity is the ____________.",
+            "answer": "diaphragm",
+            "accepted_synonyms": [],
+            "explanation": "The diaphragm contracts and moves inferiorly during inspiration in eupnea, increasing thoracic volume."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-16",
+          "question": {
+            "stem": "During inspiration, contraction of the diaphragm and external intercostals enlarges the thoracic cavity, which lowers intra-alveolar pressure and draws air into the lungs; this process of air entering the lungs is called ____________.",
+            "answer": "inspiration",
+            "accepted_synonyms": [],
+            "explanation": "Inspiration (inhalation) is the process causing air to enter the lungs as intra-alveolar pressure drops below atmospheric pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-17",
+          "question": {
+            "stem": "When oxygen binds to hemoglobin in the pulmonary capillaries, it forms the bright red molecule ____________.",
+            "answer": "oxyhemoglobin",
+            "accepted_synonyms": [
+              "oxyhaemoglobin",
+              "oxy-hemoglobin"
+            ],
+            "explanation": "Oxyhemoglobin forms when O2 binds hemoglobin's iron-containing heme groups, giving oxygenated blood its bright red colour."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-18",
+          "question": {
+            "stem": "The functional division of the respiratory system that includes structures not directly involved in gas exchange, serving to warm, humidify, and clean incoming air, is the ____________.",
+            "answer": "conducting zone",
+            "accepted_synonyms": [
+              "conducting zones"
+            ],
+            "explanation": "The conducting zone routes air and conditions it, whereas the respiratory zone is where gas exchange occurs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-19",
+          "question": {
+            "stem": "An increased ventilation rate that is disproportionate to metabolic needs, lowering blood CO2 and raising blood pH to alkaline levels, is termed ____________.",
+            "answer": "hyperventilation",
+            "accepted_synonyms": [],
+            "explanation": "Hyperventilation excessively removes CO2, reducing carbonic acid and causing respiratory alkalosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-20",
+          "question": {
+            "stem": "The amount of air moved into or out of the lungs during a single normal, quiet breath is called ____________.",
+            "answer": "tidal volume",
+            "accepted_synonyms": [
+              "tidal volumes"
+            ],
+            "explanation": "Tidal volume is about 500 mL of air moved during quiet breathing, one of the basic respiratory volumes measured by spirometry."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-21",
+          "question": {
+            "stem": "The flexible piece of elastic cartilage that covers the opening of the trachea during swallowing, preventing food and liquid from entering, is the ____________.",
+            "answer": "epiglottis",
+            "accepted_synonyms": [],
+            "explanation": "The epiglottis is defined in the terminology as the cartilage that covers the tracheal opening during swallowing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-22",
+          "question": {
+            "stem": "During forced breathing (hyperpnea), active expiration is achieved when the abdominal muscles and the internal ____________ contract to compress the rib cage and reduce thoracic cavity volume.",
+            "answer": "intercostals",
+            "accepted_synonyms": [
+              "intercostal",
+              "intercostal muscles"
+            ],
+            "explanation": "The internal intercostals help compress the rib cage during forced expiration, as described for hyperpnea."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-23",
+          "question": {
+            "stem": "The functional division of the respiratory system that includes organs not directly involved in gas exchange, but which warms, humidifies, and cleans incoming air, is the ____________.",
+            "answer": "conducting zone",
+            "accepted_synonyms": [
+              "conducting"
+            ],
+            "explanation": "The conducting zone contains structures not involved in gas exchange, serving to route, warm, humidify, and clean the air."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-24",
+          "question": {
+            "stem": "An increased ventilation rate that is disproportionate to metabolic needs, which lowers blood CO2 and raises blood pH to produce respiratory alkalosis, is called ____________.",
+            "answer": "hyperventilation",
+            "accepted_synonyms": [],
+            "explanation": "Hyperventilation removes excess CO2, lowering carbonic acid and raising pH, producing respiratory alkalosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-25",
+          "question": {
+            "stem": "About 7 to 10 percent of carbon dioxide is transported dissolved in blood ____________, after which it diffuses into the alveoli to be exhaled.",
+            "answer": "plasma",
+            "accepted_synonyms": [],
+            "explanation": "Slide 56 states that a small fraction (7–10%) of CO2 dissolves in plasma for transport."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-26",
+          "question": {
+            "stem": "The lung capacity equal to the sum of tidal volume, inspiratory reserve volume, and expiratory reserve volume (about 4000–5000 mL) is called the ____________.",
+            "answer": "vital capacity",
+            "accepted_synonyms": [
+              "vital"
+            ],
+            "explanation": "Vital capacity is the sum of all volumes except residual volume (TV + IRV + ERV)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-27",
+          "question": {
+            "stem": "Afferent signals from the chemoreceptors in the carotid artery sinus are carried to the respiratory centre by the ____________ nerve.",
+            "answer": "glossopharyngeal",
+            "accepted_synonyms": [
+              "glossopharyngeal nerve",
+              "cranial nerve IX"
+            ],
+            "explanation": "Carotid sinus chemoreceptor signals travel via the glossopharyngeal nerve, while aortic arch signals travel via the vagus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-28",
+          "question": {
+            "stem": "The respiratory zone begins where the terminal bronchioles join a respiratory bronchiole, which leads to an alveolar duct opening into a cluster of ____________.",
+            "answer": "alveoli",
+            "accepted_synonyms": [
+              "alveolus",
+              "alveolar sac"
+            ],
+            "explanation": "Slide 17 states the respiratory zone leads to an alveolar duct opening into a cluster of alveoli (an alveolar sac)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-29",
+          "question": {
+            "stem": "The gas exchange that occurs at the level of body tissues, in which oxygen is released from the blood into cells and carbon dioxide is picked up from cells, is called ____________.",
+            "answer": "internal respiration",
+            "accepted_synonyms": [
+              "internal"
+            ],
+            "explanation": "Internal respiration is tissue-level gas exchange, as opposed to external respiration at the lungs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fitb-30",
+          "question": {
+            "stem": "When oxygen binds to the iron-containing heme of hemoglobin in the lungs, it forms a bright red molecule called ____________.",
+            "answer": "oxyhemoglobin",
+            "accepted_synonyms": [
+              "oxyhaemoglobin",
+              "oxy-hemoglobin"
+            ],
+            "explanation": "Oxyhemoglobin is formed when oxygen binds to hemoglobin's heme iron, giving oxygenated blood its bright red colour."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u9-basic-fr-01",
+          "question": {
+            "prompt": "Define tidal volume and inspiratory reserve volume, and state how these two volumes combine to give one named respiratory capacity.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines tidal volume as the amount of air moved into/out of the lungs during a normal (quiet) breath."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines inspiratory reserve volume as the additional air that can be inhaled past a tidal inspiration (via forced inspiration)."
+              },
+              {
+                "points": 2,
+                "criterion": "States that tidal volume + inspiratory reserve volume = inspiratory capacity (the maximum amount that can be inhaled)."
+              }
+            ],
+            "model_answer": "Tidal volume is the amount of air moved into or out of the lungs during quiet, normal breathing (~500 mL). Inspiratory reserve volume is the extra air that can be inhaled past a normal tidal inspiration during a forced inspiration. Adding tidal volume to the inspiratory reserve volume gives the inspiratory capacity, the maximum amount of air that can be inhaled."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fr-02",
+          "question": {
+            "prompt": "Gases must be carried in the blood between the lungs and the body tissues. State the primary role the circulatory/transport system plays relative to the respiratory system, and name the two gases that must be transported in opposite directions during this process.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that the transport system carries/moves gases between the lungs and the body tissues."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies oxygen as one gas transported."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies carbon dioxide as the other gas transported."
+              }
+            ],
+            "model_answer": "The blood transports gases between the lungs and the tissues throughout the body. Oxygen is carried from the lungs to the tissues, and carbon dioxide (a waste product of cellular respiration) is carried from the tissues back to the lungs to be exhaled."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fr-03",
+          "question": {
+            "prompt": "The respiratory system is divided into a conducting zone and a respiratory zone. Identify one structure that belongs to each zone, and state the main function of each zone.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names a conducting zone structure (e.g., trachea, bronchi, bronchioles, nasal cavity, pharynx, larynx) and a respiratory zone structure (e.g., alveoli, alveolar sac/duct, respiratory bronchiole)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the conducting zone provides a route for air (and/or warms, humidifies, cleans the air) but is not involved in gas exchange."
+              },
+              {
+                "points": 2,
+                "criterion": "States that the respiratory zone is the site of gas exchange between air and blood."
+              }
+            ],
+            "model_answer": "The trachea is a conducting zone structure, and the alveoli are respiratory zone structures. The conducting zone provides a route for incoming and outgoing air and warms, humidifies, and cleans it, but does not participate in gas exchange. The respiratory zone (alveoli) is where gas exchange of oxygen and carbon dioxide occurs between the air and the blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fr-04",
+          "question": {
+            "prompt": "Define the terms 'hypoxia' and 'anoxia' and briefly explain how they differ from one another.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines hypoxia as a reduction in the amount of oxygen reaching body tissues."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines anoxia as a complete lack of oxygen in tissues."
+              },
+              {
+                "points": 1,
+                "criterion": "States the difference: hypoxia is reduced/low oxygen whereas anoxia is a total absence of oxygen."
+              }
+            ],
+            "model_answer": "Hypoxia is a reduction in the amount of oxygen reaching the body tissues. Anoxia is the complete lack of oxygen in the tissues. They differ in degree: hypoxia means oxygen is low but still present, while anoxia means oxygen is entirely absent."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fr-05",
+          "question": {
+            "prompt": "A patient has abnormally low blood pH caused by an accumulation of carbon dioxide in the blood. Name this acid-base disturbance, and explain how it differs from metabolic acidosis in terms of the source of the excess acidity.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names the disturbance as respiratory acidosis."
+              },
+              {
+                "points": 2,
+                "criterion": "States that in respiratory acidosis the excess acidity arises from CO2 (which forms carbonic acid in the blood)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that in metabolic acidosis the excess H+/acidity comes from a non-CO2/metabolic source (e.g., ketoacidosis)."
+              }
+            ],
+            "model_answer": "This is respiratory acidosis. In respiratory acidosis the low pH is caused by a buildup of carbon dioxide, which combines with water to form carbonic acid and releases hydrogen ions. Metabolic acidosis differs because the excess hydrogen ions come from a metabolic source not associated with CO2, such as ketoacidosis in diabetes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fr-06",
+          "question": {
+            "prompt": "Explain how an increase in the rate and depth of ventilation helps to correct a drop in blood pH (increased acidity). Reference what happens to blood CO2 levels.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "States that increased ventilation removes/expels more CO2 from the blood (lowers blood CO2)."
+              },
+              {
+                "points": 1,
+                "criterion": "Links lower CO2 to lower carbonic acid / fewer hydrogen ions."
+              },
+              {
+                "points": 1,
+                "criterion": "States that this raises the blood pH back toward normal (reduces acidity)."
+              }
+            ],
+            "model_answer": "Increasing the rate and depth of ventilation expels more carbon dioxide from the body, lowering blood CO2 levels. Since CO2 combines with water to form carbonic acid (which releases hydrogen ions), removing CO2 means less carbonic acid and fewer hydrogen ions are produced. This raises the blood pH back toward normal, correcting the acidity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fr-07",
+          "question": {
+            "prompt": "Identify TWO conditions that promote the unloading (dissociation) of oxygen from hemoglobin at the tissues, and briefly state why these conditions make sense for actively metabolizing tissues.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies one condition that promotes O2 unloading (increased temperature, decreased pH, or increased CO2)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies a second, different condition that promotes O2 unloading."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that active/metabolizing tissues produce heat, CO2, and acid, so these conditions ensure more oxygen is delivered where it is most needed."
+              }
+            ],
+            "model_answer": "Increased temperature and decreased pH (increased acidity) both promote oxygen unloading from hemoglobin; increased CO2 does as well. Actively metabolizing tissues such as muscle generate heat, produce CO2, and release acids, lowering pH. These very conditions cause hemoglobin to release more oxygen, ensuring that the most active tissues receive the most oxygen."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fr-08",
+          "question": {
+            "prompt": "During quiet breathing (eupnea), name the two muscles that contract to produce inspiration, and explain how their contraction leads to air flowing into the lungs (reference the pressure change).",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names the diaphragm and the external intercostals as the inspiratory muscles of eupnea."
+              },
+              {
+                "points": 1,
+                "criterion": "States that their contraction enlarges the thoracic cavity / expands the lungs (increases volume)."
+              },
+              {
+                "points": 2,
+                "criterion": "States that the increased volume lowers intra-alveolar pressure below atmospheric pressure, so air flows into the lungs (down the pressure gradient)."
+              }
+            ],
+            "model_answer": "During eupnea, the diaphragm and the external intercostals contract. The diaphragm moves inferiorly and the external intercostals lift the ribs upward and outward, enlarging the thoracic cavity so the lungs expand. This increase in lung volume lowers the intra-alveolar pressure below atmospheric pressure, and because air flows from high to low pressure, air moves into the lungs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fr-09",
+          "question": {
+            "prompt": "Hemoglobin transports oxygen in the blood. Explain how the binding of one oxygen molecule affects the binding of subsequent oxygen molecules to the same hemoglobin, and explain how the reverse process occurs once an oxygen molecule dissociates. State what this cooperative effect produces when plotted (name the resulting curve).",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "States that binding of the first O2 causes a conformational change that makes it easier for additional O2 molecules to bind (positive cooperativity)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the reverse also occurs: once one O2 dissociates, subsequent O2 molecules dissociate more readily."
+              },
+              {
+                "points": 1,
+                "criterion": "Names the resulting plot as the oxygen–hemoglobin saturation/dissociation curve (sigmoidal/S-shaped)."
+              }
+            ],
+            "model_answer": "When the first oxygen molecule binds to hemoglobin, it causes a conformational change that allows the next oxygen molecules to bind more readily. The opposite happens at the tissues: once one oxygen dissociates, the remaining ones unload more easily. This cooperative binding produces the S-shaped oxygen–hemoglobin saturation/dissociation curve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-basic-fr-10",
+          "question": {
+            "prompt": "The peripheral chemoreceptors sense stimuli that influence ventilation. State WHERE in the body these peripheral chemoreceptors are located, and name the TWO cranial nerves that carry their afferent signals toward the respiratory centres, specifying which nerve carries signals from each location.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "States that peripheral chemoreceptors are located in the aortic arch (sinus) and the carotid artery (sinus)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the vagus nerve as carrying signals from the aortic arch."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the glossopharyngeal nerve as carrying signals from the carotid artery."
+              }
+            ],
+            "model_answer": "The peripheral chemoreceptors are located in the aortic arch sinus and the carotid artery sinus. Afferent signals from the aortic arch travel via the vagus nerve, and afferent signals from the carotid artery travel via the glossopharyngeal nerve, carrying information to the respiratory centres of the brainstem."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    },
+    "advanced": {
+      "mc": [
+        {
+          "id": "u9-advanced-mc-01",
+          "question": {
+            "stem": "A patient has a region of lung where alveoli receive air during each breath but have almost no blood flowing past them due to a pulmonary embolism. What term best describes the air in these non-functional alveoli?",
+            "options": [
+              "Tidal volume",
+              "Functional residual capacity",
+              "Anatomical dead space",
+              "Residual volume",
+              "Alveolar dead space"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Alveolar dead space is air within alveoli that cannot participate in gas exchange because the alveoli are affected by disease or abnormal blood flow, exactly the scenario described.\n\n**Why the other options are wrong:**\n- **(A)** Tidal volume is the amount of air moved in a quiet breath, not a region of non-functional air.\n- **(B)** Functional residual capacity is the volume remaining after a normal tidal expiration.\n- **(C)** Anatomical dead space is air in the conducting airways (trachea, bronchi, bronchioles) that never reaches alveoli at all.\n- **(D)** Residual volume is air remaining in the lungs after maximal exhalation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-02",
+          "question": {
+            "stem": "During a sudden drop in blood pH caused by diabetic ketoacidosis (not accompanied by elevated CO2), how is the stimulus most directly sensed and relayed to the respiratory centres?",
+            "options": [
+              "Peripheral chemoreceptors in the aortic arch detect the H+ and signal via the phrenic nerve",
+              "Central chemoreceptors in the medulla detect the H+ that has crossed the blood-brain barrier",
+              "The cerebral cortex detects the acidity and consciously increases breathing",
+              "Peripheral chemoreceptors in the carotid sinus detect the H+ and signal via the glossopharyngeal nerve",
+              "Central chemoreceptors convert the H+ to carbonic acid before signalling the pons"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** H+ not associated with CO2 cannot cross the blood-brain barrier to reach central chemoreceptors, so peripheral chemoreceptors in the carotid sinus sense it and relay signals via the glossopharyngeal nerve.\n\n**Why the other options are wrong:**\n- **(A)** The aortic arch chemoreceptors signal via the vagus nerve, not the phrenic nerve.\n- **(B)** H+ itself cannot cross the blood-brain barrier, so central chemoreceptors are not directly stimulated in metabolic acidosis.\n- **(C)** This is an involuntary chemoreflex, not a conscious cortical response.\n- **(E)** Central chemoreceptors respond to H+ generated from CO2, not to free metabolic H+ crossing over."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-03",
+          "question": {
+            "stem": "Two patients present with breathing difficulty. One has alveolar walls that have broken down, reducing surface area and decreasing lung elasticity; the other has alveoli filling with fluid or pus following an infection. Which pair of disorders matches these descriptions?",
+            "options": [
+              "Patient 1: emphysema; Patient 2: asthma",
+              "Patient 1: bronchitis; Patient 2: asthma",
+              "Patient 1: asthma; Patient 2: bronchitis",
+              "Patient 1: emphysema; Patient 2: pneumonia",
+              "Patient 1: pneumonia; Patient 2: emphysema"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Emphysema involves breakdown of alveolar walls reducing surface area and elasticity, while pneumonia is inflammation of the alveoli that may fill them with fluid or pus.\n\n**Why the other options are wrong:**\n- **(A)** Asthma does not fill alveoli with fluid or pus from infection.\n- **(B)** Bronchitis is inflammation of bronchi/bronchioles and asthma is bronchospasm, neither matching the two descriptions.\n- **(C)** Asthma involves bronchiole constriction, not alveolar wall breakdown.\n- **(E)** The descriptions are reversed; pneumonia is the fluid-filled alveoli case and emphysema is the wall breakdown case."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-04",
+          "question": {
+            "stem": "Compared to quiet breathing (eupnea), what is a key difference in how expiration occurs during forced breathing (hyperpnea)?",
+            "options": [
+              "In eupnea the diaphragm contracts during expiration, while in hyperpnea it relaxes",
+              "In eupnea expiration is passive recoil, while in hyperpnea abdominal and internal intercostal muscles actively contract to force air out",
+              "In hyperpnea expiration is passive, while in eupnea it is driven by the ventral respiratory group",
+              "In both eupnea and hyperpnea expiration requires active muscle contraction by the diaphragm",
+              "In eupnea the external intercostals contract during expiration, while in hyperpnea they relax"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Quiet expiration relies on passive elastic recoil, whereas forced expiration recruits abdominal muscles and internal intercostals to actively reduce thoracic volume.\n\n**Why the other options are wrong:**\n- **(A)** The diaphragm contracts during inspiration, not expiration, in eupnea.\n- **(C)** The reverse is true: eupnea expiration is passive and the VRG drives active (forced) expiration in hyperpnea.\n- **(D)** Eupnea expiration is passive and requires no active muscle contraction.\n- **(E)** The external intercostals contract during inspiration, not expiration, in eupnea."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-05",
+          "question": {
+            "stem": "In internal respiration at a metabolically active muscle, in which direction does each gas move and why?",
+            "options": [
+              "O2 moves from tissue into blood and CO2 moves from blood into tissue, following their partial pressure gradients",
+              "O2 moves from blood into tissue and CO2 moves from blood into tissue, driven by solubility differences",
+              "O2 moves from blood into tissue and CO2 moves from tissue into blood, because O2 partial pressure is higher in blood and CO2 partial pressure is higher in tissue",
+              "Neither gas moves because partial pressures are equal at the tissues",
+              "Both O2 and CO2 move from blood into tissue because blood has higher partial pressure of both"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** In active tissue, cellular respiration consumes O2 (low tissue PO2) and produces CO2 (high tissue PCO2), so O2 diffuses from blood into tissue and CO2 diffuses from tissue into blood down their respective partial pressure gradients.\n\n**Why the other options are wrong:**\n- **(A)** This reverses the actual direction of both gases at the tissues.\n- **(B)** Direction is determined by partial pressure gradients, and CO2 moves out of tissue into blood.\n- **(D)** Partial pressure differences at the tissues drive active diffusion; they are not equal.\n- **(E)** CO2 moves out of the tissue into blood, not into the tissue."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-06",
+          "question": {
+            "stem": "During swallowing, which laryngeal structure prevents food and liquid from entering the trachea, and what type of cartilage is it made of?",
+            "options": [
+              "The trachea's C-shaped rings, made of elastic cartilage",
+              "The cricoid cartilage, made of elastic cartilage",
+              "The epiglottis, made of elastic cartilage",
+              "The vocal folds, made of hyaline cartilage",
+              "The thyroid cartilage, made of hyaline cartilage"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The epiglottis is a flexible piece of elastic cartilage that, in the closed position, rests on the glottis during swallowing to keep food and liquid out of the trachea.\n\n**Why the other options are wrong:**\n- **(A)** Tracheal rings are hyaline cartilage and provide structural support, not swallowing protection.\n- **(B)** The cricoid cartilage is a muscle attachment point, not the structure covering the airway, and is not described as elastic.\n- **(D)** The vocal folds produce sound; they do not act as the main lid over the trachea during swallowing.\n- **(E)** The thyroid cartilage contains the Adam's apple and protects the vocal folds but does not cover the tracheal opening during swallowing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-07",
+          "question": {
+            "stem": "When the first O2 molecule binds to a heme site on hemoglobin, how does this affect binding of subsequent O2 molecules, and what does this produce on the saturation curve?",
+            "options": [
+              "It prevents any further O2 binding until all CO2 is released, producing a flat curve",
+              "It makes subsequent O2 bind more readily through a conformational change, producing the S-shaped (sigmoidal) curve",
+              "It causes CO2 to bind the iron atoms, producing a right-shifted curve",
+              "It has no effect on subsequent binding because each heme acts independently",
+              "It makes subsequent O2 bind less readily, producing a linear curve"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Binding of the first O2 causes a conformational change that makes each successive O2 bind more readily (cooperative binding), producing the characteristic S-shaped dissociation curve.\n\n**Why the other options are wrong:**\n- **(A)** O2 binding does not depend on prior release of all CO2.\n- **(C)** CO2 binds the protein portion of hemoglobin, not the iron, and this does not describe the cooperative O2 effect.\n- **(D)** The heme sites influence each other through cooperativity, so they do not act independently.\n- **(E)** Binding becomes easier, not harder, and the curve is sigmoidal not linear."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-08",
+          "question": {
+            "stem": "A spirogram shows a patient's tidal volume, inspiratory reserve volume, and expiratory reserve volume, but their total lung capacity cannot be fully measured by spirometry. Which volume accounts for this limitation?",
+            "options": [
+              "Tidal volume, because it is too small to measure",
+              "Inspiratory capacity, because it is a derived value",
+              "Vital capacity, because it includes residual volume",
+              "Expiratory reserve volume, because it overlaps with tidal volume",
+              "Residual volume, because air that cannot be exhaled is not detected by a spirometer"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Residual volume is the air remaining after maximal exhalation and cannot be expelled, so a spirometer cannot measure it, which prevents direct determination of total lung capacity.\n\n**Why the other options are wrong:**\n- **(A)** Tidal volume (~500 mL) is readily measured by spirometry.\n- **(B)** Inspiratory capacity is derived from measurable volumes (tidal + inspiratory reserve).\n- **(C)** Vital capacity excludes residual volume; it does not contain it.\n- **(D)** Expiratory reserve volume is a distinct, measurable volume that does not overlap tidal volume in this way."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-09",
+          "question": {
+            "stem": "A person voluntarily hyperventilates, blowing off large amounts of CO2. Based on the CO2–carbonic acid relationship, how does this affect blood pH and why?",
+            "options": [
+              "Blood pH increases (alkalosis) because CO2 directly binds H+ ions",
+              "Blood pH decreases (acidosis) because less carbonic acid forms",
+              "Blood pH decreases (acidosis) because hyperventilation raises O2 levels",
+              "Blood pH increases (alkalosis) because less CO2 means less carbonic acid and fewer H+ ions",
+              "Blood pH is unchanged because CO2 does not affect pH"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Lowering blood CO2 shifts CO2 + H2O ↔ H2CO3 ↔ H+ + HCO3− to the left, reducing carbonic acid and H+, which raises pH and causes respiratory alkalosis.\n\n**Why the other options are wrong:**\n- **(A)** CO2 does not bind H+ ions; it forms carbonic acid which releases H+.\n- **(B)** Removing CO2 reduces acid, so pH rises rather than falls.\n- **(C)** Hyperventilation does not meaningfully raise blood O2 and does not cause acidosis.\n- **(E)** CO2 is directly tied to carbonic acid and H+ concentration, so it strongly affects pH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-10",
+          "question": {
+            "stem": "Which statement correctly contrasts a conducting zone structure with a respiratory zone structure?",
+            "options": [
+              "Terminal bronchioles are in the conducting zone and provide a passageway for air, while alveoli are in the respiratory zone and are sites of gas exchange",
+              "Terminal bronchioles are in the respiratory zone, while alveoli are in the conducting zone",
+              "Respiratory bronchioles are in the conducting zone, while the trachea is in the respiratory zone",
+              "The pharynx is a respiratory zone structure because it humidifies incoming air",
+              "Both the trachea and alveoli are in the respiratory zone because both carry air"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Terminal bronchioles belong to the conducting zone (passageway, no gas exchange), whereas alveoli belong to the respiratory zone where gas exchange occurs.\n\n**Why the other options are wrong:**\n- **(B)** The locations are reversed; terminal bronchioles conduct and alveoli exchange gas.\n- **(C)** Respiratory bronchioles begin the respiratory zone, and the trachea is conducting zone.\n- **(D)** The pharynx is a conducting zone structure, not respiratory zone.\n- **(E)** The trachea is a conducting zone structure, not respiratory zone."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-11",
+          "question": {
+            "stem": "During internal respiration in a metabolically active muscle, which statement correctly describes the direction of gas movement and why it occurs?",
+            "options": [
+              "Both O2 and CO2 move from the tissue into the blood because both are being produced by cellular respiration",
+              "O2 moves from the blood into the tissue because the partial pressure of O2 is lower in the tissue than in the blood",
+              "O2 moves from the tissue into the blood because the partial pressure of O2 is higher in the tissue",
+              "CO2 moves from the blood into the tissue because tissues are continuously using up CO2",
+              "CO2 moves from the blood into the tissue because the partial pressure of CO2 is higher in the blood"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** At the tissues, cellular respiration consumes O2, lowering tissue O2 partial pressure below that of the blood, so O2 diffuses down its gradient from blood into tissue.\n\n**Why the other options are wrong:**\n- **(A)** Cellular respiration produces CO2 but consumes O2, so O2 moves into the tissue, not out of it.\n- **(C)** Tissue O2 partial pressure is low, not high, because O2 is continuously consumed.\n- **(D)** Tissues produce CO2, not consume it, and CO2 moves into the blood.\n- **(E)** CO2 partial pressure is higher in the tissue, so CO2 moves out of the tissue into the blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-12",
+          "question": {
+            "stem": "At the moment air begins to flow into the lungs during inspiration, which pressure relationship exists, and how is it created?",
+            "options": [
+              "Patm > Palv, created by thoracic cavity expansion lowering intra-alveolar pressure",
+              "Palv > Patm, created by contraction of the internal intercostals",
+              "Patm = Palv, so air moves by active transport rather than down a gradient",
+              "Palv > Patm, created by the diaphragm relaxing and the thoracic cavity shrinking",
+              "Patm > Palv, created by passive elastic recoil of the lungs"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Inspiratory muscle contraction expands the thoracic cavity, increasing lung volume and (by Boyle's law) lowering Palv below Patm, so air flows down the gradient into the lungs.\n\n**Why the other options are wrong:**\n- **(B)** Internal intercostals assist forced expiration, not inspiration, and this pressure relationship drives expiration.\n- **(C)** Gas movement is by diffusion down a pressure gradient, not active transport, and the pressures are not equal during airflow.\n- **(D)** Palv > Patm describes expiration, and the diaphragm contracts (not relaxes) during inspiration.\n- **(E)** Elastic recoil drives expiration, during which Palv exceeds Patm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-13",
+          "question": {
+            "stem": "A person develops diabetic ketoacidosis, raising blood H+ without raising CO2. How is this stimulus sensed and conveyed to the respiratory centres?",
+            "options": [
+              "The cerebral cortex detects the H+ and consciously increases breathing",
+              "Central chemoreceptors in the medulla directly detect the blood H+ after it crosses the blood-brain barrier",
+              "Peripheral chemoreceptors in the carotid and aortic sinuses detect the H+ and signal via the glossopharyngeal and vagus nerves",
+              "Stretch receptors in the alveoli detect the H+ and signal via the phrenic nerve",
+              "Central chemoreceptors detect H+ that diffuses across the blood-brain barrier along with bicarbonate"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Metabolic H+ not associated with CO2 cannot cross the blood-brain barrier, so it is sensed by peripheral chemoreceptors in the aortic and carotid sinuses, which relay via the vagus and glossopharyngeal nerves respectively.\n\n**Why the other options are wrong:**\n- **(A)** The cortex provides voluntary control, not reflex chemosensing of blood acidity.\n- **(B)** H+ itself cannot cross the blood-brain barrier, so central chemoreceptors cannot detect it directly.\n- **(D)** Alveolar stretch receptors monitor lung inflation, not blood H+.\n- **(E)** Central chemoreceptors respond to CO2 crossing the barrier (then forming H+), not to H+ or bicarbonate crossing directly."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-14",
+          "question": {
+            "stem": "A patient hypoventilates due to an airway obstruction, causing CO2 to accumulate in the blood. Which acid-base disturbance results, and why?",
+            "options": [
+              "Respiratory alkalosis, because retained CO2 raises blood pH",
+              "Metabolic acidosis, because the acidity originates from the lungs failing to oxygenate blood",
+              "Respiratory acidosis, because retained CO2 forms carbonic acid and lowers blood pH",
+              "Respiratory alkalosis, because hypoventilation always reduces blood CO2",
+              "Metabolic alkalosis, because CO2 is a base that accumulates"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Retained CO2 combines with water to form carbonic acid, which releases H+ and lowers pH; because the cause is a respiratory (CO2) problem, it is respiratory acidosis.\n\n**Why the other options are wrong:**\n- **(A)** Retained CO2 lowers pH, producing acidosis, not alkalosis.\n- **(B)** The acidity is caused by CO2 from the respiratory system, making it respiratory, not metabolic.\n- **(D)** Hypoventilation retains CO2 rather than reducing it.\n- **(E)** CO2 forms carbonic acid, so it lowers pH and is not a base."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-15",
+          "question": {
+            "stem": "When blood CO2 rises, the central chemoreceptors trigger increased ventilation. How does this response help regulate blood pH?",
+            "options": [
+              "Exhaling more CO2 adds hydrogen ions to the blood, lowering pH toward normal",
+              "Increasing ventilation adds carbonic anhydrase to the blood to neutralize acid",
+              "Exhaling more CO2 reduces carbonic acid formation, raising pH toward normal",
+              "Increasing ventilation has no effect on pH because CO2 is chemically inert",
+              "Retaining more CO2 buffers excess bicarbonate, stabilizing pH"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Increased ventilation blows off CO2, which shifts the CO2 + H2O ↔ H2CO3 ↔ H+ + HCO3− reaction leftward, reducing carbonic acid and H+ and thereby raising pH toward normal.\n\n**Why the other options are wrong:**\n- **(A)** Removing CO2 lowers H+, raising pH, not adding H+.\n- **(B)** Carbonic anhydrase is an enzyme inside erythrocytes, not secreted into blood by ventilation.\n- **(D)** CO2 forms carbonic acid, so changing its level directly affects pH.\n- **(E)** The response removes CO2 rather than retaining it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-16",
+          "question": {
+            "stem": "A structure in the respiratory tract contains smooth muscle but no cartilage and can constrict to limit airflow. To which zone does it belong, and what is its primary function?",
+            "options": [
+              "It is a terminal bronchiole in the conducting zone, where it provides a passageway for air without exchanging gases",
+              "It is the trachea in the conducting zone, where it exchanges gases through its C-shaped rings",
+              "It is a primary bronchus in the respiratory zone, where it exchanges gases with capillaries",
+              "It is an alveolus in the conducting zone, where it conducts air to the pharynx",
+              "It is a bronchiole in the respiratory zone, where it carries out gas exchange"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Terminal bronchioles have muscular walls lacking cartilage, can constrict/dilate to regulate airflow, and belong to the conducting zone, whose role is to provide a passageway for air rather than exchange gases.\n\n**Why the other options are wrong:**\n- **(B)** The trachea conducts air but has cartilage and does not perform gas exchange.\n- **(C)** Primary bronchi are in the conducting zone and contain cartilage, and they do not exchange gases.\n- **(D)** Alveoli are in the respiratory zone and perform gas exchange, not air conduction to the pharynx.\n- **(E)** Gas exchange occurs in alveoli of the respiratory zone, not in conducting bronchioles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-17",
+          "question": {
+            "stem": "A spirogram shows a patient's tidal volume plus inspiratory reserve volume plus expiratory reserve volume. Which capacity does this sum represent, and what does it exclude?",
+            "options": [
+              "Total lung capacity, which excludes residual volume",
+              "Functional residual capacity, which excludes tidal volume",
+              "Vital capacity, which excludes residual volume",
+              "Inspiratory capacity, which excludes expiratory reserve volume",
+              "Vital capacity, which excludes inspiratory reserve volume"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Vital capacity is TV + IRV + ERV — all volumes a person can move in or out — and it excludes residual volume, the air that cannot be exhaled.\n\n**Why the other options are wrong:**\n- **(A)** Total lung capacity includes residual volume, so this sum is not TLC.\n- **(B)** Functional residual capacity is ERV + RV, not this sum.\n- **(D)** Inspiratory capacity is only TV + IRV.\n- **(E)** Vital capacity includes IRV; it excludes residual volume, not IRV."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-18",
+          "question": {
+            "stem": "Compared with quiet breathing (eupnea), how does forced breathing (hyperpnea) achieve expiration, and which neuron group becomes active?",
+            "options": [
+              "In hyperpnea expiration becomes passive and the pneumotaxic centre drives inspiration muscles",
+              "In hyperpnea expiration becomes active via abdominal and internal intercostal contraction, driven by the ventral respiratory group",
+              "In both, expiration is driven by relaxation of the diaphragm controlled by the apneustic centre",
+              "In eupnea expiration is active via the ventral respiratory group, while in hyperpnea it is passive",
+              "Expiration remains passive in both, and the dorsal respiratory group drives it"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** During hyperpnea expiration becomes active, with abdominal muscles and internal intercostals contracting to reduce thoracic volume, and the ventral respiratory group (active only during forced breathing) stimulates these expiratory muscles.\n\n**Why the other options are wrong:**\n- **(A)** Hyperpnea expiration is active, not passive.\n- **(C)** The apneustic centre deepens inspiration and does not control passive expiratory relaxation.\n- **(D)** Eupnea expiration is passive, and the VRG is active during forced (not quiet) breathing.\n- **(E)** Expiration is passive only in eupnea; in hyperpnea it becomes active, and the DRG drives inspiration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-19",
+          "question": {
+            "stem": "During normal quiet expiration, which event causes air to leave the lungs?",
+            "options": [
+              "The diaphragm contracting and moving inferiorly to lower Palv",
+              "Active contraction of the abdominal muscles pushing the diaphragm upward",
+              "Contraction of the internal intercostals compressing the rib cage",
+              "Elastic recoil of lung tissue as the diaphragm and external intercostals relax, raising Palv above Patm",
+              "Expansion of the thoracic cavity increasing lung volume and raising Palv"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Normal expiration is passive: as the inspiratory muscles relax, the elastic lungs recoil and thoracic volume decreases, raising intra-alveolar pressure above atmospheric pressure so air flows out.\n\n**Why the other options are wrong:**\n- **(A)** Diaphragm contraction drives inspiration, not expiration.\n- **(B)** Abdominal muscle contraction occurs in forced expiration, not quiet expiration.\n- **(C)** Internal intercostal contraction occurs in forced, not quiet, expiration.\n- **(E)** Thoracic expansion occurs during inspiration and lowers Palv."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-20",
+          "question": {
+            "stem": "A clinician notes a patient has cyanosis but not anoxia. Which description correctly distinguishes these two terms?",
+            "options": [
+              "Both terms mean the same thing: a total absence of tissue oxygen",
+              "Cyanosis is the bluish/purplish skin colour from reduced oxygen delivery, while anoxia is a complete lack of oxygen in tissues",
+              "Cyanosis refers to excess CO2 in blood, while anoxia refers to excess O2",
+              "Cyanosis is a complete absence of oxygen in tissues, while anoxia is a bluish skin discolouration",
+              "Cyanosis is the term for elevated respiratory rate, while anoxia means reduced respiratory rate"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Cyanosis is the bluish/purplish discolouration of skin and mucous membranes that results from reduced oxygen reaching tissues (hypoxia), whereas anoxia is the term for a complete lack of oxygen in tissues.\n\n**Why the other options are wrong:**\n- **(A)** They are not synonyms; anoxia is total absence while cyanosis is a visible sign of reduced oxygen.\n- **(C)** Neither term refers to CO2 or O2 excess; both concern reduced oxygen.\n- **(D)** The definitions are reversed; cyanosis is the discolouration and anoxia is the complete lack of O2.\n- **(E)** Neither term describes respiratory rate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-21",
+          "question": {
+            "stem": "In a metabolically active muscle, the local tissue produces more CO2 and lactic acid. How does this environment affect hemoglobin's ability to carry oxygen, and why is this beneficial?",
+            "options": [
+              "The higher pH in active tissue speeds O2 unloading to the muscle",
+              "The increased CO2 and lower pH increase hemoglobin's affinity for O2, holding oxygen in the blood",
+              "The lower pH causes CO2 to bind to the iron atoms, blocking all O2 release",
+              "None of the above",
+              "The increased CO2 and lower pH promote O2 unloading from hemoglobin, delivering more oxygen where it is needed"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** A higher CO2 partial pressure and lower (more acidic) pH both promote O2 dissociation from hemoglobin, so active tissues that generate acids receive more oxygen.\n\n**Why the other options are wrong:**\n- **(A)** Active tissue has a lower pH, not a higher one.\n- **(B)** Low pH decreases, not increases, hemoglobin's O2 affinity.\n- **(C)** CO2 binds to the protein portion of hemoglobin, not the iron, and it does not block all O2 release.\n- **(D)** Option A is correct, so this is wrong."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-22",
+          "question": {
+            "stem": "A patient's imaging shows enlarged air spaces where alveolar walls have broken down, reducing surface area and impairing exhalation due to lost elasticity. Which disorder best fits, and how does it differ from pneumonia?",
+            "options": [
+              "Emphysema; pneumonia involves constriction of the bronchioles by histamine",
+              "Bronchitis; pneumonia involves breakdown of alveolar walls",
+              "Pneumonia; emphysema instead involves alveoli filling with fluid or pus",
+              "Asthma; pneumonia involves bronchospasm triggered by allergens",
+              "Emphysema; pneumonia instead involves alveoli filling with fluid or pus due to inflammation"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Emphysema is the breakdown of alveolar walls reducing surface area and elasticity, whereas pneumonia is inflammation of alveoli that may fill with fluid or pus.\n\n**Why the other options are wrong:**\n- **(A)** Pneumonia involves fluid-filled alveoli, not histamine-driven bronchiole constriction.\n- **(B)** Bronchitis is inflammation of bronchi/bronchioles, not alveolar breakdown.\n- **(C)** The described condition (wall breakdown) is emphysema, not pneumonia.\n- **(D)** Asthma is bronchospasm, not alveolar wall breakdown."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-23",
+          "question": {
+            "stem": "A diabetic patient develops ketoacidosis, which lowers blood pH without raising CO2. How is this acid-base disturbance classified, and how does the body compensate?",
+            "options": [
+              "Respiratory acidosis; central chemoreceptors reduce ventilation to retain CO2",
+              "Metabolic acidosis; central chemoreceptors detect the acid directly as it crosses the blood-brain barrier",
+              "Metabolic alkalosis; ventilation decreases to retain CO2",
+              "Respiratory alkalosis; ventilation increases to retain more CO2",
+              "Metabolic acidosis; peripheral chemoreceptors stimulate increased ventilation to blow off CO2 and raise pH"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Ketoacidosis lowers pH through a metabolic (non-CO2) source, so it is metabolic acidosis; peripheral chemoreceptors sense the H+ and drive increased ventilation to remove CO2 and raise pH.\n\n**Why the other options are wrong:**\n- **(A)** The acidosis is metabolic (not from CO2), so it is not respiratory, and ventilation increases, not decreases.\n- **(B)** Metabolic acid H+ does not cross the blood-brain barrier, so central chemoreceptors are not directly triggered.\n- **(C)** Low pH is acidosis, not alkalosis.\n- **(D)** The disturbance is acidosis from metabolic acid, not alkalosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-24",
+          "question": {
+            "stem": "During the late stages of pregnancy, abdominal movements become restricted, favoring one mode of breathing. Which mode predominates and which muscles drive it?",
+            "options": [
+              "Eupnea, relying on both the diaphragm and external intercostals equally",
+              "None of the above",
+              "Forced breathing (hyperpnea), recruiting abdominal accessory muscles",
+              "Costal (shallow) breathing, relying solely on the intercostal muscles",
+              "Diaphragmatic (deep) breathing, relying solely on the diaphragm"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** When abdominal movement is restricted, costal (shallow) breathing predominates, which relies solely on contraction of the intercostal muscles.\n\n**Why the other options are wrong:**\n- **(A)** Eupnea uses both muscle groups and is the normal resting mode, not the one forced by restriction.\n- **(B)** Option A is correct, so this is wrong.\n- **(C)** Forced breathing recruits accessory muscles including the abdominals, which are restricted here.\n- **(E)** Diaphragmatic breathing requires the diaphragm, whose downward movement is hindered by restricted abdominal space."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-25",
+          "question": {
+            "stem": "Chemoreceptors in the carotid artery sinus detect changes in blood CO2, O2, and H+. Through which nerve are these afferent signals carried to the respiratory centres?",
+            "options": [
+              "Glossopharyngeal nerve",
+              "Vagus nerve",
+              "Phrenic nerve",
+              "Facial nerve",
+              "Hypoglossal nerve"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Afferent signals from the carotid artery sinus chemoreceptors travel via the glossopharyngeal nerve to the respiratory centres.\n\n**Why the other options are wrong:**\n- **(B)** The vagus nerve carries signals from the aortic arch sinus, not the carotid sinus.\n- **(C)** The phrenic nerve controls the diaphragm, an efferent motor pathway.\n- **(D)** The facial nerve is not involved in respiratory chemoreception.\n- **(E)** The hypoglossal nerve controls tongue muscles, not chemoreception."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-26",
+          "question": {
+            "stem": "A person transitions from quiet breathing at rest to forced breathing during intense exercise. Which statement correctly describes a difference in how expiration is achieved?",
+            "options": [
+              "At rest expiration is passive via elastic recoil, but in forced breathing abdominal and internal intercostal muscles actively contract",
+              "Forced expiration relaxes the external intercostals while the diaphragm contracts",
+              "At rest the ventral respiratory group drives expiration, while forced breathing uses only the dorsal respiratory group",
+              "At rest expiration requires active abdominal contraction, but forced breathing is passive",
+              "Both rest and forced expiration rely solely on diaphragm contraction to push air out"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Quiet expiration is passive (elastic recoil as muscles relax), whereas forced expiration actively contracts abdominal and internal intercostal muscles to compress the thoracic cavity.\n\n**Why the other options are wrong:**\n- **(B)** Diaphragm contraction causes inspiration, so this does not describe expiration.\n- **(C)** The VRG drives active (forced) expiration, not resting expiration.\n- **(D)** This reverses the truth: resting expiration is passive, not active.\n- **(E)** Diaphragm contraction causes inspiration, not expiration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-27",
+          "question": {
+            "stem": "A spirogram shows a patient's tidal volume (500 mL), inspiratory reserve volume, expiratory reserve volume, and residual volume. Which capacity is calculated by adding tidal volume, inspiratory reserve volume, and expiratory reserve volume but excluding residual volume?",
+            "options": [
+              "Functional residual capacity",
+              "Vital capacity",
+              "Residual volume",
+              "Inspiratory capacity",
+              "Total lung capacity"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Vital capacity is the sum of tidal volume, inspiratory reserve volume, and expiratory reserve volume, excluding residual volume.\n\n**Why the other options are wrong:**\n- **(A)** Functional residual capacity is expiratory reserve volume plus residual volume.\n- **(C)** Residual volume is a single volume, not a capacity, and is excluded from vital capacity.\n- **(D)** Inspiratory capacity is tidal volume plus inspiratory reserve volume only.\n- **(E)** Total lung capacity adds residual volume as well."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-28",
+          "question": {
+            "stem": "At the respiratory membrane in the lungs (external respiration), which way do gases move and why?",
+            "options": [
+              "O2 diffuses from alveoli into blood and CO2 from blood into alveoli, each down its partial pressure gradient",
+              "O2 diffuses from blood into alveoli and CO2 from alveoli into blood, driven by solubility",
+              "Both O2 and CO2 diffuse from blood into the alveoli down concentration gradients",
+              "Gases move by active transport requiring ATP to cross the membrane",
+              "O2 moves into tissues and CO2 into blood, as in internal respiration"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** In external respiration O2 moves from high partial pressure in the alveoli into blood, and CO2 moves from higher partial pressure in blood into the alveoli, each following its own partial pressure gradient.\n\n**Why the other options are wrong:**\n- **(B)** O2 moves into blood, not out of it, and the driving force is partial pressure, not solubility alone.\n- **(C)** O2 moves into blood, not into alveoli, at the lungs.\n- **(D)** Gas exchange is passive simple diffusion, requiring no ATP.\n- **(E)** That describes internal respiration at the tissues, not external respiration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-29",
+          "question": {
+            "stem": "In the pons, the pneumotaxic centre and the apneustic centre have opposing influences on breathing. Which statement correctly describes their roles?",
+            "options": [
+              "Both centres stimulate the ventral respiratory group to drive forced expiration",
+              "Both centres are located in the medulla oblongata alongside the DRG",
+              "The apneustic centre directly contracts the diaphragm while the pneumotaxic centre relaxes it",
+              "The apneustic centre lengthens breaths while the pneumotaxic centre inhibits it to shorten breaths and promote exhalation",
+              "The pneumotaxic centre lengthens breaths while the apneustic centre shortens them"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The apneustic centre lengthens breaths and slows the rate, while the pneumotaxic centre inhibits the apneustic centre to shorten breaths and cause exhalation.\n\n**Why the other options are wrong:**\n- **(A)** These centres fine-tune via the DRG, not by stimulating the VRG for forced expiration.\n- **(B)** The pontine centres are in the pons, not the medulla.\n- **(C)** They modulate the DRG rather than directly contracting the diaphragm.\n- **(E)** This reverses their roles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-mc-30",
+          "question": {
+            "stem": "A structure in the conducting zone warms, humidifies, and removes debris from air but is NOT a site of gas exchange. Which of the following correctly pairs a conducting-zone structure with a respiratory-zone structure?",
+            "options": [
+              "Alveolar duct (conducting) and trachea (respiratory)",
+              "Larynx (respiratory) and alveolar sac (conducting)",
+              "Respiratory bronchiole (conducting) and terminal bronchiole (respiratory)",
+              "Alveolus (conducting) and bronchus (respiratory)",
+              "Terminal bronchiole (conducting) and alveolus (respiratory)"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Terminal bronchioles belong to the conducting zone and alveoli belong to the respiratory zone, which is the only correctly assigned pair.\n\n**Why the other options are wrong:**\n- **(A)** The trachea is conducting and alveolar ducts are respiratory, so both are mislabeled.\n- **(B)** The larynx is conducting and alveolar sacs are respiratory, so both are mislabeled.\n- **(C)** Respiratory bronchioles are respiratory zone and terminal bronchioles are conducting, so both are mislabeled.\n- **(D)** Alveoli are respiratory and bronchi are conducting, so both are mislabeled."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u9-advanced-tf-01",
+          "question": {
+            "stem": "Afferent signals from the chemoreceptors in the carotid artery sinus are carried to the respiratory centres by the glossopharyngeal nerve, whereas those from the aortic arch sinus travel via the vagus nerve.",
+            "correct": true,
+            "explanation": "The carotid sinus chemoreceptors send afferent information through the glossopharyngeal nerve, and the aortic arch chemoreceptors send theirs through the vagus nerve, to the medulla and pons."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-02",
+          "question": {
+            "stem": "Pneumonia and bronchitis are the same disorder, both defined strictly as inflammation of the alveoli.",
+            "correct": false,
+            "explanation": "Pneumonia is inflammation of the alveoli (which may fill with fluid or pus), while bronchitis is inflammation and constriction of the bronchi and bronchioles. Bronchitis can lead to pneumonia, but they are distinct conditions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-03",
+          "question": {
+            "stem": "During external respiration, oxygen diffuses from the alveoli into the pulmonary capillary blood because the partial pressure of oxygen is higher in the alveoli than in that blood.",
+            "correct": true,
+            "explanation": "Gases diffuse from high to low partial pressure. In the lungs, alveolar PO2 exceeds the PO2 of the incoming (deoxygenated) pulmonary capillary blood, so oxygen moves into the blood; CO2 moves the opposite direction for the same reason."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-04",
+          "question": {
+            "stem": "Vital capacity includes the residual volume, since it represents the total amount of air the lungs can hold.",
+            "correct": false,
+            "explanation": "Vital capacity is the sum of tidal volume + inspiratory reserve volume + expiratory reserve volume, and excludes residual volume. It is total lung capacity that equals vital capacity + residual volume."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-05",
+          "question": {
+            "stem": "When blood CO2 rises, the resulting increase in hydrogen ions stimulates increased ventilation, which clears CO2 and raises blood pH back toward normal.",
+            "correct": true,
+            "explanation": "CO2 combines with water to form carbonic acid, releasing H+ and lowering pH. Chemoreceptors detect this and increase ventilation, expelling more CO2 and thereby reducing H+ and raising pH — linking ventilation to pH regulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-06",
+          "question": {
+            "stem": "Metabolic acidosis caused by diabetic ketoacidosis stimulates the central chemoreceptors because ketoacids cross the blood-brain barrier.",
+            "correct": false,
+            "explanation": "Metabolic acidosis (e.g., ketoacidosis) raises blood H+ that is NOT derived from CO2; H+ cannot cross the blood-brain barrier, so central chemoreceptors are not directly stimulated. Instead the peripheral chemoreceptors sense the H+ and increase ventilation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-07",
+          "question": {
+            "stem": "Under eupnea, expiration is normally passive, whereas during hyperpnea active contraction of abdominal and internal intercostal muscles produces forced expiration.",
+            "correct": true,
+            "explanation": "In quiet breathing (eupnea), the diaphragm and external intercostals relax and elastic recoil drives passive expiration. In forced breathing (hyperpnea), abdominal muscles push the diaphragm upward and internal intercostals compress the rib cage for active expiration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-08",
+          "question": {
+            "stem": "Costal (shallow) breathing relies solely on contraction of the diaphragm, whereas diaphragmatic (deep) breathing uses only the intercostal muscles.",
+            "correct": false,
+            "explanation": "This is reversed. Diaphragmatic (deep) breathing requires only the diaphragm to contract, while costal (shallow) breathing requires only the intercostal muscles — the latter is common in late pregnancy when abdominal movement is restricted."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-09",
+          "question": {
+            "stem": "The binding of one oxygen molecule to hemoglobin causes a conformational change that makes binding of subsequent oxygen molecules easier.",
+            "correct": true,
+            "explanation": "Hemoglobin shows cooperative binding: binding of the first O2 changes the protein's conformation so additional O2 molecules bind more readily, which produces the characteristic sigmoidal (S-shaped) oxygen-hemoglobin dissociation curve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-10",
+          "question": {
+            "stem": "Terminal bronchioles belong to the conducting zone, while respiratory bronchioles and alveoli belong to the respiratory zone where gas exchange occurs.",
+            "correct": true,
+            "explanation": "The conducting zone (including terminal bronchioles) moves, warms, and cleans air but does not exchange gases. The respiratory zone begins at the respiratory bronchioles and includes alveolar ducts and alveoli, where gas exchange takes place."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-11",
+          "question": {
+            "stem": "Of the three mechanisms of carbon dioxide transport, the smallest fraction of CO2 is carried simply dissolved in the plasma.",
+            "correct": true,
+            "explanation": "Only about 7–10% of CO2 is dissolved in plasma, compared to ~70% as bicarbonate and ~20% bound to hemoglobin as carbaminohemoglobin. The dissolved fraction is the smallest of the three."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-12",
+          "question": {
+            "stem": "During eupnea (quiet breathing), expiration requires active contraction of the internal intercostal and abdominal muscles.",
+            "correct": false,
+            "explanation": "In quiet breathing, expiration is passive, driven by elastic recoil as the diaphragm and external intercostals relax. The internal intercostals and abdominal muscles are only recruited during forced expiration (hyperpnea)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-13",
+          "question": {
+            "stem": "The terminal bronchioles belong to the conducting zone, whereas the respiratory bronchioles belong to the respiratory zone.",
+            "correct": true,
+            "explanation": "The respiratory zone begins where terminal bronchioles join respiratory bronchioles. Terminal bronchioles conduct air but do not exchange gases, so they remain in the conducting zone; respiratory bronchioles have alveoli and participate in gas exchange."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-14",
+          "question": {
+            "stem": "When the first oxygen molecule binds to hemoglobin, it makes binding of subsequent oxygen molecules more difficult.",
+            "correct": false,
+            "explanation": "Binding of the first O2 causes a conformational change that makes subsequent O2 molecules bind MORE readily (cooperative binding). This positive cooperativity produces the sigmoidal oxygen–hemoglobin dissociation curve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-15",
+          "question": {
+            "stem": "Anoxia refers to a complete lack of oxygen in tissues, while hypoxia refers to a reduced (but not absent) supply of oxygen to tissues.",
+            "correct": true,
+            "explanation": "Hypoxia is a reduction in oxygen reaching tissues, whereas anoxia is the complete absence of oxygen in tissues. The two terms differ in degree, with anoxia being the more severe condition."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-16",
+          "question": {
+            "stem": "Respiratory acidosis is caused by CO2 retention, whereas metabolic acidosis (such as diabetic ketoacidosis) lowers blood pH through a source other than CO2.",
+            "correct": true,
+            "explanation": "Respiratory acidosis results from accumulated CO2 forming carbonic acid, so it stimulates central chemoreceptors. Metabolic acidosis (e.g., ketoacidosis) raises H+ independent of CO2, so it is sensed by peripheral—not central—chemoreceptors."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-17",
+          "question": {
+            "stem": "Afferent signals from the chemoreceptors of the carotid artery sinus reach the respiratory centres via the glossopharyngeal nerve, while those from the aortic arch sinus travel via the vagus nerve.",
+            "correct": true,
+            "explanation": "The carotid body chemoreceptors send signals through the glossopharyngeal nerve, and the aortic arch chemoreceptors send signals through the vagus nerve. Both relay O2, CO2, and H+ information to the respiratory centres."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-18",
+          "question": {
+            "stem": "Tidal volume is the amount of air moved into or out of the lungs with each breath during quiet breathing and is approximately 500 mL.",
+            "correct": true,
+            "explanation": "Tidal volume (~500 mL) is the air moved per breath during quiet (resting) breathing. It is distinct from the reserve volumes, which only come into play during forced inspiration or expiration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-19",
+          "question": {
+            "stem": "During external respiration, oxygen moves from the alveoli into the pulmonary capillary blood because the partial pressure of oxygen is higher in the alveoli than in the blood arriving from the heart.",
+            "correct": true,
+            "explanation": "Gases diffuse down partial pressure gradients. In the lungs, alveolar PO2 exceeds that of the deoxygenated blood in the pulmonary capillaries, so O2 diffuses into the blood; CO2 diffuses the opposite way."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-20",
+          "question": {
+            "stem": "An increase in the rate and depth of ventilation removes CO2 from the blood, which lowers carbonic acid and H+ levels and therefore raises blood pH.",
+            "correct": true,
+            "explanation": "Increased ventilation expels more CO2, shifting the reaction CO2 + H2O ↔ H2CO3 ↔ H+ + HCO3− to the left. Fewer H+ ions means a higher pH, which is how ventilation helps regulate acid-base balance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-21",
+          "question": {
+            "stem": "During internal respiration at the body tissues, oxygen diffuses out of the capillaries into the cells because the partial pressure of oxygen is lower in the tissues than in the blood.",
+            "correct": true,
+            "explanation": "At the tissues, cellular respiration continuously consumes O2, keeping tissue PO2 low relative to the blood. Oxygen therefore moves down its partial pressure gradient out of the blood and into the cells, while CO2 moves in the opposite direction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-22",
+          "question": {
+            "stem": "Residual volume is the amount of air that can be forcefully exhaled past a normal tidal expiration.",
+            "correct": false,
+            "explanation": "That description is the expiratory reserve volume (~1200 mL in men). Residual volume is the air remaining in the lungs after a maximal exhalation, which prevents the alveoli from collapsing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-23",
+          "question": {
+            "stem": "A rise in blood CO2 ultimately lowers blood pH because CO2 is converted to carbonic acid, which releases hydrogen ions, and the resulting increase in ventilation helps restore pH by expelling CO2.",
+            "correct": true,
+            "explanation": "CO2 + H2O ↔ H2CO3 ↔ H+ + HCO3−. More CO2 means more H+ and a lower pH. Increased ventilation blows off CO2, shifting the reaction back and reducing H+, thereby raising pH. This links ventilation to acid–base regulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-24",
+          "question": {
+            "stem": "Afferent signals from the chemoreceptors in the carotid artery sinus travel to the respiratory centres via the glossopharyngeal nerve, while those from the aortic arch sinus travel via the vagus nerve.",
+            "correct": true,
+            "explanation": "Peripheral chemoreceptors in the carotid sinus send signals via the glossopharyngeal nerve, and those in the aortic arch sinus send signals via the vagus nerve, to the respiratory centres of the medulla and pons."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-25",
+          "question": {
+            "stem": "Although oxygen is essential for ATP production, it is the accumulation of carbon dioxide that primarily drives a person's urge to breathe.",
+            "correct": true,
+            "explanation": "Cellular respiration uses O2 and produces CO2 as waste. Despite O2 being essential, the primary stimulus to breathe is the buildup (partial pressure) of CO2, which is sensed and triggers increased ventilation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-26",
+          "question": {
+            "stem": "The terminal bronchioles are part of the respiratory zone because they are directly involved in gas exchange.",
+            "correct": false,
+            "explanation": "Terminal bronchioles belong to the conducting zone, which routes, warms, humidifies and cleans air but does not exchange gases. The respiratory zone begins where terminal bronchioles join a respiratory bronchiole, leading to alveolar ducts and alveoli where gas exchange occurs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-27",
+          "question": {
+            "stem": "Metabolic acidosis caused by ketoacidosis is detected primarily by the central chemoreceptors because the excess hydrogen ions readily cross the blood-brain barrier.",
+            "correct": false,
+            "explanation": "Hydrogen ions cannot cross the blood-brain barrier, so metabolic acidosis (H+ not from CO2) is sensed by the peripheral chemoreceptors of the aortic arch and carotid sinuses. Central chemoreceptors respond to CO2-derived H+ changes after CO2 crosses the barrier."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-28",
+          "question": {
+            "stem": "Under eupnea (quiet breathing) expiration is normally passive, whereas under hyperpnea (forced breathing) expiration becomes active and recruits the internal intercostals and abdominal muscles.",
+            "correct": true,
+            "explanation": "During quiet breathing, the diaphragm and external intercostals relax and elastic recoil drives passive expiration. In forced breathing, the ventral respiratory group activates active expiratory muscles — the internal intercostals and abdominal muscles — to push more air out."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-29",
+          "question": {
+            "stem": "Vital capacity is calculated as the sum of tidal volume, inspiratory reserve volume, and expiratory reserve volume, and does not include the residual volume.",
+            "correct": true,
+            "explanation": "Vital capacity (4000–5000 mL) is TV + IRV + ERV — all the air a person can move in and out of the lungs. Residual volume cannot be exhaled, so it is excluded; adding RV would give total lung capacity instead."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-tf-30",
+          "question": {
+            "stem": "Emphysema and pneumonia both reduce the efficiency of gas exchange, but emphysema does so by destroying alveolar walls and reducing surface area, whereas pneumonia does so by filling alveoli with fluid or pus.",
+            "correct": true,
+            "explanation": "Emphysema involves breakdown of alveolar walls, which reduces surface area and lung elasticity. Pneumonia is inflammation of the alveoli that may fill them with fluid or pus. Both impair gas exchange but through different mechanisms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u9-advanced-fitb-01",
+          "question": {
+            "stem": "Afferent signals from the chemoreceptors of the carotid artery sinus are carried to the respiratory centres by the ____________ nerve.",
+            "answer": "glossopharyngeal",
+            "accepted_synonyms": [
+              "glossopharyngeal nerve",
+              "CN IX",
+              "cranial nerve IX"
+            ],
+            "explanation": "Peripheral chemoreceptors in the carotid artery sinus send their afferent signals via the glossopharyngeal nerve, whereas the aortic arch sinus uses the vagus nerve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-02",
+          "question": {
+            "stem": "Conscious, voluntary control of breathing (such as holding your breath while singing) is produced by signals sent to the respiratory centres from the ____________.",
+            "answer": "cerebral cortex",
+            "accepted_synonyms": [
+              "cerebral cortex",
+              "cortex"
+            ],
+            "explanation": "The cerebral cortex provides voluntary override of the brainstem's involuntary breathing control, allowing conscious regulation of breathing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-03",
+          "question": {
+            "stem": "The lung capacity that equals the sum of inspiratory reserve volume, tidal volume, and expiratory reserve volume — but excludes the residual volume — is called the ____________.",
+            "answer": "vital capacity",
+            "accepted_synonyms": [
+              "vital capacity",
+              "VC"
+            ],
+            "explanation": "Vital capacity (IRV + TV + ERV) is all the air a person can move in or out of the lungs, excluding residual volume."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-04",
+          "question": {
+            "stem": "During forced expiration in hyperpnea, the internal ____________ contract to compress the rib cage and reduce the volume of the thoracic cavity, a process that does not occur during passive quiet expiration.",
+            "answer": "intercostals",
+            "accepted_synonyms": [
+              "intercostals",
+              "intercostal muscles",
+              "internal intercostals"
+            ],
+            "explanation": "In forced expiration the internal intercostals actively compress the rib cage, whereas eupnea's expiration is passive recoil."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-05",
+          "question": {
+            "stem": "When blood carbon dioxide rises, more of it is converted into carbonic acid, releasing H⁺ and lowering pH; the respiratory centres respond by increasing ____________ to blow off CO₂ and raise the pH back toward normal.",
+            "answer": "ventilation",
+            "accepted_synonyms": [
+              "pulmonary ventilation",
+              "breathing"
+            ],
+            "explanation": "Increasing the rate and depth of ventilation expels more CO₂, reducing carbonic acid/H⁺ and raising pH, linking breathing to acid-base regulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-06",
+          "question": {
+            "stem": "When carbon dioxide binds not to the iron of heme but to the amino acids of hemoglobin's protein portion, the product formed is ____________.",
+            "answer": "carbaminohemoglobin",
+            "accepted_synonyms": [
+              "carbaminohemoglobin",
+              "HbCO2"
+            ],
+            "explanation": "About 20% of CO2 is transported as carbaminohemoglobin, formed by CO2 binding to the protein (globin) portion of hemoglobin, not the iron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-07",
+          "question": {
+            "stem": "The exchange of O2 and CO2 at the respiratory membrane, where oxygen enters the blood and carbon dioxide is released into the alveoli, is termed ____________.",
+            "answer": "external respiration",
+            "accepted_synonyms": [
+              "external respiration"
+            ],
+            "explanation": "External respiration is gas exchange at the lungs; internal respiration is the opposite-direction exchange at the tissues."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-08",
+          "question": {
+            "stem": "The slit-like opening between the true vocal cords, through which air must pass for sound to be produced, is called the ____________.",
+            "answer": "glottis",
+            "accepted_synonyms": [
+              "glottis"
+            ],
+            "explanation": "The glottis is the slit-like opening surrounded by the vestibular folds and true vocal cords; vibration of the cords as air passes through produces sound."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-09",
+          "question": {
+            "stem": "The functional compartment that includes the respiratory bronchioles, alveolar ducts, and alveoli — the structures directly involved in gas exchange — is the ____________.",
+            "answer": "respiratory zone",
+            "accepted_synonyms": [
+              "respiratory zone"
+            ],
+            "explanation": "The respiratory zone includes all structures directly involved in gas exchange, in contrast to the conducting zone which only moves air."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-10",
+          "question": {
+            "stem": "When a diver ascends too quickly and nitrogen rapidly bubbles out of the blood because of its low solubility, the resulting painful condition reflects the behaviour of that gas's ____________, which doubles for every 10 metres of descent.",
+            "answer": "partial pressure",
+            "accepted_synonyms": [
+              "partial pressure",
+              "partial pressure of nitrogen",
+              "PN2"
+            ],
+            "explanation": "Nitrogen's partial pressure increases proportionally with depth, forcing more to dissolve; rapid ascent lowers it quickly, causing bubbles (decompression sickness)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-11",
+          "question": {
+            "stem": "The respiratory disorder characterized specifically by the breakdown of alveolar walls, which reduces surface area and decreases lung elasticity to impair exhalation, is ____________.",
+            "answer": "emphysema",
+            "accepted_synonyms": [],
+            "explanation": "Emphysema uniquely involves destruction of alveolar walls and loss of elasticity, distinguishing it from asthma (bronchospasm) or pneumonia (fluid-filled alveoli)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-12",
+          "question": {
+            "stem": "During quiet, subconscious breathing at rest (eupnea), the two muscle groups that contract are the external intercostals and the ____________, which moves inferiorly to enlarge the thoracic cavity.",
+            "answer": "diaphragm",
+            "accepted_synonyms": [],
+            "explanation": "In eupnea the diaphragm contracts and descends while external intercostals elevate the ribs; the diaphragm is the dome-shaped muscle at the base of the thorax."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-13",
+          "question": {
+            "stem": "During forced expiration in hyperpnea, the abdominal muscles contract and push organs upward against the diaphragm, while the internal ____________ help compress the rib cage to further reduce thoracic volume.",
+            "answer": "intercostals",
+            "accepted_synonyms": [
+              "intercostal muscles",
+              "intercostal"
+            ],
+            "explanation": "The internal intercostals are recruited during forced expiration to compress the rib cage, unlike the external intercostals used in inspiration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-14",
+          "question": {
+            "stem": "Unlike bronchitis, which inflames the airways, the respiratory disorder characterized by the breakdown of alveolar walls and a loss of lung elasticity that impairs exhalation is ____________.",
+            "answer": "emphysema",
+            "accepted_synonyms": [],
+            "explanation": "Emphysema involves destruction of alveolar walls, reducing surface area and decreasing elasticity, which impairs exhalation, distinguishing it from the airway inflammation of bronchitis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-15",
+          "question": {
+            "stem": "The phospholipid-and-protein substance secreted by type II alveolar cells that reduces surface tension and prevents alveolar collapse is ____________.",
+            "answer": "surfactant",
+            "accepted_synonyms": [
+              "pulmonary surfactant"
+            ],
+            "explanation": "Type II pneumocytes secrete surfactant, which lowers water surface tension so alveoli do not stick shut."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-16",
+          "question": {
+            "stem": "The functional division of the respiratory system that includes the trachea, bronchi, and bronchioles — structures that warm, humidify, and clean air but do not exchange gases — is the ____________.",
+            "answer": "conducting zone",
+            "accepted_synonyms": [],
+            "explanation": "The conducting zone routes, warms, humidifies, and cleans air; gas exchange occurs only in the respiratory zone."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-17",
+          "question": {
+            "stem": "When a spirogram is used to add together a patient's tidal volume, inspiratory reserve volume, and expiratory reserve volume (but not the residual volume), the resulting measurement is the ____________.",
+            "answer": "vital capacity",
+            "accepted_synonyms": [
+              "vital capacity (VC)",
+              "VC"
+            ],
+            "explanation": "Vital capacity = TV + IRV + ERV, the sum of all volumes except residual volume."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-18",
+          "question": {
+            "stem": "Afferent signals from the peripheral chemoreceptors located in the carotid artery sinus are carried to the respiratory centres by the ____________ nerve.",
+            "answer": "glossopharyngeal",
+            "accepted_synonyms": [
+              "glossopharyngeal nerve",
+              "cranial nerve IX"
+            ],
+            "explanation": "The carotid sinus chemoreceptors signal via the glossopharyngeal nerve, whereas the aortic arch signals via the vagus nerve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-19",
+          "question": {
+            "stem": "The lung capacity equal to the sum of tidal volume, inspiratory reserve volume, and expiratory reserve volume — representing all air a person can move in and out but excluding residual volume — is ____________.",
+            "answer": "vital capacity",
+            "accepted_synonyms": [],
+            "explanation": "Vital capacity = TV + IRV + ERV; it excludes residual volume, which cannot be exhaled."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-20",
+          "question": {
+            "stem": "The exchange of gases at the respiratory membrane, where oxygen diffuses from alveolar air into pulmonary blood and CO2 diffuses out, driven by partial pressure differences, is called ____________.",
+            "answer": "external respiration",
+            "accepted_synonyms": [],
+            "explanation": "External respiration occurs at the lungs between alveoli and blood, as opposed to internal respiration at the tissues."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-21",
+          "question": {
+            "stem": "The sum of tidal volume, inspiratory reserve volume, and expiratory reserve volume — representing all the air a person can move in or out of the lungs but excluding residual volume — is called the ____________.",
+            "answer": "vital capacity",
+            "accepted_synonyms": [
+              "vital capacities"
+            ],
+            "explanation": "Vital capacity = TV + IRV + ERV, the total air movable but excluding residual volume."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-22",
+          "question": {
+            "stem": "An increase in blood CO2 lowers blood pH because CO2 combines with water to form ____________, which then dissociates to release hydrogen ions.",
+            "answer": "carbonic acid",
+            "accepted_synonyms": [
+              "H2CO3"
+            ],
+            "explanation": "CO2 + H2O forms carbonic acid, which dissociates into H+ and bicarbonate, lowering pH and stimulating increased ventilation to clear CO2 and restore pH balance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-23",
+          "question": {
+            "stem": "At the body tissues, oxygen diffuses out of the blood and carbon dioxide diffuses in, each gas moving down its own partial pressure gradient; this gas exchange is termed ____________.",
+            "answer": "internal respiration",
+            "accepted_synonyms": [
+              "internal respirations"
+            ],
+            "explanation": "Internal respiration is the tissue-level gas exchange, opposite in direction to external respiration at the lungs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-24",
+          "question": {
+            "stem": "An increased ventilation rate that is disproportionate to metabolic needs, lowering blood CO2 and raising blood pH toward alkalosis, is known as ____________.",
+            "answer": "hyperventilation",
+            "accepted_synonyms": [
+              "hyperventilating"
+            ],
+            "explanation": "Hyperventilation blows off CO2 independent of O2 needs, causing respiratory alkalosis; distinct from hyperpnea."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-25",
+          "question": {
+            "stem": "During a single respiratory cycle, the phase in which intra-alveolar pressure falls below atmospheric pressure (Patm > Palv), drawing air into the lungs, is called ____________.",
+            "answer": "inspiration",
+            "accepted_synonyms": [
+              "inhalation",
+              "inspire"
+            ],
+            "explanation": "Air flows in when Patm exceeds Palv, which occurs during inspiration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-26",
+          "question": {
+            "stem": "A respiratory disorder characterized by inflammation of the alveoli, which may fill with fluid or pus and cause chest pain and difficulty breathing, is ____________.",
+            "answer": "pneumonia",
+            "accepted_synonyms": [
+              "pneumonias"
+            ],
+            "explanation": "Pneumonia is alveolar inflammation with fluid/pus, distinct from bronchitis (bronchi/bronchioles) and emphysema (alveolar wall breakdown)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-27",
+          "question": {
+            "stem": "Afferent signals from the chemoreceptors in the carotid artery sinus that monitor O2, CO2, and H+ are carried to the respiratory centres by the ____________ nerve.",
+            "answer": "glossopharyngeal",
+            "accepted_synonyms": [
+              "glossopharyngeal nerve",
+              "cranial nerve IX",
+              "CN IX"
+            ],
+            "explanation": "The carotid sinus chemoreceptors send signals via the glossopharyngeal nerve, whereas the aortic arch uses the vagus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-28",
+          "question": {
+            "stem": "During forced expiration in hyperpnea, the abdominal muscles and internal intercostals contract to reduce thoracic volume; this active pushing of air out of the lungs constitutes ____________.",
+            "answer": "expiration",
+            "accepted_synonyms": [
+              "exhalation",
+              "expire"
+            ],
+            "explanation": "Forced expiration in hyperpnea actively pushes air out; the general process of air leaving the lungs is expiration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-29",
+          "question": {
+            "stem": "Roughly 20% of carbon dioxide is transported bound not to the iron of hemoglobin but to the amino acids of its protein portion, forming ____________.",
+            "answer": "carbaminohemoglobin",
+            "accepted_synonyms": [
+              "carbaminohaemoglobin",
+              "HbCO2"
+            ],
+            "explanation": "CO2 binds the protein (globin) portion to form carbaminohemoglobin, unlike O2 which binds heme iron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fitb-30",
+          "question": {
+            "stem": "The term for a reduction in the amount of oxygen reaching body tissues — potentially causing cyanosis, tachycardia, and dizziness — is ____________.",
+            "answer": "hypoxia",
+            "accepted_synonyms": [
+              "hypoxic"
+            ],
+            "explanation": "Hypoxia is reduced O2 delivery to tissues, distinct from anoxia (complete lack of O2)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u9-advanced-fr-01",
+          "question": {
+            "prompt": "Describe the structure of an alveolus and explain two features that make it well suited for gas exchange.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies the alveolus as a small, grape-like sac that is the site of gas exchange."
+              },
+              {
+                "points": 1,
+                "criterion": "States that alveoli have elastic walls allowing them to stretch during air intake."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that the elastic/stretchable walls increase the surface area available for gas exchange."
+              },
+              {
+                "points": 1,
+                "criterion": "Notes that the thin walls (respiratory membrane) allow gases to cross by simple diffusion."
+              }
+            ],
+            "model_answer": "An alveolus is one of many small, grape-like sacs within an alveolar sac and is the actual site of gas exchange. Its walls are elastic, allowing the alveolus to stretch during air intake. This stretch greatly increases the surface area available for gas exchange. In addition, the alveolar walls are extremely thin, forming a thin respiratory membrane that allows oxygen and carbon dioxide to cross easily by simple diffusion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fr-02",
+          "question": {
+            "prompt": "Contrast quiet breathing (eupnea) with forced breathing (hyperpnea) during inspiration. In your answer, identify which muscles are used in each, state whether expiration is active or passive in each, and explain how the volume/pressure change in the thoracic cavity drives air inward during inspiration.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that eupnea (quiet) inspiration uses the diaphragm and external intercostal muscles."
+              },
+              {
+                "points": 1,
+                "criterion": "States that hyperpnea (forced) inspiration recruits accessory muscles (e.g. neck/scalene and pectoral muscles) in addition to the diaphragm and external intercostals."
+              },
+              {
+                "points": 1,
+                "criterion": "States that expiration is passive in eupnea."
+              },
+              {
+                "points": 1,
+                "criterion": "States that expiration is active (uses abdominal and internal intercostal muscles) in hyperpnea."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that inspiratory muscle contraction increases the volume of the thoracic cavity."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that increased volume lowers intra-alveolar pressure below atmospheric pressure, so air flows in down the pressure gradient (Patm > Palv)."
+              }
+            ],
+            "model_answer": "During quiet breathing (eupnea), inspiration is achieved by contraction of the diaphragm and external intercostal muscles, and expiration is passive (the muscles relax and the lungs recoil). During forced breathing (hyperpnea), inspiration recruits accessory muscles such as the neck (scalene) muscles and pectoral muscles in addition to the diaphragm and external intercostals, and expiration is now active, using the abdominal muscles and internal intercostals. In both cases, inspiration occurs because contraction of the inspiratory muscles increases the volume of the thoracic cavity. By Boyle's law, this increase in volume lowers the intra-alveolar pressure below atmospheric pressure, so that Patm > Palv and air flows down the pressure gradient into the lungs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fr-03",
+          "question": {
+            "prompt": "Explain how an increase in blood carbon dioxide leads to an increase in ventilation via the central chemoreceptors, and describe how increasing ventilation then helps restore blood pH. Be sure to describe the chemical conversion involved.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that CO2 diffuses across the blood-brain barrier (into the CSF/brain)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that CO2 is converted to carbonic acid, which releases H+ (lowering pH)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the increased H+ stimulates central chemoreceptors to increase the rate and depth of respiration."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that increased ventilation clears/expels more CO2 from the body."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that removing CO2 reduces H+ and thus raises pH back toward normal."
+              }
+            ],
+            "model_answer": "When blood CO2 rises, the lipid-soluble CO2 diffuses across the blood-brain barrier into the cerebrospinal fluid. There it is converted into carbonic acid, which dissociates and releases hydrogen ions, lowering the pH. The increase in H+ stimulates the central chemoreceptors in the brainstem, which signal the respiratory centres to increase the rate and depth of breathing. This increased ventilation expels more CO2 from the body. Removing CO2 reduces the formation of carbonic acid and therefore lowers H+ levels, raising the pH back toward normal."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fr-04",
+          "question": {
+            "prompt": "Contrast emphysema and pneumonia. For each disorder, identify what structure is affected and describe the main change that occurs to that structure, and explain why each impairs gas exchange. Conclude by stating one distinguishing feature that differentiates the two disorders.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that emphysema involves breakdown/enlargement of the alveoli (alveolar walls)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that emphysema reduces alveolar surface area (and decreases elasticity), impairing gas exchange/exhalation."
+              },
+              {
+                "points": 1,
+                "criterion": "States that pneumonia is an inflammation of the alveoli."
+              },
+              {
+                "points": 1,
+                "criterion": "States that in pneumonia the alveoli may fill with fluid or pus."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that pneumonia impairs gas exchange because fluid/pus increases diffusion distance / blocks gas movement across the respiratory membrane."
+              },
+              {
+                "points": 1,
+                "criterion": "Notes a distinguishing feature: emphysema is a destructive/structural loss of alveolar walls whereas pneumonia is an inflammatory/infectious filling of the alveoli."
+              }
+            ],
+            "model_answer": "Both disorders affect the alveoli but in different ways. Emphysema involves the breakdown of alveolar walls, which enlarges the alveoli and reduces the total alveolar surface area; elasticity is also lost, which impairs exhalation. Because surface area is reduced, less gas can be exchanged. Pneumonia is an inflammation of the alveoli in which the alveoli may fill with fluid or pus. This impairs gas exchange because the fluid increases the distance that gases must diffuse across the respiratory membrane (and can block gas movement entirely). The key distinction is that emphysema is a destructive, structural loss of alveolar walls, whereas pneumonia is an inflammatory/infectious condition that fills the alveoli."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fr-05",
+          "question": {
+            "prompt": "Compare diaphragmatic (deep) breathing and costal (shallow) breathing. For each, state which muscle is responsible for inspiration, and identify one situation in which costal breathing becomes the main form of breathing, explaining why it occurs in that situation.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that diaphragmatic (deep) breathing uses solely the diaphragm to contract."
+              },
+              {
+                "points": 1,
+                "criterion": "States that costal (shallow) breathing uses solely the intercostal muscles to contract."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies late pregnancy as a situation where costal breathing becomes the main form."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that this occurs because abdominal movements are restricted (limiting diaphragm movement)."
+              }
+            ],
+            "model_answer": "Diaphragmatic (deep) breathing requires only the diaphragm to contract, while costal (shallow) breathing requires only the intercostal muscles to contract. Costal breathing becomes the main form of breathing during late pregnancy, because abdominal movements are restricted, which limits the downward movement of the diaphragm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fr-06",
+          "question": {
+            "prompt": "Explain how changes in blood chemistry are detected by peripheral chemoreceptors and relayed to the respiratory control centres. In your answer, state what the peripheral chemoreceptors monitor, name the two locations where they are found, and identify which cranial nerve carries the signal from each location.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that peripheral chemoreceptors monitor levels of O2, CO2, and H+ (pH)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the aortic arch sinus as one location."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the carotid artery sinus as the other location."
+              },
+              {
+                "points": 1,
+                "criterion": "States that signals from the aortic arch travel via the vagus nerve."
+              },
+              {
+                "points": 1,
+                "criterion": "States that signals from the carotid artery travel via the glossopharyngeal nerve."
+              }
+            ],
+            "model_answer": "Peripheral chemoreceptors monitor the levels of oxygen, carbon dioxide, and hydrogen ions (pH) in the blood. They are located in two places: the aortic arch sinus and the carotid artery sinus. Afferent signals from the aortic arch sinus are carried to the respiratory centres via the vagus nerve, while signals from the carotid artery sinus are carried via the glossopharyngeal nerve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fr-07",
+          "question": {
+            "prompt": "Distinguish respiratory acidosis from metabolic acidosis. For each, explain the underlying cause of the fall in pH, and state whether CO2 is the original source of the acidity. Give one example of a cause of metabolic acidosis.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that respiratory acidosis results from a buildup/retention of CO2 (which forms carbonic acid, lowering pH)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that in respiratory acidosis CO2 IS the original source of the acidity."
+              },
+              {
+                "points": 1,
+                "criterion": "States that metabolic acidosis results from increased H+ that is NOT associated with CO2."
+              },
+              {
+                "points": 1,
+                "criterion": "States that in metabolic acidosis CO2 is NOT the original source of the acidity."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a valid example of a cause of metabolic acidosis (e.g. ketoacidosis from diabetes)."
+              }
+            ],
+            "model_answer": "In respiratory acidosis, pH falls because CO2 builds up in the blood; this CO2 combines with water to form carbonic acid, which releases hydrogen ions and lowers pH. Here CO2 is the original source of the acidity. In metabolic acidosis, the fall in pH is caused by an increase in hydrogen ions that is not associated with CO2, so CO2 is not the original source of the acidity. An example of metabolic acidosis is ketoacidosis, a complication of diabetes in which the body relies on ketone production for energy in the absence of glucose."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fr-08",
+          "question": {
+            "prompt": "Define vital capacity in terms of the respiratory volumes it includes. State what residual volume is (the air remaining in the lungs after a maximal exhalation), explain why vital capacity does not include the residual volume, and explain the functional role of residual volume.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that vital capacity = tidal volume + inspiratory reserve volume + expiratory reserve volume."
+              },
+              {
+                "points": 1,
+                "criterion": "States that residual volume is the air remaining in the lungs after a maximal exhalation."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that residual volume cannot be exhaled, which is why it is excluded from vital capacity."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that residual volume prevents the alveoli from collapsing (allowing re-inflation)."
+              }
+            ],
+            "model_answer": "Vital capacity is the sum of the tidal volume, inspiratory reserve volume, and expiratory reserve volume. It does not include residual volume, which is the air that remains in the lungs after a maximal exhalation. Because this residual air cannot be forcibly exhaled, it is excluded from vital capacity. Residual volume is important because it prevents the alveoli from collapsing, allowing them to re-inflate during the next inhalation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fr-09",
+          "question": {
+            "prompt": "Using the correct terminology from this unit, distinguish hypoxia from anoxia, and distinguish oxyhemoglobin from carbaminohemoglobin by stating what each hemoglobin molecule is carrying and where that substance binds on hemoglobin.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that hypoxia is a reduction in the amount of oxygen reaching body tissues."
+              },
+              {
+                "points": 1,
+                "criterion": "States that anoxia is a complete lack of oxygen in tissues."
+              },
+              {
+                "points": 1,
+                "criterion": "States that oxyhemoglobin is hemoglobin carrying oxygen (O2)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that oxygen binds to the iron atom of the heme group."
+              },
+              {
+                "points": 1,
+                "criterion": "States that carbaminohemoglobin is hemoglobin carrying CO2, which binds to the protein (amino acid) portion of hemoglobin (not the iron)."
+              }
+            ],
+            "model_answer": "Hypoxia is a reduction in the amount of oxygen reaching body tissues, whereas anoxia is the complete lack of oxygen in tissues. Oxyhemoglobin is hemoglobin that is carrying oxygen; the oxygen binds to the iron atom at the centre of the heme group. Carbaminohemoglobin is hemoglobin carrying carbon dioxide; unlike oxygen, the CO2 binds not to the iron but to the amino acid/protein portion of the hemoglobin molecule."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u9-advanced-fr-10",
+          "question": {
+            "prompt": "Contrast external respiration and internal respiration. For each, state the location in the body where it occurs, and state the direction (into or out of the blood) that oxygen moves. Then explain how the solubilities of the atmospheric gases O2, CO2, and N2 compare, and why nitrogen does not dissolve significantly into the blood despite being the main atmospheric gas.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that external respiration occurs at the lungs (respiratory membrane/alveoli)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that in external respiration oxygen moves INTO the blood (and CO2 out)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that internal respiration occurs at the body tissues."
+              },
+              {
+                "points": 1,
+                "criterion": "States that in internal respiration oxygen moves OUT of the blood into the tissues (and CO2 in)."
+              },
+              {
+                "points": 1,
+                "criterion": "Ranks solubility correctly: CO2 is most soluble, then O2, then N2 (least soluble)."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that nitrogen does not dissolve significantly because its solubility in blood/alveolar fluid is very low (despite being abundant in the atmosphere)."
+              }
+            ],
+            "model_answer": "External respiration occurs at the lungs, across the respiratory membrane of the alveoli; here oxygen moves into the blood while carbon dioxide moves out into the alveoli. Internal respiration occurs at the body tissues; here oxygen moves out of the blood into the tissues while carbon dioxide moves from the tissues into the blood. Both processes are driven by partial pressure gradients, with gases moving from high to low partial pressure. Regarding solubility, carbon dioxide is the most soluble of the three gases, oxygen is intermediate, and nitrogen is the least soluble. Even though nitrogen is the most abundant atmospheric gas, its solubility in blood and alveolar fluid is very low, so very little nitrogen actually dissolves into the blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    }
+  }
+}

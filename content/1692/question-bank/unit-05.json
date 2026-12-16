@@ -1,0 +1,3016 @@
+{
+  "unit_no": 5,
+  "generated_at": "2026-12-10T17:47:22.633Z",
+  "levels": {
+    "basic": {
+      "mc": [
+        {
+          "id": "u5-basic-mc-01",
+          "question": {
+            "stem": "On an ECG tracing, what does the QRS complex represent?",
+            "options": [
+              "Depolarization of the atria",
+              "The pause at the AV node",
+              "Repolarization of the ventricles",
+              "Depolarization of the ventricles",
+              "Repolarization of the atria"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The large QRS complex represents depolarization of the ventricles, which requires a strong signal because of the large ventricular muscle mass.\n\n**Why the other options are wrong:**\n- **(A)** Atrial depolarization is shown by the P wave.\n- **(B)** The AV node delay appears as the flat gap between the P wave and QRS complex.\n- **(C)** Ventricular repolarization is shown by the T wave.\n- **(E)** Atrial repolarization is masked within the QRS complex, not represented by it directly."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-02",
+          "question": {
+            "stem": "A resting adult patient is found to have a heart rate of 48 bpm. This condition is best described as:",
+            "options": [
+              "Bradycardia",
+              "A normal newborn rate",
+              "Autonomic tone",
+              "Sinus rhythm within the normal adult range",
+              "Tachycardia"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Bradycardia is defined as a resting heart rate below 60 bpm, so 48 bpm qualifies.\n\n**Why the other options are wrong:**\n- **(B)** Newborn resting rates are around 120 bpm, far higher than 48 bpm.\n- **(C)** Autonomic tone is the baseline dual input to the heart, not a heart-rate value.\n- **(D)** Normal adult resting range is roughly 60–100 bpm, which excludes 48 bpm.\n- **(E)** Tachycardia is a resting rate above 100 bpm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-03",
+          "question": {
+            "stem": "Which term correctly describes the strands of connective tissue that anchor the AV valve flaps to papillary muscles?",
+            "options": [
+              "Auricles",
+              "Semilunar cusps",
+              "Chordae tendineae",
+              "Purkinje fibres",
+              "Coronary sinus"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The chordae tendineae (\"heart strings\") connect each AV valve flap to a papillary muscle to prevent backflow into the atria.\n\n**Why the other options are wrong:**\n- **(A)** Auricles are ear-like extensions of the atria, not valve anchors.\n- **(B)** Semilunar cusps are the flaps of the semilunar valves and have no chordae tendineae.\n- **(D)** Purkinje fibres are conducting cells, not connective tissue strands.\n- **(E)** The coronary sinus is a vein that drains the heart into the right atrium."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-04",
+          "question": {
+            "stem": "Compared with skeletal muscle, a key distinguishing property of cardiac myocytes is that they:",
+            "options": [
+              "Never require calcium for contraction",
+              "Exhibit a long plateau phase that produces a prolonged action potential and twitch",
+              "Lack troponin and tropomyosin entirely",
+              "Have a very short refractory period allowing rapid tetanus",
+              "Cannot contract at all without conscious control"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Cardiac myocytes have a plateau phase (due to Ca²⁺ influx) that lengthens the action potential and twitch, unlike the short twitch of skeletal muscle.\n\n**Why the other options are wrong:**\n- **(A)** Calcium is essential for cardiac contraction, binding troponin as in skeletal muscle.\n- **(C)** Cardiac muscle uses troponin and tropomyosin just like skeletal muscle.\n- **(D)** Cardiac muscle has a long refractory period that prevents tetanus.\n- **(E)** Both cardiac and skeletal muscle contract in response to action potentials; cardiac control is involuntary but it still contracts."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-05",
+          "question": {
+            "stem": "Blood entering the left atrium arrives via which vessels, and in what oxygenation state?",
+            "options": [
+              "The coronary sinus carrying deoxygenated blood",
+              "Pulmonary arteries carrying deoxygenated blood",
+              "The aorta carrying oxygenated blood",
+              "Pulmonary veins carrying oxygenated blood",
+              "Superior and inferior venae cavae carrying deoxygenated blood"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The four pulmonary veins return highly oxygenated blood from the lungs into the left atrium.\n\n**Why the other options are wrong:**\n- **(A)** The coronary sinus drains deoxygenated blood into the right atrium.\n- **(B)** Pulmonary arteries carry deoxygenated blood away from the right ventricle toward the lungs.\n- **(C)** The aorta carries oxygenated blood away from the left ventricle, not into the atrium.\n- **(E)** The venae cavae carry deoxygenated blood into the right atrium."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-06",
+          "question": {
+            "stem": "Which region of the brain contains the cardiovascular centres that regulate heart rate?",
+            "options": [
+              "The medulla oblongata",
+              "The hypothalamus",
+              "The cerebellum",
+              "The frontal cortex",
+              "The pituitary gland"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The paired cardiovascular centres are located in the medulla oblongata and control heart rate via sympathetic and parasympathetic output.\n\n**Why the other options are wrong:**\n- **(B)** The hypothalamus has broad autonomic/endocrine roles but is not the cardiovascular centre.\n- **(C)** The cerebellum coordinates movement, not cardiac rate.\n- **(D)** The frontal cortex is involved in higher cognition, not direct heart-rate control.\n- **(E)** The pituitary gland secretes hormones and does not house cardiovascular centres."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-07",
+          "question": {
+            "stem": "During which phase of the cardiac cycle are the ventricles contracting while the AV valves are closed and the semilunar valves are open?",
+            "options": [
+              "Ventricular systole",
+              "Atrial diastole",
+              "Atrial systole",
+              "The quiescent filling period",
+              "Ventricular diastole"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** In ventricular systole the ventricles contract, closing the AV valves and pushing open the semilunar valves to eject blood into the arteries.\n\n**Why the other options are wrong:**\n- **(B)** In atrial diastole the atria are relaxed and filling passively.\n- **(C)** In atrial systole the atria contract while AV valves are open and semilunar valves are closed.\n- **(D)** During passive filling both AV valves are open and semilunar valves are closed.\n- **(E)** In ventricular diastole the ventricles relax and the semilunar valves close."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-08",
+          "question": {
+            "stem": "After the critical slowing at the AV node, the electrical impulse spreads next to which structure?",
+            "options": [
+              "The AV bundle (bundle of His)",
+              "The SA node",
+              "The Purkinje fibres directly",
+              "The coronary arteries",
+              "The atrial myocytes"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** From the AV node the depolarization passes into the AV bundle (bundle of His), which carries it into the interventricular septum.\n\n**Why the other options are wrong:**\n- **(B)** The SA node initiates the signal upstream of the AV node, not after it.\n- **(C)** The Purkinje fibres are reached only after the AV bundle and its bundle branches.\n- **(D)** Coronary arteries supply blood and are not part of the conduction pathway.\n- **(E)** Atrial myocytes are activated before the signal reaches the AV node."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-09",
+          "question": {
+            "stem": "Which statement correctly defines afterload?",
+            "options": [
+              "The volume of blood in the ventricles at the end of filling",
+              "The force the ventricles must generate to pump against resistance in the vessels",
+              "The stretch on the ventricles prior to contraction",
+              "The amount of blood ejected per beat",
+              "The intrinsic strength of each myocyte contraction"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Afterload is the force the ventricles must develop to pump blood against the resistance in the vascular system.\n\n**Why the other options are wrong:**\n- **(A)** End-of-filling volume is the end diastolic volume (EDV), which relates to preload.\n- **(C)** The stretch prior to contraction is preload.\n- **(D)** The amount of blood ejected per beat is stroke volume.\n- **(E)** The intrinsic strength of contraction is contractility."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-10",
+          "question": {
+            "stem": "According to the cardiac output relationship, cardiac output is calculated as:",
+            "options": [
+              "Heart rate divided by stroke volume",
+              "Stroke volume multiplied by afterload",
+              "Stroke volume minus end systolic volume",
+              "End diastolic volume plus end systolic volume",
+              "Heart rate multiplied by stroke volume"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Cardiac output equals heart rate times stroke volume (CO = HR × SV), the volume pumped per minute by a ventricle.\n\n**Why the other options are wrong:**\n- **(A)** Cardiac output is a product of HR and SV, not a quotient.\n- **(B)** Afterload is a factor affecting SV, not a direct multiplier for cardiac output.\n- **(C)** SV minus ESV is not a defined cardiac quantity; SV equals EDV minus ESV.\n- **(D)** Adding EDV and ESV does not yield cardiac output."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-11",
+          "question": {
+            "stem": "In cardiac terminology, what does the term \"ischemia\" refer to?",
+            "options": [
+              "Death of heart tissue due to a complete blockage of a coronary artery",
+              "Enlargement of the heart due to exercise",
+              "Insufficient blood flow to the myocardium, causing oxygen insufficiency",
+              "The backflow of blood through a leaky valve",
+              "The rapid depolarization of the SA node"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Myocardial ischemia is defined as insufficient blood flow (partial blockage), leading to oxygen insufficiency and tissue damage.\n\n**Why the other options are wrong:**\n- **(A)** Tissue death from complete blockage is a myocardial infarction, not ischemia.\n- **(B)** Enlargement from exercise is hypertrophy.\n- **(D)** Valve backflow is regurgitation, not ischemia.\n- **(E)** SA node depolarization is unrelated to the term ischemia."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-12",
+          "question": {
+            "stem": "According to the unit, how do increased levels of thyroid hormone affect the heart?",
+            "options": [
+              "They increase both heart rate and the force of contraction",
+              "They have no effect on the heart",
+              "They decrease both heart rate and contractility",
+              "They increase heart rate but decrease contractility",
+              "They act only on the SA node to slow it down"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Increased thyroid hormone (thyroxin) increases both the heart rate and the force of contraction (contractility), with effects of longer duration than catecholamines.\n\n**Why the other options are wrong:**\n- **(B)** It does have an effect on heart function.\n- **(C)** Thyroid hormone increases, not decreases, these variables.\n- **(D)** It increases contractility, not decreases it.\n- **(E)** It affects both rate and contractility, not only the SA node to slow it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-13",
+          "question": {
+            "stem": "In a pacemaker cell action potential, which ion's influx causes the rapid depolarization that brings the cell to its peak of about +15 mV?",
+            "options": [
+              "Magnesium (Mg2+)",
+              "Chloride (Cl-)",
+              "Sodium (Na+)",
+              "Potassium (K+)",
+              "Calcium (Ca2+)"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Once the slow Na+ influx reaches threshold (~ −40 mV), calcium channels open and Ca2+ entry rapidly depolarizes the pacemaker cell to about +15 mV.\n\n**Why the other options are wrong:**\n- **(A)** Magnesium is not involved in this waveform.\n- **(B)** Chloride is not described as a contributor to the pacemaker action potential.\n- **(C)** Slow Na+ influx causes the gradual prepotential, not the rapid depolarization to peak.\n- **(D)** K+ efflux causes repolarization, not depolarization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-14",
+          "question": {
+            "stem": "Which feature distinguishes cardiac muscle cells from skeletal muscle cells?",
+            "options": [
+              "Cardiac muscle contracts with a very short twitch compared to skeletal muscle",
+              "Cardiac muscle has autorhythmicity, allowing it to initiate its own electrical impulses",
+              "Cardiac muscle does not use actin and myosin cross-bridges",
+              "Cardiac muscle uses calcium binding to troponin to trigger contraction",
+              "Cardiac muscle lacks any refractory period"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Cardiac muscle exhibits autorhythmicity—the ability to initiate an electrical potential at a fixed rate—which neither skeletal nor smooth muscle can do.\n\n**Why the other options are wrong:**\n- **(A)** Cardiac muscle has a long twitch, unlike the short skeletal muscle twitch.\n- **(C)** Both muscle types use actin-myosin cross-bridges.\n- **(D)** Calcium binding to troponin occurs in both cardiac and skeletal muscle.\n- **(E)** Cardiac muscle has a long refractory period, not none."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-15",
+          "question": {
+            "stem": "A resting adult is found to have a heart rate of 48 beats per minute. This condition is called:",
+            "options": [
+              "Fibrillation",
+              "Normal sinus rhythm for a newborn",
+              "Tachycardia",
+              "Hypertrophy",
+              "Bradycardia"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Bradycardia is a resting heart rate below 60 bpm, and 48 bpm falls into this range.\n\n**Why the other options are wrong:**\n- **(A)** Fibrillation is not defined by this slow regular rate.\n- **(B)** Newborn resting rates are high (~120 bpm), not 48.\n- **(C)** Tachycardia is a resting heart rate above 100 bpm.\n- **(D)** Hypertrophy is heart enlargement, not a heart rate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-16",
+          "question": {
+            "stem": "Which sequence correctly traces oxygenated blood from the lungs through the left side of the heart and out to the body?",
+            "options": [
+              "Vena cavae → left atrium → tricuspid valve → left ventricle → pulmonary trunk",
+              "Pulmonary veins → left atrium → mitral valve → left ventricle → aortic semilunar valve → aorta",
+              "Pulmonary veins → left ventricle → mitral valve → left atrium → aorta",
+              "Pulmonary veins → right atrium → bicuspid valve → right ventricle → aorta",
+              "Pulmonary arteries → left atrium → mitral valve → left ventricle → aorta"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Oxygenated blood returns via the pulmonary veins to the left atrium, passes the mitral (bicuspid) valve into the left ventricle, and exits through the aortic semilunar valve into the aorta.\n\n**Why the other options are wrong:**\n- **(A)** The vena cavae drain into the right atrium, and the tricuspid valve is on the right.\n- **(C)** The order of atrium and ventricle is reversed.\n- **(D)** Pulmonary veins empty into the left atrium, not the right.\n- **(E)** Oxygenated blood returns via pulmonary veins, not pulmonary arteries."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-17",
+          "question": {
+            "stem": "On an ECG tracing, as positive current (depolarization) spreads along the atria toward the positive electrode, what wave is produced?",
+            "options": [
+              "A negative Q wave",
+              "An S wave",
+              "A large R wave",
+              "A positive T wave",
+              "A positive P wave"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** As depolarization spreads along the atria toward the positive electrode, a positive (upward) P wave appears on the ECG.\n\n**Why the other options are wrong:**\n- **(A)** The Q wave results from current moving away from the positive electrode in the septum.\n- **(B)** The S wave reflects depolarization of the dorsal ventricles.\n- **(C)** The R wave reflects ventricular depolarization along the outer walls.\n- **(D)** The T wave reflects ventricular repolarization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-18",
+          "question": {
+            "stem": "During which phase of the cardiac cycle do the ventricles contract to push blood out through the semilunar valves?",
+            "options": [
+              "The period when all chambers are relaxed",
+              "Ventricular systole",
+              "Atrial diastole",
+              "Ventricular diastole",
+              "Atrial systole"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** During ventricular systole the ventricles contract, closing the AV valves and then pushing blood through the semilunar valves into the arteries.\n\n**Why the other options are wrong:**\n- **(A)** When all chambers are relaxed, blood fills passively and semilunar valves remain closed.\n- **(C)** During atrial diastole the atria relax and fill with blood.\n- **(D)** During ventricular diastole the ventricles relax and the semilunar valves close.\n- **(E)** During atrial systole the atria contract to top off the ventricles, not eject to arteries."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-19",
+          "question": {
+            "stem": "The pulmonary veins deliver blood to which chamber of the heart, and what is the oxygenation status of that blood?",
+            "options": [
+              "Left ventricle; oxygenated",
+              "Right ventricle; deoxygenated",
+              "Right atrium; deoxygenated",
+              "Left atrium; oxygenated",
+              "Left atrium; deoxygenated"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** After gas exchange in the lungs, the pulmonary veins carry highly oxygenated blood into the left atrium.\n\n**Why the other options are wrong:**\n- **(A)** The left ventricle receives blood from the left atrium, not directly from the pulmonary veins.\n- **(B)** The right ventricle receives blood from the right atrium, not the pulmonary veins.\n- **(C)** The right atrium receives deoxygenated blood from the venae cavae, not the pulmonary veins.\n- **(E)** The pulmonary veins carry oxygenated, not deoxygenated, blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-20",
+          "question": {
+            "stem": "Which term refers to the complete blockage of a coronary artery resulting in oxygen starvation and death of heart tissue?",
+            "options": [
+              "Hypertrophy",
+              "Myocardial ischemia",
+              "Bradycardia",
+              "Myocardial infarction",
+              "Tachycardia"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Myocardial infarction (heart attack) results from complete blockage, causing oxygen starvation and tissue death.\n\n**Why the other options are wrong:**\n- **(A)** Hypertrophy is enlargement of heart muscle, such as in athletes.\n- **(B)** Myocardial ischemia is insufficient blood flow from a partial blockage, causing damage but not necessarily death.\n- **(C)** Bradycardia is an abnormally slow heart rate.\n- **(E)** Tachycardia is an abnormally fast heart rate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-21",
+          "question": {
+            "stem": "Which property allows cardiac muscle cells to initiate their own electrical impulses at a fixed rate, distinguishing them from skeletal muscle?",
+            "options": [
+              "Tetanus",
+              "Hypertrophy",
+              "Recruitment",
+              "Fatigue",
+              "Autorhythmicity"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Autorhythmicity is the ability of cardiac muscle to initiate an electrical potential at a fixed rate, a property skeletal muscle lacks.\n\n**Why the other options are wrong:**\n- **(A)** Skeletal muscle can undergo tetanus; cardiac muscle cannot due to its long refractory period.\n- **(B)** Hypertrophy is cell enlargement, not spontaneous impulse generation.\n- **(C)** Recruitment is the activation of additional motor units in skeletal muscle.\n- **(D)** Fatigue is a loss of force with repeated contraction, not autorhythmicity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-22",
+          "question": {
+            "stem": "During atrial systole, what proportion of ventricular filling does the atrial contraction typically contribute?",
+            "options": [
+              "70–80%",
+              "Exactly 50%",
+              "20–30%",
+              "Less than 5%",
+              "The entire 100%"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Most filling (70–80%) occurs passively during diastole; atrial contraction adds the remaining 20–30%.\n\n**Why the other options are wrong:**\n- **(A)** 70–80% describes the passive filling that occurs before atrial systole, not the atrial contribution.\n- **(B)** The atrial contribution is less than half of filling.\n- **(D)** The atrial kick is a meaningful 20–30%, not under 5%.\n- **(E)** Atrial contraction does not provide all filling; most is passive."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-23",
+          "question": {
+            "stem": "On an electrocardiogram (ECG), which component represents depolarization of the ventricles?",
+            "options": [
+              "QRS complex",
+              "Baseline before the P wave",
+              "T wave",
+              "P wave",
+              "The gap after the P wave"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The large QRS complex represents ventricular depolarization, requiring a stronger signal due to the ventricles' larger muscle mass.\n\n**Why the other options are wrong:**\n- **(B)** The baseline reflects no net electrical change.\n- **(C)** The T wave represents ventricular repolarization.\n- **(D)** The P wave represents atrial depolarization.\n- **(E)** The gap after the P wave reflects the AV node slowing the signal, not ventricular depolarization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-24",
+          "question": {
+            "stem": "In a cardiac pacemaker cell, what ion movement is primarily responsible for the slow spontaneous depolarization toward threshold?",
+            "options": [
+              "Cl- influx into the cell",
+              "Slow Na+ influx into the cell",
+              "K+ efflux out of the cell",
+              "Ca2+ efflux out of the cell",
+              "Rapid K+ influx into the cell"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** A continuous slow influx of Na+ gradually depolarizes the pacemaker cell from about −60 mV to threshold (~−40 mV).\n\n**Why the other options are wrong:**\n- **(A)** Cl- movement is not described as driving pacemaker depolarization.\n- **(C)** K+ efflux repolarizes the cell rather than driving depolarization.\n- **(D)** Ca2+ enters (not exits) the cell, and that occurs after threshold is reached.\n- **(E)** K+ typically leaves the cell to repolarize; rapid K+ influx does not cause depolarization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-25",
+          "question": {
+            "stem": "Which term describes a resting heart rate below 60 beats per minute?",
+            "options": [
+              "Tachycardia",
+              "Systole",
+              "Bradycardia",
+              "Hypertrophy",
+              "Autorhythmicity"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Bradycardia is defined as a resting heart rate below 60 bpm.\n\n**Why the other options are wrong:**\n- **(A)** Tachycardia is a resting heart rate above 100 bpm.\n- **(B)** Systole is a phase of contraction, not a heart rate category.\n- **(D)** Hypertrophy is enlargement of heart muscle, not a rate.\n- **(E)** Autorhythmicity is the heart's ability to self-initiate impulses."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-26",
+          "question": {
+            "stem": "Which structure of the cardiac conduction system is the normal pacemaker, setting the heart's sinus rhythm?",
+            "options": [
+              "AV node",
+              "Purkinje fibres",
+              "SA node",
+              "AV bundle (bundle of His)",
+              "Bundle branches"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The SA node has the highest inherent rate of depolarization and establishes the normal sinus rhythm.\n\n**Why the other options are wrong:**\n- **(A)** The AV node relays and slows the impulse but has a slower inherent rate than the SA node.\n- **(B)** Purkinje fibres spread the impulse to ventricular myocytes, not set the rhythm.\n- **(D)** The AV bundle conducts the impulse to the ventricles but does not normally set the pace.\n- **(E)** Bundle branches carry the impulse toward the apex but are not the pacemaker."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-27",
+          "question": {
+            "stem": "During ventricular diastole, what happens to the semilunar valves?",
+            "options": [
+              "They remain open throughout the phase",
+              "They open to eject blood into the aorta",
+              "They close as blood attempts to flow back from the arteries",
+              "They are pulled open by the chordae tendineae",
+              "They open to let blood into the ventricles"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** As the ventricles relax and pressure falls, blood tries to flow back from the arteries, closing the semilunar valves.\n\n**Why the other options are wrong:**\n- **(A)** The semilunar valves close during diastole rather than staying open.\n- **(B)** Ejection into the aorta occurs during ventricular systole, not diastole.\n- **(D)** Chordae tendineae are associated with AV valves, not semilunar valves.\n- **(E)** The AV valves, not semilunar valves, open to allow blood into the ventricles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-28",
+          "question": {
+            "stem": "On an electrocardiogram (ECG), which wave represents depolarization of the ventricles?",
+            "options": [
+              "T wave",
+              "U wave",
+              "P wave",
+              "S1 sound",
+              "QRS complex"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The large QRS complex represents ventricular depolarization, which requires a strong signal because of the large mass of ventricular muscle, and the ventricles begin contracting as the QRS reaches the R wave peak.\n\n**Why the other options are wrong:**\n- **(A)** The T wave represents repolarization of the ventricles, not depolarization.\n- **(B)** The U wave is not one of the prominent ECG points covered in this unit.\n- **(C)** The P wave represents depolarization of the atria, not the ventricles.\n- **(D)** S1 is a heart sound from valve closure, not an ECG electrical event."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-29",
+          "question": {
+            "stem": "In a cardiac pacemaker cell, which ion's slow, continuous influx is responsible for the gradual depolarization toward threshold (the prepotential)?",
+            "options": [
+              "Mg2+",
+              "K+",
+              "Ca2+",
+              "Na+",
+              "Cl-"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Pacemaker cells lack a stable resting potential because a slow, continuous influx of Na+ drives the membrane potential upward from about −60 mV to threshold (~−40 mV).\n\n**Why the other options are wrong:**\n- **(A)** Mg2+ is not involved in the pacemaker action potential.\n- **(B)** K+ efflux causes repolarization, not the depolarizing prepotential.\n- **(C)** Ca2+ influx causes the rapid depolarization only after threshold is reached, not the slow prepotential.\n- **(E)** Cl- movement is not described as contributing to the pacemaker prepotential."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-mc-30",
+          "question": {
+            "stem": "Blood returning from the lungs after gas exchange enters which chamber of the heart, and what is its oxygenation state?",
+            "options": [
+              "Right atrium; oxygenated",
+              "Right ventricle; oxygenated",
+              "Right atrium; deoxygenated",
+              "Left atrium; oxygenated",
+              "Left ventricle; deoxygenated"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Oxygenated blood returns from the lungs via the four pulmonary veins and enters the left atrium before passing to the left ventricle.\n\n**Why the other options are wrong:**\n- **(A)** The right atrium receives deoxygenated, not oxygenated, blood.\n- **(B)** The right ventricle holds deoxygenated blood heading to the lungs, not oxygenated blood returning from them.\n- **(C)** The right atrium receives deoxygenated blood from the systemic circuit, not blood from the lungs.\n- **(E)** The left ventricle receives oxygenated blood, and it is not the first chamber entered from the lungs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u5-basic-tf-01",
+          "question": {
+            "stem": "The prolonged plateau phase of the cardiac myocyte action potential, caused by calcium influx, produces a longer refractory period than that seen in skeletal muscle.",
+            "correct": true,
+            "explanation": "Unlike skeletal muscle, cardiac myocytes have a plateau phase driven by slow Ca2+ channels, which extends the action potential and refractory period (~250 ms). This prevents premature re-contraction and allows the heart to contract and pump effectively before firing again."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-02",
+          "question": {
+            "stem": "The T wave of an ECG represents depolarization of the atria.",
+            "correct": false,
+            "explanation": "The T wave represents repolarization of the ventricles. Atrial depolarization is represented by the P wave, and atrial repolarization is masked by the QRS complex."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-03",
+          "question": {
+            "stem": "The atrial (Bainbridge) reflex involves baroreceptors in the venae cavae and right atrium that detect the rate of blood returning to the heart.",
+            "correct": true,
+            "explanation": "The atrial reflex relies on baroreceptors in the venae cavae and right atrium. If blood returns faster than it is ejected, these receptors signal the medulla oblongata (via the vagus nerve) to increase sympathetic firing and heart rate to restore balance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-04",
+          "question": {
+            "stem": "The pulmonary veins carry oxygenated blood from the lungs into the left atrium.",
+            "correct": true,
+            "explanation": "After gas exchange in the lungs, oxygenated blood returns to the left atrium via the four pulmonary veins. These are the only post-natal veins carrying highly oxygenated blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-05",
+          "question": {
+            "stem": "Afterload is the force the ventricles must generate to pump blood against the resistance in the vessels.",
+            "correct": true,
+            "explanation": "Afterload is defined as the tension/force ventricles must develop to overcome vascular resistance and force open the semilunar valves. Preload is the stretch prior to contraction, and contractility is the force of contraction itself."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-06",
+          "question": {
+            "stem": "Parasympathetic input to the heart that slows heart rate travels via the glossopharyngeal nerve.",
+            "correct": false,
+            "explanation": "Parasympathetic (cardioinhibitory) input slowing the heart travels via the vagus nerve (cranial nerve X). The glossopharyngeal nerve carries sensory input from chemoreceptors and baroreceptors, not the motor parasympathetic signal that slows the heart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-07",
+          "question": {
+            "stem": "A resting heart rate below 60 bpm is termed bradycardia.",
+            "correct": true,
+            "explanation": "Bradycardia is defined as a resting heart rate below 60 bpm. Tachycardia is a resting rate above 100 bpm. Normal resting adult rates fall roughly between 60 and 100 bpm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-08",
+          "question": {
+            "stem": "The term 'systole' refers to the relaxation phase of a heart chamber.",
+            "correct": false,
+            "explanation": "Systole refers to the period of contraction of a heart chamber. Diastole refers to the period of relaxation, during which chambers fill with blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-09",
+          "question": {
+            "stem": "When afterload is high due to excessive peripheral constriction, cardiac output must increase to overcome the increased resistance to flow.",
+            "correct": true,
+            "explanation": "High afterload (e.g., from peripheral vasoconstriction) increases resistance to blood leaving the heart. Cardiac output must increase to overcome this resistance and maintain adequate flow out of the heart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-10",
+          "question": {
+            "stem": "During atrial systole, the atria contract and push the remaining blood into the ventricles, completing ventricular filling.",
+            "correct": true,
+            "explanation": "At the start of atrial systole, ventricles are about 70–80% filled from passive inflow during diastole. Atrial contraction (the 'atrial kick') adds the remaining 20–30%, completing ventricular filling before ventricular systole begins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-11",
+          "question": {
+            "stem": "Oxygenated blood returning from the lungs enters the left atrium through the pulmonary veins.",
+            "correct": true,
+            "explanation": "The pulmonary veins carry highly oxygenated blood from the lungs into the left atrium. From there it passes through the mitral (bicuspid) valve into the left ventricle, which pumps it into the aorta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-12",
+          "question": {
+            "stem": "The first heart sound (\"lub\") is caused by the closing of the semilunar valves.",
+            "correct": false,
+            "explanation": "The first heart sound (S1, \"lub\") is caused by closure of the atrioventricular valves during ventricular contraction. The second heart sound (S2, \"dub\") is caused by closure of the semilunar valves during ventricular diastole."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-13",
+          "question": {
+            "stem": "Bradycardia is defined as a resting heart rate above 100 bpm.",
+            "correct": false,
+            "explanation": "Bradycardia is a resting heart rate below 60 bpm. A resting heart rate above 100 bpm is tachycardia."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-14",
+          "question": {
+            "stem": "An increase in afterload makes it harder for the ventricles to eject blood, because it is the resistance the ventricles must generate pressure against to pump blood into the vessels.",
+            "correct": true,
+            "explanation": "Afterload is the force the ventricles must generate to open the semilunar valves and pump blood against vascular resistance. When afterload is high, the heart must work harder, and cardiac output must increase to overcome the resistance to flow."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-15",
+          "question": {
+            "stem": "Preload refers to the stretch on the ventricles prior to contraction.",
+            "correct": true,
+            "explanation": "Preload is the degree of ventricular stretch before contraction, determined by end diastolic volume (EDV). Contractility is the force of contraction, and afterload is the resistance the ventricles pump against."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-16",
+          "question": {
+            "stem": "Pacemaker cells maintain a stable resting membrane potential until they are stimulated by an incoming impulse.",
+            "correct": false,
+            "explanation": "Pacemaker cells do NOT have a stable resting potential; a continuous slow Na+ influx causes spontaneous depolarization to threshold. It is the cardiac contractile myocytes that have a stable resting potential and wait for an impulse to arrive."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-17",
+          "question": {
+            "stem": "During the plateau phase of a cardiac contractile myocyte action potential, calcium ions enter the cell.",
+            "correct": true,
+            "explanation": "The plateau phase is produced by Ca2+ entering the cell through slow calcium channels while few K+ channels are open. This prolongs the action potential and allows the long contraction needed to pump blood effectively."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-18",
+          "question": {
+            "stem": "Parasympathetic input to the heart travels via the vagus nerve (cranial nerve X) and slows heart rate.",
+            "correct": true,
+            "explanation": "The cardioinhibitory centres of the medulla oblongata send parasympathetic signals via the vagus nerve, releasing ACh that lengthens the interval between pacemaker action potentials and slows heart rate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-19",
+          "question": {
+            "stem": "The sinoatrial (SA) node is the normal pacemaker of the heart because it has the fastest inherent rate of depolarization.",
+            "correct": true,
+            "explanation": "The SA node, located in the wall of the right atrium, has the highest inherent rate of depolarization. As the fastest pacemaker it sets the pace (sinus rhythm), and the impulse spreads from it throughout the heart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-20",
+          "question": {
+            "stem": "The QRS complex of the ECG represents repolarization of the atria.",
+            "correct": false,
+            "explanation": "The QRS complex represents depolarization of the ventricles. Atrial repolarization also occurs during the QRS but is masked by it. The P wave represents atrial depolarization, and the T wave represents ventricular repolarization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-21",
+          "question": {
+            "stem": "The plateau phase of a cardiac contractile myocyte's action potential is caused primarily by the influx of calcium ions.",
+            "correct": true,
+            "explanation": "True. During the plateau phase of a myocyte action potential, slow Ca2+ channels open and allow Ca2+ to enter the cell while few K+ channels are open, prolonging the action potential."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-22",
+          "question": {
+            "stem": "A resting heart rate above 100 bpm in an adult is called bradycardia.",
+            "correct": false,
+            "explanation": "False. A resting heart rate above 100 bpm is called tachycardia. Bradycardia refers to a resting heart rate below 60 bpm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-23",
+          "question": {
+            "stem": "On an ECG, the QRS complex represents repolarization of the ventricles.",
+            "correct": false,
+            "explanation": "False. The QRS complex represents depolarization of the ventricles. Repolarization of the ventricles is represented by the T wave."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-24",
+          "question": {
+            "stem": "During ventricular systole, the ventricles contract and the semilunar valves open to eject blood into the arteries.",
+            "correct": true,
+            "explanation": "True. In ventricular systole the ventricles contract, closing the AV valves and then opening the semilunar valves so blood is ejected into the pulmonary trunk and aorta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-25",
+          "question": {
+            "stem": "The Q wave reflects current spreading back up from the inner septum, moving away from the positive electrode.",
+            "correct": true,
+            "explanation": "True. The Q wave arises as depolarizing current spreads up from the inner (interventricular) septum away from the positive electrode, producing a small negative deflection."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-26",
+          "question": {
+            "stem": "The visceral pericardium is also known as the epicardium and is part of the heart wall.",
+            "correct": true,
+            "explanation": "True. The inner visceral pericardium, also called the epicardium, is fused to the heart and forms the outermost layer of the heart wall."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-27",
+          "question": {
+            "stem": "Blood in the pulmonary veins returning to the left atrium is deoxygenated.",
+            "correct": false,
+            "explanation": "False. The pulmonary veins carry highly oxygenated blood from the lungs back to the left atrium. They are the only post-natal veins that carry highly oxygenated blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-28",
+          "question": {
+            "stem": "A myocardial infarction (heart attack) results from complete blockage of blood flow in a coronary artery.",
+            "correct": true,
+            "explanation": "True. Complete blockage of a coronary artery causes oxygen starvation and tissue death, known as a myocardial infarction. Partial blockage causes ischemia."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-29",
+          "question": {
+            "stem": "The cardiovascular centres that regulate heart rate are located in the medulla oblongata.",
+            "correct": true,
+            "explanation": "True. Nervous control of heart rate is centralized in the paired cardiovascular centres of the medulla oblongata, which include cardioacceleratory (sympathetic) and cardioinhibitory (parasympathetic) regions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-tf-30",
+          "question": {
+            "stem": "During ventricular systole, the ventricles contract while the atria are relaxed and in diastole.",
+            "correct": true,
+            "explanation": "Ventricular systole follows the QRS complex and occurs after atrial systole has ended; the atria are relaxed (in diastole) while the ventricles contract to eject blood past the semilunar valves."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u5-basic-fitb-01",
+          "question": {
+            "stem": "The thin, strong strands of connective tissue called the ____________ attach the flaps of the AV valves to the papillary muscles, preventing the valves from being forced into the atria.",
+            "answer": "chordae tendineae",
+            "accepted_synonyms": [
+              "chordae tendinae",
+              "chorda tendinea",
+              "heart strings",
+              "heartstrings"
+            ],
+            "explanation": "The chordae tendineae (\"heart strings\") connect AV valve flaps to the papillary muscles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-02",
+          "question": {
+            "stem": "After descending through the bundle branches to the apex, the electrical impulse is spread to the ventricular myocytes by the ____________, causing contraction to begin at the apex and travel toward the base.",
+            "answer": "Purjinje fibres",
+            "accepted_synonyms": [
+              "Purkinje fibres",
+              "Purkinje fibers",
+              "Purkinje fiber",
+              "Purjinje fibers",
+              "Purkinje"
+            ],
+            "explanation": "The Purkinje fibres connect to the bundle branches at the apex and spread the impulse to the ventricular contractile cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-03",
+          "question": {
+            "stem": "The paired ____________ of the medulla oblongata regulate heart rate through cardioacceleratory and cardioinhibitory regions.",
+            "answer": "cardiovascular centre",
+            "accepted_synonyms": [
+              "cardiovascular center",
+              "cardiovascular centres",
+              "cardiovascular centers"
+            ],
+            "explanation": "The cardiovascular centres in the medulla oblongata contain the cardioacceleratory and cardioinhibitory regions that regulate cardiac function."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-04",
+          "question": {
+            "stem": "On an ECG, the ____________ represents the depolarization of the atria, which begin contracting shortly after it appears.",
+            "answer": "P wave",
+            "accepted_synonyms": [
+              "P-wave",
+              "P"
+            ],
+            "explanation": "The small P wave represents atrial depolarization, which is followed by atrial contraction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-05",
+          "question": {
+            "stem": "On an ECG, the ____________ represents repolarization of the ventricles and corresponds to ventricular relaxation (diastole).",
+            "answer": "T wave",
+            "accepted_synonyms": [
+              "T-wave",
+              "T"
+            ],
+            "explanation": "The T wave represents ventricular repolarization, which couples with ventricular relaxation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-06",
+          "question": {
+            "stem": "A resting heart rate below 60 beats per minute is termed ____________.",
+            "answer": "bradycardia",
+            "accepted_synonyms": [
+              "bradycardic"
+            ],
+            "explanation": "Bradycardia is a resting heart rate below 60 bpm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-07",
+          "question": {
+            "stem": "Oxygenated blood returning from the lungs enters the left atrium and passes into the left ventricle through the ____________ valve.",
+            "answer": "mitral",
+            "accepted_synonyms": [
+              "mitral valve",
+              "bicuspid valve"
+            ],
+            "explanation": "The mitral (bicuspid) valve guards the opening between the left atrium and left ventricle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-08",
+          "question": {
+            "stem": "The force that the ventricles must generate to pump blood against the resistance in the vessels is called ____________.",
+            "answer": "afterload",
+            "accepted_synonyms": [
+              "after load",
+              "after-load"
+            ],
+            "explanation": "Afterload is the force the ventricles must generate to overcome vascular resistance and eject blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-09",
+          "question": {
+            "stem": "Unlike skeletal muscle, which can be stimulated to produce rapid repeated twitches, cardiac myocytes have a very long refractory period due to the extended plateau phase of their ____________ action potential.",
+            "answer": "myocyte",
+            "accepted_synonyms": [
+              "myocytes",
+              "cardiac myocyte",
+              "cardiac myocytes"
+            ],
+            "explanation": "The cardiac myocyte (contractile cell) action potential has a long plateau phase that creates an extended refractory period, preventing the rapid repeated contractions seen in skeletal muscle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-10",
+          "question": {
+            "stem": "The diagnostic technique of listening to heart sounds through a stethoscope is called ____________.",
+            "answer": "auscultation",
+            "accepted_synonyms": [
+              "ausculate",
+              "auscultate"
+            ],
+            "explanation": "Auscultation is the use of a stethoscope to assess heart sounds such as S1 and S2."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-11",
+          "question": {
+            "stem": "The paired cardiovascular centres that regulate heart rate are located in the ____________ of the brainstem.",
+            "answer": "medulla (oblongata)",
+            "accepted_synonyms": [
+              "medulla",
+              "medulla oblongata"
+            ],
+            "explanation": "The cardiovascular centres sit in the medulla oblongata and regulate heart rate via autonomic output."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-12",
+          "question": {
+            "stem": "The tracing of the heart's compound electrical signal recorded from surface electrodes on the body is called an(a) ____________.",
+            "answer": "electrocardiogram (ECG)",
+            "accepted_synonyms": [
+              "electrocardiogram",
+              "ECG",
+              "EKG"
+            ],
+            "explanation": "Slide 32 introduces the electrocardiogram (ECG/EKG) as the recorded tracing of the heart's electrical activity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-13",
+          "question": {
+            "stem": "On an ECG, the ____________ represents depolarization of the ventricles and is the largest deflection because of the large size of the ventricular muscle.",
+            "answer": "QRS complex",
+            "accepted_synonyms": [
+              "QRS"
+            ],
+            "explanation": "The QRS complex corresponds to ventricular depolarization, which triggers ventricular contraction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-14",
+          "question": {
+            "stem": "After gas exchange in the lungs, oxygenated blood returns to the left atrium and passes into the left ventricle through the ____________ valve.",
+            "answer": "mitral",
+            "accepted_synonyms": [
+              "mitral valve",
+              "bicuspid",
+              "bicuspid valve"
+            ],
+            "explanation": "The mitral (bicuspid) valve guards the opening between the left atrium and left ventricle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-15",
+          "question": {
+            "stem": "The side of the heart that pumps blood into the (long) ____________ circuit delivers oxygenated blood to the rest of the body.",
+            "answer": "systemic",
+            "accepted_synonyms": [
+              "systemic circuit"
+            ],
+            "explanation": "Slide 11 states the left side of the heart pumps to the systemic circuit, serving the whole body."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-16",
+          "question": {
+            "stem": "A resting heart rate below 60 bpm is termed ____________.",
+            "answer": "bradycardia",
+            "accepted_synonyms": [
+              "brady"
+            ],
+            "explanation": "Bradycardia is defined as a resting heart rate under 60 bpm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-17",
+          "question": {
+            "stem": "The SA node, which has the highest inherent rate of depolarization, is known as the ____________ of the heart.",
+            "answer": "pacemaker",
+            "accepted_synonyms": [
+              "pacemaker cell",
+              "pacemaker cells"
+            ],
+            "explanation": "The SA node is the pacemaker, setting the sinus rhythm of the heart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-18",
+          "question": {
+            "stem": "Unlike cardiac contractile cells, pacemaker cells lack a stable resting potential because a continuous slow influx of this ion drifts the membrane toward threshold; repolarization then occurs as ____________ leaves the cell.",
+            "answer": "K+",
+            "accepted_synonyms": [
+              "potassium",
+              "K",
+              "potassium ion",
+              "potassium ions"
+            ],
+            "explanation": "In the pacemaker potential, K+ efflux repolarizes the cell after the Ca2+-driven depolarization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-19",
+          "question": {
+            "stem": "Calcium released during cardiac contraction binds to the regulatory protein ____________, shifting tropomyosin and allowing actin-myosin cross-bridges to form, just as in skeletal muscle.",
+            "answer": "troponin",
+            "accepted_synonyms": [
+              "troponin complex"
+            ],
+            "explanation": "Calcium binds troponin to move tropomyosin and expose actin-binding sites, a mechanism shared with skeletal muscle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-20",
+          "question": {
+            "stem": "The stretch on the ventricles prior to contraction, which is produced by the end diastolic volume, is referred to as ____________.",
+            "answer": "preload",
+            "accepted_synonyms": [],
+            "explanation": "Preload is the ventricular stretch before contraction, determined by end diastolic volume, and influences stroke volume via the Frank-Starling mechanism."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-21",
+          "question": {
+            "stem": "In cardiac contractile cells, the regulatory protein ____________ binds calcium to move tropomyosin and allow cross-bridge formation, just as it does in skeletal muscle.",
+            "answer": "troponin",
+            "accepted_synonyms": [],
+            "explanation": "Calcium combines with troponin in the troponin-tropomyosin complex to initiate contraction, a mechanism shared with skeletal muscle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-22",
+          "question": {
+            "stem": "The clinical technique of listening to the heart sounds with a stethoscope to assess heart health is called ____________.",
+            "answer": "auscultation",
+            "accepted_synonyms": [],
+            "explanation": "Auscultation via stethoscope is used to hear S1 and S2, and to detect murmurs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-23",
+          "question": {
+            "stem": "The period of the cardiac cycle during which a heart chamber relaxes and fills with blood is called ____________.",
+            "answer": "diastole",
+            "accepted_synonyms": [],
+            "explanation": "Diastole is the relaxation phase of a chamber; systole is the contraction phase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-24",
+          "question": {
+            "stem": "The stretch on the ventricles prior to contraction, which depends on end diastolic volume, is called ____________.",
+            "answer": "preload",
+            "accepted_synonyms": [],
+            "explanation": "Preload is the stretch on the ventricles before contraction, determined by EDV; afterload is the resistance pumped against, and contractility is force of contraction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-25",
+          "question": {
+            "stem": "Blood returning from the lungs enters the left ____________, the receiving chamber on the oxygenated side of the heart, via the four pulmonary veins.",
+            "answer": "atrium",
+            "accepted_synonyms": [
+              "atria"
+            ],
+            "explanation": "The left atrium receives oxygenated blood from the pulmonary veins before it passes to the left ventricle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-26",
+          "question": {
+            "stem": "Increased metabolic byproducts such as CO2 and falling O2 levels are detected by chemoreceptors innervated by the vagus and the ____________ nerve, which feed back to the cardiovascular centres.",
+            "answer": "glossopharyngeal",
+            "accepted_synonyms": [],
+            "explanation": "Chemoreceptors in the aortic arch and carotid sinus are innervated by the glossopharyngeal and vagus nerves."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-27",
+          "question": {
+            "stem": "A resting heart rate below 60 bpm is referred to as ____________.",
+            "answer": "bradycardia",
+            "accepted_synonyms": [],
+            "explanation": "Bradycardia is a resting heart rate below 60 bpm; tachycardia is above 100 bpm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-28",
+          "question": {
+            "stem": "Unlike skeletal muscle cells, ____________ cells of the SA node lack a stable resting potential, continuously drifting toward threshold due to slow sodium influx.",
+            "answer": "pacemaker",
+            "accepted_synonyms": [
+              "pacemaker cells"
+            ],
+            "explanation": "Pacemaker (conducting) cells show spontaneous prepotential depolarization because they lack a stable resting potential."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-29",
+          "question": {
+            "stem": "The two-cusp atrioventricular valve between the left atrium and left ventricle, clinically called the mitral valve, is also known as the ____________ valve.",
+            "answer": "bicuspid",
+            "accepted_synonyms": [],
+            "explanation": "The mitral valve is also called the bicuspid valve because it has two cusps."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fitb-30",
+          "question": {
+            "stem": "On an ECG, the ____________ represents depolarization of the ventricles and precedes their contraction.",
+            "answer": "QRS complex",
+            "accepted_synonyms": [
+              "QRS"
+            ],
+            "explanation": "The QRS complex reflects ventricular depolarization; the P wave reflects atrial depolarization and the T wave ventricular repolarization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u5-basic-fr-01",
+          "question": {
+            "prompt": "Define the terms 'systole' and 'diastole' as they apply to a heart chamber, and state which of the two involves the chamber pumping blood out.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that systole is the period when a heart chamber contracts."
+              },
+              {
+                "points": 1,
+                "criterion": "States that diastole is the period when a heart chamber relaxes."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies systole (contraction) as the phase that pumps blood out of the chamber."
+              }
+            ],
+            "model_answer": "Systole is the period of contraction of a heart chamber, while diastole is the period of relaxation. It is during systole, when the chamber contracts, that blood is pumped out of that chamber."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fr-02",
+          "question": {
+            "prompt": "An ECG records the electrical activity of the heart. Identify what the P wave represents and what the QRS complex represents, and state whether each electrical event is followed by contraction or relaxation of the corresponding chamber(s).",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that the P wave represents depolarization of the atria."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the QRS complex represents depolarization of the ventricles."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the P wave (atrial depolarization) is followed by contraction of the atria."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the QRS complex (ventricular depolarization) is followed by contraction of the ventricles."
+              }
+            ],
+            "model_answer": "The P wave represents depolarization of the atria, and depolarization triggers contraction, so the atria contract soon after the P wave. The QRS complex represents depolarization of the ventricles, which is followed by contraction of the ventricles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fr-03",
+          "question": {
+            "prompt": "A cardiac pacemaker cell does not have a stable resting potential. State what is distinctive about the membrane potential of pacemaker cells (why they lack a stable resting potential). Then explain which ion gradually enters the cell to depolarize it toward threshold, and name the ion whose entry causes the more rapid depolarization that produces the action potential.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that pacemaker cells lack a stable resting potential (slowly/spontaneously depolarize)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies a slow influx (entry) of Na+ as the cause of the gradual depolarization toward threshold."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies Ca2+ influx (entry) as the cause of the rapid depolarization producing the action potential."
+              }
+            ],
+            "model_answer": "Pacemaker cells do not have a stable resting potential; instead a slow, continuous influx of Na+ gradually depolarizes the membrane up toward threshold (~ -40 mV). At threshold, voltage-gated Ca2+ channels open and Ca2+ enters the cell, causing the rapid depolarization of the action potential."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fr-04",
+          "question": {
+            "prompt": "The atria and ventricles play different roles in moving blood through the heart. State where the atria receive blood from, describe the role of the atria in filling the ventricles (both passively and by contraction), and state what role the ventricles serve in the heart.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that the atria receive blood (from the veins) / act as receiving chambers."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the atria allow blood to passively flow into the ventricles and then contract to push additional blood into the ventricles."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the ventricles are the primary pumping chambers that propel blood out of the heart."
+              }
+            ],
+            "model_answer": "The atria are the superior receiving chambers; they receive blood returning via the veins. They first allow blood to flow passively down into the ventricles, then contract to actively squeeze the remaining blood into the ventricles. The ventricles are the primary pumping chambers that propel blood out of the heart to the lungs or the rest of the body."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fr-05",
+          "question": {
+            "prompt": "Cardiac myocytes differ from skeletal muscle cells in two important functional ways. Identify one property that cardiac muscle has that skeletal muscle lacks, and explain one consequence of the long action potential (and refractory period) of cardiac myocytes compared to the short twitch of skeletal muscle. In your answer, state that the cardiac action potential/refractory period is long (producing a prolonged twitch compared to skeletal muscle's short twitch), and explain how the long refractory period allows the contraction to follow and prevents premature re-stimulation so the heart can pump effectively.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies autorhythmicity (ability to initiate its own electrical impulse at a fixed rate) as a property cardiac muscle has that skeletal muscle lacks."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the cardiac action potential/refractory period is long, producing a long (prolonged) twitch compared to skeletal muscle's short twitch."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the long refractory period allows the contraction (mechanical event) to follow and prevents premature re-stimulation, so the heart can pump effectively."
+              }
+            ],
+            "model_answer": "Cardiac muscle has autorhythmicity: it can initiate its own electrical impulse at a fixed rate, which skeletal muscle cannot do. Cardiac myocytes also have a long action potential (due to the Ca2+ plateau phase) and a long refractory period, giving a long twitch rather than skeletal muscle's short twitch. This long refractory period ensures the contraction has time to occur before another impulse can fire, preventing premature contractions so the heart pumps blood effectively."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fr-06",
+          "question": {
+            "prompt": "Trace the path of blood from the right atrium through to the lungs. Name the chambers and valves it passes through in the correct order, and state whether this blood is oxygenated or deoxygenated.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States blood passes from the right atrium through the tricuspid (right AV) valve into the right ventricle."
+              },
+              {
+                "points": 1,
+                "criterion": "States blood leaves the right ventricle through the pulmonary semilunar valve into the pulmonary trunk/arteries toward the lungs."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies this blood as deoxygenated."
+              },
+              {
+                "points": 1,
+                "criterion": "Correct ordering of structures (right atrium → tricuspid valve → right ventricle → pulmonary valve → pulmonary trunk/lungs)."
+              }
+            ],
+            "model_answer": "Deoxygenated blood in the right atrium passes through the tricuspid (right AV) valve into the right ventricle. The right ventricle then pumps it through the pulmonary semilunar valve into the pulmonary trunk and pulmonary arteries to the lungs. This blood is deoxygenated until it reaches the lungs for gas exchange."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fr-07",
+          "question": {
+            "prompt": "Cardiac muscle contains two major types of cells. Identify the two types of cardiac muscle cells and briefly state the main function of each.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies myocardial contractile cells (cardiac myocytes) as one type."
+              },
+              {
+                "points": 1,
+                "criterion": "States that contractile cells are responsible for contraction that pumps blood (they make up ~99% of cells)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies myocardial conducting cells (pacemaker cells) as the other type."
+              },
+              {
+                "points": 1,
+                "criterion": "States that conducting cells initiate and propagate the electrical impulse (form the conduction system)."
+              }
+            ],
+            "model_answer": "The two types are myocardial contractile cells (cardiac myocytes) and myocardial conducting cells (pacemaker cells). Contractile cells make up about 99% of the cardiac muscle and are responsible for the contractions that pump blood through the body. Conducting cells form the conduction system and initiate and propagate the electrical impulse that triggers the contractions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fr-08",
+          "question": {
+            "prompt": "Define a normal resting heart rate range for an adult, and define both bradycardia and tachycardia in terms of resting heart rate.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that a normal resting adult heart rate is roughly 60–100 bpm."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines bradycardia as a resting heart rate below 60 bpm."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines tachycardia as a resting heart rate above 100 bpm."
+              }
+            ],
+            "model_answer": "A normal resting adult heart rate is approximately 60–100 bpm. Bradycardia is a resting heart rate below 60 bpm, and tachycardia is a resting heart rate above 100 bpm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fr-09",
+          "question": {
+            "prompt": "The cardiac cycle can be divided into phases involving the atria and the ventricles. For the phase called atrial systole and the phase called ventricular systole, state which chambers are contracting, and state what happens to the blood in each phase.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that during atrial systole the atria contract."
+              },
+              {
+                "points": 1,
+                "criterion": "States that atrial systole pushes/pumps additional blood into the ventricles (completing ventricular filling)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that during ventricular systole the ventricles contract."
+              },
+              {
+                "points": 1,
+                "criterion": "States that ventricular systole ejects blood out through the semilunar valves into the arteries (pulmonary trunk/aorta)."
+              }
+            ],
+            "model_answer": "During atrial systole the atria contract, raising atrial pressure and pumping the remaining blood into the ventricles to complete their filling. During ventricular systole the ventricles contract; this closes the AV valves and, once pressure is high enough, opens the semilunar valves to eject blood into the pulmonary trunk and aorta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-basic-fr-10",
+          "question": {
+            "prompt": "Heart rate is regulated by centres in the brain. Name the region of the brain that contains the cardiovascular centres, and explain which division of the autonomic nervous system increases heart rate and which decreases it, naming the nerve used by the heart-slowing division.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies the medulla oblongata as the brain region containing the cardiovascular centres."
+              },
+              {
+                "points": 1,
+                "criterion": "States that sympathetic stimulation increases heart rate."
+              },
+              {
+                "points": 1,
+                "criterion": "States that parasympathetic stimulation decreases heart rate."
+              },
+              {
+                "points": 1,
+                "criterion": "Names the vagus nerve (cranial nerve X) as the nerve carrying the parasympathetic/heart-slowing signal."
+              }
+            ],
+            "model_answer": "The cardiovascular centres are located in the medulla oblongata. The sympathetic division (via cardioacceleratory nerves) increases heart rate, while the parasympathetic division decreases heart rate. The parasympathetic signal reaches the heart via the vagus nerve (cranial nerve X)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    },
+    "advanced": {
+      "mc": [
+        {
+          "id": "u5-advanced-mc-01",
+          "question": {
+            "stem": "A patient's ECG shows a normal P wave, but the QRS complex that should follow is missing. Based on the coupling between electrical signalling and mechanical events, what would you expect?",
+            "options": [
+              "The atria repolarized but failed to contract",
+              "The semilunar valves opened on time but the AV valves did not close",
+              "The ventricles repolarized without having contracted",
+              "The ventricles depolarized and contracted normally despite the missing complex",
+              "The atria depolarized and contracted, but the ventricles failed to depolarize and therefore did not contract"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The P wave represents atrial depolarization (followed by atrial contraction), while the QRS represents ventricular depolarization (followed by ventricular contraction); a missing QRS means the ventricles did not depolarize and so did not contract.\n\n**Why the other options are wrong:**\n- **(A)** Atrial repolarization is normally masked within the QRS and is not represented by the P wave.\n- **(B)** Valve movements follow pressure changes driven by contraction; without ventricular depolarization these would not occur normally.\n- **(C)** Ventricular repolarization is the T wave, which would also be absent without ventricular depolarization.\n- **(D)** A missing QRS means the ventricles did not depolarize, so they could not contract."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-02",
+          "question": {
+            "stem": "During the baroreceptor reflex, a rise in arterial blood pressure is detected and heart rate falls. Which combination correctly links the brain region, the efferent nerve, and the effect?",
+            "options": [
+              "Cardioinhibitory centre of the cerebellum → glossopharyngeal nerve → decreased heart rate",
+              "Cardioinhibitory centre of the medulla oblongata → sympathetic cardiac nerves → decreased heart rate",
+              "Cardioacceleratory centre of the medulla oblongata → sympathetic cardiac nerves → decreased heart rate",
+              "Cardioacceleratory centre of the medulla oblongata → vagus nerve → increased heart rate",
+              "Cardioinhibitory centre of the medulla oblongata → vagus nerve → decreased heart rate"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Increased blood pressure increases baroreceptor firing, which activates the medullary cardioinhibitory centre; it sends parasympathetic signals via the vagus nerve to slow the heart.\n\n**Why the other options are wrong:**\n- **(A)** The cardiovascular centres are in the medulla oblongata, not the cerebellum, and the vagus (not glossopharyngeal) is the motor nerve here.\n- **(B)** The cardioinhibitory centre acts via the vagus (parasympathetic), not sympathetic nerves.\n- **(C)** Sympathetic cardiac nerves increase, not decrease, heart rate.\n- **(D)** The cardioacceleratory centre speeds the heart and does not use the vagus nerve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-03",
+          "question": {
+            "stem": "A student is comparing two terms. 'Myocardial ischemia' and 'myocardial infarction' differ in that:",
+            "options": [
+              "Ischemia occurs during contraction, whereas infarction occurs during relaxation",
+              "Ischemia reflects insufficient blood flow (partial blockage), whereas infarction reflects tissue death from complete blockage",
+              "Both terms mean the same thing and are used interchangeably",
+              "Ischemia is tissue death, whereas infarction is only insufficient oxygen without damage",
+              "Ischemia affects the atria only, whereas infarction affects the ventricles only"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Partial blockage of a coronary artery produces ischemia (oxygen insufficiency), while complete blockage produces infarction (oxygen starvation and tissue death).\n\n**Why the other options are wrong:**\n- **(A)** Neither term is defined by the phase of the cardiac cycle.\n- **(C)** The terms describe different severities and are not interchangeable.\n- **(D)** This reverses the definitions of the two terms.\n- **(E)** Neither term is restricted to a specific chamber."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-04",
+          "question": {
+            "stem": "A key difference between a pacemaker (conducting) cell action potential and a contractile myocyte action potential is that:",
+            "options": [
+              "Only the pacemaker cell uses Ca2+, while the myocyte uses only Na+ and K+",
+              "The myocyte lacks a plateau phase, whereas the pacemaker cell has a prolonged plateau",
+              "The pacemaker cell lacks a stable resting potential and slowly depolarizes to threshold via Na+ influx, whereas the myocyte has a stable resting potential until triggered",
+              "The pacemaker cell has a longer plateau phase than the myocyte, producing a longer twitch",
+              "The myocyte depolarizes spontaneously, setting the heart's rhythm"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Pacemaker cells have no stable resting potential and drift toward threshold via slow Na+ influx, while contractile myocytes sit at a stable resting potential until an impulse arrives.\n\n**Why the other options are wrong:**\n- **(A)** Both cell types use Ca2+; it is critical in each.\n- **(B)** It is the myocyte, not the pacemaker cell, that has the prolonged plateau phase.\n- **(D)** The plateau phase belongs to the contractile myocyte, not the pacemaker cell.\n- **(E)** The myocyte does not depolarize spontaneously; pacemaker cells set the rhythm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-05",
+          "question": {
+            "stem": "A runner's heart rate increases sharply, shortening ventricular filling time. According to the relationship between preload, contractility, and afterload, what directly happens to preload, and how can stroke volume be maintained?",
+            "options": [
+              "Preload (EDV) decreases because of shortened filling; increased contractility from sympathetic stimulation can help maintain stroke volume",
+              "Preload decreases, and this automatically increases afterload to compensate",
+              "Preload increases because of shortened filling; contractility must decrease to compensate",
+              "Preload is unaffected by heart rate; only afterload changes with exercise",
+              "Preload increases, which guarantees a larger stroke volume regardless of contractility"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** A faster heart rate shortens filling time, lowering EDV (preload); increased sympathetic contractility can partly offset this to maintain stroke volume.\n\n**Why the other options are wrong:**\n- **(B)** Reduced preload does not automatically raise afterload; afterload reflects vascular resistance.\n- **(C)** Shortened filling lowers preload, not raises it, and decreasing contractility would worsen stroke volume.\n- **(D)** Preload is directly affected by heart rate via filling time.\n- **(E)** Here preload falls, not rises, with faster rate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-06",
+          "question": {
+            "stem": "A resting adult patient has a measured heart rate of 48 bpm. Which classification applies, and what best explains why this can be normal in some people?",
+            "options": [
+              "Bradycardia; well-trained athletes often have larger, more efficient hearts that pump more per stroke, requiring fewer beats",
+              "Bradycardia; this rate is always pathological and requires a pacemaker",
+              "Normal resting rate; 48 bpm falls within the typical adult range of 60–100 bpm",
+              "Tachycardia; athletes need higher rates to perfuse large muscles",
+              "Tachycardia; this occurs only during pregnancy or extreme stress"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** A resting rate below 60 bpm is bradycardia; in trained athletes, cardiac hypertrophy increases stroke volume so fewer beats are needed, making low rates benign.\n\n**Why the other options are wrong:**\n- **(B)** Bradycardia can be benign, especially in athletes, and is not always pathological.\n- **(C)** The normal resting range is 60–100 bpm, so 48 is below it.\n- **(D)** 48 bpm is below 60, which is bradycardia, not tachycardia.\n- **(E)** Tachycardia is above 100 bpm; 48 bpm is well below that."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-07",
+          "question": {
+            "stem": "During cardiac surgery a surgeon notes the serous pericardium. Which statement correctly describes its two layers and their relationship to the heart wall?",
+            "options": [
+              "Both layers lie deep to the endocardium within the myocardium",
+              "The parietal layer is the same as the endocardium, and the visceral layer secretes blood into the chambers",
+              "The visceral layer fuses to the sternum, and the parietal layer is the innermost lining of the heart chambers",
+              "The parietal layer is fused to the fibrous pericardium, and the visceral layer (epicardium) is part of the heart wall, with serous fluid between them",
+              "Both the parietal and visceral layers are part of the heart wall, with fibrous pericardium between them"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The outer parietal pericardium fuses to the fibrous pericardium, the inner visceral pericardium (epicardium) is part of the heart wall, and serous fluid fills the pericardial cavity between them.\n\n**Why the other options are wrong:**\n- **(A)** The pericardial layers are superficial to, not deep within, the myocardium.\n- **(B)** The endocardium, not the parietal pericardium, lines the chambers.\n- **(C)** The visceral layer fuses to the heart, not the sternum, and the parietal layer is not the chamber lining.\n- **(E)** Only the visceral layer is part of the heart wall; fibrous tissue is not between the serous layers."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-08",
+          "question": {
+            "stem": "At the very end of ventricular systole the ventricles begin to relax. Which pairing of chamber states is correct at the start of ventricular diastole, before the AV valves reopen?",
+            "options": [
+              "Atria in systole and ventricles in systole, with AV valves open",
+              "Atria in systole and ventricles in diastole, with all four valves closed",
+              "Atria in systole and ventricles in diastole, with semilunar valves open",
+              "Atria in diastole and ventricles in systole, with AV valves open",
+              "Atria in diastole and ventricles in diastole, with semilunar valves closing as blood tries to flow back"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** As the ventricles relax (diastole) the atria are also relaxed (diastole), and backflow from the arteries closes the semilunar valves, producing the second heart sound.\n\n**Why the other options are wrong:**\n- **(A)** Ventricular diastole means the ventricles are relaxing, not contracting.\n- **(B)** At this point the atria are relaxed, not contracting.\n- **(C)** Atrial systole precedes ventricular systole, not the start of ventricular diastole, and the semilunar valves are closing here.\n- **(D)** The ventricles are relaxing in diastole, not contracting."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-09",
+          "question": {
+            "stem": "Oxygenated blood returning from the lungs enters the left atrium. Trace its correct path out of the heart into the systemic circuit, naming the valves in order.",
+            "options": [
+              "Left atrium → mitral valve → right ventricle → pulmonary semilunar valve → pulmonary trunk",
+              "Left atrium → mitral (bicuspid) valve → left ventricle → aortic semilunar valve → aorta",
+              "Left atrium → aortic semilunar valve → left ventricle → mitral valve → aorta",
+              "Left atrium → tricuspid valve → left ventricle → pulmonary semilunar valve → aorta",
+              "Left atrium → pulmonary semilunar valve → left ventricle → aortic semilunar valve → aorta"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Blood flows from the left atrium through the mitral valve into the left ventricle, then out through the aortic semilunar valve into the aorta.\n\n**Why the other options are wrong:**\n- **(A)** Blood from the left atrium enters the left ventricle, not the right ventricle.\n- **(C)** The aortic semilunar valve lies at the exit of the left ventricle, not between atrium and ventricle.\n- **(D)** The tricuspid valve and pulmonary valve belong to the right side of the heart.\n- **(E)** The pulmonary semilunar valve is not between the left atrium and ventricle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-10",
+          "question": {
+            "stem": "A clinician hears the 'lub' (S1) heart sound during auscultation. Considering blood flow and valve action, this sound is produced when:",
+            "options": [
+              "The semilunar valves open as blood is ejected into the arteries",
+              "The atria contract to push the final volume of blood into the ventricles",
+              "The atrioventricular valves close as the ventricles contract, preventing backflow into the atria",
+              "The atrioventricular valves open as blood flows into the ventricles",
+              "The semilunar valves close as the ventricles relax, preventing backflow from the arteries"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** S1 ('lub') is caused by closure of the AV (tricuspid and mitral) valves at the onset of ventricular contraction, preventing backflow into the atria.\n\n**Why the other options are wrong:**\n- **(A)** Semilunar valve opening is silent; their closure makes S2.\n- **(B)** Atrial contraction does not produce an audible normal heart sound.\n- **(D)** Valve opening does not produce the heart sounds; closure does.\n- **(E)** Semilunar valve closure produces S2 ('dub'), not S1."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-11",
+          "question": {
+            "stem": "A key functional difference between cardiac myocytes and skeletal muscle fibres is that the cardiac action potential has a prolonged plateau phase. What is the main physiological benefit of this plateau for the heart?",
+            "options": [
+              "It allows cardiac myocytes to generate their own action potentials without input from pacemaker cells",
+              "It allows cardiac muscle to be recruited in graded motor units like skeletal muscle",
+              "It produces a long refractory period that prevents tetanic contraction, ensuring the heart relaxes and refills between beats",
+              "It eliminates the need for calcium in cardiac contraction",
+              "It speeds repolarization so the heart can contract at very high rates continuously"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The Ca2+-driven plateau extends the refractory period to roughly 250 ms, so a cardiac myocyte cannot be re-stimulated until contraction is nearly over, preventing tetanus and allowing refilling.\n\n**Why the other options are wrong:**\n- **(A)** Contractile myocytes do not normally self-initiate action potentials; pacemaker cells trigger them.\n- **(B)** Cardiac muscle is not recruited as graded motor units; it functions as a coordinated syncytium.\n- **(D)** Calcium is still essential for cardiac contraction, including binding troponin.\n- **(E)** The plateau lengthens, rather than shortens, the action potential and refractory period."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-12",
+          "question": {
+            "stem": "During which phase of the cardiac cycle are BOTH the atria and the ventricles simultaneously in diastole?",
+            "options": [
+              "Ventricular systole, immediately after the AV valves close",
+              "Early ventricular filling, when blood passively flows from the veins through the atria into the ventricles",
+              "The moment the semilunar valves open",
+              "Atrial systole, when the atria push the last of the blood into the ventricles",
+              "The moment the aortic valve closes producing S2"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** At the start of the cycle both atria and ventricles are relaxed (diastole), the AV valves are open, and blood passively flows from the veins through the atria into the ventricles.\n\n**Why the other options are wrong:**\n- **(A)** Ventricular systole means the ventricles are contracting.\n- **(C)** Semilunar valves open during ventricular systole, when ventricles are contracting.\n- **(D)** Atrial systole means the atria are contracting, not in diastole.\n- **(E)** Aortic valve closure marks the onset of ventricular diastole, but the atria are already filling, not the defining shared-diastole phase being asked."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-13",
+          "question": {
+            "stem": "Blood returning from the lungs enters the left atrium and must then pass through a valve before reaching the left ventricle. Which valve is this, and what is the oxygenation status of the blood passing through it?",
+            "options": [
+              "Mitral (bicuspid) valve; oxygenated blood",
+              "Pulmonary semilunar valve; oxygenated blood",
+              "Mitral (bicuspid) valve; deoxygenated blood",
+              "Aortic semilunar valve; oxygenated blood",
+              "Tricuspid valve; deoxygenated blood"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Blood returning via the pulmonary veins is oxygenated and passes from the left atrium to the left ventricle through the mitral (bicuspid) valve.\n\n**Why the other options are wrong:**\n- **(B)** The pulmonary valve leads out of the right ventricle carrying deoxygenated blood.\n- **(C)** The valve is correct but blood returning from the lungs is oxygenated, not deoxygenated.\n- **(D)** The aortic valve is at the exit of the left ventricle, not between atrium and ventricle.\n- **(E)** The tricuspid valve is on the right side and carries deoxygenated blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-14",
+          "question": {
+            "stem": "In a pacemaker cell of the SA node, what triggers the rapid upstroke (depolarization to approximately +15 mV) of the action potential once threshold is reached?",
+            "options": [
+              "A plateau caused by simultaneous Ca2+ influx and K+ influx",
+              "The opening of voltage-gated Ca2+ channels, allowing Ca2+ to enter the cell",
+              "The efflux of K+ out of the cell",
+              "A sudden influx of Na+ through fast voltage-gated sodium channels",
+              "The closure of all calcium channels and opening of leak sodium channels"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** In pacemaker cells, slow Na+ influx brings the membrane to threshold (~−40 mV), at which point voltage-gated Ca2+ channels open and Ca2+ influx drives the rapid depolarization.\n\n**Why the other options are wrong:**\n- **(A)** The pacemaker action potential lacks a sustained plateau, and K+ moves out, not in.\n- **(C)** K+ efflux causes repolarization, not depolarization.\n- **(D)** Pacemaker cells rely on Ca2+ (not fast Na+ channels) for the upstroke; fast Na+ channels characterize contractile cells.\n- **(E)** Closing Ca2+ channels and Na+ leak describes the late/pre-potential phase, not the upstroke."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-15",
+          "question": {
+            "stem": "A student reads that the AV valves are supported by 'heart strings' attached to small muscles projecting from the ventricular wall. Which pair of terms correctly names these two structures?",
+            "options": [
+              "Purkinje fibres and papillary muscles",
+              "Chordae tendineae and papillary muscles",
+              "Chordae tendineae and auricles",
+              "Chordae tendineae and coronary sinus",
+              "Interventricular septum and papillary muscles"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The chordae tendineae ('heart strings') connect the AV valve flaps to papillary muscles, which contract to prevent valve prolapse during ventricular systole.\n\n**Why the other options are wrong:**\n- **(A)** Purkinje fibres are conducting cells, not the cords attaching valve flaps.\n- **(C)** Auricles are ear-like atrial appendages, not valve supports.\n- **(D)** The coronary sinus is a vein draining myocardial blood, unrelated to valve support.\n- **(E)** The interventricular septum is the wall between the ventricles, not a valve cord."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-16",
+          "question": {
+            "stem": "On an ECG, the QRS complex represents ventricular depolarization. Based on the coupling of electrical to mechanical events, what should begin to occur mechanically at this point in the cycle?",
+            "options": [
+              "The ventricles begin to contract, raising ventricular pressure",
+              "The ventricles begin to relax as blood fills them",
+              "The atria begin to repolarize and relax, which is why the QRS is small",
+              "The SA node fires its next impulse",
+              "The semilunar valves close, producing S2"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Ventricular depolarization (QRS) triggers ventricular contraction, which raises ventricular pressure and ultimately ejects blood through the semilunar valves.\n\n**Why the other options are wrong:**\n- **(B)** Ventricular relaxation corresponds to the T wave/repolarization, not the QRS.\n- **(C)** Atrial repolarization is masked by the QRS but is not the mechanical event the QRS triggers.\n- **(D)** SA node firing produces the P wave, not the QRS.\n- **(E)** Semilunar valve closure (S2) occurs during ventricular diastole, associated with the T wave."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-17",
+          "question": {
+            "stem": "A resting adult patient has a measured heart rate of 52 bpm. How would this be classified, and what is a likely consequence if stroke volume is unchanged?",
+            "options": [
+              "Tachycardia; cardiac output falls because filling time decreases",
+              "Bradycardia; cardiac output falls because fewer beats occur per minute",
+              "Tachycardia; cardiac output rises above normal",
+              "Normal sinus rhythm; no change in cardiac output",
+              "Bradycardia; cardiac output rises because each beat ejects more blood"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** A resting rate below 60 bpm is bradycardia, and since CO = HR × SV, a lower heart rate with unchanged stroke volume lowers cardiac output.\n\n**Why the other options are wrong:**\n- **(A)** 52 bpm is slow, not fast, so it is not tachycardia.\n- **(C)** 52 bpm is below normal, so it is bradycardia, not tachycardia, and CO falls.\n- **(D)** 52 bpm is below the 60 bpm threshold, so it is not normal sinus rhythm.\n- **(E)** With stroke volume unchanged, fewer beats cannot raise cardiac output."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-18",
+          "question": {
+            "stem": "According to the Frank-Starling mechanism, increased venous return affects stroke volume by altering which variable first, leading to what change?",
+            "options": [
+              "It increases afterload, which increases contractility and stroke volume",
+              "It decreases preload, which decreases contractility and stroke volume",
+              "It decreases afterload, which decreases stroke volume",
+              "It increases afterload, which decreases stroke volume",
+              "It increases preload (ventricular stretch), which increases contractility and stroke volume"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Greater venous return raises end-diastolic volume (preload), stretching the ventricular muscle so that more cross-bridges form, increasing the force of contraction (contractility) and thus stroke volume.\n\n**Why the other options are wrong:**\n- **(A)** Venous return acts through preload stretch, not by changing afterload.\n- **(B)** Increased venous return raises preload, it does not decrease it.\n- **(C)** Afterload is resistance in vessels and is not what venous return primarily changes.\n- **(D)** Venous return affects preload, not afterload, and raises stroke volume."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-19",
+          "question": {
+            "stem": "The AV bundle divides into bundle branches that descend to the apex and connect to Purkinje fibres. Why does this pathway cause ventricular contraction to begin at the apex and move toward the base?",
+            "options": [
+              "Because the SA node is located at the apex and fires there first",
+              "Because blood pools at the base and physically forces the apex to contract first",
+              "Because the Purkinje fibres deliver the impulse to the apex first, so depolarization and contraction spread from apex toward the base, like squeezing a toothpaste tube from the bottom",
+              "Because the base has the thickest myocardium and must contract before the apex",
+              "Because the semilunar valves open at the apex, pulling contraction upward"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The bundle branches carry the impulse to the apex, where Purkinje fibres spread it so depolarization (and contraction) begins at the apex and travels toward the base, efficiently ejecting blood upward into the great vessels.\n\n**Why the other options are wrong:**\n- **(A)** The SA node is in the right atrial wall, not the apex.\n- **(B)** Blood pooling does not mechanically direct the contraction sequence.\n- **(D)** Contraction order is set by the conduction pathway, not by myocardial thickness at the base.\n- **(E)** The semilunar valves are at the base of the great vessels, not the apex, and do not pull contraction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-20",
+          "question": {
+            "stem": "The serous pericardium consists of two layers with a fluid-filled space between them. Which statement correctly describes this arrangement?",
+            "options": [
+              "The pericardial cavity lies between the fibrous pericardium and the parietal pericardium",
+              "The epicardium and endocardium are the two serous layers separated by serous fluid",
+              "The parietal pericardium is fused to the heart wall, and the visceral pericardium lines the fibrous sac",
+              "The visceral pericardium (epicardium) is part of the heart wall, the parietal pericardium is fused to the fibrous pericardium, and serous fluid fills the pericardial cavity between them",
+              "The fibrous pericardium is the innermost serous layer directly covering the myocardium"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The visceral pericardium (epicardium) is fused to the heart as part of its wall, the parietal pericardium is fused to the fibrous pericardium, and lubricating serous fluid fills the pericardial cavity between the two serous layers.\n\n**Why the other options are wrong:**\n- **(A)** The pericardial cavity lies between the visceral and parietal serous layers, not between fibrous and parietal layers.\n- **(B)** The endocardium is the inner heart lining, not a pericardial serous layer.\n- **(C)** It reverses the two layers; the visceral layer is on the heart and the parietal layer lines the fibrous sac.\n- **(E)** The fibrous pericardium is the tough outer layer, not an inner serous layer touching the myocardium."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-21",
+          "question": {
+            "stem": "A patient's mitral valve fails to open properly. Which of the following describes the blood that would be prevented from moving normally, and where it is trying to go?",
+            "options": [
+              "Oxygenated blood moving from the pulmonary veins into the left atrium",
+              "Oxygenated blood moving from the left ventricle into the aorta",
+              "Deoxygenated blood moving from the right ventricle into the pulmonary trunk",
+              "Oxygenated blood moving from the left atrium into the left ventricle",
+              "Deoxygenated blood moving from the right atrium into the right ventricle"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The mitral (bicuspid) valve lies between the left atrium and left ventricle, and blood on the left side returning from the lungs is oxygenated.\n\n**Why the other options are wrong:**\n- **(A)** No valve guards the junction of the pulmonary veins and left atrium.\n- **(B)** This describes the aortic semilunar valve, not the mitral valve.\n- **(C)** This describes the pulmonary semilunar valve carrying deoxygenated blood.\n- **(E)** This describes the tricuspid valve on the right side."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-22",
+          "question": {
+            "stem": "A patient takes a medication that constricts peripheral arterioles, raising vascular resistance. What is the most direct effect on the ventricles, and which stroke-volume factor is altered?",
+            "options": [
+              "Preload decreases, so end diastolic volume falls",
+              "Afterload decreases, so the semilunar valves open more easily",
+              "Contractility decreases, so each contraction is weaker regardless of resistance",
+              "Afterload increases, so the ventricles must generate more pressure to open the semilunar valves",
+              "Preload increases, so the ventricles stretch more before contracting"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Afterload is the force the ventricles must generate to pump against vascular resistance, so increased resistance raises afterload and the pressure needed to open the semilunar valves.\n\n**Why the other options are wrong:**\n- **(A)** Peripheral constriction does not directly reduce ventricular filling.\n- **(B)** Increased resistance raises, not lowers, afterload.\n- **(C)** Contractility is the intrinsic force of contraction and is not directly set by peripheral resistance.\n- **(E)** Preload depends on ventricular filling (EDV), not directly on arteriolar resistance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-23",
+          "question": {
+            "stem": "A resting adult has a heart rate measured at 48 bpm. How should this be classified, and what underlying influence commonly produces it?",
+            "options": [
+              "Bradycardia, defined as a resting rate below 60 bpm",
+              "Tachycardia, caused by excessive sympathetic stimulation",
+              "Normal resting rate, since 48 bpm falls within the typical adult range",
+              "Normal for a newborn, whose resting rate is near 48 bpm",
+              "Tachycardia, defined as a resting rate above 100 bpm"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Bradycardia is defined as a resting heart rate below 60 bpm, so 48 bpm qualifies.\n\n**Why the other options are wrong:**\n- **(B)** Tachycardia is above 100 bpm, not below 60 bpm.\n- **(C)** 48 bpm is below the typical resting adult range (~60–100 bpm).\n- **(D)** Newborn resting rates are near 120 bpm, not 48 bpm.\n- **(E)** The definition is correct but 48 bpm is well below 100, not above it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-24",
+          "question": {
+            "stem": "During the baroreceptor reflex, which combination of sensor location and sensory nerve correctly carries a blood-pressure signal to the cardiovascular centre?",
+            "options": [
+              "Proprioceptors in skeletal muscle signalling via the vagus nerve about blood pressure",
+              "Baroreceptors in the right atrium signalling via the sympathetic cardioacceleratory nerves about pressure",
+              "Baroreceptors in the aortic arch signalling via the glossopharyngeal nerve about oxygen levels",
+              "Baroreceptors in the carotid sinus signalling via the glossopharyngeal nerve about blood pressure",
+              "Chemoreceptors in the carotid sinus signalling via the vagus nerve about blood pH"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Baroreceptors in the carotid sinus detect blood pressure (stretch) and relay this to the cardiovascular centre via the glossopharyngeal nerve.\n\n**Why the other options are wrong:**\n- **(A)** Proprioceptors detect movement/activity, not blood pressure.\n- **(B)** Sensory input travels on sensory nerves (vagus), not on the motor cardioacceleratory nerves.\n- **(C)** Aortic arch baroreceptors signal via the vagus and detect pressure, not oxygen.\n- **(E)** Chemoreceptors detect pH/gases, not the pressure signal of the baroreceptor reflex."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-25",
+          "question": {
+            "stem": "A student compares a cardiac myocyte action potential to a skeletal muscle action potential. Which difference most directly explains why cardiac muscle cannot be driven into sustained tetanic contraction?",
+            "options": [
+              "Cardiac myocytes have no sarcoplasmic reticulum, so calcium cannot be recycled",
+              "Cardiac myocytes lack troponin, so cross-bridges cannot form",
+              "Cardiac myocytes have a plateau phase producing a long refractory period that outlasts most of the twitch",
+              "Cardiac myocytes generate their own action potentials and never need stimulation",
+              "Cardiac myocytes depolarize only with potassium influx, slowing the signal"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The Ca²⁺-driven plateau phase gives cardiac myocytes a long refractory period that lasts nearly as long as the contraction, preventing re-stimulation and tetanus.\n\n**Why the other options are wrong:**\n- **(A)** Cardiac myocytes do have a sarcoplasmic reticulum that supplies most of the Ca²⁺.\n- **(B)** Cardiac muscle uses troponin and tropomyosin just like skeletal muscle.\n- **(D)** Contractile myocytes do not self-generate potentials; they wait for the pacemaker signal.\n- **(E)** Depolarization is driven by Na⁺ (and Ca²⁺) influx, not K⁺."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-26",
+          "question": {
+            "stem": "According to the Frank-Starling mechanism, if venous return to the ventricles increases, what happens and why?",
+            "options": [
+              "Stroke volume is unchanged because contractility is fixed independent of filling",
+              "Afterload rises because the ventricle must push against the extra returning blood",
+              "Stroke volume decreases because the overfilled ventricle contracts less efficiently at any stretch",
+              "Heart rate increases directly because stretched sarcomeres depolarize the SA node faster",
+              "Stroke volume increases because greater stretch allows more myosin heads to bind actin, producing a stronger contraction"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Increased filling stretches the ventricular sarcomeres toward optimal length, allowing more cross-bridges to form and increasing the force of contraction and stroke volume.\n\n**Why the other options are wrong:**\n- **(A)** Increased preload directly increases contractility via the Frank-Starling relationship.\n- **(B)** Afterload is set by vascular resistance, not by the volume of returning blood.\n- **(C)** Within physiological limits, greater stretch produces stronger, not weaker, contraction.\n- **(D)** The Frank-Starling mechanism changes contraction force, not SA node pacing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-27",
+          "question": {
+            "stem": "In a cardiac pacemaker cell, which ion movement is responsible for the slow spontaneous rise from the most negative potential toward threshold, and how does parasympathetic input affect it?",
+            "options": [
+              "Slow Na⁺ influx brings the cell to threshold, and ACh lengthens the interval between action potentials to slow heart rate",
+              "Slow Cl⁻ influx brings the cell to threshold, and NE shortens this to raise heart rate",
+              "Slow K⁺ efflux brings the cell to threshold, and ACh speeds this to raise heart rate",
+              "Rapid Ca²⁺ influx brings the cell to threshold, and ACh increases Ca²⁺ entry to slow it",
+              "Slow Na⁺ efflux brings the cell to threshold, and ACh blocks it to raise heart rate"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** A continuous slow Na⁺ influx depolarizes the pacemaker cell toward threshold, and parasympathetic ACh lengthens the time between action potentials, slowing heart rate.\n\n**Why the other options are wrong:**\n- **(B)** Cl⁻ is not the pre-potential ion in pacemaker cells.\n- **(C)** K⁺ efflux repolarizes the cell; it does not drive the pre-potential, and ACh slows rather than speeds the rate.\n- **(D)** Ca²⁺ influx produces the upswing after threshold, not the slow pre-potential.\n- **(E)** It is Na⁺ influx, not efflux, and ACh slows the rate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-28",
+          "question": {
+            "stem": "During which phase of the cardiac cycle are the atria in diastole while the ventricles are in systole, and what is happening to the valves?",
+            "options": [
+              "Ventricular diastole, with both AV and semilunar valves open",
+              "Atrial diastole and ventricular diastole, with AV valves open and semilunar valves closed",
+              "Atrial systole, with both AV and semilunar valves closed",
+              "Ventricular systole, with the AV valves closed and semilunar valves open",
+              "Atrial systole, with the AV valves open and semilunar valves closed"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** During ventricular systole the atria are relaxed (diastole) while the ventricles contract, closing the AV valves and pushing open the semilunar valves to eject blood.\n\n**Why the other options are wrong:**\n- **(A)** Semilunar valves close during ventricular diastole as blood tries to flow back.\n- **(B)** This phase has both chambers relaxed, not ventricles contracting.\n- **(C)** Atrial systole means the atria contract, and no phase has all four valves closed in this list.\n- **(E)** Atrial systole is atrial contraction, not relaxation, and the semilunar valves stay closed."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-29",
+          "question": {
+            "stem": "On an ECG, the QRS complex represents ventricular depolarization. Which mechanical event is coupled to it, and why is atrial repolarization not separately visible?",
+            "options": [
+              "Ventricular relaxation begins at the QRS peak, and atrial repolarization appears as the T wave",
+              "Atrial contraction begins at the QRS peak, and atrial repolarization is shown as the P wave",
+              "Ventricular contraction begins at the T wave, and atrial repolarization is masked by the P wave",
+              "Ventricular repolarization begins at the QRS, and atrial repolarization produces the Q wave",
+              "Ventricular contraction begins as the QRS peaks, and atrial repolarization is masked because it occurs during the QRS complex"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The ventricles begin contracting as the QRS reaches the R peak, and atrial repolarization coincides with (and is hidden by) the large QRS complex.\n\n**Why the other options are wrong:**\n- **(A)** Ventricular relaxation (T wave) follows the QRS; the QRS marks the onset of contraction.\n- **(B)** Atrial contraction follows the P wave, and the P wave is atrial depolarization not repolarization.\n- **(C)** Ventricular contraction begins at the QRS, not the T wave.\n- **(D)** The QRS is ventricular depolarization, not repolarization, and atrial repolarization does not form the Q wave."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-mc-30",
+          "question": {
+            "stem": "Cardiac muscle cells are divided into contractile and conducting types. Which statement correctly contrasts the two populations?",
+            "options": [
+              "Both cell types lack autorhythmicity and must be triggered by the nervous system",
+              "Only contractile cells can conduct impulses between cells; conducting cells cannot",
+              "Contractile cells make up about 99% of heart cells, while the ~1% conducting cells initiate and propagate the impulse",
+              "Purkinje fibres are the smallest conducting cells and never conduct impulses",
+              "Conducting (pacemaker) cells make up 99% of heart cells and are the primary force-generating cells"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** About 99% of cardiac cells are contractile cells responsible for pumping, while the ~1% conducting cells initiate and propagate the action potential.\n\n**Why the other options are wrong:**\n- **(A)** Pacemaker (conducting) cells show autorhythmicity and self-initiate impulses.\n- **(B)** Both contractile and conducting cells conduct impulses from cell to cell.\n- **(D)** Purkinje fibres are relatively large conducting cells that rapidly spread the impulse.\n- **(E)** Conducting cells are the ~1% minority, not 99%, and are not the main force generators."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u5-advanced-tf-01",
+          "question": {
+            "stem": "During ventricular contraction, the AV valves close (producing the 'lubb' sound) while the semilunar valves are forced open by the rising ventricular pressure.",
+            "correct": true,
+            "explanation": "As the ventricles contract, pressure rises and pushes blood back against the AV valves, closing them and producing S1 ('lubb'). Once ventricular pressure exceeds that in the pulmonary trunk and aorta, the semilunar valves are pushed open and blood is ejected."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-02",
+          "question": {
+            "stem": "A resting heart rate of 50 bpm is classified as tachycardia, which commonly occurs in pregnant individuals or those under extreme stress.",
+            "correct": false,
+            "explanation": "A resting rate of 50 bpm is bradycardia (below 60 bpm). Tachycardia is a resting rate above 100 bpm, which is what may appear in pregnancy or extreme stress."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-03",
+          "question": {
+            "stem": "Unlike a skeletal muscle twitch, the cardiac contractile myocyte action potential has a prolonged plateau phase (due to Ca2+ influx) that produces a long refractory period, preventing summation and tetanus of the heart.",
+            "correct": true,
+            "explanation": "The plateau phase of the cardiac myocyte, sustained by slow Ca2+ influx, lengthens the action potential and refractory period (~250 ms). This long refractory period ensures contraction follows each electrical event and prevents the premature, summed contractions seen in skeletal muscle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-04",
+          "question": {
+            "stem": "According to the Frank-Starling mechanism, an increase in preload (greater ventricular filling) stretches the cardiac muscle and results in a more forceful contraction and a larger stroke volume.",
+            "correct": true,
+            "explanation": "Increased venous return raises end diastolic volume (preload), stretching the sarcomeres toward their optimal length so more myosin heads form cross-bridges. Within physiological limits this increases contractility and stroke volume."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-05",
+          "question": {
+            "stem": "The QRS complex of the ECG corresponds to ventricular systole, while the T wave corresponds to ventricular diastole.",
+            "correct": true,
+            "explanation": "The QRS complex represents ventricular depolarization, which triggers ventricular contraction (systole). The T wave represents ventricular repolarization, which corresponds to ventricular relaxation (diastole)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-06",
+          "question": {
+            "stem": "The T wave of the ECG represents repolarization of the atria.",
+            "correct": false,
+            "explanation": "The T wave represents repolarization of the ventricles. Atrial repolarization occurs during the QRS complex and is masked by it, so it does not appear as a separate wave."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-07",
+          "question": {
+            "stem": "Most ventricular filling (about 70–80%) occurs passively while both the atria and ventricles are in diastole, with atrial systole contributing only the remaining portion.",
+            "correct": true,
+            "explanation": "While both chambers are relaxed, blood flows passively from atria into ventricles, accounting for roughly 70–80% of filling. The subsequent atrial contraction ('atrial kick') adds the final 20–30%."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-08",
+          "question": {
+            "stem": "Parasympathetic signals that slow the heart travel via the vagus nerve, whereas afferent (sensory) input from chemoreceptors reaches the cardiovascular centres via the glossopharyngeal and vagus nerves.",
+            "correct": true,
+            "explanation": "The cardioinhibitory centre sends parasympathetic output through the vagus nerve (CN X). Chemoreceptors detecting CO2, H+, and O2 levels are innervated by the glossopharyngeal (CN IX) and vagus nerves, which carry this sensory information to the medulla oblongata."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-09",
+          "question": {
+            "stem": "Blood returning from the lungs via the pulmonary veins is oxygenated and enters the left atrium, then passes through the mitral valve into the left ventricle.",
+            "correct": true,
+            "explanation": "After gas exchange in the lungs, oxygenated blood returns through the four pulmonary veins into the left atrium and flows through the bicuspid (mitral) valve into the left ventricle, which pumps it out the aorta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-10",
+          "question": {
+            "stem": "The bicuspid valve and the mitral valve are two different valves, located on opposite sides of the heart.",
+            "correct": false,
+            "explanation": "'Bicuspid valve' and 'mitral valve' are two names for the same structure — the left atrioventricular valve between the left atrium and left ventricle. It is the tricuspid valve that sits on the opposite (right) side."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-11",
+          "question": {
+            "stem": "On an ECG, the T wave represents repolarization of the ventricles, and this event corresponds mechanically with the beginning of ventricular relaxation (diastole).",
+            "correct": true,
+            "explanation": "The T wave is ventricular repolarization, which couples with ventricular relaxation. Depolarization events (P wave, QRS) trigger contraction, while repolarization events (T wave) correspond to relaxation of the corresponding chambers."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-12",
+          "question": {
+            "stem": "In cardiac pacemaker cells, the plateau phase of the action potential is caused by a sustained influx of calcium ions while potassium efflux is minimal.",
+            "correct": false,
+            "explanation": "Pacemaker cells do NOT have a prominent plateau phase — that is a feature of contractile myocyte action potentials. Pacemaker cells have an unstable resting potential with slow Na+ influx to threshold, then Ca2+ influx for depolarization, followed by K+ efflux for repolarization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-13",
+          "question": {
+            "stem": "Oxygenated blood returning from the lungs enters the left atrium via the pulmonary veins and passes through the mitral (bicuspid) valve to reach the left ventricle.",
+            "correct": true,
+            "explanation": "The four pulmonary veins deliver oxygenated blood to the left atrium; it then flows through the mitral (bicuspid) valve into the left ventricle, which ejects it through the aortic semilunar valve into the aorta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-14",
+          "question": {
+            "stem": "A resting heart rate of 50 bpm is classified as bradycardia, whereas a resting rate of 110 bpm in an adult is classified as tachycardia.",
+            "correct": true,
+            "explanation": "Bradycardia is a resting heart rate below 60 bpm, and tachycardia is a resting rate above 100 bpm. Both 50 bpm (bradycardia) and 110 bpm (tachycardia) fit these definitions for a resting adult."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-15",
+          "question": {
+            "stem": "Unlike skeletal muscle, cardiac myocytes exhibit a long plateau phase in their action potential that produces an extended refractory period and prevents tetanic (sustained) contraction.",
+            "correct": true,
+            "explanation": "The Ca2+-driven plateau phase gives cardiac myocytes a long action potential and prolonged refractory period (~250 ms). This ensures the muscle relaxes and refills between beats, unlike skeletal muscle which can be driven into sustained tetanic contraction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-16",
+          "question": {
+            "stem": "The first heart sound (S1, 'lub') is produced by the closing of the semilunar valves at the start of ventricular diastole.",
+            "correct": false,
+            "explanation": "S1 ('lub') is produced by closing of the AV valves during ventricular systole. It is the second heart sound (S2, 'dub') that results from closure of the semilunar valves during ventricular diastole."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-17",
+          "question": {
+            "stem": "Both the pulmonary semilunar valve and the aortic semilunar valve are supported by chordae tendineae attached to papillary muscles.",
+            "correct": false,
+            "explanation": "Chordae tendineae and papillary muscles support the atrioventricular (tricuspid and mitral) valves, not the semilunar valves. The pulmonary and aortic semilunar valves close passively as blood fills their pocket-like cusps, without chordae tendineae."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-18",
+          "question": {
+            "stem": "During atrial systole, the atria contract to complete ventricular filling, while the ventricles are still in diastole.",
+            "correct": true,
+            "explanation": "After passive filling during atrial diastole, atrial contraction (atrial systole) pushes the final 20–30% of blood into the ventricles. The ventricles remain relaxed (in diastole) during this atrial contraction, before ventricular systole begins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-19",
+          "question": {
+            "stem": "The cardioinhibitory centres of the medulla oblongata slow heart rate through parasympathetic fibres carried in the vagus nerve, while chemoreceptors are innervated by both the glossopharyngeal and vagus nerves.",
+            "correct": true,
+            "explanation": "Cardioinhibitory regions of the medulla oblongata slow heart rate via parasympathetic output in the vagus nerve (CN X). Chemoreceptors detecting CO2, H+, and O2 levels send sensory input to the cardiovascular centres via both the glossopharyngeal and vagus nerves."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-20",
+          "question": {
+            "stem": "Increased levels of thyroid hormone and elevated body temperature both tend to increase heart rate.",
+            "correct": true,
+            "explanation": "Thyroid hormone increases both heart rate and contractility, and elevated body temperature also tends to raise heart rate (while low body temperature decreases heart rate and contractility). Both act as factors that increase cardiac activity."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-21",
+          "question": {
+            "stem": "If blood returns to the right atrium faster than it is being ejected by the left ventricle, the atrial (Bainbridge) reflex will increase sympathetic firing to raise heart rate and restore balance.",
+            "correct": true,
+            "explanation": "Baroreceptors in the venae cavae and right atrium detect the faster venous return and signal the medulla via the vagus nerve, causing increased SNS firing and thus increased heart rate to match input with output."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-22",
+          "question": {
+            "stem": "A myocardial infarction refers to insufficient blood flow causing reversible oxygen shortage, whereas myocardial ischemia refers to complete blockage causing tissue death.",
+            "correct": false,
+            "explanation": "The terms are reversed: myocardial ischemia is insufficient blood flow (partial blockage, O2 insufficiency), and myocardial infarction is a heart attack from complete blockage causing tissue death."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-23",
+          "question": {
+            "stem": "A resting heart rate of 55 bpm would be classified as bradycardia, which in older individuals is typically acquired rather than inherited.",
+            "correct": true,
+            "explanation": "Bradycardia is a resting heart rate below 60 bpm. While it may be inherited, it is typically acquired in older individuals."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-24",
+          "question": {
+            "stem": "Unlike pacemaker cells, cardiac contractile myocytes maintain a stable resting potential and rely on calcium influx to produce a prolonged plateau phase in their action potential.",
+            "correct": true,
+            "explanation": "Pacemaker cells lack a stable resting potential (slow Na+ influx drives them to threshold), while contractile myocytes have a stable resting potential and show a Ca2+-driven plateau phase that pacemaker cells do not have."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-25",
+          "question": {
+            "stem": "On an ECG, the QRS complex represents ventricular depolarization, and atrial repolarization is hidden within this complex.",
+            "correct": true,
+            "explanation": "The QRS complex reflects depolarization of the larger ventricular muscle, and the repolarization of the atria occurs at the same time, masking it on the tracing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-26",
+          "question": {
+            "stem": "During atrial systole, the semilunar valves open to allow the final 20–30% of ventricular filling.",
+            "correct": false,
+            "explanation": "During atrial systole, the AV valves are open and atrial contraction pushes the final 20–30% of blood into the ventricles. The semilunar valves remain closed during filling; they open during ventricular systole."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-27",
+          "question": {
+            "stem": "The 'lub' (S1) heart sound is produced when the AV valves close as the ventricles begin to contract.",
+            "correct": true,
+            "explanation": "During ventricular contraction, rising pressure closes the AV valves, producing the first heart sound (S1), the 'lub.'"
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-28",
+          "question": {
+            "stem": "Increasing preload (ventricular filling) stretches the ventricular sarcomeres, which, within physiological limits, increases contractility and stroke volume via the Frank-Starling mechanism.",
+            "correct": true,
+            "explanation": "Greater filling (preload) stretches sarcomeres toward optimal length, allowing more myosin-actin cross-bridges to form, increasing the force of contraction (contractility) and stroke volume."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-29",
+          "question": {
+            "stem": "Chemoreceptors that detect blood CO2, O2, and pH changes are innervated by the glossopharyngeal and vagus nerves and provide input to the cardiovascular centres in the medulla oblongata.",
+            "correct": true,
+            "explanation": "Chemoreceptors in the aortic arch, carotid sinus, and CNS detect metabolic byproducts and oxygen levels and are innervated by the glossopharyngeal and vagus nerves, feeding into the medullary cardiovascular centres."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-tf-30",
+          "question": {
+            "stem": "A key difference between cardiac myocytes and skeletal muscle is that cardiac myocytes have a much longer action potential and refractory period, which prevents tetanic contraction.",
+            "correct": true,
+            "explanation": "The Ca2+-driven plateau gives cardiac myocytes a long action potential and a long refractory period (~250 ms), producing a long twitch and preventing premature/tetanic contractions, unlike the short-twitch skeletal muscle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u5-advanced-fitb-01",
+          "question": {
+            "stem": "Unlike skeletal muscle fibres, cardiac contractile cells have a prolonged plateau phase in their action potential caused by the sustained influx of calcium ions; because this makes their action potential far longer than a skeletal muscle's, each cardiac ____________ produces a single long twitch rather than being able to summate.",
+            "answer": "myocyte",
+            "accepted_synonyms": [
+              "myocytes",
+              "cardiac myocyte",
+              "cardiac myocytes",
+              "contractile cell",
+              "contractile cells"
+            ],
+            "explanation": "The contractile cardiac myocyte has a long plateau-driven action potential, distinguishing it from skeletal muscle, which allows summation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-02",
+          "question": {
+            "stem": "The paired cardioacceleratory and cardioinhibitory regions that regulate heart rate are housed within the ____________, part of the brainstem.",
+            "answer": "medulla (oblongata)",
+            "accepted_synonyms": [
+              "medulla",
+              "medulla oblongata",
+              "oblongata"
+            ],
+            "explanation": "The cardiovascular centres (cardioacceleratory and cardioinhibitory) are located in the medulla oblongata."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-03",
+          "question": {
+            "stem": "A resting heart rate above 100 bpm, which is abnormal in a resting adult but may appear in pregnancy or extreme stress, is termed ____________.",
+            "answer": "tachycardia",
+            "accepted_synonyms": [
+              "tachycardic"
+            ],
+            "explanation": "Tachycardia is defined as a resting heart rate above 100 bpm, distinguishing it from the below-60-bpm bradycardia."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-04",
+          "question": {
+            "stem": "On an ECG, the depolarization of the ventricles—whose large muscle mass requires a strong electrical signal—appears as the ____________, during which ventricular contraction begins.",
+            "answer": "QRS complex",
+            "accepted_synonyms": [
+              "QRS",
+              "QRS-complex"
+            ],
+            "explanation": "The QRS complex represents ventricular depolarization, which is larger than the atrial P wave due to the greater ventricular muscle mass."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-05",
+          "question": {
+            "stem": "At the start of atrial systole the ventricles are already about 70–80% full from passive diastolic inflow, and contraction of the ____________ then pushes the remaining 20–30% of blood into the ventricles.",
+            "answer": "atrium",
+            "accepted_synonyms": [
+              "atria",
+              "atrial"
+            ],
+            "explanation": "Atrial systole is the contraction of the atria, which adds the final 20–30% of ventricular filling (the atrial kick)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-06",
+          "question": {
+            "stem": "Although ventricular repolarization involves cells hyperpolarizing (a wave of opposite polarity), it appears as a positive deflection called the ____________ on the ECG because repolarization moves away from the positive electrode.",
+            "answer": "T wave",
+            "accepted_synonyms": [
+              "T-wave",
+              "T"
+            ],
+            "explanation": "Slide 38 explains the T wave represents ventricular repolarization and appears positive because it moves away from the positive electrode."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-07",
+          "question": {
+            "stem": "The period during which a heart chamber relaxes and fills with blood is called ____________, while the period of contraction is called systole.",
+            "answer": "diastole",
+            "accepted_synonyms": [
+              "diastolic"
+            ],
+            "explanation": "Diastole is the relaxation (filling) phase of a chamber, contrasted with systole, the contraction phase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-08",
+          "question": {
+            "stem": "A resting heart rate below 60 bpm, which may be inherited but is typically acquired in older individuals, is termed ____________.",
+            "answer": "bradycardia",
+            "accepted_synonyms": [
+              "bradycardic"
+            ],
+            "explanation": "Bradycardia is defined as a resting heart rate below 60 bpm, the opposite of tachycardia."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-09",
+          "question": {
+            "stem": "By the Frank-Starling mechanism, increasing ventricular filling stretches the muscle so that more myosin heads can bind actin; thus greater preload directly increases the force of contraction, or ____________.",
+            "answer": "contractility",
+            "accepted_synonyms": [
+              "contractile force"
+            ],
+            "explanation": "The Frank-Starling mechanism links increased preload (stretch) to increased contractility, the force of contraction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-10",
+          "question": {
+            "stem": "After gas exchange in the lungs, oxygenated blood returns to the left atrium and passes into the left ventricle through the bicuspid valve, also clinically named the ____________ valve.",
+            "answer": "mitral",
+            "accepted_synonyms": [
+              "mitral valve",
+              "bicuspid"
+            ],
+            "explanation": "The left atrioventricular (bicuspid) valve is clinically called the mitral valve, guarding the opening into the left ventricle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-11",
+          "question": {
+            "stem": "During a pacemaker cell's action potential, the slow influx of sodium gradually depolarizes the membrane until it opens voltage-gated calcium channels; the rapid rise to the peak of this action potential is therefore driven by the inward movement of ____________ ions.",
+            "answer": "calcium",
+            "accepted_synonyms": [
+              "Ca2+",
+              "Ca++",
+              "Ca"
+            ],
+            "explanation": "In pacemaker cells, once threshold (~-40 mV) is reached, calcium channels open and Ca2+ influx drives the rapid depolarizing phase of the action potential."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-12",
+          "question": {
+            "stem": "On an ECG, the depolarization of the ventricles — which triggers their contraction — is recorded as the large ____________.",
+            "answer": "QRS complex",
+            "accepted_synonyms": [
+              "QRS",
+              "QRS wave"
+            ],
+            "explanation": "The QRS complex represents ventricular depolarization; the ventricles begin to contract as the QRS reaches the R-wave peak."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-13",
+          "question": {
+            "stem": "Unlike skeletal muscle fibres, which exhibit a brief twitch, cardiac contractile cells have a prolonged plateau phase that produces a long refractory period, preventing summation or tetanus in any single ____________.",
+            "answer": "myocyte",
+            "accepted_synonyms": [
+              "myocytes",
+              "cardiac myocyte",
+              "cardiac myocytes",
+              "contractile cell"
+            ],
+            "explanation": "The cardiac myocyte's plateau phase and extended refractory period distinguish it from a skeletal muscle fibre, which can summate and tetanize."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-14",
+          "question": {
+            "stem": "A resting adult whose heart beats fewer than 60 times per minute is said to exhibit ____________, a condition that may reduce blood delivery to tissues.",
+            "answer": "bradycardia",
+            "accepted_synonyms": [
+              "bradycardic"
+            ],
+            "explanation": "Bradycardia is defined as a resting heart rate below 60 bpm, which can reduce cardiac output and tissue perfusion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-15",
+          "question": {
+            "stem": "The paired cardiovascular centres that regulate heart rate through sympathetic and parasympathetic output are located within the ____________ of the brainstem.",
+            "answer": "medulla (oblongata)",
+            "accepted_synonyms": [
+              "medulla",
+              "medulla oblongata"
+            ],
+            "explanation": "Nervous control of heart rate is centralized in the cardiovascular centres of the medulla oblongata."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-16",
+          "question": {
+            "stem": "The clinical term for listening to the heart with a stethoscope to detect normal sounds or murmurs is ____________.",
+            "answer": "auscultation",
+            "accepted_synonyms": [
+              "auscultate"
+            ],
+            "explanation": "Auscultation is the use of a stethoscope to assess heart sounds and detect abnormalities such as murmurs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-17",
+          "question": {
+            "stem": "Oxygenated blood returning from the lungs enters the left atrium and passes into the left ventricle through the ____________ valve before being ejected into the aorta.",
+            "answer": "mitral",
+            "accepted_synonyms": [
+              "bicuspid",
+              "mitral valve",
+              "bicuspid valve",
+              "left atrioventricular valve"
+            ],
+            "explanation": "Blood flows from the left atrium to the left ventricle through the mitral (bicuspid) valve; the term 'mitral' uniquely identifies this left-side AV valve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-18",
+          "question": {
+            "stem": "Of the two major classes of cardiac muscle cells, the roughly 1% that form the conduction system and generate the heart's electrical impulses are the myocardial conducting cells, also called ____________ cells.",
+            "answer": "pacemaker",
+            "accepted_synonyms": [
+              "pacemaker cell",
+              "pacemaker cells"
+            ],
+            "explanation": "The ~1% of cardiac cells that are myocardial conducting cells function as pacemaker cells, initiating and propagating the action potential."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-19",
+          "question": {
+            "stem": "According to the Frank-Starling mechanism, an increase in the stretch of the ventricular muscle before contraction (preload) produces a more forceful contraction and thereby raises the ____________, the volume of blood ejected per beat.",
+            "answer": "stroke volume",
+            "accepted_synonyms": [
+              "SV"
+            ],
+            "explanation": "Greater preload stretches sarcomeres toward optimal length, increasing contractility and thus stroke volume (the blood ejected per heartbeat)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-20",
+          "question": {
+            "stem": "Although repolarization of the ventricles is caused by cells hyperpolarizing, it appears as a positive upward deflection called the ____________ on an ECG because the wave moves away from the positive electrode.",
+            "answer": "T wave",
+            "accepted_synonyms": [
+              "T-wave",
+              "T"
+            ],
+            "explanation": "The T wave represents ventricular repolarization and appears positive because the repolarization wave moves away from the positive electrode."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-21",
+          "question": {
+            "stem": "After exchange of gases in the lungs, oxygenated blood returns to the left atrium and then passes through the ____________ valve on its way into the left ventricle.",
+            "answer": "mitral",
+            "accepted_synonyms": [
+              "bicuspid",
+              "bicuspid valve",
+              "mitral valve",
+              "left atrioventricular valve"
+            ],
+            "explanation": "The mitral (bicuspid) valve guards the opening between the left atrium and left ventricle, controlling the oxygenated blood entering the left ventricle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-22",
+          "question": {
+            "stem": "During the phase of the cardiac cycle in which the ventricles contract to eject blood, the ventricles are said to be in ____________.",
+            "answer": "systole",
+            "accepted_synonyms": [
+              "ventricular systole"
+            ],
+            "explanation": "Systole is the period of contraction of a heart chamber; ventricular systole is the ejection phase of the cardiac cycle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-23",
+          "question": {
+            "stem": "The force that the ventricles must generate to pump blood against the resistance in the vessels is called the ____________.",
+            "answer": "afterload",
+            "accepted_synonyms": [
+              "after-load"
+            ],
+            "explanation": "Afterload is the resistance the ventricles must overcome to open the semilunar valves, distinct from preload (stretch) and contractility (force)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-24",
+          "question": {
+            "stem": "The heart lies medially between the lungs within the mediastinum, enclosed by a tough protective membrane called the ____________.",
+            "answer": "pericardium",
+            "accepted_synonyms": [
+              "pericardial sac",
+              "pericardium (pericardial sac)"
+            ],
+            "explanation": "Slide 6 describes the heart as protected by the pericardium (pericardial sac), which defines the pericardial cavity in the mediastinum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-25",
+          "question": {
+            "stem": "During ventricular diastole, as pressure in the ventricles falls below that in the aorta and pulmonary trunk, backflowing blood closes the ____________.",
+            "answer": "semilunar valves",
+            "accepted_synonyms": [
+              "semilunar valve",
+              "semi-lunar valves",
+              "aortic and pulmonary valves"
+            ],
+            "explanation": "Slide 46 states that when ventricular pressure drops below arterial pressure, blood attempting to flow back closes the semilunar valves."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-26",
+          "question": {
+            "stem": "On an electrocardiogram, the depolarization of the atria, which is immediately followed by their contraction, produces the ____________.",
+            "answer": "P wave",
+            "accepted_synonyms": [
+              "P-wave",
+              "P"
+            ],
+            "explanation": "The small P wave represents atrial depolarization, the electrical event that triggers atrial contraction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-27",
+          "question": {
+            "stem": "A resting heart rate above 100 bpm, which is not normal in a resting adult but may appear in individuals experiencing extreme stress, is called ____________.",
+            "answer": "tachycardia",
+            "accepted_synonyms": [
+              "tachycardic"
+            ],
+            "explanation": "Tachycardia is defined as a resting heart rate above 100 bpm; bradycardia is below 60 bpm, so only tachycardia fits this description."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-28",
+          "question": {
+            "stem": "Parasympathetic signals that slow the heart are carried from the medulla's cardioinhibitory centre to the SA and AV nodes by the ____________ nerve.",
+            "answer": "vagus",
+            "accepted_synonyms": [
+              "vagus nerve",
+              "cranial nerve X",
+              "CN X"
+            ],
+            "explanation": "The vagus nerve (cranial nerve X) delivers parasympathetic input from the cardioinhibitory centre to slow heart rate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-29",
+          "question": {
+            "stem": "Insufficient blood flow to the cardiac muscle that causes oxygen insufficiency and tissue damage, without complete blockage, is termed myocardial ____________.",
+            "answer": "myocardial ischemia",
+            "accepted_synonyms": [
+              "ischemia",
+              "ischaemia",
+              "myocardial ischaemia"
+            ],
+            "explanation": "Partial blockage of coronary arteries produces myocardial ischemia (O2 insufficiency), as opposed to complete blockage causing infarction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fitb-30",
+          "question": {
+            "stem": "A resting heart rate above 100 bpm, which is abnormal in a resting adult but may occur with extreme stress, is called ____________.",
+            "answer": "tachycardia",
+            "accepted_synonyms": [
+              "tachycardic"
+            ],
+            "explanation": "Tachycardia is defined as a resting heart rate above 100 bpm, a deviation from the normal resting range."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u5-advanced-fr-01",
+          "question": {
+            "prompt": "Define preload, contractility, and afterload. For each of the three, state one factor that affects it.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines preload as the stretch on the ventricles prior to contraction (related to end diastolic volume)."
+              },
+              {
+                "points": 1,
+                "criterion": "States a factor affecting preload (e.g. venous return, filling time, or atrial kick)."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines contractility as the force/strength of ventricular contraction."
+              },
+              {
+                "points": 1,
+                "criterion": "States a factor affecting contractility (e.g. sympathetic stimulation / NE, calcium levels, thyroid hormone)."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines afterload as the force/tension the ventricles must generate to pump blood against the resistance in the vessels."
+              },
+              {
+                "points": 1,
+                "criterion": "States a factor affecting afterload (e.g. peripheral vascular resistance/constriction or valve stenosis)."
+              }
+            ],
+            "model_answer": "Preload is the stretch on the ventricles prior to contraction and corresponds to the end diastolic volume; it is increased by greater venous return (e.g. sympathetic venous stimulation) or by the atrial kick. Contractility is the force or strength of the ventricular contraction; it is increased by sympathetic stimulation (norepinephrine), raised calcium levels, or thyroid hormone. Afterload is the force the ventricles must generate to pump blood against the resistance in the vessels; it is increased by greater peripheral vascular resistance (vasoconstriction) or by valve stenosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fr-02",
+          "question": {
+            "prompt": "Describe the role of calcium ions in a cardiac contractile myocyte, covering: (a) how calcium affects the shape of the myocyte action potential, (b) how calcium triggers the sliding of filaments, and (c) the two sources that supply the calcium needed for contraction.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that Ca2+ influx through slow calcium channels prolongs the action potential by producing the plateau phase."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that Ca2+ binds troponin, which moves tropomyosin, exposing actin binding sites and allowing actin-myosin cross-bridge formation/contraction."
+              },
+              {
+                "points": 2,
+                "criterion": "Identifies both sources of calcium: extracellular influx (during the plateau) and release from the sarcoplasmic reticulum."
+              }
+            ],
+            "model_answer": "During the myocyte action potential, calcium enters through slow calcium channels, prolonging depolarization and producing the characteristic plateau phase. Calcium also binds to the regulatory protein troponin, which shifts tropomyosin off the actin binding sites, allowing myosin heads to form cross-bridges with actin and produce the power stroke of contraction (as in skeletal muscle). About 20% of the calcium needed enters from extracellular sources during the plateau, and the remainder is released from storage in the sarcoplasmic reticulum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fr-03",
+          "question": {
+            "prompt": "Using correct unit terminology, distinguish the atrioventricular valves from the semilunar valves by stating where each group lies. State one valve belonging to each group, and explain how the role of the chordae tendineae differs between the two groups, including whether semilunar valves possess chordae tendineae.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that AV valves lie between the atria and ventricles (e.g. names tricuspid or bicuspid/mitral)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that semilunar valves lie at the exits to the pulmonary trunk and aorta (e.g. names pulmonary or aortic)."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that chordae tendineae (with papillary muscles) anchor the AV valve flaps to prevent them being forced into the atria / prevent backflow."
+              },
+              {
+                "points": 1,
+                "criterion": "States that semilunar valves have no chordae tendineae."
+              }
+            ],
+            "model_answer": "The atrioventricular (AV) valves sit between the atria and ventricles — the tricuspid valve on the right and the bicuspid (mitral) valve on the left. The semilunar valves guard the exits into the great arteries — the pulmonary valve at the base of the pulmonary trunk and the aortic valve at the base of the aorta. The AV valve flaps are tethered by chordae tendineae to papillary muscles; when the ventricles contract, these cords hold the flaps in place so they are not pushed back into the atria, preventing backflow. The semilunar valves have no chordae tendineae or papillary muscles; they close simply as backflowing blood fills their pocket-like cusps."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fr-04",
+          "question": {
+            "prompt": "Define bradycardia and tachycardia in terms of resting heart rate in beats per minute. Then explain why a resting heart rate of 115 bpm in a healthy newborn is not considered tachycardia.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines bradycardia as a resting heart rate below 60 bpm."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines tachycardia as a resting heart rate above 100 bpm."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that newborns/children normally have higher resting heart rates (e.g. ~120 bpm), so a rate above 100 is normal for them and not pathological tachycardia."
+              }
+            ],
+            "model_answer": "Bradycardia is a resting heart rate below 60 bpm, and tachycardia is a resting heart rate above 100 bpm. However, these cutoffs assume an adult. Newborns normally have resting heart rates around 120 bpm, and the rate gradually decreases with age. Because a high resting rate is the normal physiological baseline for infants and young children, a newborn at 115 bpm is behaving normally and is not classified as having tachycardia."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fr-05",
+          "question": {
+            "prompt": "Trace a drop of blood through the RIGHT side of the heart, starting as it enters from the systemic circulation and ending as it leaves toward the lungs. Name the chambers, the valves, and the vessels it passes through in the correct order, and state whether the blood is oxygenated or deoxygenated.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Blood enters the right atrium via the superior and inferior venae cavae (and/or coronary sinus)."
+              },
+              {
+                "points": 1,
+                "criterion": "Blood passes through the tricuspid (right AV) valve into the right ventricle."
+              },
+              {
+                "points": 1,
+                "criterion": "Blood leaves through the pulmonary semilunar valve into the pulmonary trunk/arteries toward the lungs."
+              },
+              {
+                "points": 1,
+                "criterion": "States correct order of all three structures (atrium → ventricle → pulmonary trunk)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the blood on the right side is deoxygenated."
+              }
+            ],
+            "model_answer": "Deoxygenated blood returns from the systemic circulation via the superior and inferior venae cavae (and the coronary sinus) into the right atrium. It then passes through the tricuspid (right AV) valve into the right ventricle. When the right ventricle contracts, blood is pushed through the pulmonary semilunar valve into the pulmonary trunk, which branches into the left and right pulmonary arteries carrying this deoxygenated blood to the lungs. Throughout the right side the blood is deoxygenated."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fr-06",
+          "question": {
+            "prompt": "Identify the region of the brain that houses the cardiovascular centres and name its two functional divisions. Then, for the baroreceptors, state where they are located and what they detect, and name the two sensory (cranial) nerves that carry their input.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies the medulla oblongata as the location of the cardiovascular centres."
+              },
+              {
+                "points": 1,
+                "criterion": "Names the two divisions: cardioacceleratory (sympathetic) and cardioinhibitory (parasympathetic) centres."
+              },
+              {
+                "points": 1,
+                "criterion": "States baroreceptors are located in the aortic arch/sinus, carotid sinus, and venae cavae/right atrium."
+              },
+              {
+                "points": 1,
+                "criterion": "States baroreceptors detect blood pressure (stretch)."
+              },
+              {
+                "points": 1,
+                "criterion": "Names the vagus and glossopharyngeal nerves as the sensory nerves carrying baroreceptor input."
+              }
+            ],
+            "model_answer": "The cardiovascular centres are located in the medulla oblongata. They consist of cardioacceleratory centres, which increase heart rate through sympathetic stimulation, and cardioinhibitory centres, which slow heart rate through parasympathetic (vagal) stimulation. Baroreceptors are stretch receptors found in the aortic arch/sinus, the carotid sinus, and the venae cavae/right atrium; they detect blood pressure. Their sensory information travels to the medulla via the vagus nerve and the glossopharyngeal nerve."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fr-07",
+          "question": {
+            "prompt": "Explain what is happening in the atria and ventricles (systole vs. diastole) during each of these two phases of the cardiac cycle: (a) atrial systole, and (b) ventricular systole. For each phase, state which set of valves (AV or semilunar) is open. For atrial systole, also state the effect of atrial contraction on ventricular filling (i.e., what proportion of blood it contributes).",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "During atrial systole the atria contract (systole) while the ventricles are relaxed (diastole)."
+              },
+              {
+                "points": 1,
+                "criterion": "During atrial systole the AV valves are open (semilunar valves closed)."
+              },
+              {
+                "points": 1,
+                "criterion": "During ventricular systole the ventricles contract (systole) while the atria are relaxed (diastole)."
+              },
+              {
+                "points": 1,
+                "criterion": "During ventricular systole the AV valves close and the semilunar valves open."
+              },
+              {
+                "points": 1,
+                "criterion": "States that atrial systole pushes the final (~20-30%) of blood into the ventricles / completes ventricular filling."
+              }
+            ],
+            "model_answer": "During atrial systole the atria contract while the ventricles remain relaxed (in diastole); the AV (tricuspid and mitral) valves are open and the semilunar valves closed, so atrial contraction pumps the final ~20–30% of blood into the ventricles to complete their filling. During ventricular systole the ventricles contract while the atria are relaxed (in diastole); the rising ventricular pressure closes the AV valves and then opens the pulmonary and aortic semilunar valves, ejecting blood into the pulmonary trunk and aorta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fr-08",
+          "question": {
+            "prompt": "An ECG measures the electrical activity of the heart. State which cardiac electrical event each of the following represents: (a) the P wave, (b) the QRS complex, and (c) the T wave. Then explain the relationship between these electrical events and the mechanical events (contraction/relaxation) of the myocytes.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "P wave represents depolarization of the atria."
+              },
+              {
+                "points": 1,
+                "criterion": "QRS complex represents depolarization of the ventricles."
+              },
+              {
+                "points": 1,
+                "criterion": "T wave represents repolarization of the ventricles."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that depolarization triggers/precedes contraction of the corresponding chamber, while repolarization corresponds to relaxation of the chamber."
+              }
+            ],
+            "model_answer": "The P wave represents depolarization of the atria, the QRS complex represents depolarization of the ventricles, and the T wave represents repolarization of the ventricles. Electrical depolarization is the trigger for mechanical contraction, so each depolarization event is followed by contraction of the corresponding chamber (atria contract after the P wave, ventricles after the QRS). Repolarization events correspond to relaxation of the chambers — the T wave accompanies ventricular relaxation. (Atrial repolarization occurs during the QRS complex and is masked by it.)"
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fr-09",
+          "question": {
+            "prompt": "Besides the autonomic nervous system, several other factors influence heart rate and contractility. For each of the following, state its effect on the heart: (a) thyroid hormone, (b) increased blood calcium levels, and (c) high body temperature.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Thyroid hormone increases both heart rate and force of contraction (contractility), with a longer-lasting effect than catecholamines (longer duration mark optional, HR+contractility increase required)."
+              },
+              {
+                "points": 2,
+                "criterion": "Increased calcium increases both heart rate and contractility (and extremely high levels can cause cardiac arrest)."
+              },
+              {
+                "points": 1,
+                "criterion": "High body temperature increases heart rate."
+              }
+            ],
+            "model_answer": "Thyroid hormone (thyroxin) increases both heart rate and the force of contraction (contractility), and its effect lasts much longer than that of the catecholamines. Rising blood calcium levels also increase both heart rate and contractility; extremely high calcium levels can even induce cardiac arrest. High body temperature tends to increase heart rate (while low body temperature decreases heart rate and contractility)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u5-advanced-fr-10",
+          "question": {
+            "prompt": "Pacemaker cells and cardiac contractile myocytes have different action potential waveforms. Compare them by explaining: (a) which cell type lacks a stable resting potential and what ion movement causes its gradual drift toward threshold, (b) which ion produces the plateau phase seen in the contractile myocyte, and (c) how parasympathetic (ACh) signalling alters the pacemaker waveform to change heart rate.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States pacemaker cells lack a stable resting potential (contractile myocytes have a stable one)."
+              },
+              {
+                "points": 1,
+                "criterion": "States a slow influx of Na+ depolarizes the pacemaker cell toward threshold."
+              },
+              {
+                "points": 2,
+                "criterion": "States the plateau phase of the contractile myocyte is produced by Ca2+ influx (into the cell)."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that parasympathetic ACh lengthens the interval between pacemaker action potentials, slowing/decreasing heart rate."
+              }
+            ],
+            "model_answer": "Pacemaker cells do not have a stable resting potential, unlike contractile myocytes, which rest at about −80 to −90 mV. In pacemaker cells, a continuous slow influx of Na+ gradually depolarizes the membrane from about −60 mV up to threshold (~−40 mV), at which point calcium channels open and fire the action potential. In the contractile myocyte, after rapid Na+ depolarization, the prolonged plateau phase is produced by Ca2+ flowing into the cell through slow calcium channels. Parasympathetic stimulation releases acetylcholine (ACh) onto the pacemaker cells, which lengthens the interval between successive pacemaker action potentials, thereby slowing the heart rate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    }
+  }
+}

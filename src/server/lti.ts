@@ -20,6 +20,7 @@ import { URL } from 'node:url';
 import { env } from './env.js';
 import { findOrCreateStudent } from './students.js';
 import { listUnits } from './content.js';
+import { course } from './course.js';
 import { isTeacher } from './auth.js';
 import { renderAdminCostsHtml } from './admin.js';
 
@@ -63,8 +64,11 @@ export function mintFullscreenNonce(cookieHeader: string, ltik: string): string 
 const isDev = (process.env.NODE_ENV ?? 'development') !== 'production';
 let _launchHtmlCache: string | null = null;
 function loadLaunchHtml(): string {
-  if (isDev) return readFileSync(LAUNCH_HTML_PATH, 'utf8');
-  if (!_launchHtmlCache) _launchHtmlCache = readFileSync(LAUNCH_HTML_PATH, 'utf8');
+  // {{COURSE_CODE}} in the page is filled in with this deployment's course.
+  const read = () =>
+    readFileSync(LAUNCH_HTML_PATH, 'utf8').replaceAll('{{COURSE_CODE}}', course.code);
+  if (isDev) return read();
+  if (!_launchHtmlCache) _launchHtmlCache = read();
   return _launchHtmlCache;
 }
 
@@ -107,9 +111,9 @@ lti.setup(
     // dynRegRoute='/register'.
     dynReg: {
       url: env.LTI_TOOL_URL,
-      name: 'Human Anatomy Study Companion',
+      name: `Human Anatomy Study Companion (${course.code})`,
       description:
-        'AI tutor and practice-question generator for Human A&P (BIOL 1592 / 1692)',
+        `AI tutor and practice-question generator for Human A&P (${course.code})`,
       redirectUris: [env.LTI_TOOL_URL],
       autoActivate: true,
     },

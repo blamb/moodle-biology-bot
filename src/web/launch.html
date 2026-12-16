@@ -833,7 +833,7 @@
       <div id="examgen-review" style="margin-top:1rem"></div>
       <div id="examgen-export" style="display:none;margin-top:1rem;padding-top:.75rem;border-top:1px solid var(--border)">
         <label style="display:block;margin-bottom:.5rem;max-width:480px">Exam title (used in the files)
-          <input type="text" id="examgen-title" value="BIOL 1692 Exam" style="width:100%;padding:.4rem .6rem;border:1px solid var(--border);border-radius:6px;font:inherit">
+          <input type="text" id="examgen-title" value="{{COURSE_CODE}} Exam" style="width:100%;padding:.4rem .6rem;border:1px solid var(--border);border-radius:6px;font:inherit">
         </label>
         <div style="display:flex;gap:.5rem;flex-wrap:wrap;align-items:center">
           <button class="btn" id="examgen-export-xml" type="button" title="Import into a Moodle question bank: Question bank → Import → Moodle XML format">⬇ Moodle XML</button>
@@ -3271,7 +3271,7 @@
     box.className = 'print-exam';
 
     const title = document.createElement('h1');
-    title.textContent = 'BIOL 1592 — Practice Exam';
+    title.textContent = '{{COURSE_CODE}} — Practice Exam';
     box.appendChild(title);
     const meta = document.createElement('div');
     meta.className = 'meta';

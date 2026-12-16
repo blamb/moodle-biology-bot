@@ -1,12 +1,21 @@
-"""Extract structured questions from the BIOL 1592 example exam DOCX.
+"""Extract structured questions from the course's example exam DOCX.
 
-Two source files exist; we read the **Answer Key** version because it carries
-the correct-answer signals:
+We read the **Answer Key** version (named in content/courses.json) because it
+carries the correct-answer signals. Two layouts are handled, detected from the
+file itself:
+
+  "coloured" (BIOL 1592):
   - MC and TF correct answers are runs colored blue (#0432FF). Anything that is
     not the default black/auto colour is treated as 'correct'.
   - FITB and Free Response answers follow their question on subsequent lines.
 
-Output: content/exam_style.json — a structured representation of the example
+  "highlighted" (BIOL 1692):
+  - Answers are marked with a highlight. MC stems and options are list items
+    (options usually one level deeper); TF is one line "( True / False ) stem"
+    with the right word highlighted; FITB answers sit inline between
+    underscores; Free Response answers are the highlighted lines after a prompt.
+
+Output: content/<COURSE>/exam_style.json — a structured representation of the example
 exam, used downstream as a style/voice anchor when generating new questions.
 """
 
@@ -20,14 +29,15 @@ from pathlib import Path
 import docx
 from docx.oxml.ns import qn
 
-ROOT = Path(__file__).resolve().parents[2]
-SRC = ROOT / "materials" / "BIOL1592 Example Exam Questions - Answer Key.docx"
-OUT = ROOT / "content" / "exam_style.json"
+from course import CONTENT, COURSE_CODE, ROOT, EXAM_KEY_DOCX as SRC
+
+OUT = CONTENT / "exam_style.json"
 
 SECTION_HEADERS = {
     "multiple choice": "multiple_choice",
     "true or false": "true_false",
     "fill in the blank": "fill_in_blank",
+    "fill in the blanks": "fill_in_blank",
     "free response": "free_response",
 }
 
@@ -56,6 +66,78 @@ def paragraph_is_highlighted(para) -> bool:
     return False
 
 
+def run_highlighted(run) -> bool:
+    rPr = run._r.find(qn("w:rPr"))
+    return rPr is not None and rPr.find(qn("w:highlight")) is not None
+
+
+def para_highlighted(para) -> bool:
+    return any(run_highlighted(r) for r in para.runs if r.text.strip())
+
+
+def list_level(para) -> int | None:
+    """The paragraph's list indent level, or None if it is not a list item."""
+    numPr = para._p.find(".//" + qn("w:numPr"))
+    if numPr is None:
+        return None
+    il = numPr.find(qn("w:ilvl"))
+    return int(il.get(qn("w:val"))) if il is not None else 0
+
+
+TF_PREFIX_RE = re.compile(r"^\(\s*True\s*/\s*False\s*\)\s*", re.IGNORECASE)
+BLANK_RE = re.compile(r"_{2,}\s*(.*?)\s*_{2,}")
+
+
+def parse_highlighted(paras: list, sections: dict) -> None:
+    """Parse the highlight-marked layout (see module docstring)."""
+    current: str | None = None
+    mc: dict | None = None
+    fr: dict | None = None
+    for idx, p in enumerate(paras):
+        text = p.text.strip()
+        sec = detect_section(text)
+        if sec is not None and list_level(p) is None:
+            current, mc, fr = sec, None, None
+            continue
+        if current == "multiple_choice":
+            nxt = paras[idx + 1] if idx + 1 < len(paras) else None
+            is_stem = list_level(p) == 0 and (
+                (nxt is not None and list_level(nxt) == 1)
+                or text.endswith(("?", ":"))
+                # Options typed at stem level: five options means the question is full.
+                or (mc is not None and len(mc["options"]) >= 5)
+            )
+            if is_stem or mc is None:
+                mc = {"stem": text, "options": [], "correct_index": []}
+                sections["multiple_choice"].append(mc)
+            else:
+                mc["options"].append(text)
+                if para_highlighted(p):
+                    mc["correct_index"].append(len(mc["options"]) - 1)
+        elif current == "true_false":
+            correct: bool | None = None
+            for r in p.runs:
+                word = r.text.strip(" ()/").lower()
+                if run_highlighted(r) and word in ("true", "false"):
+                    correct = word == "true"
+                    break
+            sections["true_false"].append(
+                {"stem": TF_PREFIX_RE.sub("", text), "correct": correct}
+            )
+        elif current == "fill_in_blank":
+            m = BLANK_RE.search(text)
+            sections["fill_in_blank"].append({
+                "stem": BLANK_RE.sub("_____", text, count=1) if m else text,
+                "answer": m.group(1) if m else "",
+            })
+        elif current == "free_response":
+            if list_level(p) is not None:
+                fr = {"prompt": text, "marks": parse_marks(text) or 5, "model_answer": ""}
+                sections["free_response"].append(fr)
+            elif fr is not None:
+                fr["model_answer"] = (fr["model_answer"] + "\n" + text).strip()
+
+
 def detect_section(text: str) -> str | None:
     norm = re.sub(r"[^a-z]+", " ", text.lower()).strip()
     for header, key in SECTION_HEADERS.items():
@@ -79,12 +161,12 @@ def main() -> int:
     paras = [(i, p) for i, p in enumerate(d.paragraphs) if p.text.strip()]
 
     out: dict = {
-        "course": "BIOL 1592",
+        "course": COURSE_CODE,
         "source": str(SRC.relative_to(ROOT)),
         "note": (
             "Worked example exam used as a style and difficulty anchor for "
-            "AI-generated questions. Correct answers extracted from blue-text "
-            "highlighting in the answer-key DOCX."
+            "AI-generated questions. Correct answers extracted from the "
+            "colour/highlight marking in the answer-key DOCX."
         ),
         "sections": {
             "multiple_choice": [],
@@ -94,8 +176,14 @@ def main() -> int:
         },
     }
 
+    # The highlighted layout marks answers with w:highlight; the coloured one
+    # never does.
+    highlighted_layout = any(para_highlighted(p) for _, p in paras)
+    if highlighted_layout:
+        parse_highlighted([p for _, p in paras], out["sections"])
+
     current: str | None = None
-    i = 0
+    i = len(paras) if highlighted_layout else 0
     while i < len(paras):
         _, p = paras[i]
         text = p.text.strip()

@@ -19,15 +19,18 @@
  *   GEN_MODEL=claude-opus-4-8 npm run bank:build -- --units=17 --mc=3 --tf=2 --fitb=2 --fr=1
  *   GEN_MODEL=claude-opus-4-8 npm run bank:build -- --units=17 --no-verify
  *
+ * Builds the course named by COURSE (default 1592):
+ *   COURSE=1692 GEN_MODEL=claude-opus-4-8 npm run bank:build
+ *
  * Output:
- *   content/question-bank/unit-NN.json          — the served bank
- *   content/question-bank/_flagged-report.md    — any questions still flagged
+ *   content/<COURSE>/question-bank/unit-NN.json          — the served bank
+ *   content/<COURSE>/question-bank/_flagged-report.md    — any questions still flagged
  */
 
 import 'dotenv/config';
 import { writeFileSync, mkdirSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { GEN_MODEL } from '../src/server/anthropic.js';
 import {
   generateMC,
@@ -42,9 +45,10 @@ import {
 } from '../src/server/quiz.js';
 import { verifyQuestion } from '../src/server/questionVerify.js';
 import type { BankItem, BankLevel, BankType, UnitBank } from '../src/server/questionBank.js';
+import { course } from '../src/server/course.js';
+import { listUnits } from '../src/server/content.js';
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const BANK_DIR = join(ROOT, 'content', 'question-bank');
+const BANK_DIR = course.bankDir;
 
 // Display level → internal difficulty. The hardest internal tier ('advanced')
 // is intentionally dropped — this intro course only needs two levels.
@@ -55,7 +59,7 @@ const LEVELS: { level: BankLevel; difficulty: Difficulty }[] = [
 const TYPES: BankType[] = ['mc', 'tf', 'fitb', 'fr'];
 
 const DEFAULT_TARGETS: Record<BankType, number> = { mc: 30, tf: 30, fitb: 30, fr: 10 };
-const ALL_UNITS = Array.from({ length: 17 }, (_, i) => i + 1); // units 1..17
+const ALL_UNITS = listUnits().map((u) => u.unit_no); // every unit of this course
 const MAX_REPAIR_TRIES = 3;
 const CONCURRENCY = Math.max(1, parseInt(process.env.BANK_CONCURRENCY || '10', 10) || 10);
 
@@ -390,7 +394,7 @@ async function main(): Promise<number> {
 
   if (verify) {
     writeFlaggedReport(allFlagged);
-    console.log(`Accuracy pass left ${allFlagged.length} question(s) flagged. See content/question-bank/_flagged-report.md`);
+    console.log(`Accuracy pass left ${allFlagged.length} question(s) flagged. See ${join(BANK_DIR, '_flagged-report.md')}`);
   }
   if (allProblems.length > 0) {
     // Files are still written (the run isn't wasted) but the build fails loudly:

@@ -1,10 +1,10 @@
-"""Extract the BIOL 1592 key-terms XLSX into per-unit JSON term lists.
+"""Extract the course's key-terms XLSX into per-unit JSON term lists.
 
-Input:  materials/1592 key terms for Units 1-17.xlsx
-        Single sheet, 17 columns (one per unit), row 1 is the header ("Unit 1" ...
-        through "Unit 17"), rows 2+ are term values. Empty cells skipped.
+Input:  the terms spreadsheet named in content/courses.json
+        Single sheet, one column per unit, row 1 is the header ("Unit 1",
+        "Unit 2", ...), rows 2+ are term values. Empty cells skipped.
 
-Output: content/terms.json
+Output: content/<COURSE>/terms.json
         {
           "course": "BIOL 1592",
           "units": {
@@ -27,9 +27,9 @@ from pathlib import Path
 
 import openpyxl
 
-ROOT = Path(__file__).resolve().parents[2]
-SRC = ROOT / "materials" / "1592 key terms for Units 1-17.xlsx"
-OUT = ROOT / "content" / "terms.json"
+from course import CONTENT, COURSE_CODE, ROOT, TERMS_XLSX as SRC
+
+OUT = CONTENT / "terms.json"
 
 HEADER_RE = re.compile(r"^\s*Unit\s+(\d+)\s*$", re.IGNORECASE)
 
@@ -77,7 +77,7 @@ def main() -> int:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with OUT.open("w", encoding="utf-8") as fp:
         json.dump(
-            {"course": "BIOL 1592", "units": units},
+            {"course": COURSE_CODE, "units": units},
             fp,
             ensure_ascii=False,
             indent=2,

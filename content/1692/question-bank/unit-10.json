@@ -1,0 +1,2986 @@
+{
+  "unit_no": 10,
+  "generated_at": "2026-12-10T18:00:54.547Z",
+  "levels": {
+    "basic": {
+      "mc": [
+        {
+          "id": "u10-basic-mc-01",
+          "question": {
+            "stem": "After blood leaves the glomerulus, which vessel carries it to the capillary beds surrounding the nephron tubule?",
+            "options": [
+              "Efferent arteriole",
+              "Afferent arteriole",
+              "Renal artery",
+              "Vasa recta directly from the glomerulus",
+              "Renal vein"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Blood that is not filtered leaves the glomerulus via the efferent arteriole, which then forms the peritubular capillaries and vasa recta.\n\n**Why the other options are wrong:**\n- **(B)** The afferent arteriole brings blood INTO the glomerulus, not out of it.\n- **(C)** The renal artery supplies blood to the kidney before it divides into afferent arterioles.\n- **(D)** The vasa recta form from the efferent arteriole, not directly from the glomerulus.\n- **(E)** The renal vein returns cleansed blood to the inferior vena cava, not to the nephron tubule."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-02",
+          "question": {
+            "stem": "In which part of the nephron does filtration of the blood take place?",
+            "options": [
+              "Proximal convoluted tubule",
+              "Loop of Henle",
+              "Collecting duct",
+              "Distal convoluted tubule",
+              "Renal corpuscle (glomerulus and Bowman's capsule)"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Filtration occurs in the renal corpuscle, where the glomerular capillaries filter blood and Bowman's capsule captures the filtrate.\n\n**Why the other options are wrong:**\n- **(A)** The proximal convoluted tubule is a site of reabsorption and secretion, not filtration.\n- **(B)** The loop of Henle reabsorbs water and salts but does not filter blood.\n- **(C)** The collecting duct recovers water under ADH control but does not filter blood.\n- **(D)** The distal convoluted tubule performs reabsorption and secretion, not filtration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-03",
+          "question": {
+            "stem": "According to the unit, urine is produced from which source?",
+            "options": [
+              "Interstitial fluid of the bladder wall",
+              "Mucus secreted by the ureters",
+              "Bile delivered from the liver",
+              "Lymph collected in the renal hilum",
+              "Filtered and processed blood plasma"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Urine is produced when blood plasma is filtered and then processed by the nephrons.\n\n**Why the other options are wrong:**\n- **(A)** Interstitial fluid of the bladder is not the source of urine.\n- **(B)** Ureteral mucus is protective, not a source of urine.\n- **(C)** Bile is a digestive secretion unrelated to urine production.\n- **(D)** Lymph is not the fluid that is filtered to form urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-04",
+          "question": {
+            "stem": "Which hormone increases water reabsorption by inserting aquaporin channels into the cells of the collecting duct?",
+            "options": [
+              "Aldosterone",
+              "Angiotensin II",
+              "Parathyroid hormone",
+              "Renin",
+              "Antidiuretic hormone (ADH)"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Antidiuretic hormone (ADH) stimulates the insertion of aquaporins into collecting duct cells, allowing water to be reabsorbed.\n\n**Why the other options are wrong:**\n- **(A)** Aldosterone increases Na+/K+ ATPase pumps to recover sodium, not aquaporins.\n- **(B)** Angiotensin II stimulates aldosterone release and vasoconstriction, not aquaporin insertion.\n- **(C)** Parathyroid hormone promotes Ca2+ reabsorption, not water via aquaporins.\n- **(D)** Renin is an enzyme that starts the pathway producing angiotensin II."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-05",
+          "question": {
+            "stem": "Which of the following substances is normally filtered at the glomerulus but then almost completely reabsorbed so it does not appear in the urine?",
+            "options": [
+              "Glucose",
+              "White blood cells",
+              "Red blood cells",
+              "Platelets",
+              "Large plasma proteins"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Glucose is freely filtered and then almost 100% reabsorbed in the proximal convoluted tubule, so it normally does not appear in urine.\n\n**Why the other options are wrong:**\n- **(B)** White blood cells are too large to cross the glomerular filter.\n- **(C)** Red blood cells are too large to pass the filtration barrier.\n- **(D)** Platelets are blood cells that are not filtered into the nephron.\n- **(E)** Large plasma proteins are too big to be filtered and remain in the blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-06",
+          "question": {
+            "stem": "When antidiuretic hormone (ADH) levels are high, what is the resulting appearance of the urine?",
+            "options": [
+              "Large volume, cloudy with protein",
+              "Small volume, dark and concentrated",
+              "Large volume, pale and dilute",
+              "No change in volume or colour",
+              "Small volume, colourless and dilute"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** High ADH inserts more aquaporins so more water is reabsorbed, producing a smaller volume of darker, more concentrated urine.\n\n**Why the other options are wrong:**\n- **(A)** Protein in urine indicates glomerular damage, not high ADH.\n- **(C)** Pale dilute urine in large volume results from LOW ADH, not high.\n- **(D)** ADH specifically alters water recovery, changing both volume and colour.\n- **(E)** Colourless dilute urine indicates low ADH, the opposite of this scenario."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-07",
+          "question": {
+            "stem": "Which term is defined as the volume of filtrate formed by both kidneys per minute?",
+            "options": [
+              "Transport maximum",
+              "Colloid osmotic pressure",
+              "Hydrostatic pressure",
+              "Glomerular filtration rate (GFR)",
+              "Specific gravity"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Glomerular filtration rate (GFR) is defined as the volume of filtrate formed by both kidneys per minute.\n\n**Why the other options are wrong:**\n- **(A)** Transport maximum is the saturation limit of a carrier protein.\n- **(B)** Colloid osmotic pressure is a force that pulls fluid back toward the capillary.\n- **(C)** Hydrostatic pressure is the pressure a fluid exerts against a surface.\n- **(E)** Specific gravity is a measure of solute quantity per unit volume of urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-08",
+          "question": {
+            "stem": "In the gross anatomy of the kidney, what structure is formed by the convergence of the major and minor calyces?",
+            "options": [
+              "Renal pyramid",
+              "Renal column",
+              "Renal pelvis",
+              "Renal papilla",
+              "Renal cortex"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The major and minor calyces converge to form the renal pelvis, which narrows into the ureter.\n\n**Why the other options are wrong:**\n- **(A)** A renal pyramid is a feature of the medulla, not formed by calyces.\n- **(B)** The renal column is connective tissue separating the pyramids.\n- **(D)** The renal papilla is a bundle of collecting ducts that drains into a calyx.\n- **(E)** The renal cortex is the outer region of the kidney, not formed by calyces."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-09",
+          "question": {
+            "stem": "During the micturition reflex, which sphincter is composed of skeletal muscle and under voluntary control?",
+            "options": [
+              "Internal urethral sphincter",
+              "Transitional epithelial sphincter",
+              "External urethral sphincter",
+              "Detrusor muscle",
+              "Ureteral valve"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The external urethral sphincter is made of skeletal muscle and is under voluntary (conscious) control.\n\n**Why the other options are wrong:**\n- **(A)** The internal urethral sphincter is smooth muscle under involuntary autonomic control.\n- **(B)** Transitional epithelium is a tissue lining, not a sphincter.\n- **(D)** The detrusor muscle is the smooth muscle of the bladder wall, not a sphincter.\n- **(E)** The ureteral valve is a physiological valve preventing reflux, not a voluntary sphincter."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-10",
+          "question": {
+            "stem": "Finding significant amounts of protein in a urinalysis most likely indicates damage to which structure?",
+            "options": [
+              "The external urethral sphincter",
+              "The glomerulus",
+              "The detrusor muscle",
+              "The renal fat pad",
+              "The ureter"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Proteins are normally too large to be filtered, so their appearance in urine indicates glomerular damage allowing them to leak through.\n\n**Why the other options are wrong:**\n- **(A)** Sphincter problems cause incontinence, not protein in the urine.\n- **(C)** Detrusor dysfunction affects bladder emptying, not protein filtration.\n- **(D)** The renal fat pad is a protective cushion and does not filter plasma.\n- **(E)** Ureteral issues affect urine transport, not protein appearance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-11",
+          "question": {
+            "stem": "Which pressure in the glomerulus is the main force pushing fluid OUT of the capillary and into Bowman's capsule?",
+            "options": [
+              "Capsular colloid osmotic pressure",
+              "Blood hydrostatic pressure",
+              "Capsular hydrostatic pressure",
+              "Interstitial oncotic pressure",
+              "Blood colloid osmotic pressure"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Because the heart pumps blood into the glomerular capillaries, the blood hydrostatic pressure usually exceeds the opposing pressures and drives fluid out of the capillary into the nephron.\n\n**Why the other options are wrong:**\n- **(A)** There is little protein in the filtrate, so capsular colloid osmotic pressure is negligible.\n- **(C)** Capsular hydrostatic pressure of the nephron fluid opposes filtration.\n- **(D)** This is not a pressure discussed as driving glomerular filtration.\n- **(E)** Blood colloid osmotic pressure pulls fluid back toward the capillary, opposing filtration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-12",
+          "question": {
+            "stem": "In diabetes mellitus, glucose appears in the urine because:",
+            "options": [
+              "Podocytes block glucose from being reabsorbed",
+              "Blood glucose exceeds the transport maximum of the PCT carriers",
+              "ADH inserts aquaporins that reabsorb glucose",
+              "The glomerulus stops filtering glucose",
+              "The loop of Henle secretes extra glucose"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** When plasma glucose is high, filtered glucose exceeds the transport maximum of the PCT carrier proteins, so the excess cannot be reabsorbed and spills into the urine.\n\n**Why the other options are wrong:**\n- **(A)** Podocytes form filtration slits and do not control reabsorption of glucose.\n- **(C)** ADH controls water reabsorption via aquaporins, not glucose reabsorption.\n- **(D)** Glucose is always freely filtered; filtration is passive and proportional to blood glucose.\n- **(E)** The loop of Henle does not secrete glucose into the filtrate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-13",
+          "question": {
+            "stem": "Antidiuretic hormone (ADH) regulates renal function by:",
+            "options": [
+              "Inserting Ca2+ channels in the DCT luminal membrane",
+              "Secreting potassium into the collecting duct",
+              "Inserting aquaporins into collecting duct cells to increase water reabsorption",
+              "Increasing Na+/K+ ATPase number in the DCT",
+              "Stimulating renin release from juxtaglomerular cells"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** ADH inserts aquaporin channels into the collecting duct cells, allowing more water to be reabsorbed into the vasa recta and concentrating the urine.\n\n**Why the other options are wrong:**\n- **(A)** Inserting Ca2+ channels in the DCT is the action of parathyroid hormone.\n- **(B)** ADH regulates water, not potassium secretion.\n- **(D)** Increasing Na+/K+ ATPase number is the action of aldosterone.\n- **(E)** Renin release is triggered by low blood pressure/JG cells, not by ADH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-14",
+          "question": {
+            "stem": "The term that describes excessive urine production is:",
+            "options": [
+              "Anuria",
+              "Oliguria",
+              "Polyuria",
+              "Osteomalacia",
+              "Peristalsis"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Polyuria refers to excessive urine production, which can occur in conditions like diabetes mellitus or diabetes insipidus.\n\n**Why the other options are wrong:**\n- **(A)** Anuria is the virtual absence of urine production.\n- **(B)** Oliguria is abnormally low urine output.\n- **(D)** Osteomalacia is softening of the bones, unrelated to urine volume.\n- **(E)** Peristalsis is the muscular contraction that moves urine through the ureters."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-15",
+          "question": {
+            "stem": "After blood leaves the glomerulus, which vessel carries it to form the peritubular capillaries and vasa recta?",
+            "options": [
+              "Efferent arteriole",
+              "Afferent arteriole",
+              "Arcuate artery",
+              "Renal vein",
+              "Renal artery"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Blood that is not filtered leaves the glomerulus through the efferent arteriole, which then forms the peritubular capillaries and the deeper vasa recta.\n\n**Why the other options are wrong:**\n- **(B)** The afferent arteriole delivers blood INTO the glomerulus.\n- **(C)** The arcuate artery is an upstream branch that eventually gives rise to afferent arterioles.\n- **(D)** The renal vein returns cleansed blood to the inferior vena cava, not to tubular capillaries.\n- **(E)** The renal artery is the large vessel entering the kidney, far upstream of the glomerulus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-16",
+          "question": {
+            "stem": "When ADH is present and water is reabsorbed from the collecting duct, the resulting urine will be:",
+            "options": [
+              "Free of all solutes",
+              "Hypotonic relative to blood plasma",
+              "Identical in osmolarity to the renal cortex",
+              "Concentrated, dark, and low in volume",
+              "Dilute, pale, and high in volume"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** With ADH present, aquaporins pull water out of the collecting duct into the hyperosmotic medulla, producing concentrated, dark, low-volume urine.\n\n**Why the other options are wrong:**\n- **(A)** Urine always retains solutes such as urea and salts.\n- **(B)** Concentrated urine is hypertonic, not hypotonic, relative to plasma.\n- **(C)** The medullary gradient makes concentrated urine far more osmotic than the cortex.\n- **(E)** Dilute, pale, high-volume urine occurs when ADH is low (few aquaporins)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-17",
+          "question": {
+            "stem": "During glomerular filtration, which of the following normally does NOT pass through the filtration slits formed by podocytes?",
+            "options": [
+              "Glucose",
+              "Water",
+              "Small peptides",
+              "Large plasma proteins",
+              "Amino acids"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Filtration is based on particle size; large plasma proteins (and blood cells) are too big to pass the filtration slits and remain in the blood.\n\n**Why the other options are wrong:**\n- **(A)** Glucose is a small molecule that is freely filtered.\n- **(B)** Water passes readily through the filtration barrier.\n- **(C)** Small peptides are small enough to be filtered.\n- **(E)** Amino acids are small enough to pass into the filtrate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-18",
+          "question": {
+            "stem": "During the micturition reflex, parasympathetic outflow releasing acetylcholine causes:",
+            "options": [
+              "Contraction of both the internal and external sphincters",
+              "Contraction of the detrusor muscle and relaxation of the internal urethral sphincter",
+              "Contraction of the external urethral sphincter only",
+              "Closure of the ureters to prevent reflux",
+              "Relaxation of the detrusor muscle and contraction of the internal sphincter"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Parasympathetic acetylcholine release contracts the detrusor muscle and relaxes the smooth-muscle internal urethral sphincter to allow voiding.\n\n**Why the other options are wrong:**\n- **(A)** The sphincters relax, not contract, to permit urine flow.\n- **(C)** The external sphincter is relaxed (via inhibition of motor neurons), not contracted.\n- **(D)** The micturition reflex empties the bladder; it does not act on ureteral reflux valves.\n- **(E)** This is the opposite of what happens during voiding."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-19",
+          "question": {
+            "stem": "Which of the following substances is primarily SECRETED into the filtrate as a waste product rather than reabsorbed?",
+            "options": [
+              "Calcium ions",
+              "Sodium ions (early PCT)",
+              "Urea",
+              "Amino acids",
+              "Glucose"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Urea, along with creatinine and ammonium ions, is secreted into the filtrate as a waste product of metabolism.\n\n**Why the other options are wrong:**\n- **(A)** Calcium is reabsorbed, especially in the DCT under parathyroid hormone control.\n- **(B)** Sodium is actively reabsorbed out of the PCT.\n- **(D)** Amino acids are reabsorbed to prevent their loss in urine.\n- **(E)** Glucose is almost completely reabsorbed, not secreted."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-20",
+          "question": {
+            "stem": "The brush border of the proximal convoluted tubule is formed by microvilli on which epithelial cell type?",
+            "options": [
+              "Stratified squamous epithelium",
+              "Pseudostratified columnar epithelium",
+              "Transitional epithelium",
+              "Simple squamous epithelium",
+              "Simple cuboidal epithelium"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The PCT is lined with simple cuboidal epithelium bearing microvilli that form a brush border, increasing surface area for reabsorption and secretion.\n\n**Why the other options are wrong:**\n- **(A)** Stratified squamous epithelium lines the terminal urethra.\n- **(B)** Pseudostratified columnar epithelium is not the lining of the PCT.\n- **(C)** Transitional epithelium lines the ureters and bladder.\n- **(D)** Simple squamous epithelium lines the thin segments of the loop of Henle, not the PCT."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-21",
+          "question": {
+            "stem": "In the ascending limb of the loop of Henle, how does the osmolarity of the filtrate change as it moves upward?",
+            "options": [
+              "It becomes increasingly hypertonic as water is reabsorbed",
+              "It becomes hypotonic because water follows salt out of the tubule",
+              "It remains isotonic with blood throughout",
+              "It becomes increasingly hypotonic as salt ions are actively transported out",
+              "It becomes hypertonic as urea is secreted into it"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The ascending limb is impermeable to water, but actively pumps salt ions out, so the filtrate becomes increasingly hypotonic as it ascends.\n\n**Why the other options are wrong:**\n- **(A)** The ascending limb loses solutes, not water, so it does not become hypertonic.\n- **(B)** The ascending limb is impermeable to water, so water does not follow the salt out here.\n- **(C)** The osmolarity changes substantially; it does not stay isotonic.\n- **(E)** Urea secretion is not the mechanism making the ascending limb filtrate hypotonic; salt removal is."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-22",
+          "question": {
+            "stem": "A urinalysis reveals a large amount of protein in a patient's urine. What problem in kidney function does this most likely indicate?",
+            "options": [
+              "Excess antidiuretic hormone secretion",
+              "Saturation of the glucose transport maximum",
+              "Damage to the glomerular filtration barrier",
+              "Reduced aldosterone production",
+              "Increased peristalsis in the ureters"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Large proteins are normally too big to pass the filtration barrier, so protein in the urine signals that the glomerulus is damaged and leaking protein.\n\n**Why the other options are wrong:**\n- **(A)** Excess ADH affects water recovery and urine concentration, not protein filtration.\n- **(B)** Saturated glucose transport causes glucose, not protein, to appear in urine.\n- **(D)** Reduced aldosterone affects sodium and potassium balance, not protein leakage.\n- **(E)** Ureter peristalsis moves urine and does not alter urine composition."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-23",
+          "question": {
+            "stem": "When antidiuretic hormone (ADH) is present and acting on the collecting duct, what happens to the final urine?",
+            "options": [
+              "It becomes more dilute and colourless",
+              "It loses the ability to reabsorb sodium",
+              "Its specific gravity drops below that of water",
+              "It becomes more concentrated and darker",
+              "It increases dramatically in volume"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** ADH inserts aquaporins into the collecting duct, so water is pulled out into the hyperosmotic medulla, producing concentrated, darker urine.\n\n**Why the other options are wrong:**\n- **(A)** Dilute, colourless urine results when ADH is low, not high.\n- **(B)** ADH does not disable sodium reabsorption; it controls water recovery.\n- **(C)** Urine always has a specific gravity greater than water due to solutes.\n- **(E)** ADH reduces urine volume by recovering water, rather than increasing it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-24",
+          "question": {
+            "stem": "What is the role of the efferent arteriole in the nephron?",
+            "options": [
+              "It carries blood away from the glomerulus to form the peritubular capillaries and vasa recta",
+              "It returns cleansed blood directly to the inferior vena cava",
+              "It transports urine from the renal pelvis to the ureter",
+              "It drains filtrate from Bowman's capsule into the proximal tubule",
+              "It delivers blood into the glomerulus for filtration"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Blood that is not filtered leaves the glomerulus via the efferent arteriole, which then forms the peritubular capillaries and vasa recta around the tubule.\n\n**Why the other options are wrong:**\n- **(B)** The renal vein, not the efferent arteriole, returns blood to the inferior vena cava.\n- **(C)** The ureter transports urine; arterioles carry blood, not urine.\n- **(D)** The efferent arteriole carries blood, not filtrate; filtrate flows from the capsule to the PCT.\n- **(E)** The afferent arteriole, not the efferent, delivers blood into the glomerulus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-25",
+          "question": {
+            "stem": "During the micturition reflex, what happens to the external urethral sphincter to allow voiding?",
+            "options": [
+              "It remains fully contracted while the detrusor relaxes",
+              "Smooth muscle in the sphincter relaxes automatically",
+              "It contracts to force urine out of the bladder",
+              "Somatic motor neuron activity decreases, relaxing the skeletal muscle sphincter",
+              "Parasympathetic outflow contracts the skeletal muscle sphincter"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The external urethral sphincter is voluntary skeletal muscle, and voiding occurs when spinal inhibition of somatic motor neurons lets it relax.\n\n**Why the other options are wrong:**\n- **(A)** Voiding requires the external sphincter to relax, not stay contracted.\n- **(B)** The external sphincter is skeletal, not smooth, muscle.\n- **(C)** The sphincter relaxes to permit flow; the detrusor contracts to expel urine.\n- **(E)** Parasympathetic outflow acts on the detrusor and internal sphincter, not the voluntary skeletal external sphincter."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-26",
+          "question": {
+            "stem": "In the gross anatomy of the kidney, what is the correct path of urine after it is produced by the nephrons?",
+            "options": [
+              "Collecting ducts → renal papillae → calyces → renal pelvis → ureter",
+              "Renal cortex → renal medulla → renal pelvis → bladder → ureter",
+              "Ureter → renal pelvis → calyces → collecting ducts → papillae",
+              "Calyces → collecting ducts → renal pelvis → papillae → ureter",
+              "Renal pelvis → calyces → renal papillae → collecting ducts → ureter"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Urine drains from collecting ducts out the renal papillae into calyces, which converge into the renal pelvis, which narrows into the ureter.\n\n**Why the other options are wrong:**\n- **(B)** The bladder comes after the ureter, not before it; this order is scrambled.\n- **(C)** This also runs the sequence backwards, starting at the ureter.\n- **(D)** The calyces come after the papillae, not before the collecting ducts.\n- **(E)** This reverses the actual flow direction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-27",
+          "question": {
+            "stem": "Which part of the nephron is the primary site where blood is filtered to form the initial filtrate?",
+            "options": [
+              "The distal convoluted tubule",
+              "The renal corpuscle (glomerulus and Bowman's capsule)",
+              "The loop of Henle",
+              "The proximal convoluted tubule",
+              "The collecting duct"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Filtration occurs at the renal corpuscle, where the glomerular capillaries push fluid into Bowman's capsule based on particle size.\n\n**Why the other options are wrong:**\n- **(A)** The DCT is a site of reabsorption and secretion, not filtration.\n- **(C)** The loop of Henle reabsorbs water and salts; it does not filter blood.\n- **(D)** The PCT performs reabsorption and secretion, not filtration.\n- **(E)** The collecting duct recovers water under ADH; it does not filter blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-28",
+          "question": {
+            "stem": "The renal corpuscle is formed by the combination of which two structures?",
+            "options": [
+              "The afferent and efferent arterioles",
+              "The proximal and distal convoluted tubules",
+              "The peritubular capillaries and vasa recta",
+              "The collecting duct and loop of Henle",
+              "The glomerulus and Bowman's capsule"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The glomerulus (the capillary tuft) together with the surrounding Bowman's capsule constitute the renal corpuscle.\n\n**Why the other options are wrong:**\n- **(A)** The arterioles supply and drain the glomerulus but are not themselves the corpuscle.\n- **(B)** These convoluted tubules are downstream portions of the nephron, not the corpuscle.\n- **(C)** These capillary beds surround the tubules; they are not part of the renal corpuscle.\n- **(D)** The collecting duct and loop of Henle are tubular segments, not the corpuscle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-29",
+          "question": {
+            "stem": "Which term correctly describes a urine output that is below the roughly 500 mL/day minimum needed to clear wastes?",
+            "options": [
+              "Oliguria",
+              "Anuria",
+              "Osteomalacia",
+              "Specific gravity",
+              "Polyuria"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Oliguria refers to abnormally low urine output below the minimum needed to eliminate wastes.\n\n**Why the other options are wrong:**\n- **(B)** Anuria is the virtual absence of urine production, not merely low output.\n- **(C)** Osteomalacia is softening of the bones, unrelated to urine volume.\n- **(D)** Specific gravity measures solute concentration, not urine volume.\n- **(E)** Polyuria is excessive urine production, the opposite of low output."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-mc-30",
+          "question": {
+            "stem": "How does aldosterone regulate renal function at the distal convoluted tubule and collecting duct?",
+            "options": [
+              "It inserts aquaporins to increase water reabsorption",
+              "It stimulates insertion of calcium channels to recover Ca2+",
+              "It increases the glomerular filtration rate directly",
+              "It triggers the release of renin from juxtaglomerular cells",
+              "It increases the number of Na+/K+ ATPase pumps, promoting sodium reabsorption and potassium secretion"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Aldosterone raises the number of Na+/K+ ATPase pumps in the DCT and collecting duct, driving sodium reabsorption while secreting potassium.\n\n**Why the other options are wrong:**\n- **(A)** Aquaporin insertion is the action of antidiuretic hormone, not aldosterone.\n- **(B)** Calcium channel insertion is stimulated by parathyroid hormone, not aldosterone.\n- **(C)** Aldosterone acts on tubular transport, not directly on filtration rate.\n- **(D)** Renin is released by juxtaglomerular cells and leads to aldosterone production, not the reverse."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u10-basic-tf-01",
+          "question": {
+            "stem": "Filtration of blood occurs in the renal corpuscle, while the proximal convoluted tubule is a major site of reabsorption and secretion.",
+            "correct": true,
+            "explanation": "The glomerulus and Bowman's capsule (the renal corpuscle) perform filtration, and the proximal convoluted tubule reabsorbs solutes like glucose and Na+ and secretes wastes, making it a key site of both reabsorption and secretion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-02",
+          "question": {
+            "stem": "The kidneys are located in the retroperitoneal space, posterior to the parietal peritoneum and along the posterior abdominal wall.",
+            "correct": true,
+            "explanation": "The kidneys lie retroperitoneally between the parietal peritoneum and the posterior abdominal wall, protected by muscle, fat, and ribs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-03",
+          "question": {
+            "stem": "Large plasma proteins and red blood cells are normally part of the glomerular filtrate.",
+            "correct": false,
+            "explanation": "Filtration is based on particle size; water, glucose, amino acids, ions, and small peptides pass through, but large proteins and red blood cells are too big and remain in the blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-04",
+          "question": {
+            "stem": "Antidiuretic hormone (ADH) increases water reabsorption by inserting aquaporin channels into the cells lining the collecting duct.",
+            "correct": true,
+            "explanation": "ADH stimulates insertion of aquaporins into the collecting duct's apical membrane, allowing water to be osmotically reabsorbed into the interstitium and vasa recta, producing more concentrated urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-05",
+          "question": {
+            "stem": "Blood colloid osmotic pressure tends to pull fluid back into the glomerular capillary, opposing filtration into the nephron.",
+            "correct": true,
+            "explanation": "Because large proteins stay in the blood, colloid osmotic pressure draws fluid back toward the capillary. Blood hydrostatic pressure normally exceeds the sum of capsular hydrostatic and blood colloid osmotic pressures, so net movement is still into the nephron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-06",
+          "question": {
+            "stem": "The micturition reflex is one of the main topics covered in Unit 10.",
+            "correct": true,
+            "explanation": "The unit outline lists Part 4: Micturition Reflex as a major topic, alongside the urinary tract, microscopic anatomy of the kidney, and the physiology of urine formation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-07",
+          "question": {
+            "stem": "Polyuria refers to the virtual absence of urine production.",
+            "correct": false,
+            "explanation": "Polyuria means excessive urine production. The virtual absence of urine production is called anuria, while abnormally low urine output is oliguria."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-08",
+          "question": {
+            "stem": "The efferent arteriole carries blood away from the glomerulus and gives rise to the peritubular capillaries and vasa recta.",
+            "correct": true,
+            "explanation": "Blood that is not filtered leaves the glomerulus via the efferent arteriole, which then forms the peritubular capillaries and the deeper vasa recta where reabsorption and secretion exchange occurs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-09",
+          "question": {
+            "stem": "The external urethral sphincter is composed of skeletal muscle and is under voluntary control.",
+            "correct": true,
+            "explanation": "The external urethral sphincter is voluntary skeletal muscle, while the internal urethral sphincter is involuntary smooth muscle controlled by the autonomic nervous system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-10",
+          "question": {
+            "stem": "The renal pelvis narrows to form the ureter.",
+            "correct": true,
+            "explanation": "The major and minor calyces converge to form the renal pelvis, which narrows into the ureter that carries urine toward the bladder; it does not become the renal cortex, medulla, or urethra."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-11",
+          "question": {
+            "stem": "Filtration of blood occurs at the renal corpuscle (glomerulus and Bowman's capsule), while the proximal convoluted tubule is a major site of reabsorption and secretion.",
+            "correct": true,
+            "explanation": "Filtration takes place in the renal corpuscle where the glomerulus filters blood into Bowman's capsule. The proximal convoluted tubule is the first and most active site of reabsorption and secretion of solutes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-12",
+          "question": {
+            "stem": "Under normal conditions, large plasma proteins and red blood cells are freely filtered into Bowman's capsule along with glucose and amino acids.",
+            "correct": false,
+            "explanation": "Filtration is size-based: water, glucose, amino acids, ions, and small peptides pass through, but large proteins and red blood cells are too large and remain in the blood. Their appearance in urine signals glomerular damage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-13",
+          "question": {
+            "stem": "Antidiuretic hormone (ADH) promotes water reabsorption by inserting aquaporin channels into the cells of the collecting duct.",
+            "correct": true,
+            "explanation": "ADH (vasopressin) stimulates the insertion of aquaporins into the apical membrane of collecting duct cells, allowing water to be osmotically reabsorbed into the interstitium and vasa recta, producing more concentrated urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-14",
+          "question": {
+            "stem": "Blood hydrostatic pressure in the glomerulus tends to drive fluid out of the capillary and into the nephron, while colloid osmotic pressure tends to pull fluid back toward the capillary.",
+            "correct": true,
+            "explanation": "Blood hydrostatic pressure pushes fluid into Bowman's capsule, whereas colloid osmotic pressure (due to retained plasma proteins) pulls fluid back toward the blood. Since hydrostatic pressure normally exceeds the opposing pressures, net movement is out of the capillary into the nephron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-15",
+          "question": {
+            "stem": "In diabetes mellitus, glucose appears in the urine because blood glucose exceeds the transport maximum of the reabsorption carriers in the proximal convoluted tubule.",
+            "correct": true,
+            "explanation": "The glucose carriers have a transport maximum. When blood glucose exceeds about 150–200 mg/100 mL, the filtered load surpasses the carriers' capacity, and the excess glucose remains in the filtrate and spills into the urine, drawing water with it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-16",
+          "question": {
+            "stem": "The thick portion of the ascending loop of Henle is freely permeable to water because it is rich in aquaporin channels.",
+            "correct": false,
+            "explanation": "The thick ascending limb is impermeable to water because it lacks aquaporins. Instead, Na+ is actively pumped out via Na+/K+ ATPase pumps, making the filtrate hypotonic and helping establish the medullary osmolarity gradient."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-17",
+          "question": {
+            "stem": "The afferent arterioles are the final arterial branches that supply blood to the approximately 1.3 million nephrons in each kidney.",
+            "correct": true,
+            "explanation": "The renal artery branches repeatedly, with the final branches being the afferent arterioles, which deliver blood to roughly 1.3 million nephrons per kidney for filtration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-18",
+          "question": {
+            "stem": "When ADH is absent, the collecting duct recovers little water, resulting in a large volume of dilute, pale urine.",
+            "correct": true,
+            "explanation": "Without ADH, few aquaporins are inserted in the collecting duct, so water cannot be reabsorbed as the filtrate passes through the hyperosmotic medulla. This produces dilute, clear, high-volume urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-19",
+          "question": {
+            "stem": "During the micturition reflex, parasympathetic outflow contracts the detrusor muscle and relaxes the internal urethral sphincter.",
+            "correct": true,
+            "explanation": "Stretch receptors trigger a spinal reflex in which parasympathetic neurons release acetylcholine, contracting the detrusor muscle and relaxing the smooth-muscle internal sphincter. The external (skeletal) sphincter remains under voluntary control."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-20",
+          "question": {
+            "stem": "The distal convoluted tubule is a site of both reabsorption and secretion.",
+            "correct": true,
+            "explanation": "The DCT, like the PCT, is formed of simple cuboidal epithelium and serves as another site of reabsorption and secretion, though it is shorter than the PCT."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-21",
+          "question": {
+            "stem": "The thin segments of the loop of Henle are lined with simple squamous epithelium.",
+            "correct": true,
+            "explanation": "The descending and ascending thin portions of the loop of Henle consist of simple squamous epithelium, which differs from the simple cuboidal epithelium of the thick portions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-22",
+          "question": {
+            "stem": "The afferent arteriole carries blood away from the glomerulus toward the peritubular capillaries.",
+            "correct": false,
+            "explanation": "False. The afferent arteriole delivers blood INTO the glomerulus; it is the efferent arteriole that carries blood away from the glomerulus to form the peritubular capillaries and vasa recta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-23",
+          "question": {
+            "stem": "When ADH levels are high, the urine produced is more concentrated and darker in appearance.",
+            "correct": true,
+            "explanation": "High ADH inserts aquaporins into the collecting duct, so water is reabsorbed as the duct passes through the hyperosmotic medulla, producing a smaller volume of more concentrated, darker urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-24",
+          "question": {
+            "stem": "In diabetes mellitus, glucose appears in the urine because the glucose transport proteins of the proximal convoluted tubule become saturated.",
+            "correct": true,
+            "explanation": "When blood glucose exceeds the transport maximum (around 150-200 mg/100 mL), the PCT carriers cannot reabsorb all the filtered glucose, so excess glucose spills into the urine, drawing water with it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-25",
+          "question": {
+            "stem": "Large plasma proteins and red blood cells are normally filtered out of the blood at the glomerulus and appear in the filtrate.",
+            "correct": false,
+            "explanation": "False. Filtration is based on particle size; water, glucose, amino acids, ions, and small peptides pass through, but large proteins and cells are too big to cross the filtration slits and remain in the blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-26",
+          "question": {
+            "stem": "Filtration occurs in the renal corpuscle, where blood is filtered across the glomerular capillaries into Bowman's capsule.",
+            "correct": true,
+            "explanation": "The renal corpuscle (glomerulus plus Bowman's capsule) is the site of filtration; the filtrate then enters the proximal convoluted tubule for subsequent reabsorption and secretion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-27",
+          "question": {
+            "stem": "Oliguria refers to excessive urine production, whereas polyuria refers to abnormally low urine output.",
+            "correct": false,
+            "explanation": "False. The definitions are reversed: oliguria is abnormally low urine output (below about 500 mL/day), while polyuria is excessive urine production. Anuria is the virtual absence of urine production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-28",
+          "question": {
+            "stem": "Oliguria is the term for abnormally low urine output, whereas anuria refers to the virtually complete absence of urine production.",
+            "correct": true,
+            "explanation": "By definition, oliguria is urine output below the ~500 mL/day minimum needed to clear wastes, and anuria is the near-total lack of urine production. Polyuria, by contrast, is excessive urine production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-29",
+          "question": {
+            "stem": "The renal papillae are extensions of connective tissue that separate the renal pyramids from one another.",
+            "correct": false,
+            "explanation": "The structures that separate renal pyramids are the renal columns, which are connective tissue extensions. The renal papillae are the tips of the pyramids—bundles of collecting ducts that deliver urine into the calyces."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-tf-30",
+          "question": {
+            "stem": "Under normal conditions, glucose and amino acids are almost completely reabsorbed by the nephron and should not appear in the urine.",
+            "correct": true,
+            "explanation": "Glucose and amino acids are filtered freely but are nearly 100% reabsorbed, mostly in the proximal convoluted tubule. Glucose appears in urine only when blood levels exceed the transport maximum, as in diabetes mellitus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u10-basic-fitb-01",
+          "question": {
+            "stem": "Because large plasma proteins and red blood cells are too large to pass the glomerular filter, they are NOT part of the ____________ that enters Bowman's capsule.",
+            "answer": "filtrate",
+            "accepted_synonyms": [
+              "filtrate",
+              "glomerular filtrate"
+            ],
+            "explanation": "Filtration is nonselective by size; water, glucose, amino acids, and small ions pass into the filtrate, but proteins and cells do not."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-02",
+          "question": {
+            "stem": "In the thin descending limb of the loop of Henle, water leaves the tubule through channel proteins called ____________, raising the tubular osmolarity to match the surrounding medulla.",
+            "answer": "aquaporins",
+            "accepted_synonyms": [
+              "aquaporin",
+              "aquaporins",
+              "aquaporin channels",
+              "aquaporin channel proteins"
+            ],
+            "explanation": "Slide 29 states the thin descending segment has permanent aquaporin channels allowing water to leave into the hyperosmotic interstitial fluid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-03",
+          "question": {
+            "stem": "The outer region of the kidney, which appears lighter in colour and contains all of the renal corpuscles, is the ____________.",
+            "answer": "renal cortex",
+            "accepted_synonyms": [
+              "renal cortex",
+              "cortex"
+            ],
+            "explanation": "A frontal section reveals the lighter outer renal cortex, which houses the renal corpuscles and convoluted tubules."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-04",
+          "question": {
+            "stem": "Voluntary control of urination is achieved through conscious contraction of the skeletal muscle forming the ____________.",
+            "answer": "external urethral sphincter",
+            "accepted_synonyms": [
+              "external urethral sphincter",
+              "external urinary sphincter",
+              "external sphincter"
+            ],
+            "explanation": "The external urethral sphincter is skeletal muscle under voluntary control, unlike the smooth-muscle internal sphincter."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-05",
+          "question": {
+            "stem": "A virtual absence of urine production, which may result from severe renal disease, is termed ____________.",
+            "answer": "anuria",
+            "accepted_synonyms": [
+              "anuria"
+            ],
+            "explanation": "Anuria is the near-total absence of urine output, distinct from oliguria (reduced output) and polyuria (excess output)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-06",
+          "question": {
+            "stem": "A measure of the quantity of solutes per unit volume of urine, always greater than 1.0 (the value for pure water), is called ____________.",
+            "answer": "specific gravity",
+            "accepted_synonyms": [
+              "specific gravity"
+            ],
+            "explanation": "Specific gravity measures solute content per volume; urine always exceeds water's value of 1.0 due to dissolved solutes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-07",
+          "question": {
+            "stem": "The hormone that inserts aquaporin channels into collecting duct cells to increase water reabsorption is ____________.",
+            "answer": "antidiuretic hormone (ADH) / vasopressin",
+            "accepted_synonyms": [
+              "antidiuretic hormone",
+              "ADH",
+              "vasopressin",
+              "anti-diuretic hormone",
+              "antidiuretic hormone (ADH)"
+            ],
+            "explanation": "ADH (vasopressin) stimulates insertion of aquaporins in the collecting duct, allowing water to be recovered into the vasa recta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-08",
+          "question": {
+            "stem": "The crisscrossing bands of smooth muscle that contract to empty the urinary bladder are collectively called the ____________.",
+            "answer": "detrusor muscle",
+            "accepted_synonyms": [
+              "detrusor muscle",
+              "detrusor"
+            ],
+            "explanation": "Slide 10 identifies the irregular crisscrossing smooth muscle bands of the bladder as the detrusor muscle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-09",
+          "question": {
+            "stem": "The tubule segment immediately after Bowman's capsule, lined with simple cuboidal cells bearing a brush border for reabsorption, is the ____________.",
+            "answer": "proximal convoluted tubule",
+            "accepted_synonyms": [
+              "proximal convoluted tubule",
+              "PCT"
+            ],
+            "explanation": "Filtrate from Bowman's capsule enters the proximal convoluted tubule, whose microvilli form a brush border to maximize reabsorption."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-10",
+          "question": {
+            "stem": "Blood that is not filtered by the glomerulus leaves the renal corpuscle through the ____________ before forming the peritubular capillaries.",
+            "answer": "efferent arteriole",
+            "accepted_synonyms": [
+              "efferent arteriole"
+            ],
+            "explanation": "The efferent arteriole carries unfiltered blood away from the glomerulus and gives rise to the peritubular capillaries and vasa recta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-11",
+          "question": {
+            "stem": "The vessel that drains blood away from the glomerulus and subsequently branches into the peritubular capillaries is the ____________.",
+            "answer": "efferent arteriole",
+            "accepted_synonyms": [
+              "efferent arterioles"
+            ],
+            "explanation": "Blood not filtered leaves the glomerulus via the efferent arteriole, which then forms the peritubular capillaries and vasa recta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-12",
+          "question": {
+            "stem": "When the glomerular capillaries are damaged, larger molecules like proteins may leak into the urine, since healthy glomeruli normally perform selective ____________ based on particle size.",
+            "answer": "filtration",
+            "accepted_synonyms": [
+              "filtering"
+            ],
+            "explanation": "Glomerular damage alters urine composition because the size-based filtration barrier is compromised, allowing proteins through."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-13",
+          "question": {
+            "stem": "Urine is propelled from the renal pelvis toward the bladder through the ____________, muscular tubes that move urine by peristalsis.",
+            "answer": "ureters",
+            "accepted_synonyms": [
+              "ureter"
+            ],
+            "explanation": "The ureters connect each kidney's renal pelvis to the bladder and propel urine via peristaltic smooth muscle contractions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-14",
+          "question": {
+            "stem": "The pressure produced by a fluid against a surface, which when higher in the blood than in the capsule drives fluid out of the glomerular capillary into the nephron, is the blood ____________.",
+            "answer": "hydrostatic pressure",
+            "accepted_synonyms": [
+              "hydrostatic pressure"
+            ],
+            "explanation": "Blood hydrostatic pressure usually exceeds capsular hydrostatic and colloid osmotic pressures, driving filtration into the nephron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-15",
+          "question": {
+            "stem": "The portion of the nephron with a brush border of microvilli, where glucose and amino acids are almost completely reabsorbed, is the ____________.",
+            "answer": "proximal convoluted tubule",
+            "accepted_synonyms": [
+              "PCT",
+              "proximal convoluted tubules"
+            ],
+            "explanation": "The proximal convoluted tubule has a brush border and reabsorbs nearly all glucose and amino acids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-16",
+          "question": {
+            "stem": "In the retroperitoneal space on either side of the spine, each about the size of a fist, lie the paired organs called the ____________.",
+            "answer": "kidneys",
+            "accepted_synonyms": [
+              "kidney"
+            ],
+            "explanation": "Gross anatomy: the kidneys sit retroperitoneally on either side of the spine and are roughly fist-sized."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-17",
+          "question": {
+            "stem": "Blood vessels, nerves, lymphatics, and ureters enter and exit the kidney at a region known as the ____________.",
+            "answer": "renal hilum",
+            "accepted_synonyms": [
+              "hilum",
+              "renal hilus"
+            ],
+            "explanation": "Slide 7 identifies the renal hilum as the entry and exit site for blood vessels, nerves, lymphatics, and ureters."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-18",
+          "question": {
+            "stem": "The hormone that inserts aquaporin channels into collecting duct cells, increasing water reabsorption into the vasa recta, is ____________.",
+            "answer": "antidiuretic hormone (ADH) / vasopressin",
+            "accepted_synonyms": [
+              "ADH",
+              "antidiuretic hormone",
+              "vasopressin",
+              "anti-diuretic hormone"
+            ],
+            "explanation": "ADH (vasopressin) inserts aquaporins into collecting duct cells, allowing water recovery and concentrating the urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-19",
+          "question": {
+            "stem": "An abnormally low urine output, often caused by severe dehydration or renal disease when output falls below the minimum needed to clear wastes, is termed ____________.",
+            "answer": "oliguria",
+            "accepted_synonyms": [
+              "oliguria"
+            ],
+            "explanation": "Oliguria refers to abnormally low urine production, distinct from polyuria (excessive) and anuria (near absence)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-20",
+          "question": {
+            "stem": "During the micturition reflex, voluntary control over voiding is maintained by the skeletal muscle of the ____________.",
+            "answer": "external urethral sphincter",
+            "accepted_synonyms": [
+              "external urinary sphincter",
+              "external sphincter"
+            ],
+            "explanation": "The external urethral sphincter is voluntary skeletal muscle that allows conscious control of voiding, unlike the involuntary internal sphincter."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-21",
+          "question": {
+            "stem": "The process by which blood is filtered based on particle size, producing a cell-free and protein-free fluid, occurs in the renal corpuscle and is called ____________.",
+            "answer": "filtration",
+            "accepted_synonyms": [
+              "glomerular filtration"
+            ],
+            "explanation": "Filtration is the nonselective, passive process based on size that occurs at the renal corpuscle (glomerulus/Bowman's capsule)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-22",
+          "question": {
+            "stem": "The pressure produced by blood pushing against the glomerular capillary wall, which drives fluid out of the capillary and into the nephron, is the blood ____________.",
+            "answer": "hydrostatic pressure",
+            "accepted_synonyms": [
+              "hydrostatic pressure",
+              "blood hydrostatic pressure"
+            ],
+            "explanation": "Blood hydrostatic pressure forces fluid out of the glomerulus into Bowman's capsule, favouring filtration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-23",
+          "question": {
+            "stem": "During the micturition reflex, voluntary control over urination is exerted by consciously maintaining contraction of the skeletal muscle ____________ to delay voiding.",
+            "answer": "external urethral sphincter",
+            "accepted_synonyms": [
+              "external urinary sphincter",
+              "external sphincter"
+            ],
+            "explanation": "The external urethral sphincter is skeletal muscle under voluntary control, unlike the smooth muscle internal sphincter."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-24",
+          "question": {
+            "stem": "The hormone ____________ increases the number of Na+/K+ ATPase pumps in the distal convoluted tubule and collecting duct to promote sodium reabsorption and potassium secretion.",
+            "answer": "aldosterone",
+            "accepted_synonyms": [],
+            "explanation": "Aldosterone regulates Na+ recovery by inserting more Na+/K+ ATPase pumps in the DCT and collecting duct."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-25",
+          "question": {
+            "stem": "The virtually complete absence of urine production is termed ____________.",
+            "answer": "anuria",
+            "accepted_synonyms": [],
+            "explanation": "Anuria is the term for the virtual absence of urine production; oliguria is abnormally low (but present) output."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-26",
+          "question": {
+            "stem": "In the proximal convoluted tubule, nearly 100 percent of ____________, a nutrient, is normally reabsorbed so that it is not lost in the urine.",
+            "answer": "glucose",
+            "accepted_synonyms": [],
+            "explanation": "Glucose (along with amino acids) is almost entirely reabsorbed in the PCT and is a key filtered-but-reabsorbed substance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-27",
+          "question": {
+            "stem": "Blood that is not filtered at the glomerulus leaves the renal corpuscle through the ____________ before forming the peritubular capillaries.",
+            "answer": "efferent arteriole",
+            "accepted_synonyms": [
+              "efferent arterioles"
+            ],
+            "explanation": "The efferent arteriole carries unfiltered blood away from the glomerulus; it is distinct from the afferent arteriole that enters it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-28",
+          "question": {
+            "stem": "A frontal section of the kidney reveals an outer region called the renal cortex and an inner region called the ____________.",
+            "answer": "renal medulla",
+            "accepted_synonyms": [
+              "medulla"
+            ],
+            "explanation": "The renal medulla is the inner region of the kidney, containing the renal pyramids, contrasted with the outer renal cortex."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-29",
+          "question": {
+            "stem": "The pressure produced by a fluid against a surface, which in the glomerulus normally drives filtrate out of the capillary and into Bowman's capsule, is called ____________.",
+            "answer": "hydrostatic pressure",
+            "accepted_synonyms": [
+              "blood hydrostatic pressure"
+            ],
+            "explanation": "Hydrostatic pressure is a key variable determining GFR; glomerular blood hydrostatic pressure drives fluid out, opposed by colloid osmotic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fitb-30",
+          "question": {
+            "stem": "The vessel that delivers blood directly into the glomerulus and whose diameter can be adjusted to regulate glomerular pressure is the ____________.",
+            "answer": "afferent arteriole",
+            "accepted_synonyms": [
+              "afferent arterioles"
+            ],
+            "explanation": "The afferent arteriole supplies the high-pressure glomerular capillary tuft; the efferent arteriole carries blood away from it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u10-basic-fr-01",
+          "question": {
+            "prompt": "Describe what happens to the osmolarity of the fluid in the collecting duct when antidiuretic hormone (ADH) is present. In your answer, explain the mechanism by which ADH allows water to be reabsorbed from the collecting duct, state where this water goes relative to the medulla, and explain how this affects the concentration (osmolarity), appearance, and volume of the urine that is produced.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that ADH causes aquaporins to be inserted into the collecting duct cells, allowing water to be reabsorbed out of the lumen."
+              },
+              {
+                "points": 1,
+                "criterion": "States that water leaves the collecting duct into the hyperosmotic/high-osmolarity medulla (water moves toward the higher medullary osmolarity)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the urine becomes more concentrated / higher osmolarity."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the urine appears darker (and lower in volume)."
+              }
+            ],
+            "model_answer": "When ADH is present, aquaporin channels are inserted into the cells lining the collecting duct, making it permeable to water. Because the surrounding renal medulla is very hyperosmotic, water is osmotically pulled out of the collecting duct lumen into the interstitial space and reabsorbed into the vasa recta. This leaves a small volume of concentrated, high-osmolarity fluid in the lumen, so the resulting urine is concentrated and appears darker."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fr-02",
+          "question": {
+            "prompt": "Name the hormone that regulates water recovery at the collecting duct and the hormone that regulates sodium recovery at the distal convoluted tubule and collecting duct, and briefly explain how each one changes the composition of the urine.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies antidiuretic hormone (ADH/vasopressin) as the hormone regulating water recovery."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that ADH increases water reabsorption (via aquaporins), reducing urine water content/volume."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies aldosterone as the hormone regulating sodium recovery."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that aldosterone increases Na+ reabsorption (via more Na+/K+ ATPases), so less Na+ is lost in the urine (and more K+ is secreted)."
+              }
+            ],
+            "model_answer": "Antidiuretic hormone (ADH/vasopressin) regulates water recovery by inserting aquaporins into the collecting duct, increasing water reabsorption and so reducing the amount of water in the urine (concentrating it). Aldosterone regulates sodium recovery by increasing the number of Na+/K+ ATPase pumps in the distal convoluted tubule and collecting duct, so more Na+ is reabsorbed (less lost in urine) while more K+ is secreted into the urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fr-03",
+          "question": {
+            "prompt": "Using the comparison of a collecting duct with ADH present versus without ADH, explain why the final urine is dilute when ADH is absent. In your answer, state what happens to aquaporins and the permeability of the collecting duct to water, what happens to water in the collecting duct (whether it is reabsorbed), and what the volume of urine will be.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that without ADH, few/no aquaporins are inserted so the collecting duct is relatively impermeable to water."
+              },
+              {
+                "points": 1,
+                "criterion": "States that water is therefore not reabsorbed (remains in the lumen) / little water is recovered."
+              },
+              {
+                "points": 1,
+                "criterion": "States that a large volume of dilute urine is produced."
+              }
+            ],
+            "model_answer": "When ADH is absent, few or no aquaporin channels are inserted into the collecting duct, so it remains relatively impermeable to water. As a result water cannot leave the lumen and is not reabsorbed, even though the medulla is hyperosmotic. The water stays in the tubule, producing a large volume of dilute (low-osmolarity) urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fr-04",
+          "question": {
+            "prompt": "The ureters transport urine from the kidney to the bladder. Identify the type of epithelium that lines the inner mucosa of the ureter and explain one functional advantage this epithelium provides. Also state the mechanism that actually moves the urine along the ureter.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies transitional epithelium as the lining of the ureter mucosa."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that transitional epithelium can change shape/stretch to accommodate stretching."
+              },
+              {
+                "points": 1,
+                "criterion": "States that urine is propelled by peristalsis (waves of smooth muscle contraction)."
+              }
+            ],
+            "model_answer": "The inner mucosa of the ureter is lined with transitional epithelium. This epithelium can change shape and stretch, allowing the ureter to accommodate the passing of urine without tearing. Urine does not drain passively; it is propelled toward the bladder by peristalsis, waves of contraction of the surrounding smooth muscle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fr-05",
+          "question": {
+            "prompt": "In untreated diabetes mellitus, glucose appears in the urine. Explain why glucose ends up in the urine in this condition, and state one effect this has on the volume of urine produced.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that blood (and therefore filtrate) glucose concentration is abnormally high."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that the glucose transport proteins in the PCT become saturated / exceed their transport maximum, so not all glucose can be reabsorbed."
+              },
+              {
+                "points": 1,
+                "criterion": "States that glucose remaining in the filtrate draws water osmotically, increasing urine volume (polyuria)."
+              }
+            ],
+            "model_answer": "In diabetes mellitus, blood glucose is very high, and because filtration is passive the filtrate glucose concentration is also high. The glucose carrier proteins in the proximal convoluted tubule have a transport maximum, and when the filtered glucose load exceeds this maximum the transporters become saturated and cannot reabsorb all of it. The excess glucose stays in the filtrate and draws water osmotically, so more water is lost and urine volume increases (polyuria)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fr-06",
+          "question": {
+            "prompt": "During glomerular filtration, some substances pass into the filtrate while others remain in the blood. Give one example of a substance that is normally filtered into Bowman's capsule and one example of a substance that is normally NOT filtered, and explain what property of the filtration barrier determines this difference.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Gives a correct example of a filtered substance (e.g. water, glucose, amino acids, ions, small peptides)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct example of a substance not filtered (e.g. large proteins or red blood cells)."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that filtration is based on particle size (filtration slits/podocytes only allow small molecules through)."
+              }
+            ],
+            "model_answer": "A substance that is normally filtered is glucose (or water, amino acids, ions). A substance that is normally not filtered is large plasma proteins (or red blood cells). This difference is because filtration is a passive process based on particle size: the filtration slits formed by podocytes only allow small molecules and water through, while large proteins and cells are too big to pass."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fr-07",
+          "question": {
+            "prompt": "A frontal section of the kidney reveals distinct internal regions. Identify the outer region and the inner region of the kidney, and describe the pathway urine follows from where it leaves the collecting ducts until it reaches the ureter.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies the outer region as the renal cortex."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the inner region as the renal medulla."
+              },
+              {
+                "points": 1,
+                "criterion": "States that urine passes from the renal papillae into the calyces (minor then major calyces)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that urine collects in the renal pelvis, which narrows into the ureter."
+              }
+            ],
+            "model_answer": "The outer region of the kidney is the renal cortex and the inner region is the renal medulla. Urine leaving the collecting ducts drains from the renal papillae into the minor and major calyces. The calyces converge into the renal pelvis, which narrows to form the ureter that carries urine toward the bladder."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fr-08",
+          "question": {
+            "prompt": "The nephron is divided into several parts. Identify the part of the nephron where filtration occurs and the first part of the tubule where the filtrate is modified, and state one function that occurs in that first tubular segment.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies the renal corpuscle (glomerulus / Bowman's capsule) as the site of filtration."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the proximal convoluted tubule (PCT) as the first part where filtrate is modified."
+              },
+              {
+                "points": 2,
+                "criterion": "States a correct function of the PCT, e.g. reabsorption of glucose/amino acids/Na+/water, or secretion of wastes."
+              }
+            ],
+            "model_answer": "Filtration occurs in the renal corpuscle, where the glomerulus filters blood into Bowman's capsule. The first part of the tubule where the filtrate is modified is the proximal convoluted tubule (PCT). In the PCT, glucose, amino acids, and sodium are reabsorbed (with water following), and wastes such as urea and hydrogen ions are secreted into the filtrate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fr-09",
+          "question": {
+            "prompt": "During the micturition reflex, describe what happens to the internal urethral sphincter and to the detrusor muscle when the bladder fills and the spinal reflex is triggered. Also state what kind of muscle the external urethral sphincter is made of and why this allows voluntary control.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States the internal urethral sphincter (smooth muscle) relaxes during the reflex."
+              },
+              {
+                "points": 1,
+                "criterion": "States the detrusor muscle contracts during the reflex."
+              },
+              {
+                "points": 1,
+                "criterion": "States the external urethral sphincter is skeletal muscle."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that because it is skeletal muscle it is under voluntary (conscious) control."
+              }
+            ],
+            "model_answer": "When the bladder fills, stretch receptors trigger a spinal reflex with parasympathetic outflow that contracts the detrusor muscle and relaxes the involuntary internal urethral sphincter (smooth muscle). The external urethral sphincter is made of skeletal muscle, which is under voluntary control, so a person can consciously keep it contracted to delay voiding or relax it to allow urination."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-basic-fr-10",
+          "question": {
+            "prompt": "Glomerular filtration rate depends on the pressures acting across the glomerular membrane. Name the pressure that pushes fluid out of the glomerular capillary into Bowman's capsule, name one pressure that opposes filtration, and state the net direction of fluid movement under normal conditions.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies blood (glomerular) hydrostatic pressure as the pressure driving fluid out of the capillary."
+              },
+              {
+                "points": 2,
+                "criterion": "Identifies an opposing pressure: capsular hydrostatic pressure OR blood colloid osmotic pressure (which pulls fluid back toward the capillary)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that net fluid movement is normally out of the capillary into the nephron/Bowman's capsule."
+              }
+            ],
+            "model_answer": "The blood (glomerular) hydrostatic pressure pushes fluid out of the glomerular capillary into Bowman's capsule. This is opposed by the capsular hydrostatic pressure and the blood colloid osmotic pressure, the latter pulling fluid back toward the capillary because plasma proteins cannot be filtered. Because the blood hydrostatic pressure normally exceeds the sum of the opposing pressures, net fluid movement is out of the capillary and into the nephron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    },
+    "advanced": {
+      "mc": [
+        {
+          "id": "u10-advanced-mc-01",
+          "question": {
+            "stem": "Urine is moved from the renal pelvis through the ureter toward the bladder primarily by which mechanism, and what tissue lines the inner mucosa of the ureter?",
+            "options": [
+              "Ciliary beating; pseudostratified columnar epithelium",
+              "Passive gravity drainage; simple squamous epithelium",
+              "Hydrostatic pressure from the heart; stratified squamous epithelium",
+              "Peristaltic waves of smooth muscle; transitional epithelium",
+              "Peristaltic waves of skeletal muscle; transitional epithelium"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The ureters propel urine toward the bladder via peristalsis of their surrounding smooth muscle, and their inner mucosa is lined with transitional epithelium that stretches with filling.\n\n**Why the other options are wrong:**\n- **(A)** Cilia do not propel urine through the ureter.\n- **(B)** Urine does not passively drain by gravity, and the ureter is not lined by simple squamous epithelium.\n- **(C)** Blood hydrostatic pressure drives glomerular filtration, not ureteral transport, and the ureter lining is transitional, not stratified squamous.\n- **(E)** The ureter's muscle is smooth, not skeletal."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-02",
+          "question": {
+            "stem": "A patient's urinalysis shows glucose and amino acids present in the filtrate at the start of the proximal convoluted tubule but absent from the final urine. Which process accounts for their removal, and which structures recover them?",
+            "options": [
+              "Secretion into the peritubular capillaries",
+              "Secretion into the vasa recta of the medulla",
+              "Filtration across the podocytes of the glomerulus",
+              "Filtration across the collecting duct wall",
+              "Reabsorption into the peritubular capillaries"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Glucose and amino acids are almost entirely reabsorbed from the PCT filtrate back into the peritubular capillaries, so they do not normally appear in urine.\n\n**Why the other options are wrong:**\n- **(A)** Secretion moves wastes from blood into filtrate, the opposite direction of what is described here.\n- **(B)** Secretion adds substances to the filtrate, and glucose/amino acids are reclaimed, not secreted.\n- **(C)** Filtration places these solutes into the filtrate; it does not remove them from it.\n- **(D)** These nutrients are recovered in the PCT, not newly filtered at the collecting duct."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-03",
+          "question": {
+            "stem": "In the renal corpuscle, which combination of pressures normally produces net movement of fluid OUT of the glomerular capillary and INTO Bowman's capsule?",
+            "options": [
+              "Blood hydrostatic and colloid osmotic pressures both push fluid outward",
+              "Capsular hydrostatic pressure exceeds the sum of blood hydrostatic and colloid osmotic pressures",
+              "Colloid osmotic pressure exceeds blood hydrostatic pressure",
+              "Capsular hydrostatic pressure and colloid osmotic pressure both push fluid outward",
+              "Blood hydrostatic pressure exceeds the sum of capsular hydrostatic and blood colloid osmotic pressures"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Net filtration occurs because the heart-driven blood hydrostatic pressure exceeds the combined opposing forces of capsular hydrostatic pressure and the blood colloid osmotic pressure, driving fluid into the capsule.\n\n**Why the other options are wrong:**\n- **(A)** Colloid osmotic pressure opposes outward movement, it does not promote it.\n- **(B)** If capsular hydrostatic pressure dominated, fluid would move back into the capillary, not out.\n- **(C)** Colloid osmotic pressure pulls fluid back toward blood; if it exceeded blood hydrostatic pressure there would be no filtration.\n- **(D)** Both of these pressures oppose filtration, so they cannot together push fluid outward."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-04",
+          "question": {
+            "stem": "During the micturition reflex, parasympathetic outflow (via acetylcholine) produces which pair of effects on the bladder wall and the internal urethral sphincter?",
+            "options": [
+              "Contraction of both the detrusor muscle and the internal sphincter",
+              "Relaxation of both the detrusor muscle and the internal sphincter",
+              "Relaxation of the detrusor muscle and contraction of the internal sphincter",
+              "Contraction of the detrusor muscle and relaxation of the internal sphincter",
+              "Contraction of the detrusor muscle and voluntary relaxation of the external sphincter"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Parasympathetic release of acetylcholine contracts the detrusor muscle and relaxes the smooth-muscle internal urethral sphincter to permit voiding.\n\n**Why the other options are wrong:**\n- **(A)** Contracting the internal sphincter would block urine flow during voiding.\n- **(B)** The detrusor must contract (not relax) to expel urine.\n- **(C)** This reverses both correct responses, which would prevent voiding.\n- **(E)** The external sphincter is voluntary skeletal muscle controlled by inhibiting somatic motor neurons, not by parasympathetic acetylcholine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-05",
+          "question": {
+            "stem": "Moving from the outside of the kidney toward where urine exits into the ureter, which sequence correctly orders these structures?",
+            "options": [
+              "Renal papillae → renal cortex → renal medulla → renal pelvis → calyces",
+              "Renal pelvis → calyces → renal papillae → renal medulla → renal cortex",
+              "Renal medulla → renal cortex → renal pelvis → calyces → renal papillae",
+              "Renal cortex → calyces → renal medulla → renal papillae → renal pelvis",
+              "Renal cortex → renal medulla → renal papillae → calyces → renal pelvis"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The outer cortex surrounds the inner medulla, whose pyramids end in papillae that drain into the calyces, which converge into the renal pelvis before narrowing into the ureter.\n\n**Why the other options are wrong:**\n- **(A)** The papillae are deep in the medulla, not the outermost structure.\n- **(B)** This traces the path backward, from pelvis outward to cortex.\n- **(C)** The cortex is outer to the medulla, so this reverses their order.\n- **(D)** The calyces come after the papillae, not between the cortex and medulla."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-06",
+          "question": {
+            "stem": "A clinical report describes a patient producing an abnormally large daily volume of very dilute urine. Which term correctly names this finding?",
+            "options": [
+              "Specific gravity",
+              "Polyuria",
+              "Anuria",
+              "Osteomalacia",
+              "Oliguria"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Polyuria is the term for excessive urine production, such as the large dilute output seen with diabetes insipidus.\n\n**Why the other options are wrong:**\n- **(A)** Specific gravity is a measurement of solute concentration, not a volume condition.\n- **(C)** Anuria is the virtual absence of urine production.\n- **(D)** Osteomalacia is softening of bones, unrelated to urine volume.\n- **(E)** Oliguria is abnormally low urine output, the opposite of this finding."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-07",
+          "question": {
+            "stem": "Across the nephron, which statement correctly matches a tubule segment with the dominant process occurring there?",
+            "options": [
+              "The renal corpuscle performs nonselective filtration based on particle size",
+              "The glomerulus performs selective reabsorption of glucose",
+              "The collecting duct is the site of initial filtration of plasma",
+              "The ascending thick limb of the loop of Henle reabsorbs water through aquaporins",
+              "The proximal convoluted tubule is impermeable to water and solutes"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The renal corpuscle (glomerulus plus Bowman's capsule) carries out passive, nonselective filtration based on particle size, excluding cells and large proteins.\n\n**Why the other options are wrong:**\n- **(B)** The glomerulus filters, it does not reabsorb glucose; that occurs in the PCT.\n- **(C)** Filtration happens at the renal corpuscle, not the collecting duct.\n- **(D)** The thick ascending limb lacks aquaporins and is impermeable to water.\n- **(E)** The PCT has a brush border and is a major site of reabsorption, not impermeable."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-08",
+          "question": {
+            "stem": "Antidiuretic hormone and aldosterone both act on the distal convoluted tubule and collecting duct, but through different primary mechanisms. Which pairing correctly describes each hormone's main action?",
+            "options": [
+              "ADH increases Na+/K+ ATPases; aldosterone inserts aquaporins for water reabsorption",
+              "ADH inserts Ca2+ channels; aldosterone inserts aquaporins",
+              "ADH inserts aquaporins for water reabsorption; aldosterone increases Na+/K+ ATPases for Na+ reabsorption",
+              "Both hormones primarily insert aquaporins for water reabsorption",
+              "ADH promotes K+ secretion; aldosterone inserts aquaporins"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** ADH inserts aquaporins to recover water, while aldosterone increases Na+/K+ ATPase activity to reabsorb Na+ (with water following passively).\n\n**Why the other options are wrong:**\n- **(A)** This swaps the two hormones' primary mechanisms.\n- **(B)** Parathyroid hormone, not ADH, inserts Ca2+ channels, and aldosterone does not insert aquaporins.\n- **(D)** Only ADH inserts aquaporins; aldosterone works through the Na+/K+ ATPase.\n- **(E)** Aldosterone, not ADH, drives K+ secretion via the Na+/K+ pump, and aldosterone does not insert aquaporins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-09",
+          "question": {
+            "stem": "Which statement correctly distinguishes cortical nephrons from juxtamedullary nephrons?",
+            "options": [
+              "Juxtamedullary nephrons make up about 85% of all nephrons",
+              "Cortical nephrons have short loops that do not descend far into the medulla, while juxtamedullary nephrons have long loops extending deep into the medulla",
+              "Cortical nephrons make up about 15% of nephrons and have long loops of Henle",
+              "Both nephron types have renal corpuscles located in the medulla",
+              "Juxtamedullary nephrons have short loops of Henle confined to the cortex"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Cortical nephrons (~85%) have short loops of Henle that stay near the cortex, whereas juxtamedullary nephrons (~15%) have long loops that dip deep into the medulla.\n\n**Why the other options are wrong:**\n- **(A)** Juxtamedullary nephrons are only about 15% of nephrons.\n- **(C)** Cortical nephrons are ~85% and have short loops, not long ones.\n- **(D)** Renal corpuscles are located in the cortex for both types.\n- **(E)** Juxtamedullary nephrons have long loops extending into the medulla, not short ones."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-10",
+          "question": {
+            "stem": "When abundant ADH is present, how does the osmolarity of fluid in the collecting duct change as it descends through the medulla, and what is the result for urine?",
+            "options": [
+              "Fluid becomes more dilute as water is pulled in; urine is clear and dilute",
+              "Osmolarity stays constant because the duct is impermeable to water; urine is unchanged",
+              "Fluid becomes more concentrated as water is reabsorbed into the hyperosmotic medulla; urine is dark and concentrated",
+              "Fluid becomes more concentrated as water is secreted into the lumen; urine is dilute",
+              "Fluid becomes more dilute as salts are added; urine is colorless"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** With ADH-inserted aquaporins, water is osmotically pulled out of the collecting duct into the increasingly hyperosmotic medulla, so the fluid becomes more concentrated and the final urine is dark and concentrated.\n\n**Why the other options are wrong:**\n- **(A)** Dilute, clear urine results when ADH is low and little water is recovered, not when ADH is abundant.\n- **(B)** With ADH present, aquaporins make the duct permeable to water, so osmolarity does change.\n- **(D)** Water moves out of the lumen by osmosis, not secreted in, and abundant ADH yields concentrated urine.\n- **(E)** ADH promotes water loss from the duct, not salt addition, and produces concentrated urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-11",
+          "question": {
+            "stem": "A patient is well hydrated, so ADH secretion is low. Compared to a dehydrated person with high ADH, what will be true of the filtrate as it passes through the collecting duct of this well-hydrated patient?",
+            "options": [
+              "Water will be strongly reabsorbed, producing concentrated, dark urine",
+              "Fewer aquaporins are inserted, so water stays in the lumen and dilute, pale urine is produced",
+              "Sodium will be reabsorbed but no change in urine concentration will occur",
+              "The collecting duct will actively pump water into the lumen to dilute the medulla",
+              "The medullary osmolarity gradient will be eliminated, raising tubular osmolarity to 1200 mOsmol/kg"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** With low ADH, fewer aquaporins are inserted into the collecting duct cells, so water is not reabsorbed and the urine leaves dilute and pale.\n\n**Why the other options are wrong:**\n- **(A)** Strong water reabsorption and dark urine occur with high ADH, not low.\n- **(C)** Low ADH does change urine concentration, making it more dilute.\n- **(D)** The collecting duct does not pump water into the lumen; water movement is passive via aquaporins.\n- **(E)** The medullary gradient is maintained by the loop of Henle regardless of ADH level."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-12",
+          "question": {
+            "stem": "Blood leaving the glomerulus does not return directly to the venous system but first enters another vessel. Which sequence correctly traces this blood?",
+            "options": [
+              "Afferent arteriole → peritubular capillaries → glomerulus → venous system",
+              "Glomerulus → vasa recta → afferent arteriole → venous system",
+              "Glomerulus → afferent arteriole → peritubular capillaries → venous system",
+              "Glomerulus → efferent arteriole → peritubular capillaries and vasa recta → venous system",
+              "Glomerulus → efferent arteriole → renal artery → venous system"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Unfiltered blood leaves the glomerulus via the efferent arteriole, which forms the peritubular capillaries and vasa recta before returning to the venous system.\n\n**Why the other options are wrong:**\n- **(A)** This reverses the order; the afferent arteriole precedes the glomerulus.\n- **(B)** The vasa recta come after the efferent arteriole, and the afferent arteriole is upstream.\n- **(C)** The afferent arteriole delivers blood to the glomerulus, not away from it.\n- **(E)** The renal artery is an entry vessel, not a vessel blood enters after the glomerulus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-13",
+          "question": {
+            "stem": "During the micturition reflex, parasympathetic outflow is triggered by stretch receptors. What combination of events does this parasympathetic activity produce?",
+            "options": [
+              "Contraction of both the detrusor muscle and the external urethral sphincter",
+              "Contraction of the detrusor muscle and relaxation of the internal urethral sphincter",
+              "Relaxation of the detrusor muscle and contraction of the internal urethral sphincter",
+              "Relaxation of the detrusor muscle and relaxation of the external urethral sphincter",
+              "Contraction of the external urethral sphincter only"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Parasympathetic outflow releases acetylcholine that contracts the detrusor muscle and relaxes the smooth-muscle internal urethral sphincter.\n\n**Why the other options are wrong:**\n- **(A)** The external sphincter is relaxed via reduced somatic motor activity, not contracted.\n- **(C)** The detrusor contracts (not relaxes) and the internal sphincter relaxes (not contracts).\n- **(D)** The detrusor contracts, not relaxes.\n- **(E)** The external sphincter relaxes rather than contracts during voiding."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-14",
+          "question": {
+            "stem": "A urinalysis shows significant protein in a patient's urine. What does this most directly indicate about kidney function?",
+            "options": [
+              "The transport maximum for glucose has been exceeded",
+              "The collecting duct has too many aquaporins inserted",
+              "The glomerular filtration membrane is damaged, allowing large proteins to leak through",
+              "The loop of Henle is reabsorbing too much sodium",
+              "ADH secretion is abnormally high"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Normally the filtration slits exclude large proteins; their appearance in urine signals damage to the glomerular filtration membrane.\n\n**Why the other options are wrong:**\n- **(A)** Exceeding the glucose transport maximum causes glucosuria, not proteinuria.\n- **(B)** Excess aquaporins would concentrate urine, not cause proteinuria.\n- **(D)** Sodium reabsorption in the loop does not permit protein into the urine.\n- **(E)** High ADH affects water recovery, not protein filtration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-15",
+          "question": {
+            "stem": "The renal pelvis is a funnel-shaped structure within the kidney. As urine flows out of the kidney, what structure does the renal pelvis narrow to form?",
+            "options": [
+              "The urethra",
+              "The collecting duct",
+              "The ureter",
+              "The renal cortex",
+              "The renal medulla"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The renal pelvis narrows at the hilum to become the ureter, which carries urine toward the bladder.\n\n**Why the other options are wrong:**\n- **(A)** The urethra carries urine from the bladder to the exterior, downstream of the ureter.\n- **(B)** Collecting ducts empty into the calyces, which converge into the pelvis, not the reverse.\n- **(D)** The renal cortex is the outer kidney region, not a continuation of the pelvis.\n- **(E)** The renal medulla is an internal kidney region, not formed from the pelvis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-16",
+          "question": {
+            "stem": "The afferent and efferent arterioles both serve the glomerulus. Which statement best compares their roles?",
+            "options": [
+              "The afferent arteriole delivers blood into the glomerulus; the efferent arteriole carries blood out and forms the peritubular capillaries",
+              "Both carry blood away from the glomerulus toward the venous system",
+              "Both arterioles form the vasa recta directly after the glomerulus",
+              "The efferent arteriole delivers blood into the glomerulus; the afferent arteriole drains it",
+              "The afferent arteriole secretes aldosterone while the efferent arteriole secretes ADH"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The afferent arteriole brings blood into the high-pressure glomerulus, and the efferent arteriole carries unfiltered blood out to form the peritubular capillaries and vasa recta.\n\n**Why the other options are wrong:**\n- **(B)** The afferent arteriole delivers blood toward, not away from, the glomerulus.\n- **(C)** Only the efferent arteriole gives rise to the downstream capillary beds.\n- **(D)** This reverses the roles of the two arterioles.\n- **(E)** These arterioles do not secrete those hormones; aldosterone comes from the adrenal cortex and ADH from the posterior pituitary."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-17",
+          "question": {
+            "stem": "In the proximal convoluted tubule, substances are both reabsorbed and secreted. Which of the following is normally reabsorbed rather than secreted here?",
+            "options": [
+              "Urea only (never reabsorbed)",
+              "Creatinine",
+              "Hydrogen ions (protons)",
+              "Ammonium ions",
+              "Glucose and amino acids"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Glucose and amino acids are nearly completely reabsorbed in the PCT so that these nutrients are not lost in the urine.\n\n**Why the other options are wrong:**\n- **(A)** Urea is secreted as waste but about 50% is also passively reabsorbed, so this absolute statement is false.\n- **(B)** Creatinine is secreted into the filtrate as a waste product.\n- **(C)** Hydrogen ions are secreted to help maintain acid-base balance.\n- **(D)** Ammonium ions are secreted, not reabsorbed."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-18",
+          "question": {
+            "stem": "A student encounters the terms 'oliguria,' 'anuria,' and 'polyuria.' Which pairing of term and meaning is correct?",
+            "options": [
+              "Oliguria = abnormally low urine output below the minimum needed to clear wastes",
+              "Anuria = excessive urine production",
+              "Polyuria = normal daily urine volume of 1–2 litres",
+              "Polyuria = virtual absence of urine production",
+              "Oliguria = excessive urine production from diabetes mellitus"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Oliguria refers to abnormally low urine output, below the ~500 mL/day needed to rid the body of wastes.\n\n**Why the other options are wrong:**\n- **(B)** Anuria is the near-absence of urine, not excessive production.\n- **(C)** Polyuria means excessive output, not the normal 1–2 L range.\n- **(D)** Virtual absence of urine is anuria, not polyuria.\n- **(E)** Excessive output from diabetes is polyuria, not oliguria."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-19",
+          "question": {
+            "stem": "A frontal section of the kidney shows distinct outer and inner regions and triangular structures. Which description correctly matches gross kidney anatomy?",
+            "options": [
+              "The renal pyramids are located in the medulla and end in papillae that drain into calyces",
+              "The renal medulla is the lighter outer region containing all renal corpuscles",
+              "The renal cortex is the innermost region containing the loops of Henle only",
+              "The renal columns are bundles of collecting ducts that empty into the ureter",
+              "The renal papillae converge directly to form the renal artery"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The renal pyramids are the characteristic triangular structures of the medulla, ending in papillae whose collecting ducts drain urine into the calyces.\n\n**Why the other options are wrong:**\n- **(B)** The renal cortex, not the medulla, is the lighter outer region with the corpuscles.\n- **(C)** The cortex is the outer region and contains the renal corpuscles and convoluted tubules.\n- **(D)** Renal columns are connective tissue extensions that separate pyramids, not duct bundles.\n- **(E)** Papillae drain into calyces, not into the renal artery, which is a blood vessel."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-20",
+          "question": {
+            "stem": "A patient's blood pressure drops, triggering renin release from juxtaglomerular cells. What is the correct downstream effect on renal function?",
+            "options": [
+              "Renin causes ADH to be secreted from the adrenal cortex",
+              "Renin reduces aldosterone, increasing Na+ loss in the urine",
+              "Renin leads to angiotensin II, which stimulates aldosterone, promoting Na+ reabsorption and water retention",
+              "Renin directly inserts aquaporins into the collecting duct to recover water",
+              "Renin stimulates parathyroid hormone release to reabsorb calcium"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Renin triggers production of angiotensin II, which stimulates aldosterone secretion; aldosterone promotes Na+ reabsorption with water following, supporting blood pressure.\n\n**Why the other options are wrong:**\n- **(A)** ADH is released from the posterior pituitary, not the adrenal cortex, and not via renin.\n- **(B)** Renin increases, not decreases, aldosterone activity.\n- **(D)** Aquaporin insertion is driven by ADH, not directly by renin.\n- **(E)** Parathyroid hormone regulates calcium and is not part of the renin pathway."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-21",
+          "question": {
+            "stem": "A frontal section of a kidney shows that urine formed by the nephrons drains through structures in a specific order before leaving the kidney at the hilum. Which sequence correctly traces this path?",
+            "options": [
+              "Renal papillae → minor calyces → major calyces → renal pelvis → ureter",
+              "Major calyces → minor calyces → renal papillae → renal pelvis → ureter",
+              "Minor calyces → renal papillae → renal pelvis → major calyces → ureter",
+              "Renal pelvis → minor calyces → major calyces → renal papillae → ureter",
+              "Renal papillae → renal pelvis → minor calyces → major calyces → ureter"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Collecting ducts empty at the renal papillae into minor calyces, which converge into major calyces, which form the renal pelvis, which narrows into the ureter.\n\n**Why the other options are wrong:**\n- **(B)** Minor calyces receive from papillae first, and the sequence is misordered throughout.\n- **(C)** Papillae drain into calyces, not the reverse, and the pelvis comes after the major calyces.\n- **(D)** This reverses the order, placing the pelvis before the calyces and papillae.\n- **(E)** The renal pelvis forms after the calyces, not immediately after the papillae."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-22",
+          "question": {
+            "stem": "A student is comparing where the three urine-forming processes first occur along the nephron. Which statement correctly pairs a process with its initial location?",
+            "options": [
+              "Filtration and reabsorption both occur in Bowman's capsule",
+              "Filtration first occurs in the proximal convoluted tubule",
+              "Reabsorption occurs exclusively in the loop of Henle",
+              "Filtration occurs in the renal corpuscle, while reabsorption and secretion begin in the proximal convoluted tubule",
+              "Secretion only occurs in the collecting duct, never in the tubules"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Filtration happens at the glomerulus/renal corpuscle, and the proximal convoluted tubule is the first site where the filtrate is modified by reabsorption and secretion.\n\n**Why the other options are wrong:**\n- **(A)** Bowman's capsule captures filtrate; reabsorption occurs in the tubules, not the capsule.\n- **(B)** Filtration occurs at the renal corpuscle, not the PCT.\n- **(C)** Reabsorption occurs in the PCT, loop, DCT, and collecting duct.\n- **(E)** Secretion occurs in the PCT and DCT, not only the collecting duct."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-23",
+          "question": {
+            "stem": "A patient produces an abnormally low volume of urine, about 300 mL/day, which is above the virtual-absence threshold but below the minimum needed to clear wastes. Which term best describes this condition?",
+            "options": [
+              "Oliguria",
+              "Anuria",
+              "Polyuria",
+              "Specific gravity",
+              "Diuresis"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Oliguria is urine output below the ~500 mL/day minimum needed to rid the body of wastes, often due to dehydration or renal disease.\n\n**Why the other options are wrong:**\n- **(B)** Anuria is the virtual absence of urine, a more extreme reduction.\n- **(C)** Polyuria is excessive, not reduced, urine production.\n- **(D)** Specific gravity is a measure of solute concentration, not a volume condition.\n- **(E)** Diuresis refers to increased urine output, the opposite of this situation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-24",
+          "question": {
+            "stem": "If the glomerular filtration rate is approximately 100 mL/min and 99% of the filtrate is reabsorbed, which statement best explains why only about 1–2 litres of urine are produced per day despite roughly 144 litres being filtered?",
+            "options": [
+              "Most of the filtered volume is never actually filtered because proteins block the pores",
+              "Only 1% of blood plasma is capable of being filtered",
+              "The vast majority of filtered water and solutes are returned to the circulation by reabsorption",
+              "Secretion removes 99% of the filtrate before it reaches the collecting duct",
+              "The kidneys reduce GFR to near zero for most of the day"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Although ~144 L is filtered daily, 99% is reabsorbed back into the blood by the tubules and capillaries, leaving only 1–2 L as urine.\n\n**Why the other options are wrong:**\n- **(A)** The filtrate is genuinely formed; proteins are excluded but water and small solutes pass freely.\n- **(B)** About 20% of the plasma reaching the glomerulus is filtered, not 1%.\n- **(D)** Secretion adds substances to the filtrate; it does not remove 99% of volume.\n- **(E)** GFR is relatively constant, not reduced to zero."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-25",
+          "question": {
+            "stem": "In the glomerulus, blood hydrostatic pressure, capsular hydrostatic pressure, and blood colloid osmotic pressure act on the filtration membrane. Under normal conditions, what is the net result and why?",
+            "options": [
+              "Net movement is out of the nephron because colloid osmotic pressure is highest in Bowman's capsule",
+              "No net movement occurs because all three pressures are equal",
+              "Net movement is into the nephron driven mainly by capsular hydrostatic pressure",
+              "Net movement is into the capillary because colloid osmotic pressure exceeds all other pressures",
+              "Net movement is out of the capillary into the nephron because blood hydrostatic pressure exceeds the sum of the opposing pressures"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Blood hydrostatic pressure normally exceeds the combined capsular hydrostatic pressure and blood colloid osmotic pressure, so fluid moves out of the capillary into the nephron.\n\n**Why the other options are wrong:**\n- **(A)** Colloid osmotic pressure is higher in the blood (which retains proteins), not in the capsule.\n- **(B)** The pressures are not equal; a net outward force normally exists.\n- **(C)** Capsular hydrostatic pressure opposes filtration; blood hydrostatic pressure drives it.\n- **(D)** Colloid osmotic pressure opposes filtration but does not exceed blood hydrostatic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-26",
+          "question": {
+            "stem": "During a routine urinalysis, which of the following substances would NOT normally appear in the filtrate or urine of a healthy individual?",
+            "options": [
+              "Sodium ions",
+              "Urea",
+              "Glucose",
+              "Large plasma proteins and red blood cells",
+              "Creatinine"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The glomerular filter excludes large proteins and blood cells based on size, so they normally remain in the blood and do not appear in filtrate or urine.\n\n**Why the other options are wrong:**\n- **(A)** Sodium ions are freely filtered (and largely reabsorbed).\n- **(B)** Urea is both filtered and secreted as a waste product.\n- **(C)** Glucose is freely filtered (though normally fully reabsorbed).\n- **(E)** Creatinine is small enough to be filtered and is also secreted as waste."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-27",
+          "question": {
+            "stem": "During the micturition reflex, which combination of events allows the bladder to empty once stretch receptors signal the sacral spinal cord?",
+            "options": [
+              "The external sphincter contracts involuntarily while the detrusor relaxes",
+              "Parasympathetic outflow contracts the detrusor muscle and relaxes the internal urethral sphincter",
+              "Parasympathetic outflow relaxes the detrusor muscle and contracts the internal sphincter",
+              "Somatic motor activity increases to keep the external sphincter contracted during voiding",
+              "Sympathetic outflow contracts the detrusor and contracts both sphincters"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Parasympathetic outflow (ACh) contracts the detrusor muscle and relaxes the smooth-muscle internal urethral sphincter, while somatic inhibition relaxes the external sphincter, allowing voiding.\n\n**Why the other options are wrong:**\n- **(A)** The external sphincter relaxes to permit voiding; the detrusor contracts.\n- **(C)** The detrusor contracts and the internal sphincter relaxes during voiding.\n- **(D)** Somatic motor activity decreases to relax the external sphincter during voiding.\n- **(E)** Voiding is driven by parasympathetic, not sympathetic, outflow, and sphincters relax."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-28",
+          "question": {
+            "stem": "A patient with low blood pressure has elevated renin release from the kidney. Through which downstream pathway does this most directly promote sodium and water retention?",
+            "options": [
+              "Renin stimulates parathyroid hormone to reabsorb calcium and water",
+              "Renin inhibits aldosterone so that more water is lost in urine",
+              "Renin directly inserts aquaporins into the collecting duct",
+              "Renin causes ADH release, which pumps sodium out of the loop of Henle",
+              "Renin leads to angiotensin II formation, which stimulates aldosterone, increasing Na+/K+ ATPases in the DCT and collecting duct"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Renin triggers angiotensin II production, which stimulates adrenal aldosterone release; aldosterone increases Na+/K+ ATPases in the DCT and collecting duct, driving Na+ reabsorption with water following.\n\n**Why the other options are wrong:**\n- **(A)** Parathyroid hormone regulates calcium, not the renin pathway for blood pressure.\n- **(B)** Renin increases aldosterone to conserve water, not inhibits it.\n- **(C)** Aquaporin insertion is driven by ADH, not directly by renin.\n- **(D)** ADH regulates water via aquaporins, not sodium pumping in the loop."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-29",
+          "question": {
+            "stem": "A patient with uncontrolled diabetes mellitus has glucose appearing in the urine. Which mechanism best explains why this also causes increased urine volume?",
+            "options": [
+              "Glucose is actively secreted into the filtrate, pulling sodium with it",
+              "The glucose carriers in the PCT become saturated, so unreabsorbed glucose remains in the filtrate and osmotically draws water into the urine",
+              "High blood glucose directly destroys the aquaporins in the collecting duct",
+              "Glucose damages podocytes, allowing proteins to leak and raise filtrate osmolarity",
+              "Glucose increases ADH secretion, forcing more water reabsorption"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** When blood glucose exceeds the transport maximum, the PCT carriers are saturated; unreabsorbed glucose stays in the filtrate and osmotically holds water, increasing urine volume.\n\n**Why the other options are wrong:**\n- **(A)** Glucose is reabsorbed, not secreted, in the nephron.\n- **(C)** Excess glucose does not destroy aquaporins; it acts osmotically in the lumen.\n- **(D)** Glomerular damage causes proteinuria separately; glucosuria here is due to carrier saturation.\n- **(E)** Increased ADH would conserve water, reducing urine, the opposite of what occurs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-mc-30",
+          "question": {
+            "stem": "Which statement correctly distinguishes the functional roles of the afferent arteriole, efferent arteriole, and peritubular capillaries in a nephron?",
+            "options": [
+              "The efferent arteriole supplies the glomerulus while the afferent arteriole forms the vasa recta",
+              "Both the afferent and efferent arterioles perform reabsorption directly across the tubule wall",
+              "The peritubular capillaries deliver blood directly into Bowman's capsule for filtration",
+              "The afferent arteriole delivers blood to the glomerulus, the efferent arteriole carries unfiltered blood onward to form the peritubular capillaries where reabsorption and secretion occur",
+              "The afferent arteriole drains filtered blood away from the glomerulus, and the efferent arteriole delivers it"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The afferent arteriole brings blood into the glomerulus; blood not filtered leaves via the efferent arteriole, which forms the peritubular capillaries (and vasa recta) where reabsorption and secretion take place.\n\n**Why the other options are wrong:**\n- **(A)** The afferent arteriole supplies the glomerulus, and the vasa recta form from the efferent arteriole.\n- **(B)** Reabsorption occurs across tubule walls into capillaries, not directly across the arterioles.\n- **(C)** Peritubular capillaries surround the tubules; filtration occurs at the glomerulus, not from them.\n- **(E)** This reverses the two arterioles; the afferent delivers and the efferent drains."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u10-advanced-tf-01",
+          "question": {
+            "stem": "The renal pelvis narrows to form the ureter, which transports urine toward the bladder.",
+            "correct": true,
+            "explanation": "The major and minor calyces converge to form the renal pelvis, which narrows to become the ureter. The ureter then propels urine toward the bladder via peristalsis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-02",
+          "question": {
+            "stem": "Glucose is normally filtered at the glomerulus but is almost entirely reabsorbed in the proximal convoluted tubule, so it does not normally appear in the urine.",
+            "correct": true,
+            "explanation": "Glucose is small enough to be freely filtered, but carrier proteins in the PCT reabsorb nearly all of it (unless the transport maximum is exceeded, as in diabetes mellitus). Thus healthy urine is essentially glucose-free."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-03",
+          "question": {
+            "stem": "Filtration occurs in the distal convoluted tubule, whereas the renal corpuscle is only a site of reabsorption and secretion.",
+            "correct": false,
+            "explanation": "This is reversed. Filtration occurs at the renal corpuscle (glomerulus/Bowman's capsule). The distal convoluted tubule is a site of reabsorption and secretion, not filtration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-04",
+          "question": {
+            "stem": "Blood leaves the glomerulus through the efferent arteriole, which then forms the peritubular capillaries and vasa recta involved in reabsorption and secretion.",
+            "correct": true,
+            "explanation": "Blood not filtered at the glomerulus exits via the efferent arteriole, which forms the peritubular capillaries (around cortical tubules) and the deeper vasa recta, where reabsorption and secretion occur between the capillaries and the tubule."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-05",
+          "question": {
+            "stem": "During the micturition reflex, parasympathetic outflow contracts the detrusor muscle while the internal urethral sphincter relaxes.",
+            "correct": true,
+            "explanation": "Stretch receptors trigger a sacral spinal reflex; parasympathetic outflow (via acetylcholine) contracts the detrusor muscle and relaxes the smooth-muscle internal urethral sphincter, while somatic motor neuron inhibition relaxes the skeletal-muscle external sphincter."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-06",
+          "question": {
+            "stem": "Aldosterone and antidiuretic hormone both increase the number of aquaporin channels in the collecting duct to directly reabsorb water.",
+            "correct": false,
+            "explanation": "Only ADH inserts aquaporins into collecting duct cells to directly reabsorb water. Aldosterone increases Na+/K+ ATPase activity to reabsorb Na+ (water follows passively). They act by different mechanisms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-07",
+          "question": {
+            "stem": "When ADH is present, aquaporins are inserted into the collecting duct, water is drawn into the hyperosmotic medulla, and the resulting urine is concentrated and darker.",
+            "correct": true,
+            "explanation": "ADH inserts aquaporins, allowing water to be osmotically pulled from the collecting duct into the high-osmolarity medulla and into the vasa recta, producing a smaller volume of concentrated, darker urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-08",
+          "question": {
+            "stem": "The renal arteries branch directly from the descending aorta, and the renal veins return cleansed blood directly to the inferior vena cava.",
+            "correct": true,
+            "explanation": "As described for the renal hilum, the renal arteries arise directly from the descending aorta and the renal veins drain directly into the inferior vena cava."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-09",
+          "question": {
+            "stem": "The outer region of the kidney is the renal medulla, which contains the renal pyramids, while the inner cortex contains the renal corpuscles.",
+            "correct": false,
+            "explanation": "This is reversed. The outer region is the renal cortex (containing renal corpuscles and convoluted tubules), and the inner region is the renal medulla, which contains the renal pyramids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-10",
+          "question": {
+            "stem": "The presence of protein in the urine most commonly indicates damage to the glomerulus, which normally prevents large proteins from being filtered.",
+            "correct": true,
+            "explanation": "Large proteins are normally too big to cross the glomerular filtration slits, so only trace amounts appear in urine. Significant proteinuria usually signals glomerular damage allowing proteins to leak into the filtrate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-11",
+          "question": {
+            "stem": "Aldosterone and antidiuretic hormone both increase water recovery from the forming urine, but aldosterone does so indirectly by promoting Na+ reabsorption while ADH does so directly by inserting aquaporins into collecting duct cells.",
+            "correct": true,
+            "explanation": "Aldosterone increases Na+/K+ ATPase activity in the DCT and collecting duct, so Na+ is reabsorbed and water follows passively. ADH inserts aquaporin channels into collecting duct cells, allowing water to be osmotically pulled out directly. Both raise water recovery but by different mechanisms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-12",
+          "question": {
+            "stem": "Finding protein in the urine most commonly indicates saturation of the glucose carriers in the proximal convoluted tubule.",
+            "correct": false,
+            "explanation": "Protein in the urine indicates damage to the glomerulus, which normally prevents large proteins from being filtered. Saturation of glucose carriers (exceeding the transport maximum) causes glucose, not protein, to appear in the urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-13",
+          "question": {
+            "stem": "Glucose and amino acids are normally filtered at the glomerulus but are almost entirely reabsorbed in the proximal convoluted tubule, whereas creatinine is actively secreted into the filtrate as a waste product.",
+            "correct": true,
+            "explanation": "Filtration is non-selective by size, so glucose and amino acids pass through; nearly 100% are reabsorbed in the PCT. Creatinine, a byproduct of protein metabolism, is secreted into the filtrate to be eliminated."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-14",
+          "question": {
+            "stem": "The distal convoluted tubule is lined by transitional epithelium, which allows it to stretch as filtrate volume increases.",
+            "correct": false,
+            "explanation": "The DCT is lined by simple cuboidal epithelium, like the PCT, and is a site of reabsorption and secretion. Transitional epithelium is found in the ureters, bladder, and proximal urethra, where stretch is required."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-15",
+          "question": {
+            "stem": "Only about 10 to 20 percent of the fluid entering the glomerulus is captured by Bowman's capsule as filtrate; the remainder leaves via the efferent arteriole.",
+            "correct": true,
+            "explanation": "The glomerulus is a high-pressure capillary bed where 10–20% of the incoming fluid becomes filtrate captured by Bowman's capsule, while the unfiltered blood exits through the efferent arteriole into the peritubular capillaries and vasa recta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-16",
+          "question": {
+            "stem": "When ADH is present, the filtrate becomes more concentrated as it descends the ADH-sensitive collecting duct because water is osmotically pulled out into the hyperosmotic medulla, producing darker, more concentrated urine.",
+            "correct": true,
+            "explanation": "With ADH, aquaporins are inserted into collecting duct cells. As the duct descends through the increasingly hyperosmotic medulla, water is drawn out into the interstitium and vasa recta, concentrating the urine and making it darker."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-17",
+          "question": {
+            "stem": "During the micturition reflex, parasympathetic outflow contracts the detrusor muscle and relaxes the internal urethral sphincter, while inhibition of somatic motor neurons relaxes the external urethral sphincter.",
+            "correct": true,
+            "explanation": "Stretch receptors trigger a spinal reflex: parasympathetic (ACh) activity contracts the detrusor and relaxes the smooth-muscle internal sphincter, and reduced somatic motor activity relaxes the skeletal-muscle external sphincter, allowing voiding."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-18",
+          "question": {
+            "stem": "Oliguria refers to excessive urine output above the normal range, whereas polyuria refers to abnormally low urine output.",
+            "correct": false,
+            "explanation": "The terms are reversed. Oliguria is abnormally low urine output (below ~500 mL/day), while polyuria is excessive urine production, such as in diabetes mellitus or diabetes insipidus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-19",
+          "question": {
+            "stem": "An increase in blood colloid osmotic pressure within the glomerular capillaries tends to oppose filtration by pulling fluid back toward the capillary.",
+            "correct": true,
+            "explanation": "Colloid osmotic pressure results from large plasma proteins that cannot cross the filtration barrier; it draws fluid back into the capillary. Net filtration occurs because blood hydrostatic pressure normally exceeds the sum of capsular hydrostatic pressure and blood colloid osmotic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-20",
+          "question": {
+            "stem": "Oliguria refers to the virtual absence of urine production, whereas anuria refers to abnormally low but non-zero urine output.",
+            "correct": false,
+            "explanation": "The terms are reversed. Oliguria is abnormally low urine output (below about 500 mL/day), while anuria is the virtual absence of urine production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-21",
+          "question": {
+            "stem": "The renal cortex contains all of the renal corpuscles and both convoluted tubules, whereas the renal medulla houses the renal pyramids and the deeper loops of Henle.",
+            "correct": true,
+            "explanation": "The cortex (lighter in colour) holds the renal corpuscles, proximal convoluted tubules, and distal convoluted tubules, while the medulla contains the pyramids, collecting ducts, and the loops of Henle of juxtamedullary nephrons."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-22",
+          "question": {
+            "stem": "Filtration, reabsorption, and secretion are the three processes the nephron uses to convert blood plasma filtrate into urine.",
+            "correct": true,
+            "explanation": "Part 3 identifies these three processes: filtration at the renal corpuscle creates the filtrate, which is then modified by reabsorption (returning substances to blood) and secretion (adding substances to the filtrate)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-23",
+          "question": {
+            "stem": "In the thick ascending limb of the loop of Henle, Na+ is actively pumped out of the tubule while the limb remains impermeable to water, producing a hypotonic filtrate entering the distal convoluted tubule.",
+            "correct": true,
+            "explanation": "The thick ascending limb lacks aquaporins, so it is impermeable to water, yet Na+/K+ ATPase pumps remove Na+ (Cl- follows). Removing solute without water leaves the filtrate hypotonic (~100 mOsmol/kg) as it reaches the DCT."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-24",
+          "question": {
+            "stem": "Finding significant amounts of protein in the urine most likely indicates damage to the glomerular filtration barrier.",
+            "correct": true,
+            "explanation": "Large proteins normally cannot cross the glomerular filter (podocyte filtration slits block them), so only trace protein appears in urine. Significant proteinuria usually means the glomerulus is damaged and leaking protein into the filtrate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-25",
+          "question": {
+            "stem": "The efferent arteriole carries blood away from the glomerulus and then gives rise to the peritubular capillaries and vasa recta that surround the nephron tubule.",
+            "correct": true,
+            "explanation": "Blood not filtered at the glomerulus leaves via the efferent arteriole, which forms the peritubular capillaries (and the deeper vasa recta). These capillary beds are where reabsorption and secretion exchange occurs between the tubule and blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-26",
+          "question": {
+            "stem": "Antidiuretic hormone (ADH) regulates renal function primarily by increasing the number of Na+/K+ ATPase pumps in the distal convoluted tubule and collecting duct.",
+            "correct": false,
+            "explanation": "That describes aldosterone, which increases Na+/K+ ATPase pumps. ADH instead inserts aquaporin channels into collecting duct cells to increase water reabsorption; it regulates water recovery, not primarily sodium."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-27",
+          "question": {
+            "stem": "Glucose and amino acids are normally almost completely reabsorbed by the nephron, while substances such as urea, creatinine, and ammonium ions are secreted into the filtrate as wastes.",
+            "correct": true,
+            "explanation": "Nearly 100% of filtered glucose and amino acids are reabsorbed (chiefly in the PCT) to avoid losing nutrients, whereas waste products like urea, creatinine, and ammonium ions are secreted into the filtrate for elimination."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-28",
+          "question": {
+            "stem": "Filtration occurs at the renal corpuscle, while the proximal convoluted tubule is the first site where the resulting filtrate is modified by reabsorption and secretion.",
+            "correct": true,
+            "explanation": "The glomerulus/Bowman's capsule (renal corpuscle) performs filtration. The PCT is the first point at which the filtrate is modified, reabsorbing glucose, amino acids, Na+, and water, and secreting wastes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-29",
+          "question": {
+            "stem": "Glomerular filtration rate is influenced by blood hydrostatic pressure and colloid osmotic pressure, and under normal conditions blood hydrostatic pressure exceeds the opposing pressures so net fluid moves out of the capillary into the nephron.",
+            "correct": true,
+            "explanation": "GFR depends on blood hydrostatic pressure (favouring filtration) versus capsular hydrostatic pressure plus blood colloid osmotic pressure (opposing it). Because blood hydrostatic pressure normally exceeds the sum of the opposing forces, net filtration moves fluid from the glomerulus into the nephron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-tf-30",
+          "question": {
+            "stem": "Oliguria refers to the virtual absence of urine production, while anuria refers to an abnormally low urine output below about 500 mL/day.",
+            "correct": false,
+            "explanation": "The terms are reversed. Oliguria is abnormally low urine output (below the ~500 mL/day minimum needed to clear wastes), while anuria is the virtual absence of urine production. Polyuria, by contrast, is excessive urine output."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u10-advanced-fitb-01",
+          "question": {
+            "stem": "The outer, lighter-coloured region of the kidney that houses all of the renal corpuscles as well as the proximal and distal convoluted tubules is the ____________.",
+            "answer": "renal cortex",
+            "accepted_synonyms": [
+              "cortex"
+            ],
+            "explanation": "The renal corpuscles and convoluted tubules are located in the renal cortex, which appears lighter than the medulla."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-02",
+          "question": {
+            "stem": "Because large proteins remain in the blood and cannot cross into the nephron, the ____________ pulls fluid back toward the capillary and opposes the formation of filtrate.",
+            "answer": "colloid osmotic pressure",
+            "accepted_synonyms": [
+              "colloid osmotic pressure",
+              "osmotic pressure"
+            ],
+            "explanation": "Colloid osmotic pressure arises from blood proteins and draws fluid back toward the capillary, opposing filtration."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-03",
+          "question": {
+            "stem": "Urine output below the minimum needed to clear wastes (about 500 mL/day), often due to severe dehydration or renal disease, is termed ____________.",
+            "answer": "oliguria",
+            "accepted_synonyms": [
+              "oliguria"
+            ],
+            "explanation": "Oliguria is abnormally low urine output; anuria is the near-absence of urine, and polyuria is excessive output."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-04",
+          "question": {
+            "stem": "Although it is normally almost entirely reabsorbed in the proximal convoluted tubule, when its plasma level exceeds the transport maximum, ____________ appears in the urine and draws water with it.",
+            "answer": "glucose",
+            "accepted_synonyms": [
+              "glucose"
+            ],
+            "explanation": "Glucose is reabsorbed by a saturable carrier; above its transport maximum it spills into the urine, pulling water osmotically."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-05",
+          "question": {
+            "stem": "When blood pressure falls, juxtaglomerular cells release an enzyme that ultimately leads to the production of angiotensin II; that enzyme is ____________.",
+            "answer": "renin",
+            "accepted_synonyms": [],
+            "explanation": "Renin, released from juxtaglomerular cells in response to low blood pressure, initiates the cascade that produces angiotensin II and stimulates aldosterone release."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-06",
+          "question": {
+            "stem": "Although filtered glucose and amino acids are nearly 100% reclaimed by the brush border of the ____________, this segment is also where sodium is actively pumped out and waste products such as creatinine are secreted into the filtrate.",
+            "answer": "proximal convoluted tubule",
+            "accepted_synonyms": [
+              "PCT",
+              "proximal tubule"
+            ],
+            "explanation": "The PCT is the first and major site of reabsorption of glucose, amino acids, and sodium, as well as secretion of wastes; its microvilli form the brush border."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-07",
+          "question": {
+            "stem": "Blood that is not filtered at the glomerulus leaves the renal corpuscle through the ____________, which then forms the peritubular capillaries and vasa recta.",
+            "answer": "efferent arteriole",
+            "accepted_synonyms": [
+              "efferent arteriole",
+              "efferent arterioles"
+            ],
+            "explanation": "The efferent arteriole carries unfiltered blood away from the glomerulus and gives rise to the peritubular capillaries and vasa recta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-08",
+          "question": {
+            "stem": "The only location in the nephron where blood is filtered based on particle size is at the ____________, the tuft of high-pressure capillaries enclosed by Bowman's capsule.",
+            "answer": "glomerulus",
+            "accepted_synonyms": [
+              "glomeruli"
+            ],
+            "explanation": "Filtration occurs at the glomerulus, the high-pressure capillary bed of the renal corpuscle, where particle size determines what enters the filtrate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-09",
+          "question": {
+            "stem": "The thick ascending limb of the ____________ is impermeable to water and actively pumps Na+ out, leaving the filtrate hypotonic by the time it reaches the distal convoluted tubule.",
+            "answer": "loop of Henle (nephron loop )",
+            "accepted_synonyms": [
+              "loop of Henle",
+              "nephron loop",
+              "loop of henle"
+            ],
+            "explanation": "The thick ascending limb of the loop of Henle is water-impermeable and pumps sodium out, diluting the filtrate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-10",
+          "question": {
+            "stem": "During the micturition reflex, parasympathetic outflow contracts the detrusor muscle and relaxes the involuntary ____________, which is composed of smooth muscle.",
+            "answer": "internal urethral sphincter",
+            "accepted_synonyms": [
+              "internal urethral sphincter",
+              "internal sphincter"
+            ],
+            "explanation": "The internal urethral sphincter is smooth muscle under involuntary control and relaxes during the micturition reflex; the external sphincter is voluntary skeletal muscle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-11",
+          "question": {
+            "stem": "During the micturition reflex, voluntary continence is maintained by consciously preventing the relaxation of the ____________, which is composed of skeletal muscle.",
+            "answer": "external urethral sphincter",
+            "accepted_synonyms": [
+              "external urinary sphincter",
+              "external sphincter"
+            ],
+            "explanation": "The external urethral sphincter is skeletal muscle under voluntary control, distinguishing it from the smooth-muscle internal sphincter."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-12",
+          "question": {
+            "stem": "When antidiuretic hormone is present, water is osmotically pulled out of the collecting duct into the surrounding hyperosmotic ____________, concentrating the final urine.",
+            "answer": "renal medulla",
+            "accepted_synonyms": [
+              "medulla"
+            ],
+            "explanation": "The high osmolarity of the renal medulla, established by the loop of Henle, drives water reabsorption from the collecting duct when ADH-dependent aquaporins are present."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-13",
+          "question": {
+            "stem": "In the thin descending limb of the ____________, water leaves freely through aquaporins, whereas the thick ascending portion is impermeable to water but actively pumps out sodium.",
+            "answer": "loop of Henle (nephron loop )",
+            "accepted_synonyms": [
+              "loop of Henle",
+              "nephron loop",
+              "loop of henle"
+            ],
+            "explanation": "The descending and ascending limbs with their differing water and solute permeabilities are the defining feature of the loop of Henle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-14",
+          "question": {
+            "stem": "A measure of the quantity of solutes per unit volume of urine, which is always greater than 1.0 because urine always contains dissolved substances, is called ____________.",
+            "answer": "specific gravity",
+            "accepted_synonyms": [
+              "specific-gravity"
+            ],
+            "explanation": "Specific gravity compares solute content of urine to pure water, which equals 1.0."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-15",
+          "question": {
+            "stem": "If the glomeruli become damaged, large molecules that are normally held back by the filtration barrier leak into the urine; the appearance of ____________ in the urine is the main indicator of such glomerular damage.",
+            "answer": "protein",
+            "accepted_synonyms": [
+              "proteins"
+            ],
+            "explanation": "Normally only trace protein appears in urine; higher amounts indicate the glomerular filtration barrier is damaged."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-16",
+          "question": {
+            "stem": "Because large proteins remain in the blood and cannot enter the nephron, the ____________ across the glomerular membrane tends to pull fluid back toward the capillary, opposing filtration.",
+            "answer": "colloid osmotic pressure",
+            "accepted_synonyms": [
+              "colloid osmotic pressure",
+              "colloid-osmotic pressure",
+              "osmotic pressure"
+            ],
+            "explanation": "Retained plasma proteins create colloid osmotic pressure that draws fluid back into the capillary, opposing the outward hydrostatic pressure."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-17",
+          "question": {
+            "stem": "Blood that is not filtered leaves the glomerulus through the efferent arteriole and then forms the ____________, the superficial capillary network that reclaims most reabsorbed solutes and water around the cortical tubules.",
+            "answer": "peritubular capillaries",
+            "accepted_synonyms": [
+              "peritubular capillary",
+              "peritubular capillaries"
+            ],
+            "explanation": "The peritubular capillaries surround the convoluted tubules in the cortex and recover reabsorbed material, distinct from the deeper vasa recta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-18",
+          "question": {
+            "stem": "The reabsorption of salt ions from the thick ascending limb, which cannot be followed by water, establishes the osmolarity gradient of the ____________ and leaves the tubular fluid hypotonic as it enters the distal convoluted tubule.",
+            "answer": "renal medulla",
+            "accepted_synonyms": [
+              "medulla"
+            ],
+            "explanation": "Active removal of Na+ (and urea) deposits solutes into the interstitium, generating the medullary osmolarity gradient while the filtrate leaving the loop becomes hypotonic."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-19",
+          "question": {
+            "stem": "The inner mucosa of the ureters and the proximal urethra is lined with ____________, an epithelium that changes shape to accommodate stretch.",
+            "answer": "transitional epithelium",
+            "accepted_synonyms": [
+              "transitional epithelium",
+              "transitional"
+            ],
+            "explanation": "Transitional epithelium lines the ureters, bladder, and proximal urethra, allowing distension with changing urine volumes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-20",
+          "question": {
+            "stem": "Nearly 100 percent of the ____________ filtered at the glomerulus is normally reabsorbed in the proximal convoluted tubule, so it appears in the urine only when plasma levels exceed the transport maximum, as in diabetes mellitus.",
+            "answer": "glucose",
+            "accepted_synonyms": [
+              "glucose"
+            ],
+            "explanation": "Glucose is completely reabsorbed in the PCT under normal conditions; it spills into urine only when the carrier proteins are saturated above the transport maximum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-21",
+          "question": {
+            "stem": "The hormone that promotes the reabsorption of calcium ions in the distal convoluted tubule by inserting Ca²⁺ channels into the luminal membrane is ____________.",
+            "answer": "parathyroid hormone",
+            "accepted_synonyms": [
+              "PTH"
+            ],
+            "explanation": "Parathyroid hormone stimulates the insertion of Ca²⁺ channels in DCT cells to recover calcium; aldosterone and ADH regulate Na⁺ and water, respectively."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-22",
+          "question": {
+            "stem": "In the bladder wall, the crisscrossing bands of smooth muscle that contract to expel urine during voiding are collectively called the ____________.",
+            "answer": "detrusor muscle",
+            "accepted_synonyms": [
+              "detrusor"
+            ],
+            "explanation": "Slide 10 identifies the detrusor muscle as the smooth muscle of the bladder that provides contractions for emptying."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-23",
+          "question": {
+            "stem": "The structure formed by the convergence of the major and minor calyces, which then narrows to become the ureter, is the ____________.",
+            "answer": "renal pelvis",
+            "accepted_synonyms": [
+              "pelvis of the kidney"
+            ],
+            "explanation": "Slide 12 tests this: the renal pelvis narrows to form the ureter, not the medulla, cortex, or urethra."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-24",
+          "question": {
+            "stem": "Because its cells have a microvilli-rich brush border and reabsorb nearly 100% of filtered glucose and amino acids, the ____________ is the nephron region where the most reabsorption of nutrients occurs.",
+            "answer": "proximal convoluted tubule",
+            "accepted_synonyms": [
+              "PCT"
+            ],
+            "explanation": "The PCT's brush border maximizes surface area and recovers glucose, amino acids, and most Na⁺ and water."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-25",
+          "question": {
+            "stem": "Of the pressures acting at the glomerulus, the one that pushes fluid out of the blood and into Bowman's capsule because the heart pumps blood into the arterioles is blood ____________.",
+            "answer": "hydrostatic pressure",
+            "accepted_synonyms": [
+              "hydrostatic pressure (blood)"
+            ],
+            "explanation": "Blood hydrostatic pressure drives filtration out of the capillary; colloid osmotic pressure opposes it by pulling fluid back."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-26",
+          "question": {
+            "stem": "When a person's blood glucose exceeds the transport maximum of the proximal tubule carriers, glucose appears in the urine and draws water with it osmotically, producing an abnormally large urine volume termed ____________.",
+            "answer": "polyuria",
+            "accepted_synonyms": [
+              "poly-uria"
+            ],
+            "explanation": "Excessive urine output, as in diabetes mellitus when glucose spills into urine, is polyuria; oliguria and anuria are reduced/absent output."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-27",
+          "question": {
+            "stem": "The inner mucosa of the ureters and the inferior surface of the bladder are both lined by a stretch-accommodating epithelium called ____________.",
+            "answer": "transitional epithelium",
+            "accepted_synonyms": [
+              "transitional",
+              "urothelium"
+            ],
+            "explanation": "Transitional epithelium changes shape with stretch and lines the ureters, bladder, and proximal urethra."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-28",
+          "question": {
+            "stem": "After blood leaves the glomerulus, the vessel that carries it to form the peritubular capillaries and vasa recta surrounding the tubule is the ____________.",
+            "answer": "efferent arteriole",
+            "accepted_synonyms": [
+              "efferent arteriole (of glomerulus)"
+            ],
+            "explanation": "The efferent arteriole drains the glomerulus and gives rise to the peritubular capillaries and vasa recta; the afferent arteriole delivers blood to the glomerulus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-29",
+          "question": {
+            "stem": "By inserting aquaporin channels into the apical membrane of collecting duct cells, ____________ allows water to be osmotically pulled into the hyperosmotic medulla, producing concentrated urine.",
+            "answer": "antidiuretic hormone (ADH) / vasopressin",
+            "accepted_synonyms": [
+              "ADH",
+              "antidiuretic hormone",
+              "vasopressin",
+              "anti-diuretic hormone"
+            ],
+            "explanation": "ADH drives insertion of aquaporins in the collecting duct, concentrating the urine as water follows the medullary osmotic gradient."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fitb-30",
+          "question": {
+            "stem": "A nitrogenous waste product of protein metabolism that is secreted into the filtrate and also helps establish the high osmolarity of the renal medulla is ____________.",
+            "answer": "urea",
+            "accepted_synonyms": [],
+            "explanation": "Urea is a secreted protein-metabolism waste that is pumped into the medullary interstitium, contributing to the medullary osmotic gradient."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u10-advanced-fr-01",
+          "question": {
+            "prompt": "Define the terms polyuria, oliguria, and anuria, and for each state one physiological condition or circumstance that could produce it.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines polyuria as excessive/abnormally high urine production."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a valid cause of polyuria (e.g. diabetes mellitus or diabetes insipidus)."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines oliguria as abnormally low urine output (below ~500 mL/day)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a valid cause of oliguria (e.g. severe dehydration or renal disease)."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines anuria as virtual absence of urine production."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a valid cause of anuria (e.g. severe renal failure/dehydration)."
+              }
+            ],
+            "model_answer": "Polyuria is excessive urine production; it can result from diabetes mellitus (glucose draws water into the urine) or diabetes insipidus (ADH deficiency gives large volumes of dilute urine). Oliguria is abnormally low urine output, below about 500 mL/day; it can be caused by severe dehydration or renal disease. Anuria is the virtual absence of urine production, which can occur with severe renal failure or extreme dehydration/obstruction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fr-02",
+          "question": {
+            "prompt": "Trace blood as it flows from the afferent arteriole through the nephron's vessels, and explain the role of the afferent arteriole, the efferent arteriole, and the peritubular capillaries in nephron function.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "States the afferent arteriole delivers blood to the glomerulus, forming the high-pressure capillary tuft where filtration occurs."
+              },
+              {
+                "points": 2,
+                "criterion": "States the efferent arteriole carries unfiltered blood away from the glomerulus and then gives rise to the peritubular capillaries (and vasa recta)."
+              },
+              {
+                "points": 2,
+                "criterion": "States the peritubular capillaries surround the tubule and recover reabsorbed solutes/water (and are a source of secreted substances), returning them to the circulation."
+              }
+            ],
+            "model_answer": "The afferent arteriole delivers blood into the glomerulus, a high-pressure capillary tuft where blood is filtered by particle size. The blood that is not filtered leaves the glomerulus via the efferent arteriole, which then branches into the peritubular capillaries around the tubule. These peritubular capillaries pick up water and solutes reabsorbed from the tubule and return them to circulation, and also supply substances that are secreted into the filtrate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fr-03",
+          "question": {
+            "prompt": "Name the three pressures that determine glomerular filtration rate, state the direction each one drives fluid (into or out of the glomerular capillary), and explain why net movement is normally into the nephron.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Identifies blood (glomerular) hydrostatic pressure and states it drives fluid OUT of the capillary into the nephron."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies capsular hydrostatic pressure and states it drives fluid back into the capillary (opposes filtration)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies colloid osmotic pressure and states it pulls fluid back toward the capillary."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains net movement is into the nephron because blood hydrostatic pressure exceeds the sum of capsular hydrostatic pressure and colloid osmotic pressure."
+              }
+            ],
+            "model_answer": "Blood (glomerular) hydrostatic pressure pushes fluid out of the capillary into the Bowman's capsule/nephron. Capsular hydrostatic pressure pushes fluid back into the capillary, opposing filtration. Colloid osmotic pressure, created by large plasma proteins that cannot leave the blood, also pulls fluid back toward the capillary. Because the heart-generated blood hydrostatic pressure exceeds the combined capsular hydrostatic and colloid osmotic pressures, net fluid movement is out of the capillary and into the nephron."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fr-04",
+          "question": {
+            "prompt": "Compare the actions of aldosterone and antidiuretic hormone (ADH) on the distal convoluted tubule and collecting duct. For each hormone, state what substance it mainly regulates and the mechanism by which it acts.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States aldosterone mainly regulates Na+ recovery (promotes Na+ reabsorption, with K+ secretion)."
+              },
+              {
+                "points": 2,
+                "criterion": "States aldosterone acts by increasing the number of Na+/K+ ATPase pumps in the DCT and collecting duct."
+              },
+              {
+                "points": 1,
+                "criterion": "States ADH mainly regulates water recovery."
+              },
+              {
+                "points": 2,
+                "criterion": "States ADH acts by inserting aquaporin channels into the collecting duct cells, allowing water to be osmotically reabsorbed."
+              }
+            ],
+            "model_answer": "Aldosterone primarily regulates sodium recovery: it increases the number of Na+/K+ ATPase pumps in the distal convoluted tubule and collecting duct, driving Na+ reabsorption (with water following) while secreting K+. ADH primarily regulates water recovery: it inserts aquaporin channels into the apical membrane of collecting duct cells, allowing water to be osmotically pulled from the duct into the hyperosmotic medulla and reabsorbed into the vasa recta, concentrating the urine."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fr-05",
+          "question": {
+            "prompt": "Starting from the outer surface, name in order the three internal regions/structures of the kidney a drop of filtrate-derived urine passes through on its way from the cortex to the ureter, and describe the role of the renal papillae and calyces in this pathway. In your answer, explain that the renal papillae are the tips of the pyramids/bundles of collecting ducts that deliver urine into the calyces, and that the minor and major calyces converge to form the renal pelvis, which narrows into the ureter.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Correctly orders the gross regions from cortex inward (renal cortex → renal medulla/pyramids → renal papillae → calyces → renal pelvis → ureter)."
+              },
+              {
+                "points": 2,
+                "criterion": "States the renal papillae are the tips of the pyramids/bundles of collecting ducts that deliver urine into the calyces."
+              },
+              {
+                "points": 2,
+                "criterion": "States the minor and major calyces converge to form the renal pelvis, which narrows into the ureter."
+              }
+            ],
+            "model_answer": "Urine passes from the renal cortex through the renal medulla (within the pyramids), to the renal papillae at the tips of the pyramids, then into the minor and major calyces, then the renal pelvis, and finally the ureter. The renal papillae are bundles of collecting ducts at the pyramid tips that empty urine into the calyces. The minor calyces drain into major calyces that converge to form the renal pelvis, which narrows to become the ureter."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fr-06",
+          "question": {
+            "prompt": "Describe how the osmolarity of the tubular fluid changes as it passes down the descending limb and up the ascending limb of the loop of Henle, and explain how the presence of ADH at the collecting duct affects the final concentration and appearance of the urine.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "States osmolarity increases (becomes hypertonic, up to ~1200 mOsmol/kg) in the descending limb as water leaves by osmosis."
+              },
+              {
+                "points": 2,
+                "criterion": "States osmolarity decreases (becomes hypotonic, ~100 mOsmol/kg) in the ascending limb as salts are actively pumped out while water cannot follow."
+              },
+              {
+                "points": 2,
+                "criterion": "States that with ADH present, aquaporins allow water to leave the collecting duct into the hyperosmotic medulla, producing concentrated/dark urine (and dilute/clear urine when ADH is low)."
+              }
+            ],
+            "model_answer": "As tubular fluid descends the loop of Henle, water leaves through aquaporins into the hyperosmotic medulla, so the fluid becomes very hypertonic (up to ~1200 mOsmol/kg at the bottom). As it ascends, the thick ascending limb actively pumps out Na+ (and Cl- follows) but is impermeable to water, so the fluid becomes hypotonic (~100 mOsmol/kg) by the distal convoluted tubule. At the collecting duct, if ADH is present, aquaporins are inserted and water is osmotically drawn out into the hyperosmotic medulla, producing concentrated, dark urine; with little ADH, few aquaporins are present, water is retained in the duct, and dilute, clear urine results."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fr-07",
+          "question": {
+            "prompt": "The renal corpuscle is made of two structures that together begin urine formation. Name both structures and explain how each contributes to producing the filtrate.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names the glomerulus as one component."
+              },
+              {
+                "points": 1,
+                "criterion": "Names Bowman's capsule (glomerular capsule) as the other component."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains the glomerulus is a high-pressure capillary tuft (between afferent and efferent arterioles) that filters blood based on particle size."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains Bowman's capsule captures the filtrate and directs it to the proximal convoluted tubule."
+              }
+            ],
+            "model_answer": "The renal corpuscle consists of the glomerulus and Bowman's (glomerular) capsule. The glomerulus is a high-pressure tuft of capillaries sitting between the afferent and efferent arterioles; its high pressure forces fluid and small solutes out based on particle size, filtering the blood. Bowman's capsule surrounds the glomerulus, captures this filtrate in its lumen, and funnels it into the proximal convoluted tubule for further processing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fr-08",
+          "question": {
+            "prompt": "Filtration, reabsorption, and secretion are the three processes of urine formation. Define reabsorption and secretion, and state one location in the nephron (or collecting duct) where each occurs.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Defines reabsorption as movement of water/solutes from the tubular fluid back into the blood (peritubular capillaries/vasa recta)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a valid location of reabsorption (e.g. proximal convoluted tubule, loop of Henle, DCT, or collecting duct)."
+              },
+              {
+                "points": 2,
+                "criterion": "Defines secretion as movement of substances from the blood/tubule cells into the tubular fluid (filtrate)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a valid location of secretion (e.g. proximal convoluted tubule or distal convoluted tubule)."
+              }
+            ],
+            "model_answer": "Reabsorption is the movement of water and useful solutes out of the tubular fluid and back into the blood via the peritubular capillaries and vasa recta; it occurs, for example, in the proximal convoluted tubule, where glucose, amino acids, Na+ and most water are recovered. Secretion is the movement of substances from the blood or tubule cells into the tubular fluid (filtrate); it occurs, for example, in the proximal convoluted tubule, where wastes such as H+, urea, and creatinine are added to the filtrate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fr-09",
+          "question": {
+            "prompt": "Explain why glucose is normally reabsorbed completely and does not appear in urine, but does appear in the urine of a person with poorly controlled diabetes mellitus. In your answer, state where and how glucose is normally reabsorbed, explain how the amount of glucose in the filtrate relates to blood glucose concentration, reference the transport maximum, and explain the effect of the unreabsorbed glucose on urine volume.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States glucose is normally reabsorbed in the proximal convoluted tubule by carrier/transport proteins."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains filtration is passive, so filtrate glucose is proportional to (rises with) blood glucose concentration."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that when blood glucose exceeds the transport maximum, the carriers are saturated and excess glucose cannot be reabsorbed, so it spills into the urine."
+              },
+              {
+                "points": 1,
+                "criterion": "States the unreabsorbed glucose draws water with it osmotically (producing extra urine volume)."
+              }
+            ],
+            "model_answer": "Glucose is normally completely reabsorbed in the proximal convoluted tubule by carrier (transport) proteins. Because filtration is passive, the amount of glucose in the filtrate is proportional to blood glucose, so at normal levels all of it fits the available carriers. In diabetes mellitus, high blood glucose means more glucose is filtered; once it exceeds the transport maximum, the carriers are saturated and the excess glucose cannot be reabsorbed, so it appears in the urine. This remaining glucose osmotically draws water with it, increasing urine volume."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u10-advanced-fr-10",
+          "question": {
+            "prompt": "The proximal convoluted tubule is lined with simple cuboidal epithelium bearing a brush border, whereas the ureter is lined with transitional epithelium. Explain how each epithelium's structure suits the function of the structure it lines.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States the PCT epithelium (simple cuboidal with microvilli/brush border) increases surface area."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains the increased surface area maximizes reabsorption and secretion of solutes/water."
+              },
+              {
+                "points": 1,
+                "criterion": "States transitional epithelium can change shape/stretch."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains this allows the ureter (and bladder) to accommodate stretching as urine volume/flow changes without tearing."
+              }
+            ],
+            "model_answer": "The proximal convoluted tubule is lined with simple cuboidal cells whose microvilli form a brush border, greatly increasing the luminal surface area. This large surface area maximizes the reabsorption and secretion of solutes (such as glucose and Na+) and water, which is the tubule's main job. The ureter is lined with transitional epithelium, which can change shape and stretch; this lets the ureter (and bladder) distend and accommodate changing volumes/flow of urine without being damaged."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    }
+  }
+}

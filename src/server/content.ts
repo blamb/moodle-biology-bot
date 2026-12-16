@@ -1,16 +1,16 @@
 /**
  * Reads the per-unit content blobs produced by scripts/ingest/build_units.py.
  *
- * Files live at `content/units/unit-NN.json` (gitignored, baked at deploy time).
+ * Files live at `content/<COURSE>/units/unit-NN.json` (committed; see course.ts
+ * for how the deployment picks its course).
  * Cached in memory because they're stable — re-run ingestion to refresh.
  */
 
 import { readFileSync, readdirSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
+import { course } from './course.js';
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const UNITS_DIR = join(ROOT, 'content', 'units');
+const UNITS_DIR = course.unitsDir;
 
 export interface UnitContent {
   course: string;

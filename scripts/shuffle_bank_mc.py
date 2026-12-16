@@ -21,7 +21,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-BANK_DIR = Path(__file__).resolve().parent.parent / "content" / "question-bank"
+sys.path.insert(0, str(Path(__file__).resolve().parent / "ingest"))
+from course import BANK_DIR  # noqa: E402  (course chosen by COURSE env var)
 
 LETTER_TOKEN = re.compile(r"\(([A-E])\)")
 BULLET = re.compile(r"^- \*\*\([A-E]\)\*\*", re.M)

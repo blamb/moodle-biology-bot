@@ -1,0 +1,2957 @@
+{
+  "unit_no": 4,
+  "generated_at": "2026-12-10T17:44:33.683Z",
+  "levels": {
+    "basic": {
+      "mc": [
+        {
+          "id": "u4-basic-mc-01",
+          "question": {
+            "stem": "In humans, hair texture is described as straight (two recessive alleles), wavy (one dominant allele), or curly (two dominant alleles). Which pattern of allele expression does this illustrate?",
+            "options": [
+              "Complete dominance",
+              "Incomplete dominance",
+              "Codominance",
+              "Recessive lethality",
+              "X-linked dominance"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Incomplete dominance produces a blended, intermediate phenotype (wavy hair) in heterozygotes, between the two homozygous phenotypes.\n\n**Why the other options are wrong:**\n- **(A)** In complete dominance a single dominant allele fully masks the recessive, producing no intermediate form.\n- **(C)** Codominance would have both alleles expressed simultaneously and separately, not blended.\n- **(D)** Recessive lethality refers to allele combinations that cause death, not hair texture.\n- **(E)** X-linked dominance concerns genes on the X chromosome, not this autosomal trait."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-02",
+          "question": {
+            "stem": "An XY individual has a mutation in the SRY gene and develops a female phenotype with nonfunctional streak gonads. Which disorder of sexual development is this?",
+            "options": [
+              "Turner syndrome",
+              "5α-reductase deficiency",
+              "Swyer syndrome",
+              "Klinefelter syndrome",
+              "Down syndrome"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Swyer syndrome results from an SRY gene mutation, so an XY individual develops a female phenotype with underdeveloped streak gonads.\n\n**Why the other options are wrong:**\n- **(A)** Turner syndrome arises from a missing sex chromosome (XO), not an SRY mutation.\n- **(B)** 5α-reductase deficiency involves an enzyme that converts testosterone to DHT, not the SRY gene.\n- **(D)** Klinefelter syndrome arises from an extra X chromosome (XXY) via nondisjunction.\n- **(E)** Down syndrome is trisomy 21, a chromosomal number disorder unrelated to SRY."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-03",
+          "question": {
+            "stem": "According to the lecture, how is meiosis organized into major rounds of division?",
+            "options": [
+              "A single round of division with four stages",
+              "Two rounds, meiosis I and meiosis II, each with prophase, metaphase, anaphase, and telophase",
+              "Four separate rounds, one for each gamete produced",
+              "One round of mitosis followed by one round of interphase",
+              "Three rounds, each producing two daughter cells"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Meiosis is divided into meiosis I and meiosis II, each further divided into prophase, metaphase, anaphase, and telophase.\n\n**Why the other options are wrong:**\n- **(A)** Meiosis has two rounds of division, not one.\n- **(C)** The four gametes result from two division rounds, not four separate rounds.\n- **(D)** Interphase precedes meiosis and is not itself a round of division.\n- **(E)** Meiosis is two rounds, not three."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-04",
+          "question": {
+            "stem": "During cytokinesis, what structure forms around the midline of the cell to pinch it into two daughter cells?",
+            "options": [
+              "Cleavage furrow",
+              "Kinetochore",
+              "Metaphase plate",
+              "Centrosome",
+              "Mitotic spindle"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The cleavage furrow is a contractile band of actin microfilaments that forms around the cell's midline and squeezes the two cells apart.\n\n**Why the other options are wrong:**\n- **(B)** The kinetochore attaches microtubules to the centromere, unrelated to cytoplasmic division.\n- **(C)** The metaphase plate is where chromosomes line up during metaphase, not a contractile structure.\n- **(D)** The centrosome organizes microtubules, it does not pinch the cell in two.\n- **(E)** The mitotic spindle moves chromosomes but breaks apart before cytokinesis completes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-05",
+          "question": {
+            "stem": "Which term refers to a person's observable characteristics, whether physical, behavioural, or biochemical?",
+            "options": [
+              "Chromatin",
+              "Zygote",
+              "Genotype",
+              "Allele",
+              "Phenotype"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Phenotype is defined as the characteristics that genes express, whether physical, behavioural, or biochemical.\n\n**Why the other options are wrong:**\n- **(A)** Chromatin is the loosely packed form of DNA within the nucleus.\n- **(B)** A zygote is the first diploid cell formed at conception.\n- **(C)** Genotype is the person's genetic makeup, not the expressed characteristics.\n- **(D)** An allele is a variant form of a gene, not an observable trait."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-06",
+          "question": {
+            "stem": "Which statement correctly contrasts somatic cells and germ cells?",
+            "options": [
+              "Somatic cells are diploid and divide by mitosis, while germ cells produce haploid gametes via meiosis",
+              "Somatic cells are haploid and germ cells are diploid",
+              "Both somatic and germ cells produce gametes",
+              "Germ cells contain 46 chromosomes in their gametes",
+              "Somatic cells divide by meiosis while germ cells divide by mitosis"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Somatic cells are diploid (46 chromosomes) and divide by mitosis, whereas germ cells undergo meiosis to produce haploid gametes.\n\n**Why the other options are wrong:**\n- **(B)** Somatic cells are diploid, not haploid; this reverses the correct ploidy.\n- **(C)** Only germ cells produce gametes; somatic cells do not.\n- **(D)** Gametes are haploid with 23 chromosomes, not 46.\n- **(E)** This reverses the division processes—somatic cells use mitosis, germ cells use meiosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-07",
+          "question": {
+            "stem": "An XY individual has defective androgen receptors, so neither testosterone nor DHT can act, resulting in an externally female phenotype with a blind-end vagina. Which condition is this?",
+            "options": [
+              "Turner syndrome",
+              "Klinefelter syndrome",
+              "Swyer syndrome",
+              "Androgen insensitivity syndrome",
+              "5α-reductase deficiency"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Androgen insensitivity syndrome involves a mutation making androgen receptors defective, so an XY individual develops an externally female phenotype despite having testes.\n\n**Why the other options are wrong:**\n- **(A)** Turner syndrome is a missing sex chromosome (XO), not a receptor defect.\n- **(B)** Klinefelter syndrome is an extra X chromosome (XXY) from nondisjunction.\n- **(C)** Swyer syndrome is caused by an SRY mutation producing streak gonads, not defective receptors.\n- **(E)** 5α-reductase deficiency involves an enzyme defect, and testosterone receptors still work."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-08",
+          "question": {
+            "stem": "During which stage of meiosis do homologous chromosomes pair up (synapsis) and exchange genetic information through crossing over?",
+            "options": [
+              "Metaphase II",
+              "Prophase I",
+              "Anaphase I",
+              "Telophase II",
+              "Prophase II"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Prophase I is the stage where homologous chromosomes undergo synapsis and crossing over, exchanging genetic material.\n\n**Why the other options are wrong:**\n- **(A)** In metaphase II unpaired chromosomes line up at the metaphase plate; no crossing over occurs.\n- **(C)** Anaphase I is when entire homologous chromosomes are pulled apart, after crossing over has finished.\n- **(D)** Telophase II is the final stage producing four daughter cells.\n- **(E)** Prophase II condenses chromosomes again but does not involve synapsis or crossing over."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-09",
+          "question": {
+            "stem": "Which event occurs in meiosis I but NOT in mitosis?",
+            "options": [
+              "A mitotic spindle forms",
+              "Chromosomes condense from chromatin",
+              "A nuclear envelope reforms around the chromosomes",
+              "Entire homologous chromosomes (not sister chromatids) separate to opposite poles",
+              "Sister chromatids line up at a metaphase plate"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** In anaphase I of meiosis, whole homologous chromosomes separate (leaving chromatids paired), whereas mitosis separates sister chromatids.\n\n**Why the other options are wrong:**\n- **(A)** A spindle forms in both processes.\n- **(B)** Chromosome condensation happens in both mitosis and meiosis.\n- **(C)** Nuclear envelopes reform in telophase of both mitosis and meiosis.\n- **(E)** In mitosis sister chromatids line up at the metaphase plate, so this is shared, not unique to meiosis I."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-10",
+          "question": {
+            "stem": "A human zygote is formed when two gametes combine. What is the ploidy of each gamete and of the resulting zygote?",
+            "options": [
+              "Each gamete is haploid; the zygote is also haploid",
+              "Each gamete is diploid; the zygote is haploid",
+              "Each gamete has 46 chromosomes; the zygote has 92",
+              "Each gamete is haploid (23 chromosomes); the zygote is diploid (46 chromosomes)",
+              "Each gamete is diploid; the zygote is also diploid"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Gametes are haploid with 23 chromosomes each, and their fusion produces a diploid zygote with 46 chromosomes.\n\n**Why the other options are wrong:**\n- **(A)** The zygote is diploid, not haploid, because it combines two sets.\n- **(B)** This reverses ploidy—gametes are haploid and the zygote is diploid.\n- **(C)** Gametes have 23 chromosomes, and the zygote has 46, not 92.\n- **(E)** Gametes are haploid, not diploid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-11",
+          "question": {
+            "stem": "In ABO blood types, an individual who inherits both the Iᴬ and Iᴮ alleles expresses the AB blood type. This is an example of which type of allele interaction?",
+            "options": [
+              "Codominance",
+              "Incomplete dominance",
+              "Recessive expression",
+              "Multiple alleles masking one another",
+              "Complete dominance"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** In codominance both alleles are fully and simultaneously expressed, so having Iᴬ and Iᴮ produces an AB phenotype displaying both markers.\n\n**Why the other options are wrong:**\n- **(B)** Incomplete dominance produces a blended intermediate phenotype, not both markers expressed together.\n- **(C)** Recessive expression requires two recessive alleles and the absence of a dominant allele.\n- **(D)** Both alleles being expressed is the definition of codominance, not one masking the other.\n- **(E)** In complete dominance one allele masks the other, which does not happen here."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-12",
+          "question": {
+            "stem": "In individuals with 5α-reductase deficiency, why do the external genitalia become partially masculinized at puberty despite being female-typical or ambiguous at birth?",
+            "options": [
+              "Androgen receptors begin functioning normally for the first time",
+              "Estrogen production is suppressed, allowing male development",
+              "DHT is finally synthesized in large amounts at puberty",
+              "A second X chromosome is inactivated at puberty",
+              "Testosterone levels rise high enough at puberty to cause masculinization"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** At puberty testosterone rises far higher than in prenatal life, and this less-potent androgen reaches a concentration sufficient to cause partial masculinization and descent of the testes.\n\n**Why the other options are wrong:**\n- **(A)** The androgen receptors are intact in this condition; the problem is the enzyme, not the receptor.\n- **(B)** Masculinization here results from rising testosterone, not from suppression of estrogen.\n- **(C)** The deficiency specifically prevents conversion of testosterone to DHT, so DHT is not produced in large amounts.\n- **(D)** X inactivation is unrelated to this XY condition and does not explain pubertal change."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-13",
+          "question": {
+            "stem": "Which event occurs in prophase I of meiosis but NOT in prophase of mitosis?",
+            "options": [
+              "Chromatin condenses into visible chromosomes",
+              "Centrosomes migrate to opposite poles of the cell",
+              "Homologous chromosomes pair up and exchange genetic information",
+              "The nuclear envelope disintegrates",
+              "Spindle microtubules begin to form"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Synapsis of homologous chromosomes and crossing over are unique to prophase I of meiosis and do not occur in mitotic prophase.\n\n**Why the other options are wrong:**\n- **(A)** Chromatin condensation happens in both mitotic prophase and prophase I.\n- **(B)** Centrosome migration to opposite poles occurs in both mitotic prophase and prophase I.\n- **(D)** The nuclear envelope breaks down in both processes.\n- **(E)** Spindle formation begins in both mitosis and meiosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-14",
+          "question": {
+            "stem": "Which disorder of sexual development is caused by chromosomal nondisjunction rather than a gene mutation?",
+            "options": [
+              "Swyer syndrome",
+              "5α-reductase deficiency",
+              "Turner syndrome",
+              "Guevedoces condition",
+              "Androgen insensitivity syndrome"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Turner syndrome (XO) results from monosomy, a chromosomal error produced by nondisjunction, not from a mutation in a single gene.\n\n**Why the other options are wrong:**\n- **(A)** Swyer syndrome arises from a mutation in the SRY gene.\n- **(B)** 5α-reductase deficiency is caused by a mutation in a steroid-synthesizing enzyme.\n- **(D)** The Guevedoces condition is 5α-reductase deficiency, a gene mutation rather than a chromosomal error.\n- **(E)** Androgen insensitivity syndrome is caused by a mutation in the androgen receptor."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-15",
+          "question": {
+            "stem": "At the end of a complete meiotic division, how many daughter cells are produced compared with a single mitotic division?",
+            "options": [
+              "Both produce 2 cells",
+              "Both produce 4 cells",
+              "Meiosis produces 2 cells; mitosis produces 4",
+              "Meiosis produces 4 cells; mitosis produces 2",
+              "Meiosis produces 4 cells; mitosis produces 4"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Meiosis involves two rounds of division and yields four haploid daughter cells, whereas a single mitotic division yields two daughter cells.\n\n**Why the other options are wrong:**\n- **(A)** Meiosis produces four cells, not two.\n- **(B)** Mitosis produces two cells, not four.\n- **(C)** This reverses the two processes.\n- **(E)** Mitosis produces two cells, not four."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-16",
+          "question": {
+            "stem": "Which term refers to an individual's observable physical, behavioural, or biochemical characteristics?",
+            "options": [
+              "Genotype",
+              "Chromatin",
+              "Karyotype",
+              "Allele",
+              "Phenotype"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Phenotype is defined as the characteristics that the genes express, whether physical, behavioural, or biochemical.\n\n**Why the other options are wrong:**\n- **(A)** Genotype refers to the genetic makeup, not the observable traits.\n- **(B)** Chromatin is the loosely packed form of DNA within the nucleus.\n- **(C)** A karyotype is the systematic arrangement of the chromosomes.\n- **(D)** An allele is a variant form of a gene."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-17",
+          "question": {
+            "stem": "What is the correct definition of a mutation?",
+            "options": [
+              "A change in the sequence of DNA nucleotides",
+              "The pairing of homologous chromosomes during meiosis",
+              "The condition of having an extra set of chromosomes",
+              "The failure of chromosomes to separate during meiosis",
+              "The exchange of genetic material between homologous chromosomes"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** A mutation is defined as a change in the sequence of DNA nucleotides that may or may not affect a person's phenotype.\n\n**Why the other options are wrong:**\n- **(B)** Pairing of homologous chromosomes is synapsis, not a mutation.\n- **(C)** Having an extra set of chromosomes is a ploidy/chromosomal number condition, not a mutation.\n- **(D)** Failure of chromosomes to separate is nondisjunction.\n- **(E)** Exchange of genetic material between homologs is crossing over."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-18",
+          "question": {
+            "stem": "Which statement correctly contrasts human somatic cells and germ cells?",
+            "options": [
+              "Both somatic and germ cells produce haploid gametes",
+              "Somatic cells contain 23 chromosomes; germ cells contain 46",
+              "Somatic cells divide by meiosis; germ cells divide by mitosis",
+              "Somatic cells are haploid; germ cells are diploid",
+              "Somatic cells are diploid and divide by mitosis; germ cells produce haploid gametes via meiosis"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Somatic cells are diploid (46 chromosomes) and divide by mitosis, while germ cells undergo meiosis to produce haploid gametes.\n\n**Why the other options are wrong:**\n- **(A)** Only germ cells produce gametes, not somatic cells.\n- **(B)** Somatic cells have 46 chromosomes, not 23.\n- **(C)** This reverses the division processes; somatic cells use mitosis and germ cells use meiosis.\n- **(D)** This reverses the ploidy; somatic cells are diploid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-19",
+          "question": {
+            "stem": "A human gamete produced by meiosis is described as haploid. What does this mean?",
+            "options": [
+              "It contains 46 chromosomes arranged in 23 homologous pairs",
+              "It contains only the sex chromosomes",
+              "It contains three copies of each chromosome",
+              "It contains only one chromosome from each homologous pair, 23 total",
+              "It contains two identical sister chromatids of every chromosome"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Haploid means the gamete carries only one member of each homologous pair, for a total of 23 chromosomes.\n\n**Why the other options are wrong:**\n- **(A)** Having 46 chromosomes in 23 pairs describes a diploid somatic cell.\n- **(B)** A haploid gamete carries one of each autosome plus one sex chromosome, not only the sex chromosomes.\n- **(C)** Three copies of each chromosome describes a trisomy, not a normal haploid gamete.\n- **(E)** Having sister chromatids of every chromosome does not define ploidy, which refers to chromosome sets."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-20",
+          "question": {
+            "stem": "Which set of events characterizes telophase of mitosis?",
+            "options": [
+              "Chromatin condenses into visible chromosomes and the nuclear envelope disintegrates",
+              "Sister chromatids line up along the metaphase plate",
+              "Nuclear membranes re-form around the chromosomes, which uncoil into chromatin, and the mitotic spindle breaks apart",
+              "Homologous chromosomes pair and exchange genetic material",
+              "Sister chromatids are pulled to opposite ends of the cell"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Telophase is characterized by new nuclear membranes forming around the separated chromosomes, chromosomes uncoiling back into chromatin, nucleoli reappearing, and the mitotic spindle breaking apart.\n\n**Why the other options are wrong:**\n- **(A)** Chromatin condensing and the nuclear envelope breaking down occurs in prophase.\n- **(B)** Chromatids lining up at the metaphase plate occurs in metaphase.\n- **(D)** Homologous pairing and crossing over occur in prophase I of meiosis, not mitotic telophase.\n- **(E)** Sister chromatids being pulled apart occurs in anaphase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-21",
+          "question": {
+            "stem": "During which stage of meiosis do homologous chromosomes pair together and exchange genetic information by crossing over, a process that does NOT occur in mitosis?",
+            "options": [
+              "Metaphase II",
+              "Prophase II",
+              "Anaphase I",
+              "Telophase of mitosis",
+              "Prophase I"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Prophase I is the meiotic stage in which homologous chromosomes undergo synapsis and crossing over, a feature absent from mitosis.\n\n**Why the other options are wrong:**\n- **(A)** In metaphase II, unpaired chromosomes simply line up at the metaphase plate, like mitosis.\n- **(B)** Prophase II condenses chromosomes but no synapsis or crossing over occurs.\n- **(C)** Anaphase I separates homologous chromosomes but does not involve crossing over.\n- **(D)** Mitotic telophase forms new nuclei and never includes crossing over."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-22",
+          "question": {
+            "stem": "Which disorder of sexual development arises from a mutation to the SRY gene rather than from chromosomal nondisjunction?",
+            "options": [
+              "Swyer syndrome",
+              "Turner syndrome",
+              "Trisomy 21",
+              "Down syndrome",
+              "Klinefelter syndrome"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Swyer syndrome results from a mutation to the SRY gene, so an XY individual develops nonfunctional streak gonads and a female phenotype.\n\n**Why the other options are wrong:**\n- **(B)** Turner syndrome (XO) is caused by nondisjunction producing monosomy, not an SRY mutation.\n- **(C)** Trisomy 21 is another name for Down syndrome, caused by nondisjunction.\n- **(D)** Down syndrome is caused by nondisjunction producing trisomy 21.\n- **(E)** Klinefelter syndrome (XXY) results from nondisjunction, not an SRY mutation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-23",
+          "question": {
+            "stem": "In genetics terminology, what is the correct term for an alternative version of a gene?",
+            "options": [
+              "Chromatid",
+              "Allele",
+              "Centromere",
+              "Karyotype",
+              "Centrosome"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** An allele is one of the different variant forms of a gene inherited from each parent.\n\n**Why the other options are wrong:**\n- **(A)** A chromatid is one copy of a replicated chromosome, not a gene variant.\n- **(C)** A centromere is the structure holding sister chromatids together, not a gene variant.\n- **(D)** A karyotype is an organized display of a cell's chromosomes.\n- **(E)** A centrosome is a pair of centrioles that organizes the mitotic spindle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-24",
+          "question": {
+            "stem": "In a human karyotype, how many pairs of autosomal chromosomes are present?",
+            "options": [
+              "44 pairs",
+              "22 pairs",
+              "21 pairs",
+              "23 pairs",
+              "46 pairs"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Humans have 23 chromosome pairs, of which 22 are autosomal pairs and one is the sex chromosome pair.\n\n**Why the other options are wrong:**\n- **(A)** 44 is the number of individual autosomal chromosomes, not pairs.\n- **(C)** 21 pairs is incorrect; there are 22 autosomal pairs.\n- **(D)** 23 is the total number of pairs, including the sex chromosome pair.\n- **(E)** 46 is the total number of individual chromosomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-25",
+          "question": {
+            "stem": "Which of the following cell types is an exception that does NOT typically undergo cell division via mitosis?",
+            "options": [
+              "Epithelial skin cells",
+              "Most neurons",
+              "Cells of the digestive tract lining",
+              "Liver cells",
+              "Cells lining the gastrointestinal tract"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Most neurons are listed as an exception that does not undergo mitosis, remaining permanently in G0.\n\n**Why the other options are wrong:**\n- **(A)** Epithelial skin cells regularly divide via mitosis.\n- **(C)** Digestive tract lining cells are constantly replaced through mitosis.\n- **(D)** Liver cells can divide and replace themselves.\n- **(E)** Gastrointestinal lining cells divide frequently to replace worn-off cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-26",
+          "question": {
+            "stem": "In human hair texture, one dominant allele produces wavy hair while two dominant alleles produce curly and no dominant alleles produce straight hair. Which pattern of inheritance does this illustrate?",
+            "options": [
+              "Codominance",
+              "Complete dominance",
+              "Incomplete dominance",
+              "Autosomal recessive inheritance",
+              "X-linked recessive inheritance"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Incomplete dominance produces an intermediate phenotype (wavy) when a single dominant allele is present, as with hair texture.\n\n**Why the other options are wrong:**\n- **(A)** In codominance both alleles are fully and separately expressed, not blended.\n- **(B)** In complete dominance a single dominant allele fully masks the recessive allele, with no intermediate.\n- **(D)** Autosomal recessive requires two recessive alleles to show a trait, with no intermediate phenotype.\n- **(E)** Hair texture is not described as being on the X chromosome."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-27",
+          "question": {
+            "stem": "ABO blood type, in which both the IA and IB alleles can be expressed together to produce type AB blood, is an example of which pattern of allele expression?",
+            "options": [
+              "Codominance",
+              "X-linked dominance",
+              "Complete dominance",
+              "Recessive expression",
+              "Incomplete dominance"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Codominance occurs when both alleles are expressed at the same time, as when IA and IB together produce type AB blood.\n\n**Why the other options are wrong:**\n- **(B)** ABO blood type is autosomal, not located on the X chromosome.\n- **(C)** Complete dominance would mask one allele entirely, not express both.\n- **(D)** Recessive expression requires two recessive i alleles, producing type O.\n- **(E)** Incomplete dominance produces a blended intermediate, not both markers together."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-28",
+          "question": {
+            "stem": "Which statement correctly describes a key difference between anaphase I of meiosis and anaphase of mitosis?",
+            "options": [
+              "Both separate sister chromatids identically",
+              "In anaphase I, no chromosomes move, while in mitotic anaphase, chromosomes move",
+              "In anaphase I, sister chromatids separate, while in mitotic anaphase, whole chromosomes separate",
+              "In anaphase I, the nuclear envelope forms, while in mitotic anaphase it breaks down",
+              "In anaphase I, whole chromosomes move to opposite poles, while in mitotic anaphase, sister chromatids separate"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** In anaphase I entire homologous chromosomes (not chromatids) are pulled apart, whereas in mitotic anaphase the sister chromatids separate.\n\n**Why the other options are wrong:**\n- **(A)** The two are not identical; they separate different structures.\n- **(B)** Chromosomes do move in anaphase I, toward opposite poles.\n- **(C)** This reverses the processes; sister chromatids separate in mitosis, not anaphase I.\n- **(D)** The nuclear envelope reforms during telophase, not anaphase, in either process."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-29",
+          "question": {
+            "stem": "A human somatic cell entering mitosis has 46 chromosomes. How many chromosomes does each haploid gamete produced by meiosis contain?",
+            "options": [
+              "92",
+              "44",
+              "22",
+              "23",
+              "46"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Meiosis halves the chromosome number, so each haploid gamete contains 23 chromosomes, one from each homologous pair.\n\n**Why the other options are wrong:**\n- **(A)** 92 is the number of chromatids after DNA replication, not chromosomes in a gamete.\n- **(B)** 44 is the number of individual autosomes, not the total in a gamete.\n- **(C)** 22 is the number of autosomal pairs, not the gamete chromosome count.\n- **(E)** 46 is the diploid number of a somatic cell, not a gamete."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-mc-30",
+          "question": {
+            "stem": "During which stage of meiosis do homologous chromosomes pair up and exchange genetic information, a process that does NOT occur during mitosis?",
+            "options": [
+              "Anaphase II of meiosis",
+              "Telophase I of meiosis",
+              "Prophase I of meiosis",
+              "Metaphase II of meiosis",
+              "Prophase of mitosis"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Prophase I of meiosis is unique in that homologous chromosomes undergo synapsis and crossing over, which does not happen in mitosis.\n\n**Why the other options are wrong:**\n- **(A)** Anaphase II separates sister chromatids, not homologous chromosomes.\n- **(B)** Telophase I is the division stage where two haploid nuclei form, after crossing over has already occurred.\n- **(D)** Metaphase II involves chromosomes lining up individually along the metaphase plate, not pairing.\n- **(E)** Prophase of mitosis condenses chromatin but involves no pairing of homologues or crossing over."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u4-basic-tf-01",
+          "question": {
+            "stem": "During anaphase I of meiosis, entire homologous chromosomes are separated to opposite poles, whereas during anaphase of mitosis sister chromatids are separated.",
+            "correct": true,
+            "explanation": "In anaphase I, microtubules pull entire chromosomes (each still consisting of paired chromatids) to opposite sides of the cell, while in mitotic anaphase the sister chromatids themselves are pulled apart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-02",
+          "question": {
+            "stem": "In incomplete dominance, the heterozygous individual shows an intermediate phenotype that is a blend of the two alleles.",
+            "correct": true,
+            "explanation": "Incomplete dominance (e.g., wavy hair from one straight and one curly allele) produces an intermediate, blended phenotype, unlike codominance where both alleles are fully and separately expressed."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-03",
+          "question": {
+            "stem": "Human somatic cells are diploid and divide by mitosis, while germ cells produce haploid gametes through meiosis.",
+            "correct": true,
+            "explanation": "Somatic cells contain 23 homologous pairs (46 chromosomes) and divide by mitosis to make identical daughter cells, whereas germ cells undergo meiosis to produce haploid gametes with 23 chromosomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-04",
+          "question": {
+            "stem": "A human gamete contains 46 chromosomes.",
+            "correct": false,
+            "explanation": "False. A gamete is haploid and contains 23 chromosomes (one from each homologous pair). It is the diploid somatic cell that has 46 chromosomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-05",
+          "question": {
+            "stem": "The centromere is the structure that holds sister chromatids together.",
+            "correct": true,
+            "explanation": "Sister chromatids are physically bound to one another at the centromere, a region containing cohesion proteins, until they are separated during cell division."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-06",
+          "question": {
+            "stem": "Down syndrome (trisomy 21) results from nondisjunction, in which chromosomes fail to separate properly during meiosis.",
+            "correct": true,
+            "explanation": "Nondisjunction during meiosis (most commonly in the mother) can produce a gamete with an extra copy of chromosome 21, leading to trisomy 21 (Down syndrome)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-07",
+          "question": {
+            "stem": "ABO blood type is an example of codominance, in which both the IA and IB alleles are fully expressed in an individual with genotype IAIB.",
+            "correct": true,
+            "explanation": "Codominance means both alleles are expressed simultaneously; an IAIB individual produces both A and B markers, resulting in type AB blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-08",
+          "question": {
+            "stem": "An individual's phenotype refers to their complete genetic makeup, while genotype refers to the expressed characteristics.",
+            "correct": false,
+            "explanation": "False. These terms are reversed: genotype is the complete genetic makeup, while phenotype is the set of expressed physical, behavioural, or biochemical characteristics."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-09",
+          "question": {
+            "stem": "The centromere is found near the centre of a chromosome, holding sister chromatids together, whereas the centriole and centrosome are organelles involved in forming the mitotic spindle.",
+            "correct": true,
+            "explanation": "The centromere is the central constriction joining sister chromatids; centrioles (paired within a centrosome) are the spindle-organizing structures, and the cleavage furrow is the contractile band of cytokinesis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-10",
+          "question": {
+            "stem": "In meiosis, anaphase I is the stage during which the two sister chromatids of each chromosome are separated from each other.",
+            "correct": false,
+            "explanation": "False. In anaphase I, entire chromosomes (with their chromatids still paired) move to opposite poles. Sister chromatids are not separated until anaphase II."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-11",
+          "question": {
+            "stem": "In incomplete dominance, the heterozygous phenotype is an intermediate blend of the two homozygous phenotypes, as seen in wavy hair resulting from one dominant and one recessive hair-texture allele.",
+            "correct": true,
+            "explanation": "True. In incomplete dominance neither allele fully masks the other, producing an intermediate phenotype. Two recessive alleles give straight hair, two dominant give curly, and one of each gives wavy (intermediate) hair."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-12",
+          "question": {
+            "stem": "A person's genotype refers to the observable physical, behavioural, or biochemical characteristics they express.",
+            "correct": false,
+            "explanation": "False. Genotype is a person's genetic makeup (the alleles they carry). The observable characteristics that the genes express are the phenotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-13",
+          "question": {
+            "stem": "In codominance, both alleles are fully and simultaneously expressed, as seen when inheriting the IA and IB alleles produces AB blood type.",
+            "correct": true,
+            "explanation": "True. Codominance means both alleles are expressed at the same time rather than blended. Someone with both the IA and IB dominant alleles expresses both markers, giving type AB blood."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-14",
+          "question": {
+            "stem": "Human somatic cells are diploid, containing 23 homologous pairs (46 total) of chromosomes.",
+            "correct": true,
+            "explanation": "True. Somatic (body) cells are diploid, carrying two copies of each chromosome—23 homologous pairs, for 46 chromosomes total."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-15",
+          "question": {
+            "stem": "Gametes produced by germ cells are diploid, containing 46 chromosomes just like somatic cells.",
+            "correct": false,
+            "explanation": "False. Gametes (eggs and sperm) are haploid, containing only one chromosome from each homologous pair (23 total), produced by chromosomal reduction during meiosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-16",
+          "question": {
+            "stem": "Crossing over between homologous chromosomes occurs during prophase I of meiosis but does not occur during mitosis.",
+            "correct": true,
+            "explanation": "True. Synapsis and crossing over (exchange of genetic information between homologous chromosomes) are unique to prophase I of meiosis. Mitosis has no pairing of homologous chromosomes and no crossing over."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-17",
+          "question": {
+            "stem": "A mutation is a change in the sequence of DNA nucleotides.",
+            "correct": true,
+            "explanation": "True. A mutation is defined as a change in the DNA nucleotide sequence, which can arise spontaneously or from environmental insults such as radiation, viruses, or tobacco smoke."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-18",
+          "question": {
+            "stem": "Swyer syndrome results from a mutation to the SRY gene and typically produces a female phenotype in an XY individual whose gonads develop as streak gonads.",
+            "correct": true,
+            "explanation": "True. An SRY mutation prevents proper testis development, so the XY individual develops nonfunctional streak gonads and generally a female phenotype—demonstrating that an XY genotype need not correspond to a male phenotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-19",
+          "question": {
+            "stem": "During anaphase I of meiosis, entire chromosomes (not individual sister chromatids) are pulled to opposite sides of the cell.",
+            "correct": true,
+            "explanation": "True. In anaphase I, whole chromosomes are separated to opposite poles while the sister chromatids remain paired. The chromatids are not split apart until anaphase II."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-20",
+          "question": {
+            "stem": "Down syndrome is caused by having only a single copy of chromosome 21 (monosomy 21).",
+            "correct": false,
+            "explanation": "False. Down syndrome is caused by three copies of chromosome 21 (trisomy 21), usually due to nondisjunction during meiosis. Having a single copy of a chromosome is monosomy, as in Turner syndrome (one X)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-21",
+          "question": {
+            "stem": "Down syndrome is a disorder caused by chromosomal nondisjunction, resulting in three copies of chromosome 21 (trisomy 21).",
+            "correct": true,
+            "explanation": "Down syndrome results from nondisjunction, most commonly during meiosis in the mother, producing a gamete with an extra chromosome 21 and therefore trisomy 21 in the offspring."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-22",
+          "question": {
+            "stem": "Somatic cells are diploid and divide by mitosis, whereas germ cells produce haploid gametes through meiosis.",
+            "correct": true,
+            "explanation": "Somatic cells contain 23 homologous pairs (46 chromosomes) and divide by mitosis, while germ cells undergo meiosis to produce haploid gametes with 23 chromosomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-23",
+          "question": {
+            "stem": "A gene is a variant form of an allele.",
+            "correct": false,
+            "explanation": "This reverses the relationship. An allele is a variant form of a gene; the gene is the segment of DNA that codes for a protein, and alleles are its alternative versions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-24",
+          "question": {
+            "stem": "Cell growth and division is the first major part of Unit 4, covered before patterns of inheritance.",
+            "correct": true,
+            "explanation": "The unit outline places Part 1, Cell Growth and Division (mitosis and meiosis), before Part 2, Patterns of Inheritance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-25",
+          "question": {
+            "stem": "Individuals with androgen insensitivity syndrome have an XX genotype and functional androgen receptors.",
+            "correct": false,
+            "explanation": "Androgen insensitivity syndrome involves an XY genotype with defective androgen receptors, so little masculinization occurs and an externally female phenotype develops despite the presence of underdeveloped testes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-26",
+          "question": {
+            "stem": "In meiosis I, entire homologous chromosomes are separated to opposite poles, while in mitosis sister chromatids are separated.",
+            "correct": true,
+            "explanation": "During anaphase I of meiosis, whole chromosomes (not chromatids) move to opposite poles, whereas in mitotic anaphase the sister chromatids are pulled apart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-27",
+          "question": {
+            "stem": "A person's genotype refers to their genetic makeup, while their phenotype refers to the characteristics those genes express.",
+            "correct": true,
+            "explanation": "Genotype is the genetic makeup of an individual, and phenotype is the set of physical, behavioural, or biochemical characteristics expressed by those genes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-28",
+          "question": {
+            "stem": "During prophase of mitosis, the nuclear envelope disintegrates and chromatin condenses into visible chromosomes.",
+            "correct": true,
+            "explanation": "In prophase, loosely packed chromatin coils into visible chromosomes, the nucleolus disappears, and the nuclear envelope breaks down as the mitotic spindle forms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-29",
+          "question": {
+            "stem": "Crossing over, which exchanges genetic information between homologous chromosomes, occurs during prophase I of meiosis.",
+            "correct": true,
+            "explanation": "In prophase I, homologous chromosomes pair in synapsis and exchange segments through crossing over, a source of genetic variation that does not occur in mitosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-tf-30",
+          "question": {
+            "stem": "In codominance both alleles are fully expressed at the same time, whereas in incomplete dominance the phenotype is an intermediate blend of the two alleles.",
+            "correct": true,
+            "explanation": "Codominance (e.g., AB blood type) displays both alleles simultaneously and distinctly, while incomplete dominance (e.g., wavy hair) produces a blended, intermediate phenotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u4-basic-fitb-01",
+          "question": {
+            "stem": "During ____________, a contractile band of microfilaments called the cleavage furrow forms around the midline of the cell to divide the cytoplasm into two separate cells.",
+            "answer": "cytokinesis",
+            "accepted_synonyms": [
+              "cytokineses"
+            ],
+            "explanation": "Cytokinesis follows mitosis and divides the cytoplasm via the cleavage furrow, producing two daughter cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-02",
+          "question": {
+            "stem": "The fertilized egg produced when a sperm and oocyte combine to form the first diploid cell is called a ____________.",
+            "answer": "zygote",
+            "accepted_synonyms": [
+              "zygotes"
+            ],
+            "explanation": "The zygote is the first diploid cell formed at conception from the union of the sperm and oocyte."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-03",
+          "question": {
+            "stem": "When heterozygous individuals display a blended, intermediate phenotype—such as wavy hair resulting from one straight-hair and one curly-hair allele—the alleles show ____________.",
+            "answer": "incomplete dominance",
+            "accepted_synonyms": [
+              "incompletely dominant"
+            ],
+            "explanation": "Incomplete dominance produces an intermediate phenotype that is a blend of the two alleles, as with wavy hair."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-04",
+          "question": {
+            "stem": "In ABO blood typing, an individual with both the IA and IB alleles expresses both blood cell markers at the same time, an example of ____________.",
+            "answer": "codominance",
+            "accepted_synonyms": [
+              "co-dominance",
+              "co dominance"
+            ],
+            "explanation": "Codominance means both alleles are fully and simultaneously expressed, as in AB blood type."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-05",
+          "question": {
+            "stem": "An XY individual whose gonads develop as nonfunctional streak gonads due to a mutation in the SRY gene has ____________.",
+            "answer": "Swyer syndrome",
+            "accepted_synonyms": [
+              "Swyer"
+            ],
+            "explanation": "Swyer syndrome arises from an SRY gene mutation, resulting in streak gonads and a female phenotype despite an XY genotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-06",
+          "question": {
+            "stem": "A chromosomal disorder of sexual development caused by nondisjunction that leaves an individual with only a single X chromosome (XO) is ____________.",
+            "answer": "Turner syndrome",
+            "accepted_synonyms": [
+              "Turner",
+              "Turner's syndrome"
+            ],
+            "explanation": "Turner syndrome results from monosomy of the X chromosome (XO) due to nondisjunction, producing an infertile female phenotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-07",
+          "question": {
+            "stem": "Any body cell other than those that produce eggs and sperm is referred to as a ____________.",
+            "answer": "somatic cell",
+            "accepted_synonyms": [
+              "somatic cells",
+              "somatic"
+            ],
+            "explanation": "Somatic cells are general diploid body cells; germ cells, which produce gametes, are the exception."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-08",
+          "question": {
+            "stem": "In a human karyotype, the 22 chromosome pairs that are not the sex chromosomes are called ____________ pairs.",
+            "answer": "autosomal chromosome",
+            "accepted_synonyms": [
+              "autosomal chromosomes",
+              "autosome",
+              "autosomes",
+              "autosomal"
+            ],
+            "explanation": "The 22 non-sex chromosome pairs are the autosomal chromosomes; the 23rd pair are the sex chromosomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-09",
+          "question": {
+            "stem": "The stage of mitosis in which the nuclear envelope reforms around the separated chromosomes and the chromosomes return to loosely packed chromatin is ____________.",
+            "answer": "telophase",
+            "accepted_synonyms": [
+              "telophases"
+            ],
+            "explanation": "In telophase, new nuclear membranes form, nucleoli reappear, and chromosomes decondense back into chromatin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-10",
+          "question": {
+            "stem": "The exchange of genetic information between homologous maternal and paternal chromosomes during prophase I, which occurs in meiosis but not mitosis, is called ____________.",
+            "answer": "crossing over",
+            "accepted_synonyms": [
+              "crossing-over",
+              "crossover",
+              "cross over"
+            ],
+            "explanation": "Crossing over occurs during prophase I of meiosis and swaps genetic material between homologous chromosomes, contributing to variation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-11",
+          "question": {
+            "stem": "When both alleles of a heterozygous individual are fully and separately expressed at the same time, as in AB blood type, the pattern is called ____________.",
+            "answer": "codominance",
+            "accepted_synonyms": [
+              "co-dominance",
+              "co dominance"
+            ],
+            "explanation": "In codominance both alleles (IA and IB) are expressed simultaneously, unlike incomplete dominance which produces a blended intermediate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-12",
+          "question": {
+            "stem": "A general body cell that is not an egg- or sperm-producing cell, and that divides by mitosis to produce two identical daughter cells, is called a ____________.",
+            "answer": "somatic cell",
+            "accepted_synonyms": [
+              "somatic cells",
+              "somatic"
+            ],
+            "explanation": "Somatic cells are the general diploid body cells that divide by mitosis, in contrast to germ cells which produce gametes via meiosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-13",
+          "question": {
+            "stem": "During prophase I of meiosis, homologous chromosomes pair up and exchange segments of genetic material in a process called ____________, which does not occur in mitosis.",
+            "answer": "crossing over",
+            "accepted_synonyms": [
+              "crossing-over",
+              "crossingover"
+            ],
+            "explanation": "Crossing over is unique to meiosis I and generates new allele combinations between maternal and paternal chromosomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-14",
+          "question": {
+            "stem": "An alternative version of a gene, inherited one from each parent, is called an ____________.",
+            "answer": "allele",
+            "accepted_synonyms": [
+              "alleles"
+            ],
+            "explanation": "Alleles are the variant forms of a gene; one is inherited from each parent."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-15",
+          "question": {
+            "stem": "The stage of mitosis in which the sister chromatids line up along the metaphase plate in the middle of the cell is called ____________.",
+            "answer": "metaphase",
+            "accepted_synonyms": [
+              "metaphase stage"
+            ],
+            "explanation": "Metaphase is defined by chromosomes aligning at the metaphase plate before anaphase separation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-16",
+          "question": {
+            "stem": "A disease allele that is only expressed in its phenotype when both inherited alleles are the same (as in cystic fibrosis) is described as ____________.",
+            "answer": "recessive",
+            "accepted_synonyms": [
+              "recessive allele"
+            ],
+            "explanation": "A recessive allele is masked by a dominant allele and is only expressed when two recessive copies are present."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-17",
+          "question": {
+            "stem": "During meiosis, the exchange of genetic information between maternal and paternal homologous chromosomes is called ____________.",
+            "answer": "crossing over",
+            "accepted_synonyms": [
+              "crossing-over",
+              "crossover"
+            ],
+            "explanation": "Slide 17/19 describe how homologous chromosomes exchange segments of DNA during prophase I, a process known as crossing over."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-18",
+          "question": {
+            "stem": "A change in the sequence of DNA nucleotides, which can occur spontaneously or from environmental insults such as radiation or tobacco smoke, is called a ____________.",
+            "answer": "mutation",
+            "accepted_synonyms": [
+              "mutations"
+            ],
+            "explanation": "Slide 36 defines a mutation as a change to the DNA sequence that can arise spontaneously or from environmental causes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-19",
+          "question": {
+            "stem": "An XY individual whose androgen receptors are defective, resulting in an externally female phenotype despite the presence of underdeveloped testes, has ____________.",
+            "answer": "androgen insensitivity syndrome",
+            "accepted_synonyms": [
+              "AIS",
+              "androgen insensitivity"
+            ],
+            "explanation": "Androgen insensitivity syndrome results from a receptor mutation preventing androgens from masculinizing the body."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-20",
+          "question": {
+            "stem": "During mitosis, the loosely packed ____________ coils and condenses into visible chromosomes.",
+            "answer": "chromatin",
+            "accepted_synonyms": [
+              "chromatin material"
+            ],
+            "explanation": "Slide 8 notes that DNA chromatin is condensed into chromosomes during mitosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-21",
+          "question": {
+            "stem": "Cells that produce eggs and sperm, rather than general body cells, are called ____________.",
+            "answer": "germ cell",
+            "accepted_synonyms": [
+              "germ cells",
+              "germ-cell",
+              "germ cell (gametes)"
+            ],
+            "explanation": "Germ cells, unlike somatic cells, produce the haploid gametes via meiosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-22",
+          "question": {
+            "stem": "When a heterozygous individual produces a phenotype intermediate between the two homozygotes, such as wavy hair being between straight and curly, the alleles show ____________.",
+            "answer": "incomplete dominance",
+            "accepted_synonyms": [
+              "incompletely dominant",
+              "partial dominance"
+            ],
+            "explanation": "Incomplete dominance yields a blended, intermediate phenotype in the heterozygote."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-23",
+          "question": {
+            "stem": "The term for a person's complete genetic makeup, as opposed to the traits they visibly express, is ____________.",
+            "answer": "genotype",
+            "accepted_synonyms": [
+              "genotypes"
+            ],
+            "explanation": "Genotype is the genetic makeup; phenotype is the expressed characteristics."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-24",
+          "question": {
+            "stem": "Down syndrome, caused by three copies of chromosome 21, results from the failure of chromosomes to separate during meiosis, a process called ____________.",
+            "answer": "nondisjunction",
+            "accepted_synonyms": [
+              "non-disjunction",
+              "non disjunction"
+            ],
+            "explanation": "Nondisjunction is the failure of chromosomes to disjoin during meiosis, causing abnormal chromosome numbers."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-25",
+          "question": {
+            "stem": "A disorder of sexual development in which an individual has a full or partial missing sex chromosome (XO), resulting in a female phenotype and infertility, is ____________.",
+            "answer": "Turner syndrome",
+            "accepted_synonyms": [
+              "Turners syndrome",
+              "Turner's syndrome",
+              "turner syndrome"
+            ],
+            "explanation": "Turner syndrome is monosomy of the X chromosome (XO), caused by nondisjunction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-26",
+          "question": {
+            "stem": "Having 23 homologous pairs of chromosomes (46 total) in each somatic cell means humans are described as ____________.",
+            "answer": "diploid",
+            "accepted_synonyms": [
+              "diploidy"
+            ],
+            "explanation": "Diploid refers to having pairs of chromosomes, as in human somatic cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-27",
+          "question": {
+            "stem": "In the first stage of mitosis, chromatin condenses into visible chromosomes and the nuclear envelope disintegrates; this stage is called ____________.",
+            "answer": "prophase",
+            "accepted_synonyms": [
+              "prophase (mitosis)"
+            ],
+            "explanation": "Prophase is the first stage of mitosis, marked by chromatin condensing and the nuclear envelope breaking down."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-28",
+          "question": {
+            "stem": "An XY individual whose gonads develop as nonfunctional streak gonads due to a mutation of the SRY gene has ____________.",
+            "answer": "Swyer syndrome",
+            "accepted_synonyms": [
+              "Swyers syndrome",
+              "Swyer's syndrome",
+              "swyer syndrome"
+            ],
+            "explanation": "Swyer syndrome arises from an SRY mutation, producing streak gonads and a female phenotype despite an XY genotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-29",
+          "question": {
+            "stem": "In prophase I of meiosis, homologous chromosomes pair and exchange segments of genetic information in a process called ____________.",
+            "answer": "crossing over",
+            "accepted_synonyms": [
+              "crossing-over",
+              "crossingover"
+            ],
+            "explanation": "Crossing over is the exchange of genetic material between homologous chromosomes during prophase I."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fitb-30",
+          "question": {
+            "stem": "The division of general body cells that produces two daughter cells each with 46 chromosomes is called ____________.",
+            "answer": "mitosis",
+            "accepted_synonyms": [
+              "mitotic division"
+            ],
+            "explanation": "Mitosis is the somatic cell division that produces two diploid daughter cells identical to the parent."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u4-basic-fr-01",
+          "question": {
+            "prompt": "Define the term 'homologous pair of chromosomes', stating what genes homologous chromosomes carry, and explain how a homologous pair differs from a pair of sister chromatids.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines a homologous pair as two versions of the same chromosome, one inherited from each parent."
+              },
+              {
+                "points": 1,
+                "criterion": "States that homologous chromosomes carry the same genes (but may have different alleles)."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that sister chromatids are two identical copies of a single chromosome produced by DNA replication and joined at the centromere, unlike homologous chromosomes which were inherited separately."
+              }
+            ],
+            "model_answer": "A homologous pair of chromosomes is the two versions of a single chromosome found in a somatic cell—one inherited from the mother and one from the father. They carry the same genes in the same locations, though they may have different alleles. In contrast, sister chromatids are two exact copies of one chromosome created during DNA replication (S phase) and held together at the centromere; they are identical rather than separately inherited."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fr-02",
+          "question": {
+            "prompt": "Describe what happens to chromosomes during anaphase of mitosis, and contrast this with what happens to chromosomes during anaphase I of meiosis.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "States that in mitotic anaphase, sister chromatids separate and individual chromosomes are pulled to opposite poles."
+              },
+              {
+                "points": 2,
+                "criterion": "States that in anaphase I of meiosis, entire (duplicated) homologous chromosomes are pulled to opposite poles while sister chromatids remain together."
+              }
+            ],
+            "model_answer": "During anaphase of mitosis, the pairs of sister chromatids are separated from one another, forming individual chromosomes that are pulled to opposite ends of the cell, so each daughter cell gets identical genetic material. During anaphase I of meiosis, entire homologous chromosomes (not the sister chromatids) are pulled to opposite sides of the cell, while the chromatids of each chromosome stay joined. This halves the chromosome number in each daughter cell."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fr-03",
+          "question": {
+            "prompt": "Using hair texture as an example, explain what incomplete dominance means, and explain how it differs from complete dominance.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Explains incomplete dominance using hair texture: one dominant allele produces an intermediate phenotype (wavy hair), while two dominant alleles give curly and two recessive give straight."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that in complete dominance a single dominant allele fully masks the recessive allele, producing the same phenotype as two dominant alleles (no intermediate phenotype)."
+              }
+            ],
+            "model_answer": "In incomplete dominance, a heterozygote shows an intermediate phenotype. For hair texture, two recessive alleles give straight hair, one dominant and one recessive allele give wavy (intermediate) hair, and two dominant alleles give curly hair. In complete dominance, a single dominant allele completely masks the recessive allele, so a heterozygote looks the same as someone with two dominant alleles—there is no blended intermediate phenotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fr-04",
+          "question": {
+            "prompt": "Explain what causes Swyer syndrome, including the specific gene involved. Describe the resulting phenotype in an XY individual with this condition, including how the gonads develop and the individual's overall phenotype.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "States that Swyer syndrome is caused by a mutation to the SRY gene (on the Y chromosome)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the gonads develop as streak gonads rather than ovaries or testes."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the individual generally develops a female phenotype despite an XY genotype."
+              }
+            ],
+            "model_answer": "Swyer syndrome is caused by a mutation to the SRY gene on the Y chromosome, which is needed for proper testis development. As a result, the gonads do not develop as either testes or ovaries but instead form nonfunctional, underdeveloped streak gonads. Because of this, an XY individual generally develops a female phenotype, showing that an XY genotype does not necessarily correspond to a male phenotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fr-05",
+          "question": {
+            "prompt": "Turner syndrome is a disorder of sexual development caused by chromosomal nondisjunction. Define nondisjunction, and describe the chromosomal makeup and resulting phenotype in Turner syndrome.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Defines nondisjunction as the failure of chromosomes to separate (disjoin) and move to opposite poles during meiosis I or II."
+              },
+              {
+                "points": 1,
+                "criterion": "States that Turner syndrome results from having only one sex chromosome (a single X, i.e. monosomy/XO)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the individual develops a female phenotype and is infertile (gonads do not mature)."
+              }
+            ],
+            "model_answer": "Nondisjunction is when chromosomes fail to disjoin and move to opposite poles during either meiosis I or meiosis II, leading to gametes with an incorrect number of chromosomes. Turner syndrome results from the full or partial loss of one sex chromosome, so the individual has only a single X chromosome (monosomy, XO). Because there is no second sex chromosome, gonads do not mature properly, so the individual is infertile and, lacking masculinizing hormones, develops a female phenotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fr-06",
+          "question": {
+            "prompt": "ABO blood type is used as an example of codominance. Explain what codominance means, and explain how it differs from incomplete dominance.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Explains codominance: both alleles are fully expressed at the same time (e.g. an I^A and I^B individual has type AB blood, showing both markers)."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that in incomplete dominance the heterozygote shows a blended/intermediate phenotype rather than both alleles being fully expressed."
+              }
+            ],
+            "model_answer": "In codominance, both alleles are expressed at the same time rather than one masking the other or blending. For example, a person with both the I^A and I^B alleles has type AB blood and displays both the A and B cell-surface markers. This differs from incomplete dominance, where the heterozygote shows a single intermediate (blended) phenotype that is a mix of the two alleles rather than both being fully and separately expressed."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fr-07",
+          "question": {
+            "prompt": "Describe what happens to the DNA/chromatin during prophase, and contrast this with what happens to the chromosomes during telophase of mitosis.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "States that during prophase, chromatin coils and condenses into visible chromosomes (and the nuclear envelope breaks down)."
+              },
+              {
+                "points": 2,
+                "criterion": "States that during telophase, chromosomes uncoil back into loosely packed chromatin and new nuclear membranes form around them."
+              }
+            ],
+            "model_answer": "During prophase, the loosely packed DNA-containing chromatin coils and condenses into visible chromosomes, and the nuclear envelope disintegrates. During telophase, the opposite occurs: new nuclear membranes form around the separated genetic material and the chromosomes uncoil back into loosely packed chromatin (and nucleoli reappear)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fr-08",
+          "question": {
+            "prompt": "Define a mutation, and explain two different ways that mutations can arise, as described in this unit.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Defines a mutation as a change in the sequence of DNA (nucleotides)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that mutations can arise spontaneously (e.g. from errors during DNA replication)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that mutations can arise from environmental insults (e.g. radiation, viruses, tobacco smoke/toxic chemicals)."
+              }
+            ],
+            "model_answer": "A mutation is a change in the sequence of DNA nucleotides. Mutations can arise spontaneously, for example from errors made during DNA replication. They can also result from environmental insults such as radiation, certain viruses, or exposure to tobacco smoke and other toxic chemicals."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fr-09",
+          "question": {
+            "prompt": "Meiosis is divided into two parts. Name these two parts, and state the key outcome of meiosis I in terms of chromosome number per daughter cell.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names meiosis I as one of the two parts."
+              },
+              {
+                "points": 1,
+                "criterion": "Names meiosis II as the other part."
+              },
+              {
+                "points": 1,
+                "criterion": "States that meiosis I produces daughter cells with half the chromosome number (haploid)."
+              }
+            ],
+            "model_answer": "Meiosis is divided into meiosis I and meiosis II. During meiosis I, homologous chromosomes are separated so that each resulting daughter cell has only half the number of chromosomes of the parent cell (it becomes haploid), though each chromosome still consists of two chromatids at this stage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-basic-fr-10",
+          "question": {
+            "prompt": "Contrast somatic cells and germ cells in terms of their ploidy and the type of cell division they undergo.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that somatic cells are diploid (46 chromosomes / 23 homologous pairs)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that somatic cells divide by mitosis."
+              },
+              {
+                "points": 1,
+                "criterion": "States that germ cells produce haploid gametes (23 chromosomes)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that germ cells undergo meiosis (chromosomal reduction)."
+              }
+            ],
+            "model_answer": "Somatic cells are general body cells that are diploid, containing 46 chromosomes (23 homologous pairs), and they divide by mitosis to produce two identical daughter cells. Germ cells produce the gametes (eggs and sperm), which are haploid, containing only 23 chromosomes (one from each homologous pair). Germ cells achieve this chromosomal reduction through meiosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    },
+    "advanced": {
+      "mc": [
+        {
+          "id": "u4-advanced-mc-01",
+          "question": {
+            "stem": "A student is comparing the overall organization of meiosis to mitosis. Which statement correctly describes how meiosis is structured?",
+            "options": [
+              "Meiosis consists of one division with twice the number of stages found in mitosis",
+              "Meiosis consists of three divisions to reduce the chromosome number to one-quarter",
+              "Meiosis consists of a single division with the same four stages as mitosis",
+              "Meiosis consists of two divisions that each skip the metaphase stage",
+              "Meiosis consists of two divisions (meiosis I and II), each with a prophase, metaphase, anaphase, and telophase"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Meiosis is divided into meiosis I and meiosis II, and each of these parts is further divided into the four main stages also found in mitosis: prophase, metaphase, anaphase, and telophase.\n\n**Why the other options are wrong:**\n- **(A)** Each meiotic division has the same four stages, not double the number.\n- **(B)** There are two divisions, not three; two divisions yield four haploid cells.\n- **(C)** Meiosis is not a single division; it involves two sequential rounds of division.\n- **(D)** Metaphase (I and II) is a required stage in both rounds of meiosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-02",
+          "question": {
+            "stem": "A child is born with three copies of chromosome 21. Which process is most directly responsible for this condition, and what is it called?",
+            "options": [
+              "Independent assortment during metaphase I; monosomy 21",
+              "A point mutation in a single gene on chromosome 21; trisomy 21",
+              "Nondisjunction during mitosis of a somatic cell; monosomy 21",
+              "Nondisjunction during meiosis; trisomy 21",
+              "Crossing over during prophase I; trisomy 21"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Down syndrome results from nondisjunction, in which chromosomes fail to separate during meiosis, producing a gamete with an extra chromosome 21 and resulting in trisomy 21.\n\n**Why the other options are wrong:**\n- **(A)** Independent assortment distributes chromosomes normally, and trisomy means three copies, not monosomy.\n- **(B)** Down syndrome is caused by an extra whole chromosome, not a single-gene mutation.\n- **(C)** The cause is nondisjunction in meiosis producing an abnormal gamete, not somatic mitotic error, and the result is trisomy not monosomy.\n- **(E)** Crossing over exchanges genetic material between homologs; it does not change chromosome number."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-03",
+          "question": {
+            "stem": "Both Swyer syndrome and Turner syndrome involve an XY or sex-chromosome abnormality yet produce a female phenotype. How do their underlying causes differ?",
+            "options": [
+              "Both are caused by a mutation in the androgen receptor gene",
+              "Both are caused by nondisjunction of the sex chromosomes",
+              "Swyer syndrome is caused by nondisjunction, whereas Turner syndrome is caused by an SRY mutation",
+              "Swyer syndrome is caused by an extra X chromosome, whereas Turner syndrome is caused by an SRY mutation",
+              "Swyer syndrome is caused by a gene mutation (SRY), whereas Turner syndrome is caused by nondisjunction producing a single X chromosome"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Swyer syndrome arises from a mutation in the SRY gene (so testes do not develop), whereas Turner syndrome (XO) arises from nondisjunction leaving a single sex chromosome.\n\n**Why the other options are wrong:**\n- **(A)** Neither of these conditions is caused by an androgen receptor mutation (that is androgen insensitivity syndrome).\n- **(B)** Swyer syndrome is a gene mutation, not a chromosomal number error.\n- **(C)** The causes are reversed; Swyer is a gene mutation and Turner is nondisjunction.\n- **(D)** Turner syndrome involves a missing sex chromosome, not an SRY mutation, and Swyer does not involve an extra X."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-04",
+          "question": {
+            "stem": "A student encounters the terms 'genotype' and 'phenotype' while studying this unit. Which pairing correctly matches each term with its meaning?",
+            "options": [
+              "Genotype = haploid chromosome set; phenotype = diploid chromosome set",
+              "Genotype = genetic makeup; phenotype = the characteristics the genes express",
+              "Genotype = observable traits; phenotype = genetic makeup",
+              "Genotype = dominant alleles only; phenotype = recessive alleles only",
+              "Genotype and phenotype both refer to the set of alleles, with no distinction"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Genotype is a person's genetic makeup (the alleles they carry), while phenotype is the physical, behavioural, or biochemical characteristics that those genes express.\n\n**Why the other options are wrong:**\n- **(A)** Neither term refers to ploidy; ploidy is described by haploid/diploid.\n- **(C)** This reverses the two definitions.\n- **(D)** Genotype includes all alleles, dominant and recessive, as does the expressed phenotype.\n- **(E)** The two terms are distinct: genetic makeup versus expressed characteristics."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-05",
+          "question": {
+            "stem": "In hair-texture inheritance, one dominant allele produces wavy hair, two dominant alleles produce curly hair, and two recessive alleles produce straight hair. Which allele-interaction pattern does this illustrate?",
+            "options": [
+              "Incomplete dominance, because the heterozygote shows an intermediate phenotype",
+              "Recessive lethal inheritance, because heterozygotes do not survive",
+              "Codominance, because both alleles are fully expressed separately",
+              "Complete dominance, because one dominant allele masks the recessive one",
+              "X-linked inheritance, because the allele is carried on the X chromosome"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** When the heterozygote (one dominant, one recessive allele) shows an intermediate phenotype like wavy hair, this is incomplete dominance.\n\n**Why the other options are wrong:**\n- **(B)** Heterozygotes are viable and simply have wavy hair; this is not lethal.\n- **(C)** Codominance shows both alleles fully and separately, not a blended intermediate.\n- **(D)** In complete dominance a single dominant allele would fully express the dominant trait with no intermediate.\n- **(E)** Hair texture in this example is described as autosomal, not X-linked."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-06",
+          "question": {
+            "stem": "A student needs to distinguish 'homozygous' from 'heterozygous' to work through inheritance problems. Which statement is correct?",
+            "options": [
+              "Homozygous means dominant phenotype; heterozygous means recessive phenotype",
+              "Homozygous refers to sex chromosomes only; heterozygous refers to autosomes only",
+              "A homozygous individual has two different alleles for a gene; a heterozygous individual has two identical alleles",
+              "A homozygous individual has two identical alleles for a gene; a heterozygous individual has two different alleles",
+              "Both terms refer to individuals carrying only one allele for a gene"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Homozygous means possessing two identical alleles for a gene, while heterozygous means possessing two different alleles.\n\n**Why the other options are wrong:**\n- **(A)** These terms describe allele combinations, not directly which phenotype is expressed.\n- **(B)** Both terms can apply to any gene, not exclusively to sex chromosomes or autosomes.\n- **(C)** This reverses the definitions.\n- **(E)** Diploid individuals carry two alleles per gene, not one."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-07",
+          "question": {
+            "stem": "The ABO blood group has alleles IA, IB, and i. A person with genotype IAIB expresses both the A and B markers on their red blood cells. How does this differ from incomplete dominance?",
+            "options": [
+              "In codominance the alleles must be on the sex chromosomes, while incomplete dominance occurs only on autosomes",
+              "In codominance the phenotype is a blend, while in incomplete dominance only one allele is expressed",
+              "In codominance only the recessive allele is expressed, while in incomplete dominance only the dominant allele is expressed",
+              "In codominance both alleles are fully expressed, while in incomplete dominance the phenotype is a blended intermediate of the two alleles",
+              "There is no difference; the two terms describe the same outcome"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** In codominance (like AB blood type) both alleles are expressed simultaneously and fully, whereas in incomplete dominance the heterozygote shows a blended intermediate phenotype.\n\n**Why the other options are wrong:**\n- **(A)** Neither pattern is restricted to a particular chromosome type.\n- **(B)** This reverses the two concepts; codominance shows both, not a blend.\n- **(C)** Codominance expresses both alleles, not just a recessive one.\n- **(E)** The two patterns produce distinctly different phenotypic outcomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-08",
+          "question": {
+            "stem": "A biologist examines a human skin cell and a human sperm cell. Which comparison of ploidy and division process is correct?",
+            "options": [
+              "Both cells are haploid, but the skin cell divides by meiosis",
+              "Both cells are diploid and both divide by mitosis",
+              "The skin cell is diploid and divides by meiosis; the sperm is haploid and arose by mitosis",
+              "The skin cell is haploid and divides by meiosis; the sperm is diploid and arose by mitosis",
+              "The skin cell is diploid and divides by mitosis; the sperm is haploid and arose by meiosis"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** A skin cell is a somatic cell, which is diploid and divides by mitosis, while a sperm is a gamete produced from germ cells by meiosis, making it haploid.\n\n**Why the other options are wrong:**\n- **(A)** The skin cell is diploid and divides by mitosis, not haploid or meiosis.\n- **(B)** The sperm is haploid, not diploid, and is produced by meiosis.\n- **(C)** Somatic skin cells divide by mitosis, not meiosis, and sperm arise by meiosis, not mitosis.\n- **(D)** This reverses both the ploidy and the division processes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-09",
+          "question": {
+            "stem": "Androgen insensitivity syndrome and 5α-reductase deficiency both occur in XY individuals and both disrupt masculinization. How do their mechanisms differ?",
+            "options": [
+              "AIS involves defective androgen receptors, while 5α-reductase deficiency involves a defective enzyme that converts testosterone to DHT",
+              "Both involve nondisjunction of the sex chromosomes",
+              "AIS involves a mutation in the SRY gene, while 5α-reductase deficiency involves an extra Y chromosome",
+              "Both result from an extra X chromosome",
+              "AIS involves a defective enzyme, while 5α-reductase deficiency involves defective androgen receptors"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** In androgen insensitivity syndrome the androgen receptors are defective, whereas 5α-reductase deficiency involves a defective enzyme that normally converts testosterone to the more potent DHT.\n\n**Why the other options are wrong:**\n- **(B)** Both are gene mutations, not chromosomal nondisjunction.\n- **(C)** AIS is a receptor defect, not an SRY mutation, and 5α-reductase deficiency does not involve an extra Y.\n- **(D)** Neither involves an extra X chromosome; both are XY with gene mutations.\n- **(E)** This reverses the two mechanisms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-10",
+          "question": {
+            "stem": "During anaphase of mitosis, sister chromatids are pulled to opposite poles. What is pulled apart during anaphase I of meiosis, and why does this difference matter?",
+            "options": [
+              "Sister chromatids separate in both, so the outcomes are identical",
+              "Entire homologous chromosomes separate in anaphase I (not sister chromatids), which halves the chromosome number toward haploid cells",
+              "Nothing separates during anaphase I; separation is delayed to telophase I",
+              "Only the centromeres separate in anaphase I, leaving chromosomes intact",
+              "Entire homologous chromosomes separate in mitotic anaphase, while sister chromatids separate in anaphase I"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** In mitotic anaphase sister chromatids separate, but in anaphase I of meiosis entire homologous chromosomes (still joined as paired chromatids) are pulled apart, which reduces the chromosome number by half toward haploid daughter cells.\n\n**Why the other options are wrong:**\n- **(A)** The two processes differ: chromatids separate in mitosis, whole chromosomes in meiosis I.\n- **(C)** Separation does occur during anaphase I, not only in telophase.\n- **(D)** In anaphase I whole chromosomes move apart; sister chromatids remain joined, so centromeres do not split.\n- **(E)** This reverses what separates in each process."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-11",
+          "question": {
+            "stem": "A geneticist studies two traits: one where a heterozygote displays an intermediate phenotype blending both alleles, and another where a heterozygote displays both alleles fully and simultaneously. Which pair of inheritance patterns is being described, respectively?",
+            "options": [
+              "Incomplete dominance and codominance",
+              "Recessive expression and complete dominance",
+              "Complete dominance and codominance",
+              "Complete dominance and recessive expression",
+              "Codominance and incomplete dominance"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Incomplete dominance produces an intermediate blended phenotype in heterozygotes (e.g., wavy hair), while codominance expresses both alleles fully at the same time (e.g., AB blood type).\n\n**Why the other options are wrong:**\n- **(B)** Neither describes the intermediate or dual-expression patterns given.\n- **(C)** Complete dominance masks the recessive allele rather than producing a blend.\n- **(D)** Neither of these describes a blended or dually-expressed heterozygote phenotype.\n- **(E)** The order is reversed; codominance is full dual expression, not blending."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-12",
+          "question": {
+            "stem": "During metaphase of mitosis, what specifically lines up along the metaphase plate?",
+            "options": [
+              "Separated single chromatids",
+              "Individual chromosomes, each consisting of two sister chromatids",
+              "Homologous pairs of chromosomes side by side",
+              "Tetrads of four chromatids",
+              "Only the centrosomes"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** In mitotic metaphase, individual chromosomes (each still composed of two sister chromatids) align single-file along the metaphase plate, unlike meiosis I where homologous pairs align.\n\n**Why the other options are wrong:**\n- **(A)** Chromatids separate later, during anaphase.\n- **(C)** Homologous pairs lining up occurs in metaphase I of meiosis, not mitosis.\n- **(D)** Tetrads form during meiosis I, not mitosis.\n- **(E)** Centrosomes migrate to the poles; they do not line up at the plate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-13",
+          "question": {
+            "stem": "A student is confused about the difference between 'genotype' and 'phenotype.' Which statement correctly distinguishes these two terms?",
+            "options": [
+              "Genotype applies only to dominant alleles, while phenotype applies only to recessive alleles",
+              "Genotype refers to a person's genetic makeup, while phenotype refers to the expressed characteristics",
+              "Genotype refers to observable physical traits, while phenotype refers to the genetic makeup",
+              "Genotype and phenotype are interchangeable terms for inherited traits",
+              "Genotype is determined only by the environment, while phenotype is determined only by genes"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Genotype is an individual's complete genetic makeup, whereas phenotype is the set of expressed characteristics (physical, behavioural, or biochemical).\n\n**Why the other options are wrong:**\n- **(A)** Genotype includes all alleles, not just dominant ones.\n- **(C)** The definitions are reversed.\n- **(D)** The two terms are distinct, not interchangeable.\n- **(E)** Phenotype can be influenced by both genes and environment, and genotype is genetic, not environmental."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-14",
+          "question": {
+            "stem": "A key difference between anaphase I of meiosis and anaphase of mitosis is that:",
+            "options": [
+              "Both separate sister chromatids identically",
+              "In meiosis anaphase I, sister chromatids separate, while in mitotic anaphase, whole chromosomes separate",
+              "In meiosis anaphase I, no chromosome movement occurs",
+              "In mitotic anaphase, sister chromatids separate, while in meiosis anaphase I, entire chromosomes (with chromatids still paired) separate",
+              "In mitotic anaphase, homologous pairs separate while chromatids remain joined"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** In mitotic anaphase, sister chromatids are pulled apart into individual chromosomes, whereas in anaphase I of meiosis, entire chromosomes move to opposite poles with their chromatids still joined.\n\n**Why the other options are wrong:**\n- **(A)** The two processes differ; they are not identical.\n- **(B)** The descriptions are reversed.\n- **(C)** Chromosome movement clearly occurs during anaphase I.\n- **(E)** Mitosis does not separate homologous pairs; it separates sister chromatids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-15",
+          "question": {
+            "stem": "Which statement correctly uses the terms 'diploid' and 'haploid'?",
+            "options": [
+              "A zygote is haploid, and each gamete that formed it is diploid",
+              "A human gamete is diploid with 46 chromosomes, and a somatic cell is haploid with 23",
+              "Both somatic cells and gametes are diploid with 23 chromosomes",
+              "Diploid and haploid both refer to cells with a single set of chromosomes",
+              "A human somatic cell is diploid with 46 chromosomes, and a gamete is haploid with 23"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Human somatic cells are diploid (46 chromosomes, 23 homologous pairs), while gametes are haploid (23 chromosomes, one from each pair).\n\n**Why the other options are wrong:**\n- **(A)** A zygote is diploid, formed by two haploid gametes.\n- **(B)** The terms are reversed; gametes are haploid and somatic cells diploid.\n- **(C)** Gametes are haploid, not diploid, and both are not 23.\n- **(D)** Only haploid refers to a single set; diploid refers to two sets."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-16",
+          "question": {
+            "stem": "During prophase of mitosis, microtubules of the mitotic spindle attach to chromosomes at a specific protein structure. What is this structure and where is it located?",
+            "options": [
+              "The cleavage furrow, located at the cell midline",
+              "The centriole, located at the cell poles",
+              "The kinetochore, a protein structure on the centromere",
+              "The metaphase plate, located in the center of the cell",
+              "The nucleolus, located within the nucleus"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The kinetochore is the protein structure on the centromere that serves as the attachment point between the mitotic spindle microtubules and the sister chromatids.\n\n**Why the other options are wrong:**\n- **(A)** The cleavage furrow forms during cytokinesis, not spindle attachment.\n- **(B)** Centrioles are origin points for microtubules at the poles, not the chromosome attachment site.\n- **(D)** The metaphase plate is an alignment plane, not a protein attachment structure.\n- **(E)** The nucleolus disappears early in prophase and is unrelated to spindle attachment."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-17",
+          "question": {
+            "stem": "In the ABO blood group system, an individual with alleles I^A and I^B expresses AB blood type. What pattern of inheritance does this illustrate, and how does it differ from incomplete dominance?",
+            "options": [
+              "Codominance; both alleles are fully expressed, whereas incomplete dominance produces a blended intermediate",
+              "Codominance; one allele completely masks the other, unlike incomplete dominance",
+              "Complete dominance; both patterns produce an intermediate phenotype",
+              "Recessive expression; both alleles are hidden, unlike incomplete dominance",
+              "Incomplete dominance; one allele is partially masked, unlike codominance"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** AB blood type illustrates codominance because both I^A and I^B alleles are fully and simultaneously expressed, whereas incomplete dominance would yield a blended intermediate phenotype.\n\n**Why the other options are wrong:**\n- **(B)** Codominance does not involve one allele masking the other.\n- **(C)** Complete dominance masks one allele and does not describe AB expression; codominance does not produce an intermediate.\n- **(D)** Both alleles are expressed, not hidden.\n- **(E)** AB type shows codominance, not incomplete dominance, and neither allele is partially masked."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-18",
+          "question": {
+            "stem": "A unique event occurs in prophase I of meiosis that does NOT occur in prophase of mitosis. What is it, and what is its genetic consequence?",
+            "options": [
+              "Chromatin condensation, which doubles the chromosome number",
+              "Crossing over between homologous chromosomes, which increases genetic variation",
+              "Centrosome migration, which produces four haploid cells",
+              "Nuclear envelope disintegration, which ensures identical daughter cells",
+              "Sister chromatid separation, which halves the DNA content"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** In prophase I, homologous chromosomes pair (synapsis) and exchange genetic material through crossing over, contributing to genetic variation—an event absent in mitotic prophase.\n\n**Why the other options are wrong:**\n- **(A)** Chromatin condensation occurs in both and does not double chromosome number.\n- **(C)** Centrosome migration occurs in mitosis too and does not directly produce haploid cells.\n- **(D)** Nuclear envelope breakdown occurs in both prophases and does not ensure identical cells.\n- **(E)** Sister chromatids separate in meiosis II, not prophase I."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-19",
+          "question": {
+            "stem": "Why do somatic cells divide by mitosis while germ cells must use meiosis to produce gametes?",
+            "options": [
+              "Mitosis maintains the diploid chromosome number for body cell replacement, while meiosis reduces the chromosome number to haploid for sexual reproduction",
+              "Meiosis maintains diploidy while mitosis creates genetic variation",
+              "Mitosis produces haploid cells while meiosis produces diploid cells",
+              "Mitosis occurs only in germ cells while meiosis occurs only in somatic cells",
+              "Both processes produce four genetically identical diploid cells"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Mitosis produces two diploid daughter cells that replace body cells, preserving the chromosome number, while meiosis halves the chromosome number to produce haploid gametes needed for sexual reproduction.\n\n**Why the other options are wrong:**\n- **(B)** Meiosis creates variation and haploidy; mitosis maintains diploidy.\n- **(C)** The outcomes are reversed; mitosis is diploid, meiosis haploid.\n- **(D)** Mitosis occurs in somatic cells and meiosis in germ cells, not the reverse.\n- **(E)** Meiosis produces four genetically varied haploid cells, not identical diploid ones."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-20",
+          "question": {
+            "stem": "A person has an XY genotype but, due to a defect in a specific receptor, develops an externally female phenotype with a blind-end vagina and no uterus. Which disorder of sexual development is this, and what is its underlying cause?",
+            "options": [
+              "5α-reductase deficiency, caused by an enzyme that cannot convert testosterone to DHT",
+              "Swyer syndrome, caused by a mutation in the SRY gene",
+              "Androgen insensitivity syndrome, caused by a mutation making androgen receptors defective",
+              "Turner syndrome, caused by monosomy of the X chromosome",
+              "Klinefelter syndrome, caused by nondisjunction producing an XXY genotype"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Androgen insensitivity syndrome arises from a mutation causing defective androgen receptors, so despite an XY genotype and testes, no masculinization occurs, producing a female phenotype with a blind-end vagina.\n\n**Why the other options are wrong:**\n- **(A)** 5α-reductase deficiency is an enzyme defect that still allows partial masculinization at puberty.\n- **(B)** Swyer syndrome involves streak gonads from an SRY mutation, not defective receptors.\n- **(D)** Turner syndrome is XO monosomy, a chromosomal disorder, not a receptor defect.\n- **(E)** Klinefelter syndrome is XXY from nondisjunction, not a receptor mutation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-21",
+          "question": {
+            "stem": "A human somatic cell has just completed the S phase of interphase. How many chromosomes and how many chromatids are present, and what holds the chromatids together?",
+            "options": [
+              "23 chromosomes and 46 chromatids, held together at the centrosome",
+              "92 chromosomes and 92 chromatids, held together at the kinetochore",
+              "92 chromosomes and 184 chromatids, held together at the metaphase plate",
+              "46 chromosomes and 46 chromatids, held together at the centriole",
+              "46 chromosomes and 92 chromatids, held together at the centromere"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** After DNA replication in S phase, the cell still has 46 chromosomes but each now consists of two sister chromatids (92 total), joined at the centromere, which contains cohesion proteins.\n\n**Why the other options are wrong:**\n- **(A)** Somatic cells remain diploid with 46 chromosomes, and the centrosome is the spindle-organizing structure, not a chromatid junction.\n- **(B)** DNA replication doubles chromatids, not chromosome number, and the kinetochore is where the spindle attaches, not where chromatids are joined.\n- **(C)** The chromosome number stays 46, and the metaphase plate is an alignment plane, not a physical attachment.\n- **(D)** Replication produces 92 chromatids, not 46, and centrioles organize microtubules rather than bind chromatids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-22",
+          "question": {
+            "stem": "Which difference correctly distinguishes anaphase I of meiosis from anaphase of mitosis?",
+            "options": [
+              "In anaphase I, sister chromatids separate, whereas in mitotic anaphase whole chromosomes move together",
+              "In anaphase I, the nuclear envelope reforms, whereas in mitotic anaphase it disintegrates",
+              "In anaphase I, homologous chromosomes pair and cross over, whereas in mitotic anaphase they do not",
+              "In anaphase I, entire chromosomes (sister chromatids still paired) move to opposite poles, whereas in mitotic anaphase sister chromatids separate",
+              "In anaphase I, chromatin condenses into chromosomes, whereas in mitotic anaphase it does not"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** During anaphase I entire chromosomes (with their chromatids still joined) are pulled to opposite poles, whereas mitotic anaphase splits the sister chromatids of each chromosome.\n\n**Why the other options are wrong:**\n- **(A)** This reverses the two processes; sister chromatids separate in mitotic anaphase, not anaphase I.\n- **(B)** Nuclear envelope reformation occurs in telophase, not anaphase.\n- **(C)** Pairing and crossing over occur during prophase I, not anaphase I.\n- **(E)** Chromatin condensation occurs in prophase, not anaphase, in both divisions."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-23",
+          "question": {
+            "stem": "A student is defining key terms for this unit. Which pairing of term and definition is CORRECT?",
+            "options": [
+              "Allele — the location on a chromosome where a gene is found",
+              "Diploid — a cell containing only one member of each chromosome pair",
+              "Phenotype — the observable physical, behavioural, or biochemical characteristics a person's genes express",
+              "Gamete — a general body cell that divides by mitosis",
+              "Genotype — the physical appearance resulting from gene expression"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Phenotype refers to the characteristics genes express, whether physical, behavioural, or biochemical, while genotype is the underlying genetic makeup.\n\n**Why the other options are wrong:**\n- **(A)** An allele is a variant of a gene, not a chromosomal location.\n- **(B)** Diploid means having two copies (pairs) of each chromosome, not one.\n- **(D)** A gamete is a haploid sex cell (egg or sperm) produced by germ cells, not a somatic cell.\n- **(E)** The genotype is the genetic makeup, not the physical appearance (which is phenotype)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-24",
+          "question": {
+            "stem": "A patient has an XY genotype, a female external phenotype, a blind-end vagina, no uterus, a lack of pubic hair, and undescended testes. The cause is a defective androgen receptor. Which disorder best fits, and what distinguishes it from 5α-reductase deficiency?",
+            "options": [
+              "Androgen insensitivity syndrome; it is caused by nondisjunction rather than a gene mutation",
+              "Swyer syndrome; both result from an inability to produce testosterone",
+              "Androgen insensitivity syndrome; in it androgen receptors are defective, whereas in 5α-reductase deficiency receptors work but DHT cannot be synthesized",
+              "5α-reductase deficiency; in it puberty never produces any masculinization",
+              "Klinefelter syndrome; it results from an extra X chromosome rather than a receptor defect"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Androgen insensitivity syndrome involves defective androgen receptors so neither testosterone nor DHT can act, whereas 5α-reductase deficiency leaves receptors functional but blocks conversion of testosterone to the more potent DHT.\n\n**Why the other options are wrong:**\n- **(A)** It is caused by a receptor gene mutation, not chromosomal nondisjunction.\n- **(B)** Swyer syndrome involves an SRY mutation and streak gonads, and these conditions are not both about failing to produce testosterone.\n- **(D)** In 5α-reductase deficiency rising testosterone at puberty does cause partial masculinization.\n- **(E)** Klinefelter syndrome is XXY from nondisjunction, not a receptor defect, and this patient is XY."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-25",
+          "question": {
+            "stem": "Two individuals have identical genotypes for a given gene, yet one expresses a protein in a particular tissue while the other does not. Based on the relationship between genotype and phenotype described in the unit, what best explains this?",
+            "options": [
+              "The two individuals must actually have different alleles for that gene",
+              "One individual is haploid for that chromosome",
+              "Only certain genes are expressed in different parts of the body, and expression can be regulated by environmental factors",
+              "A phenotype is always identical whenever two people share a genotype",
+              "Genes code for chromatids rather than proteins, so expression is random"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Even with the same genotype, only certain genes are expressed in different body regions, and gene expression is regulated by environmental factors, so phenotype can differ.\n\n**Why the other options are wrong:**\n- **(A)** The question states the genotypes are identical, so differing alleles is not the explanation.\n- **(B)** Somatic cells are diploid, not haploid, for autosomal genes.\n- **(D)** Phenotype is not always identical for a shared genotype because expression is tissue- and environment-dependent.\n- **(E)** Genes code for proteins, not chromatids, and expression is regulated, not random."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-26",
+          "question": {
+            "stem": "Human hair texture is described as showing incomplete dominance: two recessive alleles give straight hair, one dominant allele gives wavy hair, and two dominant alleles give curly hair. Which statement correctly contrasts this with codominance?",
+            "options": [
+              "In incomplete dominance the heterozygote shows a blended intermediate phenotype, whereas in codominance both alleles are fully and simultaneously expressed",
+              "Both patterns require that the heterozygote be phenotypically identical to a homozygous dominant",
+              "In incomplete dominance one allele completely masks the other, whereas in codominance neither is expressed",
+              "Both patterns occur only on the X chromosome",
+              "In incomplete dominance both alleles are expressed at once, whereas in codominance the phenotype is a blend"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Incomplete dominance produces a blended intermediate (e.g., wavy hair in the heterozygote), while codominance expresses both alleles fully and simultaneously (e.g., AB blood type).\n\n**Why the other options are wrong:**\n- **(B)** A heterozygote identical to homozygous dominant describes complete dominance, not these patterns.\n- **(C)** Complete masking describes complete dominance, and in codominance both alleles are expressed, not neither.\n- **(D)** These inheritance patterns are not restricted to the X chromosome.\n- **(E)** This reverses the definitions of the two patterns."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-27",
+          "question": {
+            "stem": "In the ABO blood group system there are three alleles: IA, IB, and i. A person inherits an IA allele from one parent and an IB allele from the other. What blood type results, and what pattern of inheritance does this illustrate?",
+            "options": [
+              "An intermediate blood type, illustrating incomplete dominance",
+              "Type B, illustrating that IB masks IA",
+              "Type O, illustrating recessive expression of both alleles",
+              "Type AB, illustrating codominance because both dominant alleles are fully expressed",
+              "Type A, illustrating complete dominance of IA over IB"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** IA and IB are codominant, so an IAIB genotype expresses both A and B markers, producing type AB blood.\n\n**Why the other options are wrong:**\n- **(A)** Codominance produces both markers fully, not a blended intermediate as in incomplete dominance.\n- **(B)** IB does not mask IA; both are expressed.\n- **(C)** Type O requires two recessive i alleles, which this person does not have.\n- **(E)** Neither IA nor IB masks the other; they are codominant, so the type is not simply A."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-28",
+          "question": {
+            "stem": "Which statement correctly contrasts human somatic cells with germ cells?",
+            "options": [
+              "Germ cells are diploid daughter cells that never reduce their chromosome number",
+              "Somatic cells are haploid and divide by meiosis, whereas germ cells are diploid and divide by mitosis",
+              "Somatic cells produce the four genetically identical gametes used in fertilization",
+              "Both cell types are haploid, but only germ cells undergo mitosis",
+              "Somatic cells are diploid and divide by mitosis, whereas germ cells produce haploid gametes through meiosis"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Somatic (general body) cells are diploid with 46 chromosomes and divide by mitosis, while germ cells undergo meiosis to generate haploid gametes with 23 chromosomes.\n\n**Why the other options are wrong:**\n- **(A)** Germ cells do reduce chromosome number through meiosis to form haploid gametes.\n- **(B)** This reverses the ploidy and division type of the two cell groups.\n- **(C)** Gametes are haploid and genetically variable, and they come from germ cells, not somatic cells.\n- **(D)** Somatic cells are diploid, not haploid, and germ cells undergo meiosis for gamete production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-29",
+          "question": {
+            "stem": "A key distinction between metaphase I of meiosis and metaphase of mitosis concerns how chromosomes line up at the metaphase plate. Which statement is correct?",
+            "options": [
+              "Both line up in homologous pairs, but only mitosis allows independent assortment",
+              "Neither division involves a metaphase plate",
+              "In metaphase I, homologous chromosomes line up in pairs with random orientation, producing independent assortment; in mitotic metaphase, individual chromosomes line up singly",
+              "In metaphase I, chromosomes line up singly; in mitotic metaphase, they line up in homologous pairs",
+              "In metaphase I, sister chromatids separate while lining up; in mitotic metaphase they do not"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** In metaphase I homologous chromosomes align as pairs with random orientation, giving rise to independent assortment, whereas in mitotic metaphase chromosomes line up individually.\n\n**Why the other options are wrong:**\n- **(A)** Mitosis does not line up homologous pairs or produce independent assortment.\n- **(B)** Both divisions use a metaphase plate for chromosome alignment.\n- **(D)** This reverses the two processes; pairing occurs in metaphase I, not mitotic metaphase.\n- **(E)** Sister chromatids separate in anaphase, not during metaphase alignment."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-mc-30",
+          "question": {
+            "stem": "Which pair of terms is correctly distinguished as they are used in this unit?",
+            "options": [
+              "A zygote is a haploid sex cell, whereas a gamete is the first diploid cell of a new individual",
+              "Nondisjunction is the failure of chromosomes to separate during meiosis, whereas crossing over is the exchange of genetic material between homologous chromosomes",
+              "A centromere is a pair of centrioles, whereas a centrosome joins sister chromatids",
+              "An autosomal chromosome determines biological sex, whereas a sex chromosome does not",
+              "Homozygous means having two different alleles, whereas heterozygous means having two identical alleles"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Nondisjunction is the failure of chromosomes to disjoin and separate during meiosis, while crossing over is the exchange of genetic information between paired homologous chromosomes in prophase I.\n\n**Why the other options are wrong:**\n- **(A)** A gamete is the haploid sex cell and the zygote is the first diploid cell formed at fertilization.\n- **(C)** The definitions are swapped: a centrosome is a pair of centrioles and a centromere joins sister chromatids.\n- **(D)** Sex chromosomes determine biological sex, while autosomes do not.\n- **(E)** The terms are reversed: homozygous means two identical alleles, heterozygous means two different alleles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u4-advanced-tf-01",
+          "question": {
+            "stem": "An organism's genotype refers to the observable physical, behavioural, or biochemical characteristics that its genes produce.",
+            "correct": false,
+            "explanation": "This describes the phenotype. The genotype is a person's genetic makeup (the alleles they carry); the phenotype is the set of characteristics that those genes express."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-02",
+          "question": {
+            "stem": "In incomplete dominance, the heterozygote shows an intermediate phenotype, whereas in codominance both alleles are fully expressed at the same time.",
+            "correct": true,
+            "explanation": "Incomplete dominance produces a blended intermediate (e.g., wavy hair from one curly and one straight allele), while codominance expresses both alleles simultaneously (e.g., AB blood type, where both the A and B markers appear)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-03",
+          "question": {
+            "stem": "A person with genotype I^A i will have type A blood, demonstrating that I^A is dominant over the recessive i allele.",
+            "correct": true,
+            "explanation": "The capital I alleles are dominant over the lowercase i. One I^A plus one i yields type A blood, since the A marker is expressed and i is recessive."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-04",
+          "question": {
+            "stem": "Two chromosomes forming a homologous pair are identical copies joined at the centromere that were produced by DNA replication.",
+            "correct": false,
+            "explanation": "That describes sister chromatids (one chromosome and its exact copy joined at the centromere after S phase). A homologous pair is two versions of the same chromosome inherited separately, one from each parent, which may carry different alleles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-05",
+          "question": {
+            "stem": "Both Swyer syndrome and androgen insensitivity syndrome arise from gene mutations and occur in individuals with an XY genotype.",
+            "correct": true,
+            "explanation": "Swyer syndrome results from an SRY gene mutation and androgen insensitivity syndrome from defective androgen receptors; both affect XY individuals who develop a female phenotype, and both are mutation-based rather than caused by nondisjunction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-06",
+          "question": {
+            "stem": "Turner syndrome and Klinefelter syndrome are both disorders of sexual development caused by chromosomal nondisjunction.",
+            "correct": true,
+            "explanation": "Turner syndrome (XO, monosomy) and Klinefelter syndrome (XXY) both result from nondisjunction during meiosis, producing an abnormal number of sex chromosomes, unlike mutation-based disorders such as Swyer syndrome."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-07",
+          "question": {
+            "stem": "During anaphase I of meiosis, sister chromatids are separated and pulled to opposite poles of the cell.",
+            "correct": false,
+            "explanation": "In anaphase I, entire chromosomes (each still composed of two chromatids) are pulled to opposite poles, while the sister chromatids remain together. Sister chromatids only separate later, in anaphase II."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-08",
+          "question": {
+            "stem": "A key difference between metaphase of mitosis and metaphase I of meiosis is that chromosomes line up individually in mitosis but line up in homologous pairs in meiosis I.",
+            "correct": true,
+            "explanation": "In mitotic metaphase, chromosomes line up single-file at the metaphase plate; in metaphase I, homologous chromosomes line up as pairs, and their random orientation produces independent assortment."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-09",
+          "question": {
+            "stem": "Somatic cells divide by mitosis to produce diploid daughter cells, while germ cells divide by meiosis to produce haploid gametes.",
+            "correct": true,
+            "explanation": "Somatic cells are diploid (46 chromosomes) and divide via mitosis, producing two diploid daughter cells; germ cells undergo meiosis to produce haploid gametes with 23 chromosomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-10",
+          "question": {
+            "stem": "Crossing over, which exchanges genetic information between homologous chromosomes, occurs during prophase of mitosis as well as prophase I of meiosis.",
+            "correct": false,
+            "explanation": "Crossing over (synapsis and exchange between homologous chromosomes) is unique to prophase I of meiosis. It does not occur in mitotic prophase, where homologous chromosomes do not pair up."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-11",
+          "question": {
+            "stem": "Turner syndrome and Swyer syndrome both arise from chromosomal nondisjunction.",
+            "correct": false,
+            "explanation": "Turner syndrome (XO, monosomy) arises from nondisjunction of a sex chromosome, but Swyer syndrome arises from a mutation to the SRY gene on the Y chromosome, not from nondisjunction. Swyer individuals are XY but develop streak gonads due to the gene mutation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-12",
+          "question": {
+            "stem": "An XY individual with androgen insensitivity syndrome develops a female external phenotype because their androgen receptors are defective.",
+            "correct": true,
+            "explanation": "In androgen insensitivity syndrome, a mutation makes the androgen receptors non-functional, so neither testosterone nor DHT can masculinize the body despite the presence of (underdeveloped) testes, resulting in an externally female phenotype with a blind-end vagina."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-13",
+          "question": {
+            "stem": "In meiosis I, entire homologous chromosomes are separated to opposite poles, whereas in mitosis the sister chromatids are separated.",
+            "correct": true,
+            "explanation": "During anaphase I of meiosis, whole chromosomes (each still consisting of paired sister chromatids) move to opposite poles. In mitosis (and in meiosis II), sister chromatids are pulled apart. This is a key distinction between the two division types."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-14",
+          "question": {
+            "stem": "Meiosis produces four genetically unique haploid daughter cells and occurs only in germ cells.",
+            "correct": true,
+            "explanation": "Meiosis is restricted to germ cells and generates four haploid daughter cells. Because of crossing over and independent assortment, these cells are genetically different from each other and from the parent cell."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-15",
+          "question": {
+            "stem": "A somatic cell dividing by mitosis produces two diploid daughter cells, each with 46 chromosomes.",
+            "correct": true,
+            "explanation": "Mitosis distributes identical genetic material to two daughter cells, each retaining the full diploid complement of 46 chromosomes. This contrasts with meiosis, which halves the chromosome number to produce haploid gametes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-16",
+          "question": {
+            "stem": "Prophase I of meiosis differs from prophase of mitosis because synapsis and crossing over occur between homologous chromosomes in prophase I.",
+            "correct": true,
+            "explanation": "In prophase I, homologous chromosomes pair together (synapsis) and exchange genetic information (crossing over). This exchange does not occur in mitotic prophase, where chromosomes simply condense without pairing."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-17",
+          "question": {
+            "stem": "In incomplete dominance, both alleles are fully and separately expressed, producing a phenotype showing both traits distinctly.",
+            "correct": false,
+            "explanation": "This describes codominance. In incomplete dominance, the heterozygote shows a blended, intermediate phenotype (e.g., wavy hair between straight and curly). Codominance is where both alleles are expressed separately and simultaneously (e.g., AB blood type)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-18",
+          "question": {
+            "stem": "In 5α-reductase deficiency, affected XY individuals have testosterone but cannot efficiently convert it to the more potent DHT needed for prenatal external genital development.",
+            "correct": true,
+            "explanation": "5α-reductase normally converts testosterone to dihydrotestosterone (DHT). Without adequate DHT, affected XY individuals are born with female-typical or ambiguous external genitalia, though rising testosterone at puberty can cause partial masculinization (e.g., the Guevedoces)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-19",
+          "question": {
+            "stem": "An individual's genotype refers to the physical characteristics they display, while phenotype refers to their underlying genetic makeup.",
+            "correct": false,
+            "explanation": "The definitions are reversed. Genotype is a person's genetic makeup (the alleles they carry), and phenotype is the expressed characteristics—physical, behavioural, or biochemical—resulting from those genes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-20",
+          "question": {
+            "stem": "Red blood cells and most neurons do not undergo cell division, unlike most somatic cells that divide regularly via mitosis.",
+            "correct": true,
+            "explanation": "While most somatic cells divide by mitosis to replace worn cells, certain cell types—including gametes, red blood cells, most neurons, and most skeletal and cardiac muscle cells—do not divide. Non-dividing cells like neurons remain in the G0 resting phase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-21",
+          "question": {
+            "stem": "The enzyme 5α-reductase converts testosterone into the more potent androgen dihydrotestosterone (DHT).",
+            "correct": true,
+            "explanation": "5α-reductase is required to convert testosterone (T) into DHT, which is the more potent androgen responsible for masculinizing the external genitalia in utero."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-22",
+          "question": {
+            "stem": "A somatic cell is defined as any body cell except for the germ cells that produce eggs and sperm.",
+            "correct": true,
+            "explanation": "By definition, somatic cells include all general body cells; germ cells, which produce gametes, are the exception and are categorized separately."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-23",
+          "question": {
+            "stem": "In incomplete dominance the heterozygote shows an intermediate blended phenotype, whereas in codominance both alleles are fully and separately expressed at the same time.",
+            "correct": true,
+            "explanation": "Incomplete dominance (e.g., wavy hair) gives a blended intermediate, while codominance (e.g., AB blood type) shows both alleles' products expressed simultaneously and distinctly."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-24",
+          "question": {
+            "stem": "According to the unit outline, cell growth and division is covered in Part 2, while patterns of inheritance is covered in Part 1.",
+            "correct": false,
+            "explanation": "The order is reversed. Part 1 covers cell growth and division (mitosis and meiosis), and Part 2 covers patterns of inheritance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-25",
+          "question": {
+            "stem": "Somatic cells are diploid and divide by mitosis, whereas germ cells undergo meiosis to produce haploid gametes.",
+            "correct": true,
+            "explanation": "Somatic cells contain 46 chromosomes (23 pairs) and divide by mitosis to make identical diploid daughter cells; germ cells undergo meiosis to reduce the chromosome number, yielding haploid gametes with 23 chromosomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-26",
+          "question": {
+            "stem": "A homozygous individual has two different alleles for a given gene, while a heterozygous individual has two identical alleles.",
+            "correct": false,
+            "explanation": "The definitions are swapped. Homozygous means two identical alleles; heterozygous means two different alleles for the same gene."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-27",
+          "question": {
+            "stem": "Cystic fibrosis is expressed only when an individual inherits two recessive alleles, which is why a heterozygous carrier does not show the disease.",
+            "correct": true,
+            "explanation": "Cystic fibrosis is an autosomal recessive disorder. A carrier possesses one dominant (normal) allele that masks the recessive allele, so the disease appears only when both alleles are recessive."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-28",
+          "question": {
+            "stem": "During anaphase of mitosis sister chromatids separate, whereas during anaphase I of meiosis entire homologous chromosomes (still composed of paired chromatids) separate.",
+            "correct": true,
+            "explanation": "In mitotic anaphase sister chromatids are pulled apart. In anaphase I of meiosis, whole chromosomes move to opposite poles while their chromatids remain paired, reducing the chromosome number by half."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-29",
+          "question": {
+            "stem": "Crossing over and synapsis of homologous chromosomes occur during prophase I of meiosis but do not occur during prophase of mitosis.",
+            "correct": true,
+            "explanation": "Synapsis (pairing of homologues) and crossing over are unique to prophase I of meiosis and generate genetic variation. Mitotic prophase does not involve homologous pairing or genetic exchange."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-tf-30",
+          "question": {
+            "stem": "Turner syndrome results from a gene mutation, whereas Down syndrome (trisomy 21) results from chromosomal nondisjunction.",
+            "correct": false,
+            "explanation": "Both arise from nondisjunction, not a single gene mutation. Turner syndrome results from monosomy (a missing sex chromosome, XO) and Down syndrome from trisomy 21, both caused by chromosomes failing to separate during meiosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u4-advanced-fitb-01",
+          "question": {
+            "stem": "A human cell containing only 23 chromosomes—one from each homologous pair—is described as ____________.",
+            "answer": "haploid",
+            "accepted_synonyms": [
+              "haploid cell"
+            ],
+            "explanation": "Gametes produced by germ cells are haploid, carrying only one chromosome from each pair, in contrast to the diploid state of somatic cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-02",
+          "question": {
+            "stem": "When a heterozygous individual with one allele for curly hair and one for straight hair instead displays an intermediate wavy-hair phenotype, the alleles are showing ____________.",
+            "answer": "incomplete dominance",
+            "accepted_synonyms": [
+              "partial dominance"
+            ],
+            "explanation": "Incomplete dominance produces a blended, intermediate phenotype, unlike codominance where both alleles are fully expressed."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-03",
+          "question": {
+            "stem": "Unlike germ cells, general body cells carry two copies of each chromosome and divide by mitosis; these cells are referred to as ____________.",
+            "answer": "somatic cell",
+            "accepted_synonyms": [
+              "somatic cells",
+              "somatic"
+            ],
+            "explanation": "Somatic cells are the diploid general body cells that divide by mitosis, distinguishing them from the germ cells that produce gametes via meiosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-04",
+          "question": {
+            "stem": "An XY individual who develops a female-typical phenotype with nonfunctional streak gonads because of a mutation to the SRY gene has ____________.",
+            "answer": "Swyer syndrome",
+            "accepted_synonyms": [
+              "Swyer's syndrome"
+            ],
+            "explanation": "Swyer syndrome results from an SRY gene mutation, preventing testis development so gonads form as streak gonads—a disorder arising from a gene mutation rather than nondisjunction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-05",
+          "question": {
+            "stem": "A phenotypically female individual with a 45,X karyotype whose single sex chromosome results from a chromosome failing to separate during meiosis has ____________.",
+            "answer": "Turner syndrome",
+            "accepted_synonyms": [
+              "Turner's syndrome"
+            ],
+            "explanation": "Turner syndrome is a monosomy (XO) caused by nondisjunction, leaving only one sex chromosome and preventing gonad maturation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-06",
+          "question": {
+            "stem": "During interphase, genes are located within the loosely packed, uncondensed form of DNA called ____________.",
+            "answer": "chromatin",
+            "accepted_synonyms": [],
+            "explanation": "Genes reside in DNA that exists as loosely packed chromatin until it condenses into chromosomes during mitosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-07",
+          "question": {
+            "stem": "The exchange of genetic information between paired homologous chromosomes that occurs during prophase I of meiosis, but never happens in mitosis, is called ____________.",
+            "answer": "crossing over",
+            "accepted_synonyms": [
+              "crossover",
+              "cross-over"
+            ],
+            "explanation": "Crossing over occurs only during prophase I of meiosis when homologous chromosomes pair and swap segments, a key difference from mitosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-08",
+          "question": {
+            "stem": "In mitosis, after telophase the cytoplasm and cell body are physically split into two separate daughter cells by a process called ____________.",
+            "answer": "cytokinesis",
+            "accepted_synonyms": [],
+            "explanation": "Cytokinesis divides the cytoplasm via the cleavage furrow, producing two separate cells after the nuclear division of mitosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-09",
+          "question": {
+            "stem": "During anaphase I of meiosis, entire chromosomes (not their chromatids) are pulled to opposite poles, but the chromatids are finally separated only during the second round of division known as ____________.",
+            "answer": "meiosis 2",
+            "accepted_synonyms": [
+              "meiosis II",
+              "meiosis two"
+            ],
+            "explanation": "Meiosis II resembles mitosis in that sister chromatids are separated, in contrast to meiosis I where whole chromosomes are separated."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-10",
+          "question": {
+            "stem": "A person's complete genetic makeup—the particular set of alleles they carry—is referred to as their ____________.",
+            "answer": "genotype",
+            "accepted_synonyms": [],
+            "explanation": "Genotype is the genetic makeup, distinct from phenotype, which is the set of expressed physical, behavioural, or biochemical characteristics."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-11",
+          "question": {
+            "stem": "The exchange of genetic information between homologous chromosomes, called ____________, occurs during prophase I of meiosis but never takes place during mitosis.",
+            "answer": "crossing over",
+            "accepted_synonyms": [
+              "crossing-over",
+              "crossover"
+            ],
+            "explanation": "Crossing over is a defining feature of meiosis I that distinguishes it from mitosis, where homologous chromosomes do not pair or swap genetic material."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-12",
+          "question": {
+            "stem": "In Huntington's disease, inheriting just a single disease allele is enough to cause the disorder, an example of ____________ in which one allele fully masks the other.",
+            "answer": "complete dominance",
+            "accepted_synonyms": [
+              "complete dominant",
+              "full dominance"
+            ],
+            "explanation": "Complete dominance means one allele completely masks the recessive allele, so a single copy produces the dominant phenotype, as with Huntington's disease."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-13",
+          "question": {
+            "stem": "In the second major part of this unit, the focus shifts from cell division to the patterns of ____________, which describe how traits are passed from parents to offspring.",
+            "answer": "inheritance",
+            "accepted_synonyms": [
+              "genetic inheritance"
+            ],
+            "explanation": "Slide 2's unit outline names Part 2 as 'Patterns of Inheritance,' covering how traits transmit across generations."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-14",
+          "question": {
+            "stem": "In the ABO blood group, an individual with both the I^A and I^B alleles expresses both A and B markers simultaneously, illustrating ____________.",
+            "answer": "codominance",
+            "accepted_synonyms": [
+              "co-dominance",
+              "co dominance"
+            ],
+            "explanation": "Codominance occurs when both alleles are fully and simultaneously expressed, unlike incomplete dominance where the phenotype is an intermediate blend."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-15",
+          "question": {
+            "stem": "Unlike somatic cells, which divide by mitosis, ____________ divide by meiosis to produce haploid gametes.",
+            "answer": "germ cell",
+            "accepted_synonyms": [
+              "germ cells",
+              "germline cells"
+            ],
+            "explanation": "Germ cells are the cells that produce eggs and sperm and undergo meiosis, whereas somatic (general body) cells divide via mitosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-16",
+          "question": {
+            "stem": "A single alternative version of a gene, such as the version coding for dimples versus smooth skin, is referred to as an ____________.",
+            "answer": "allele",
+            "accepted_synonyms": [
+              "alleles"
+            ],
+            "explanation": "An allele is one of the variant forms of a gene inherited at a given locus, a core term for navigating patterns of inheritance."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-17",
+          "question": {
+            "stem": "An XY individual whose androgen receptors are defective develops an externally female phenotype with a blind-end vagina, a condition known as ____________.",
+            "answer": "androgen insensitivity syndrome",
+            "accepted_synonyms": [
+              "androgen insensitivity",
+              "AIS"
+            ],
+            "explanation": "Androgen insensitivity syndrome results from a mutation in androgen receptors, preventing masculinization despite an XY genotype and present testes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-18",
+          "question": {
+            "stem": "The stage of mitosis during which sister chromatids line up along the metaphase plate, poised to be pulled apart, is ____________.",
+            "answer": "metaphase",
+            "accepted_synonyms": [
+              "metaphase stage"
+            ],
+            "explanation": "In metaphase, the sister chromatids align along the central metaphase plate before anaphase separates them."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-19",
+          "question": {
+            "stem": "In anaphase I of meiosis, entire chromosomes (not individual chromatids) are pulled to opposite poles, whereas during the corresponding stage of ____________ it is the sister chromatids that separate.",
+            "answer": "mitosis",
+            "accepted_synonyms": [
+              "mitotic division"
+            ],
+            "explanation": "In mitotic anaphase, sister chromatids split apart, contrasting with meiosis I where whole homologous chromosomes separate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-20",
+          "question": {
+            "stem": "A somatic cell contains 23 homologous pairs of chromosomes and is therefore described as ____________.",
+            "answer": "diploid",
+            "accepted_synonyms": [
+              "diploidy",
+              "2n"
+            ],
+            "explanation": "Diploid describes cells with two full sets of chromosomes (23 pairs in humans), as found in somatic cells, versus haploid gametes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-21",
+          "question": {
+            "stem": "In the ABO blood group, an individual with both the I^A and I^B alleles expresses both A and B surface markers simultaneously; this pattern, in which both alleles are fully expressed in the phenotype, is called ____________.",
+            "answer": "codominance",
+            "accepted_synonyms": [
+              "co-dominance",
+              "co dominance"
+            ],
+            "explanation": "Codominance occurs when both alleles are fully and separately expressed, as in AB blood type—distinct from incomplete dominance, where the heterozygote shows a blended intermediate phenotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-22",
+          "question": {
+            "stem": "Unlike the single round of division in mitosis, ____________ separates entire homologous chromosomes (not sister chromatids) and reduces the chromosome number by half.",
+            "answer": "meiosis 1",
+            "accepted_synonyms": [
+              "meiosis I",
+              "meiosis one",
+              "first meiotic division"
+            ],
+            "explanation": "Meiosis I pulls whole homologous chromosomes apart during anaphase I, halving the chromosome number; this reduction has no equivalent in mitosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-23",
+          "question": {
+            "stem": "A general body cell that is diploid and divides by mitosis is called a ____________, as opposed to the cell type that produces gametes.",
+            "answer": "somatic cell",
+            "accepted_synonyms": [
+              "somatic cells",
+              "somatic"
+            ],
+            "explanation": "Somatic cells are diploid general body cells dividing by mitosis, distinct from germ cells which produce gametes via meiosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-24",
+          "question": {
+            "stem": "When a heterozygous individual for hair texture produces wavy hair that is intermediate between straight and curly, the alleles are showing ____________.",
+            "answer": "incomplete dominance",
+            "accepted_synonyms": [
+              "incompletely dominant",
+              "partial dominance"
+            ],
+            "explanation": "Incomplete dominance produces a blended, intermediate phenotype, as with wavy hair being intermediate between straight and curly."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-25",
+          "question": {
+            "stem": "In meiosis I, the random arrangement of maternal and paternal chromosomes on either side of the metaphase plate produces ____________ of genetic information into the daughter cells.",
+            "answer": "independent assortment",
+            "accepted_synonyms": [
+              "independent assortment of chromosomes"
+            ],
+            "explanation": "The random orientation of homologous pairs at metaphase I leads to independent assortment of maternal and paternal chromosomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-26",
+          "question": {
+            "stem": "The region where two sister chromatids are held together by cohesion proteins is the ____________.",
+            "answer": "centromere",
+            "accepted_synonyms": [
+              "centromeres"
+            ],
+            "explanation": "The centromere, containing cohesion proteins, physically binds sister chromatids together."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-27",
+          "question": {
+            "stem": "An XY individual who develops a female phenotype with nonfunctional streak gonads due to a mutation in the SRY gene has ____________.",
+            "answer": "Swyer syndrome",
+            "accepted_synonyms": [
+              "Swyer's syndrome"
+            ],
+            "explanation": "Swyer syndrome results from an SRY mutation; gonads form as streak gonads and a female phenotype develops despite an XY genotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-28",
+          "question": {
+            "stem": "A genetically male individual with an XXY karyotype who shows low testosterone, underdeveloped genitalia, and sometimes breast development has ____________.",
+            "answer": "Klinefelter syndrome",
+            "accepted_synonyms": [
+              "Klinefelter's syndrome"
+            ],
+            "explanation": "Klinefelter syndrome (XXY) results in demasculinization and feminization features such as low T and breast development in a genetic male."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-29",
+          "question": {
+            "stem": "A person's complete genetic makeup is referred to as their ____________, as distinct from the observable characteristics those genes produce.",
+            "answer": "genotype",
+            "accepted_synonyms": [
+              "genotypes"
+            ],
+            "explanation": "Genotype is the complete genetic makeup, whereas phenotype is the set of expressed characteristics."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fitb-30",
+          "question": {
+            "stem": "The failure of chromosomes to separate properly during meiosis, which underlies both Turner and Down syndromes, is called ____________.",
+            "answer": "nondisjunction",
+            "accepted_synonyms": [
+              "non-disjunction",
+              "nondisjunction event"
+            ],
+            "explanation": "Nondisjunction is the failure of chromosomes to disjoin during meiosis, producing an abnormal chromosome number as in Turner and Down syndromes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u4-advanced-fr-01",
+          "question": {
+            "prompt": "5α-reductase deficiency and Turner syndrome are both disorders of sexual development, but they arise by different mechanisms. State whether each arises from a gene mutation or from chromosomal nondisjunction, give the chromosomal/genetic basis of each (including specifying the chromosomal constitution of Turner syndrome and the genotype of 5α-reductase deficiency individuals), and explain why individuals with 5α-reductase deficiency are born with female-typical or ambiguous external genitalia despite having an XY genotype.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies 5α-reductase deficiency as arising from a gene mutation (in the enzyme), and Turner syndrome as arising from chromosomal nondisjunction."
+              },
+              {
+                "points": 1,
+                "criterion": "States that Turner syndrome is a monosomy (XO) — full or partial loss of one sex chromosome."
+              },
+              {
+                "points": 1,
+                "criterion": "States that 5α-reductase deficiency individuals have an XY genotype (with undescended/withdrawn testes)."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that 5α-reductase is needed to convert testosterone to the more potent DHT, and that DHT is required for male external genital development in utero, so without it the external genitalia develop female-typical or ambiguous."
+              }
+            ],
+            "model_answer": "5α-reductase deficiency arises from a gene mutation in an enzyme, while Turner syndrome arises from chromosomal nondisjunction. Turner syndrome is a monosomy (XO), the full or partial loss of one sex chromosome. Individuals with 5α-reductase deficiency have an XY genotype with hidden, undescended testes. The enzyme 5α-reductase converts testosterone into the more potent dihydrotestosterone (DHT), and DHT is required for development of male external genitalia in utero; without sufficient DHT, the external genitalia develop as female-typical or ambiguous despite the XY genotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fr-02",
+          "question": {
+            "prompt": "An individual's genotype refers to their genetic makeup, while their phenotype refers to the characteristics the genes express. Explain the relationship between a gene, a protein, and a phenotype, and give one reason why two cells in the same person with identical genotypes can have different phenotypes.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that a gene codes for (is expressed as) a protein."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the protein (gene expression) contributes to / determines the phenotype — the physical, behavioural, or biochemical characteristic."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that only certain genes are expressed in different parts of the body (and/or that gene expression is regulated by environmental factors), so cells with the same genotype can differ in phenotype."
+              }
+            ],
+            "model_answer": "A gene codes for the assembly of a particular protein — genes are 'expressed' as proteins. The protein that is produced contributes to the phenotype, which is the physical, behavioural, or biochemical characteristic the gene expresses. Two cells in the same person share the same genotype, but only certain genes are expressed in different parts of the body, and gene expression is also regulated by environmental factors; therefore cells with identical genotypes can express different sets of proteins and show different phenotypes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fr-03",
+          "question": {
+            "prompt": "Define the terms 'homologous pair of chromosomes' and 'sister chromatids', and explain how each is held together / related (including stating what holds sister chromatids together). Explain why it is important not to confuse the two, making clear the key distinction between them.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines a homologous pair as two versions of a single chromosome, one inherited from each parent."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines sister chromatids as the two identical copies of a chromosome produced by DNA replication."
+              },
+              {
+                "points": 1,
+                "criterion": "States that sister chromatids are held together at the centromere (by cohesion proteins)."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains the key distinction: homologous chromosomes are inherited separately (one from each parent) and may carry different alleles, whereas sister chromatids are exact copies of the same chromosome (produced in S phase)."
+              }
+            ],
+            "model_answer": "A homologous pair of chromosomes is the two versions of a single chromosome found in a somatic cell — one inherited from the mother and one from the father. Sister chromatids are the two identical copies of a single chromosome that are produced when DNA is replicated during S phase. Sister chromatids are physically bound together at the centromere, which contains cohesion proteins. The important distinction is that homologous chromosomes were inherited separately (one from each parent) and may carry different alleles of the same genes, whereas sister chromatids are exact copies of the same chromosome, so they normally carry identical alleles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fr-04",
+          "question": {
+            "prompt": "During metaphase of mitosis and metaphase I of meiosis, chromosomes line up at the metaphase plate, but how they are arranged differs. Describe how the chromosomes are arranged at the plate in each case, and explain the genetic consequence of the arrangement seen in metaphase I.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that in mitotic metaphase individual chromosomes (sister chromatids) line up singly along the metaphase plate."
+              },
+              {
+                "points": 1,
+                "criterion": "States that in metaphase I the homologous chromosomes line up in pairs along the metaphase plate."
+              },
+              {
+                "points": 1,
+                "criterion": "States that in metaphase I the maternal and paternal chromosomes are arranged in random orientation relative to one another."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that this random orientation results in independent assortment of maternal and paternal genetic information into the daughter cells (contributing to genetic variation)."
+              }
+            ],
+            "model_answer": "In metaphase of mitosis, the individual chromosomes (each still consisting of sister chromatids) line up singly along the metaphase plate. In metaphase I of meiosis, the homologous chromosomes line up in pairs along the plate. In metaphase I the maternal and paternal chromosomes of each pair are oriented randomly relative to one another, so they are not all on the same side of the plate. This random orientation produces independent assortment of maternal and paternal genetic information into the daughter cells, which increases genetic variation among the gametes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fr-05",
+          "question": {
+            "prompt": "Using hair texture as an example of incomplete dominance and ABO blood type as an example of codominance, explain how incomplete dominance differs from codominance in the way the two alleles are expressed in the heterozygous phenotype.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Explains that in incomplete dominance the heterozygote shows an intermediate/blended phenotype, e.g. one dominant allele for curly hair plus one for straight gives wavy hair."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that in codominance both alleles are expressed fully and simultaneously, e.g. IA and IB together produce AB blood type (both A and B markers expressed)."
+              },
+              {
+                "points": 1,
+                "criterion": "States the key difference: incomplete dominance produces a mix/blend of the two phenotypes, whereas codominance expresses both phenotypes at the same time (not a blend)."
+              }
+            ],
+            "model_answer": "In incomplete dominance, the heterozygote shows an intermediate, blended phenotype. For hair texture, two straight (recessive) alleles give straight hair and two curly alleles give curly hair, but one of each gives wavy hair — a blend of the two. In codominance, both alleles are expressed fully and at the same time. For ABO blood type, an individual with both the IA and IB alleles produces both the A and B blood cell markers, giving AB blood type. The key difference is that incomplete dominance produces a single intermediate (mixed) phenotype, whereas codominance expresses both distinct phenotypes simultaneously rather than blending them."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fr-06",
+          "question": {
+            "prompt": "Distinguish the terms 'diploid' and 'haploid'. State the chromosome number associated with each in humans, which cell type (somatic or gamete) is which, and which process (mitosis or meiosis) produces haploid cells.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States diploid = two copies of each chromosome, 46 (23 homologous pairs) in humans."
+              },
+              {
+                "points": 1,
+                "criterion": "States haploid = one copy of each chromosome, 23 in humans."
+              },
+              {
+                "points": 1,
+                "criterion": "Correctly matches somatic cells as diploid and gametes as haploid."
+              },
+              {
+                "points": 1,
+                "criterion": "States that meiosis produces the haploid cells."
+              }
+            ],
+            "model_answer": "A diploid cell has two copies of each chromosome — in humans that is 46 chromosomes arranged as 23 homologous pairs. A haploid cell has only one copy of each chromosome — 23 in humans. Human somatic cells are diploid (46), while gametes (eggs and sperm) are haploid (23). Haploid gametes are produced by meiosis, which carries out chromosomal reduction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fr-07",
+          "question": {
+            "prompt": "Androgen insensitivity syndrome and Klinefelter syndrome both produce incomplete masculinization, but one results from a gene mutation and the other from chromosomal nondisjunction. State the genetic/chromosomal basis of each, and explain why an individual with androgen insensitivity syndrome develops an externally female phenotype despite having an XY genotype and testes.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that androgen insensitivity syndrome results from a gene mutation producing defective androgen receptors, in an XY individual."
+              },
+              {
+                "points": 1,
+                "criterion": "States that Klinefelter syndrome results from nondisjunction producing an XXY genotype."
+              },
+              {
+                "points": 1,
+                "criterion": "States that in androgen insensitivity syndrome testes are present (withdrawn/underdeveloped)."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that because the androgen receptors are defective, testosterone and DHT cannot act, so there is little masculinization of the body/brain and an external female phenotype develops."
+              }
+            ],
+            "model_answer": "Androgen insensitivity syndrome results from a gene mutation that makes the androgen receptors defective in an XY individual. Klinefelter syndrome results from chromosomal nondisjunction, which produces an XXY genotype. In androgen insensitivity syndrome, withdrawn, underdeveloped testes are present and do produce androgens, but because the androgen receptors are defective, testosterone and DHT cannot activate their target cells. As a result there is little masculinization of the body or brain, and the individual develops an externally female phenotype (with a blind-end vagina) despite the XY genotype."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fr-08",
+          "question": {
+            "prompt": "Describe three events that occur during telophase of mitosis, and explain how telophase effectively reverses two of the changes that occurred during prophase.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that new nuclear membranes/envelopes form around the separated chromosomes."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the chromosomes uncoil and return to loosely packed chromatin."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the nucleoli reappear (and/or the mitotic spindle breaks apart)."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains the reversal: in prophase the nuclear envelope disintegrated (reformed in telophase) and chromatin condensed into chromosomes (returns to chromatin in telophase)."
+              }
+            ],
+            "model_answer": "During telophase, (1) new nuclear membranes form around the separated chromosomes at each pole, (2) the chromosomes uncoil and return to loosely packed chromatin, and (3) the nucleoli reappear within the new nuclei and the mitotic spindle breaks apart. Telophase reverses two prophase events: during prophase the nuclear envelope disintegrated, and in telophase new nuclear membranes reform; and during prophase the loosely packed chromatin condensed into visible chromosomes, whereas in telophase the chromosomes uncoil back into chromatin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fr-09",
+          "question": {
+            "prompt": "In anaphase of mitosis and anaphase I of meiosis, structures are pulled to opposite poles of the cell, but what is separated differs. State what is pulled apart in each case, and explain why the daughter cells formed after meiosis I have half the chromosome number of the parent cell whereas those formed by mitosis do not.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that in mitotic anaphase the sister chromatids are separated from each other, forming individual chromosomes."
+              },
+              {
+                "points": 1,
+                "criterion": "States that in anaphase I entire (duplicated) chromosomes — not the sister chromatids — are pulled to opposite poles."
+              },
+              {
+                "points": 2,
+                "criterion": "Explains that because homologous chromosomes (not chromatids) are separated in meiosis I, only one of each homologous pair goes to each pole, halving the chromosome number (producing haploid cells)."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that in mitosis each daughter receives one chromatid from every chromosome, so the diploid chromosome number is maintained."
+              }
+            ],
+            "model_answer": "In mitotic anaphase, the sister chromatids are separated from one another, each becoming an individual chromosome pulled to opposite poles. In anaphase I of meiosis, the entire duplicated chromosomes (each still a pair of chromatids) are pulled apart — the homologous chromosomes separate, not the sister chromatids. Because meiosis I separates homologous chromosomes, only one member of each homologous pair goes to each pole, so each resulting cell has half the chromosome number of the parent — it is haploid. In mitosis, by contrast, each daughter cell receives one chromatid from every chromosome, so the full diploid chromosome number is maintained."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u4-advanced-fr-10",
+          "question": {
+            "prompt": "Contrast somatic cells and germ cells with respect to their ploidy, the cells/products they give rise to, and the type of cell division each uses to produce those products.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that somatic cells are diploid (46 chromosomes)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that germ cells produce gametes that are haploid (23 chromosomes)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that somatic cells divide by mitosis, producing two daughter cells each with 46 chromosomes."
+              },
+              {
+                "points": 2,
+                "criterion": "States that germ cells undergo meiosis to produce gametes (eggs and sperm), with chromosomal reduction to the haploid number."
+              }
+            ],
+            "model_answer": "Somatic cells are general body cells and are diploid, containing 46 chromosomes (23 homologous pairs). They divide by mitosis, producing two daughter cells that each also have 46 chromosomes, maintaining the diploid number. Germ cells, by contrast, produce gametes — eggs and sperm — which are haploid, containing only 23 chromosomes (one from each homologous pair). Germ cells achieve this through meiosis, which carries out chromosomal reduction from the diploid to the haploid number."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    }
+  }
+}

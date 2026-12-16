@@ -1,0 +1,3018 @@
+{
+  "unit_no": 3,
+  "generated_at": "2026-12-10T17:41:46.812Z",
+  "levels": {
+    "basic": {
+      "mc": [
+        {
+          "id": "u3-basic-mc-01",
+          "question": {
+            "stem": "At which stage of spermatogenesis does a cell first become haploid?",
+            "options": [
+              "Sertoli cell",
+              "Leydig cell",
+              "Primary spermatocyte",
+              "Secondary spermatocyte",
+              "Spermatogonium"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The secondary spermatocyte is the first haploid cell, produced when the diploid primary spermatocyte completes meiosis I.\n\n**Why the other options are wrong:**\n- **(A)** Sertoli cells are supporting (nurse) cells, not gametes.\n- **(B)** Leydig cells produce testosterone and are not part of the sperm lineage.\n- **(C)** Primary spermatocytes are still diploid before meiosis I.\n- **(E)** Spermatogonia are diploid germ stem cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-02",
+          "question": {
+            "stem": "The skeletal system and skeletal muscles both derive from which embryonic germ layer?",
+            "options": [
+              "Ectoderm",
+              "Periderm",
+              "Trophoblast",
+              "Mesoderm",
+              "Endoderm"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The mesoderm gives rise to the skeleton, muscles, connective tissue, heart, blood vessels, and kidneys.\n\n**Why the other options are wrong:**\n- **(A)** Ectoderm forms the nervous system, epidermis, hair, and nails.\n- **(B)** 'Periderm' is not one of the three embryonic germ layers.\n- **(C)** The trophoblast is an outer cell layer of the blastocyst, not a germ layer.\n- **(E)** Endoderm forms the epithelial lining of the GI tract, liver, pancreas, and lungs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-03",
+          "question": {
+            "stem": "The clitoris and the glans penis are considered homologous structures because they:",
+            "options": [
+              "Develop from the same bipotential external genital tissue",
+              "Both develop from the Müllerian ducts",
+              "Both produce gametes",
+              "Both secrete testosterone",
+              "Are both internal accessory sex organs"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** External genitalia begin as bipotential tissue; with DHT it forms the penis and scrotum, and without DHT it forms the clitoris and labia.\n\n**Why the other options are wrong:**\n- **(B)** External genitalia arise from bipotential tissue, not from the Müllerian ducts.\n- **(C)** Neither the clitoris nor the glans penis produces gametes; gonads do.\n- **(D)** Neither structure secretes testosterone.\n- **(E)** Both are external genitalia, not internal accessory sex organs."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-04",
+          "question": {
+            "stem": "In the blastocyst, the outer shell of cells known as the trophoblast is destined to develop into which of the following?",
+            "options": [
+              "Parts of the amniotic sac and the fetal portion of the placenta",
+              "The primary oocyte",
+              "The embryo itself",
+              "The umbilical arteries only",
+              "The three germ layers"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The trophoblast forms the chorionic (part of the amniotic) sac and the fetal portion of the placenta, while the embryoblast becomes the embryo.\n\n**Why the other options are wrong:**\n- **(B)** A primary oocyte is a female gamete, not a derivative of the trophoblast.\n- **(C)** The inner embryoblast, not the trophoblast, becomes the embryo.\n- **(D)** The umbilical vessels derive from embryonic mesoderm, not simply the trophoblast shell.\n- **(E)** The germ layers form later from the embryoblast during gastrulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-05",
+          "question": {
+            "stem": "Which hormone, secreted by the trophoblast after implantation, maintains the corpus luteum and is the hormone detected by pregnancy tests?",
+            "options": [
+              "Prolactin",
+              "Luteinizing hormone (LH)",
+              "Follicle-stimulating hormone (FSH)",
+              "Progesterone",
+              "Human chorionic gonadotropin (hCG)"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** hCG is secreted by the trophoblast, directs the corpus luteum to survive, and accumulates in maternal urine where pregnancy tests detect it.\n\n**Why the other options are wrong:**\n- **(A)** Prolactin supports lactation, not corpus luteum maintenance or pregnancy testing.\n- **(B)** LH triggers ovulation and luteinization but is not secreted by the trophoblast.\n- **(C)** FSH stimulates follicle growth and is not the implantation signal.\n- **(D)** Progesterone is produced by the corpus luteum, not detected as the primary pregnancy-test marker."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-06",
+          "question": {
+            "stem": "In the vocabulary of this unit, a 'diploid' cell is best defined as a cell that:",
+            "options": [
+              "Contains 23 chromosomes",
+              "Contains the full set of 46 chromosomes",
+              "Is unable to divide",
+              "Has no nucleus",
+              "Has twice the normal cytoplasm"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Diploid cells possess the full complement of 46 chromosomes, whereas haploid gametes carry only 23.\n\n**Why the other options are wrong:**\n- **(A)** A cell with 23 chromosomes is haploid, not diploid.\n- **(C)** Diploid cells, such as spermatogonia, can and do divide.\n- **(D)** Diploid refers to chromosome number, not to lacking a nucleus.\n- **(E)** Ploidy describes chromosome sets, not cytoplasm volume."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-07",
+          "question": {
+            "stem": "A key difference between the male and female gonads in gametogenesis is that:",
+            "options": [
+              "The testes produce 400,000 gametes at birth that decline over time",
+              "The testes produce sperm continuously after puberty, while the ovaries release typically one oocyte per cycle",
+              "The ovaries produce gametes continuously while the testes release one sperm per cycle",
+              "Only the ovaries undergo meiosis",
+              "Only the testes produce hormones"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** After puberty the testes produce 100–300 million sperm per day continuously, whereas the ovaries typically ovulate only one oocyte per roughly 28-day cycle.\n\n**Why the other options are wrong:**\n- **(A)** The declining fixed reserve of ~1–2 million then 400,000 gametes describes the ovaries, not the testes.\n- **(C)** This reverses the actual pattern of the two gonads.\n- **(D)** Both sperm and oocytes undergo meiosis during gametogenesis.\n- **(E)** Both gonads produce hormones (androgens in testes, estrogens/progesterone in ovaries)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-08",
+          "question": {
+            "stem": "During capacitation, fluids in the female reproductive tract prime sperm by removing cholesterol from the sperm head membrane. One result of this thinning is that it:",
+            "options": [
+              "Causes the sperm to lose its flagellum",
+              "Immediately fuses the sperm with the oocyte",
+              "Facilitates release of lysosomal enzymes needed to penetrate the oocyte",
+              "Blocks polyspermy",
+              "Prevents the acrosome from releasing its enzymes"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Thinning the sperm head membrane facilitates the release of the acrosome's lysosomal enzymes needed to penetrate the oocyte's exterior.\n\n**Why the other options are wrong:**\n- **(A)** Capacitation increases motility; it does not remove the flagellum.\n- **(B)** Fusion occurs later, after penetrating the corona radiata and zona pellucida.\n- **(D)** Blocking polyspermy is done by the oocyte's fast and slow blocks, not by capacitation.\n- **(E)** Capacitation enables, rather than prevents, the acrosomal reaction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-09",
+          "question": {
+            "stem": "Roughly when does implantation of the blastocyst into the uterine wall occur after fertilization, and which cells carry out the embedding?",
+            "options": [
+              "At the morula stage, by the zona pellucida",
+              "Within hours of fertilization, by the embryoblast cells",
+              "About three weeks after fertilization, by the germ layers",
+              "Immediately upon ovulation, by the granulosa cells",
+              "About one week after fertilization, by the trophoblast cells"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** At the end of the first week the blastocyst adheres to the uterine wall and embeds via its trophoblast cells.\n\n**Why the other options are wrong:**\n- **(A)** The zona pellucida is shed before implantation and does not embed the conceptus.\n- **(B)** Implantation occurs about a week later, and the trophoblast, not the embryoblast, embeds it.\n- **(C)** Germ layers form during week 3, after implantation is already underway.\n- **(D)** Ovulation releases the oocyte before fertilization; granulosa cells do not embed the blastocyst."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-10",
+          "question": {
+            "stem": "In spermatogenesis, at which step do the cells first become haploid?",
+            "options": [
+              "Spermatogonia",
+              "The zygote",
+              "Primary spermatocytes",
+              "Secondary spermatocytes",
+              "Diploid germ stem cells"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Secondary spermatocytes, formed by meiosis I from primary spermatocytes, are the first haploid cells of the sequence.\n\n**Why the other options are wrong:**\n- **(A)** Spermatogonia are diploid germ stem cells.\n- **(B)** The zygote is diploid, formed by fusion of a haploid sperm and haploid ovum.\n- **(C)** Primary spermatocytes are still diploid before completing meiosis I.\n- **(E)** Diploid germ stem cells carry the full 46 chromosomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-11",
+          "question": {
+            "stem": "What are the two main functions of the testes, the male gonads?",
+            "options": [
+              "Production of sperm and production of androgens such as testosterone",
+              "Storage of mature sperm and production of seminal fluid",
+              "Lubrication of the urethra and production of testosterone",
+              "Delivery of sperm and production of estrogens",
+              "Production of sperm and secretion of hCG"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The testes are the male gonads and produce both sperm and androgens, the most important of which is testosterone.\n\n**Why the other options are wrong:**\n- **(B)** Storage of mature sperm occurs in the epididymis, and seminal fluid is made by the seminal vesicles, not the testes.\n- **(C)** Lubrication of the urethra is the role of the bulbourethral glands, not the testes.\n- **(D)** Sperm delivery is a function of the penis, and the testes do not primarily produce estrogens.\n- **(E)** hCG is secreted by the trophoblast during pregnancy, not by the testes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-12",
+          "question": {
+            "stem": "During the monthly ovarian cycle, what triggers a primary oocyte to resume meiosis and become a secondary oocyte?",
+            "options": [
+              "The LH surge",
+              "The release of inhibin",
+              "A drop in progesterone",
+              "The decline in estradiol",
+              "A rise in hCG"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The LH surge restarts meiosis in some primary oocytes, converting them into secondary (haploid) oocytes within tertiary follicles.\n\n**Why the other options are wrong:**\n- **(B)** Inhibin acts to regulate FSH levels, not to restart meiosis.\n- **(C)** A drop in progesterone triggers menstruation, not oocyte maturation.\n- **(D)** Declining estradiol is associated with the end of the luteal phase, not with oocyte maturation.\n- **(E)** hCG is secreted only after fertilization and implantation, not during the normal ovarian cycle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-13",
+          "question": {
+            "stem": "At which stage of spermatogenesis do the cells first become haploid?",
+            "options": [
+              "Primary spermatocytes",
+              "Leydig cells",
+              "Sertoli cells",
+              "Secondary spermatocytes",
+              "Spermatogonia"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Primary spermatocytes (diploid) divide via meiosis I to form secondary spermatocytes, which are the first haploid cells in the process.\n\n**Why the other options are wrong:**\n- **(A)** Primary spermatocytes are still diploid before meiosis I.\n- **(B)** Leydig cells produce testosterone and are not part of the gamete lineage.\n- **(C)** Sertoli cells are supporting cells, not developing gametes.\n- **(E)** Spermatogonia are diploid male germ stem cells that divide by mitosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-14",
+          "question": {
+            "stem": "In the blastocyst, what is the fate of the inner cell mass (embryoblast)?",
+            "options": [
+              "It develops into the placenta and chorionic sac",
+              "It develops into the embryo",
+              "It embeds the blastocyst into the uterine wall",
+              "It secretes human chorionic gonadotropin",
+              "It forms the fluid-filled blastocoel"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The embryoblast (inner cell mass) is the group of cells fated to become the embryo.\n\n**Why the other options are wrong:**\n- **(A)** The outer trophoblast cells, not the embryoblast, develop into the placenta and chorionic sac.\n- **(C)** Trophoblast cells embed the blastocyst into the uterine wall during implantation.\n- **(D)** The trophoblast secretes hCG.\n- **(E)** The blastocoel is a fluid-filled cavity, not a cell mass fate."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-15",
+          "question": {
+            "stem": "Which stage of folliculogenesis is characterized by the first appearance of a large, fluid-filled antrum within the follicle?",
+            "options": [
+              "Secondary follicle",
+              "Tertiary follicle",
+              "Primary follicle",
+              "Corpus luteum",
+              "Primordial follicle"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Tertiary (antral) follicles are defined by the presence of a large, fully formed antrum of follicular fluid, and this stage marks the beginning of gonadotropin-dependent development.\n\n**Why the other options are wrong:**\n- **(A)** Secondary follicles have multiple granulosa layers and theca cells, but the fluid has not yet pooled into a single antrum.\n- **(C)** Primary follicles have cuboidal granulosa cells but no antrum.\n- **(D)** The corpus luteum forms from the follicle remnants after ovulation, not during folliculogenesis.\n- **(E)** Primordial follicles have only a single flat layer of granulosa cells and no antrum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-16",
+          "question": {
+            "stem": "In terms of weeks from fertilization, when is a developing human referred to as an embryo?",
+            "options": [
+              "Weeks 12–17",
+              "Week 9 until birth",
+              "Weeks 14–16",
+              "Implantation through week 2",
+              "Weeks 3–8"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** A developing human is called an embryo during weeks 3–8 of gestation.\n\n**Why the other options are wrong:**\n- **(A)** Weeks 12–17 is when the placenta takes over hormone secretion, not a gestational stage name.\n- **(B)** From week 9 until birth the developing human is called a fetus.\n- **(C)** Weeks 14–16 marks completion of placentation, not the embryonic period.\n- **(D)** The first 2 weeks (implantation through week 2) are the pre-embryonic period."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-17",
+          "question": {
+            "stem": "Which pair of cell types in the male and female gonads perform parallel supporting roles in gametogenesis?",
+            "options": [
+              "Sertoli cells in the testis and theca cells in the ovary",
+              "Leydig cells in the testis and corpus luteum in the ovary",
+              "Sertoli cells in the testis and granulosa cells in the ovary",
+              "Leydig cells in the testis and granulosa cells in the ovary",
+              "Spermatogonia in the testis and oogonia in the ovary"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Sertoli (nurse) cells support developing sperm, and granulosa cells surround and support the developing oocyte, performing parallel supporting roles.\n\n**Why the other options are wrong:**\n- **(A)** Theca cells produce androgens, more analogous to Leydig cells than to Sertoli cells.\n- **(B)** The corpus luteum is an endocrine structure formed after ovulation, not a gamete-supporting cell type.\n- **(D)** Leydig cells produce testosterone and are not the primary gamete-supporting cells.\n- **(E)** Spermatogonia and oogonia are the gamete stem cells themselves, not supporting cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-18",
+          "question": {
+            "stem": "What change to the sperm's head occurs during capacitation in the female reproductive tract?",
+            "options": [
+              "Lysosomal enzymes are synthesized in the head",
+              "The haploid nucleus becomes diploid",
+              "Cholesterol is removed, thinning the membrane",
+              "The flagellum detaches from the midpiece",
+              "The acrosome is completely shed"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** During capacitation, fluids in the upper female tract remove cholesterol from the sperm head, thinning the membrane to facilitate release of lysosomal enzymes.\n\n**Why the other options are wrong:**\n- **(A)** Lysosomal enzymes are already stored in the acrosome, not newly synthesized during capacitation.\n- **(B)** The sperm nucleus remains haploid; it does not become diploid.\n- **(D)** The flagellum remains attached and is actually hyperactivated during capacitation.\n- **(E)** The acrosome is not shed during capacitation; it releases its enzymes later during the acrosomal reaction."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-19",
+          "question": {
+            "stem": "The clitoris in the female and the glans penis in the male are homologous because they:",
+            "options": [
+              "Both develop from the Müllerian ducts",
+              "Both produce gametes",
+              "Originate from the same embryonic tissue and can become engorged with blood",
+              "Both secrete lubricating fluid during arousal",
+              "Both convey gametes to the exterior"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The clitoris originates from the same cells as the glans penis and, like the penis, can become engorged with blood under autonomic control.\n\n**Why the other options are wrong:**\n- **(A)** External genitalia develop from bipotential tissue, not the Müllerian ducts.\n- **(B)** Neither the clitoris nor the glans penis produces gametes; the gonads do.\n- **(D)** Secretion of lubricating fluid is the role of vestibular and bulbourethral glands, not these structures.\n- **(E)** The clitoris does not convey gametes; the glans penis helps deliver sperm, so this is not a shared homologous function."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-20",
+          "question": {
+            "stem": "Which sequence correctly lists the developmental stages from fertilization through the structure that implants in the uterus?",
+            "options": [
+              "Zygote → morula → blastocyst",
+              "Blastocyst → morula → zygote",
+              "Zygote → blastocyst → morula",
+              "Morula → zygote → blastocyst",
+              "Zygote → embryoblast → morula"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** After fertilization the zygote divides to form a 16-cell morula, which then becomes a blastocyst that implants in the uterus.\n\n**Why the other options are wrong:**\n- **(B)** This reverses the entire correct sequence of development.\n- **(C)** The morula forms before the blastocyst, not after.\n- **(D)** The zygote is the first stage; it precedes the morula.\n- **(E)** The embryoblast is the inner cell mass of the blastocyst, not a stage preceding the morula."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-21",
+          "question": {
+            "stem": "Which hormone, secreted by the trophoblast after implantation, maintains the corpus luteum so it continues producing progesterone and estrogens early in pregnancy?",
+            "options": [
+              "Luteinizing hormone (LH)",
+              "Human chorionic gonadotropin (hCG)",
+              "Follicle-stimulating hormone (FSH)",
+              "Inhibin",
+              "Gonadotropin-releasing hormone (GnRH)"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** hCG is secreted by trophoblast cells and directs the corpus luteum to survive and keep producing progesterone and estrogens until the placenta takes over.\n\n**Why the other options are wrong:**\n- **(A)** LH triggers ovulation and luteinization, not maintenance of the corpus luteum during pregnancy.\n- **(C)** FSH stimulates follicle growth and is suppressed during pregnancy.\n- **(D)** Inhibin suppresses FSH release and is produced by granulosa/Sertoli cells, not the trophoblast.\n- **(E)** GnRH is a hypothalamic hormone that stimulates the pituitary, not a trophoblast product."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-22",
+          "question": {
+            "stem": "In this unit, what is the correct meaning of the term 'diploid'?",
+            "options": [
+              "A cell that has not yet undergone any division",
+              "A cell containing only 23 chromosomes",
+              "A sex cell specialized for reproduction",
+              "A cell containing a full set of 46 chromosomes",
+              "A cell with three complete sets of chromosomes"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Diploid cells, such as somatic cells and the zygote, contain the full set of 46 chromosomes.\n\n**Why the other options are wrong:**\n- **(A)** Division status does not define ploidy.\n- **(B)** A cell with 23 chromosomes is haploid, not diploid.\n- **(C)** A specialized reproductive sex cell is a gamete, defined by function rather than chromosome number.\n- **(E)** Three chromosome sets describes a triploid (non-viable) cell."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-23",
+          "question": {
+            "stem": "During sperm capacitation in the female reproductive tract, what change occurs to the sperm?",
+            "options": [
+              "The flagellum is shed to reduce drag",
+              "The acrosome enlarges and fills with new digestive enzymes",
+              "The haploid nucleus doubles its chromosome number",
+              "Cholesterol is removed from the head membrane, thinning it to facilitate release of lysosomal enzymes",
+              "A protective glycoprotein coat is added to the head"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Capacitation depletes cholesterol from the sperm head membrane, thinning it so lysosomal enzymes can later be released onto the oocyte.\n\n**Why the other options are wrong:**\n- **(A)** The flagellum is retained and becomes hyperactivated, not shed.\n- **(B)** The acrosome already contains its enzymes; capacitation primes release rather than enlarging it.\n- **(C)** Sperm remain haploid; there is no chromosome doubling.\n- **(E)** Capacitation removes membrane components rather than adding a glycoprotein coat."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-24",
+          "question": {
+            "stem": "External genitalia are less sensitive to testosterone, so their masculinization requires conversion of testosterone to which molecule?",
+            "options": [
+              "Estradiol",
+              "Müllerian-inhibiting hormone",
+              "Progesterone",
+              "Inhibin",
+              "Dihydrotestosterone (DHT)"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The enzyme 5α-reductase in genital tissues converts testosterone to DHT, which is required to masculinize the external genitalia.\n\n**Why the other options are wrong:**\n- **(A)** Estradiol is an estrogen, not the androgen needed for masculinizing external genitalia.\n- **(B)** Müllerian-inhibiting hormone causes Müllerian duct degeneration, not external genitalia development.\n- **(C)** Progesterone is a female sex steroid, not involved here.\n- **(D)** Inhibin regulates FSH and does not act on external genitalia."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-25",
+          "question": {
+            "stem": "During which stage of folliculogenesis does an antrum (a fluid-filled cavity) first become large and fully formed?",
+            "options": [
+              "Primary follicle",
+              "Primordial follicle",
+              "Secondary follicle",
+              "Corpus luteum",
+              "Tertiary follicle"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Tertiary (antral) follicles are defined by a large, fully formed antrum of follicular fluid.\n\n**Why the other options are wrong:**\n- **(A)** Primary follicles have cuboidal granulosa cells but no antrum.\n- **(B)** Primordial follicles have only a single flat layer of granulosa cells and no antrum.\n- **(C)** Secondary follicles have multiple granulosa layers and theca cells but only begin collecting follicular fluid.\n- **(D)** The corpus luteum forms after ovulation and is not a follicle stage with an antrum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-26",
+          "question": {
+            "stem": "Into which structures does the embryoblast (inner cell mass) of the blastocyst develop?",
+            "options": [
+              "The chorionic sac",
+              "The amniotic fluid",
+              "The maternal endometrium",
+              "The fetal portion of the placenta",
+              "The embryo itself"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The embryoblast (inner cell mass) is fated to become the embryo.\n\n**Why the other options are wrong:**\n- **(A)** The chorionic sac develops from trophoblast cells.\n- **(B)** Amniotic fluid fills the amnion and is not a cell fate of the embryoblast.\n- **(C)** The maternal endometrium is maternal tissue, not derived from the blastocyst.\n- **(D)** The fetal portion of the placenta develops from trophoblast cells, not the embryoblast."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-27",
+          "question": {
+            "stem": "According to the gestational periods described in this unit, during which weeks is the developing human called an embryo?",
+            "options": [
+              "The entire first trimester",
+              "Week 9 to birth",
+              "Weeks 3–8",
+              "Weeks 14–16",
+              "Implantation through week 2"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** A developing human is referred to as an embryo during weeks 3–8 of gestation.\n\n**Why the other options are wrong:**\n- **(A)** The first trimester (13 weeks) spans more than just the embryonic period.\n- **(B)** Week 9 to birth is the fetal period.\n- **(D)** Weeks 14–16 falls within the fetal period, when placentation completes.\n- **(E)** Implantation through week 2 is the pre-embryonic period."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-28",
+          "question": {
+            "stem": "Testosterone in the testes is produced by which cells?",
+            "options": [
+              "Theca cells",
+              "Leydig (interstitial) cells",
+              "Sertoli (nurse) cells",
+              "Granulosa cells",
+              "Spermatogonia"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Leydig cells, also called interstitial cells, sit between the seminiferous tubules and produce testosterone.\n\n**Why the other options are wrong:**\n- **(A)** Theca cells produce androgens in the ovary, not in the testes.\n- **(C)** Sertoli cells support sperm development and produce inhibin and Müllerian-inhibiting hormone, not testosterone.\n- **(D)** Granulosa cells are found in ovarian follicles, not the testes.\n- **(E)** Spermatogonia are germ stem cells that develop into sperm, not hormone producers."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-29",
+          "question": {
+            "stem": "At which point does a secondary oocyte complete meiosis II to become a mature ovum?",
+            "options": [
+              "During ovulation",
+              "As soon as the follicle becomes tertiary",
+              "Only after a sperm penetrates the oocyte",
+              "When the primary oocyte forms before birth",
+              "At the moment of the LH surge"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Meiosis II is completed only if a sperm succeeds in penetrating the secondary oocyte, producing the mature haploid ovum.\n\n**Why the other options are wrong:**\n- **(A)** The oocyte is ovulated while still arrested in meiosis II.\n- **(B)** The tertiary stage precedes ovulation and does not complete meiosis II.\n- **(D)** Before birth, oogonia form primary oocytes arrested in meiosis I.\n- **(E)** The LH surge triggers completion of meiosis I (primary to secondary oocyte), not meiosis II."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-mc-30",
+          "question": {
+            "stem": "A feature shared by both male and female gonads is that each one:",
+            "options": [
+              "Produces both gametes and sex steroid hormones",
+              "Produces one gamete per month",
+              "Is located inside the pelvic cavity",
+              "Produces millions of gametes per day",
+              "Stops producing gametes before birth"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Both the testes and ovaries produce gametes and secrete sex steroid hormones (androgens or estrogens/progesterone).\n\n**Why the other options are wrong:**\n- **(B)** Ovaries typically ovulate one oocyte per month, but testes produce millions of sperm daily.\n- **(C)** The testes descend into the scrotum outside the pelvic cavity, while ovaries remain inside it.\n- **(D)** Only the testes produce millions of gametes daily; ovaries do not.\n- **(E)** Sperm production begins at puberty and continues throughout life, not stopping before birth."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u3-basic-tf-01",
+          "question": {
+            "stem": "The clitoris and the glans penis develop from the same embryonic tissue.",
+            "correct": true,
+            "explanation": "The clitoris (glans clitoris) originates from the same cells as the glans penis and, like the penis, can become engorged with blood under autonomic control. They are homologous external structures."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-02",
+          "question": {
+            "stem": "After the sperm and ovum nuclei fuse, the resulting zygote first develops into a blastocyst and then into a morula before implanting.",
+            "correct": false,
+            "explanation": "The order is reversed. The zygote divides into a morula (a solid ~16-cell mass) first, and then becomes a blastocyst (a hollow, fluid-filled ball of ~100 cells) that implants in the uterus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-03",
+          "question": {
+            "stem": "The ovarian follicular phase corresponds to the proliferative phase of the uterine cycle, when rising estradiol causes the endometrium to thicken.",
+            "correct": true,
+            "explanation": "During the follicular phase, growing tertiary follicles secrete increasing estradiol, which stimulates the stratum functionalis of the endometrium to proliferate and thicken — the proliferative phase of the uterine cycle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-04",
+          "question": {
+            "stem": "A developing human is referred to as an embryo during weeks 3–8 of gestation and a fetus from the ninth week until birth.",
+            "correct": true,
+            "explanation": "The first 2 weeks are the pre-embryonic stage, weeks 3–8 are the embryonic period, and from week 9 until birth the developing human is called a fetus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-05",
+          "question": {
+            "stem": "Primary spermatocytes are haploid, having already completed meiosis.",
+            "correct": false,
+            "explanation": "Primary spermatocytes are diploid. They divide by meiosis I to form haploid secondary spermatocytes, which then undergo meiosis II to form haploid spermatids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-06",
+          "question": {
+            "stem": "During capacitation, fluids in the female reproductive tract remove cholesterol from the sperm head, thinning its membrane to facilitate release of acrosomal enzymes.",
+            "correct": true,
+            "explanation": "Capacitation primes the sperm by depleting cholesterol from the head membrane, thinning it to help release lysosomal (acrosomal) enzymes, and the thinned membrane also allows Ca2+ entry that triggers hyperactivated motility."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-07",
+          "question": {
+            "stem": "Progesterone secreted by the corpus luteum inhibits uterine contractions, and a drop in progesterone near the end of pregnancy allows contractions to intensify.",
+            "correct": true,
+            "explanation": "Progesterone inhibits myometrial contractions, protecting against preterm birth. Late in gestation progesterone plateaus and falls while estrogen rises, and this increased estrogen-to-progesterone ratio allows contractions to begin."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-08",
+          "question": {
+            "stem": "During weeks 2–3, the allantois develops as a finger-like outpocketing of the yolk sac and becomes part of the urinary bladder.",
+            "correct": true,
+            "explanation": "The allantois is a primitive excretory duct that arises as an outpocketing of the yolk sac during week 3 and later becomes part of the bladder; its stalk, with that of the yolk sac, helps form the umbilical cord."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-09",
+          "question": {
+            "stem": "The first polar body produced during oogenesis is the cell that is eventually ovulated and can be fertilized.",
+            "correct": false,
+            "explanation": "The first polar body is the smaller cell that receives little cytoplasm and disintegrates. It is the larger secondary oocyte that is ovulated and can be fertilized."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-10",
+          "question": {
+            "stem": "The progression of follicles from primordial to primary to secondary to early tertiary stages occurs independently of the gonadotropins LH and FSH.",
+            "correct": true,
+            "explanation": "The early stages of folliculogenesis (primordial to early tertiary) are gonadotropin-independent and take several months. Only the later tertiary stages, culminating in ovulation, become gonadotropin-dependent during the monthly cycle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-11",
+          "question": {
+            "stem": "Human chorionic gonadotropin (hCG), secreted by the trophoblast after implantation, keeps the corpus luteum alive so it continues producing progesterone and estrogens.",
+            "correct": true,
+            "explanation": "True. hCG directs the corpus luteum to survive and keep secreting progesterone and estrogens, preventing menses until the placenta takes over hormone production. hCG is the hormone detected by pregnancy tests."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-12",
+          "question": {
+            "stem": "In both males and females, LH acts on the gonads to stimulate steroid hormone production—testosterone by Leydig cells in the testes and estradiol via the theca and granulosa cells of the ovarian follicle.",
+            "correct": true,
+            "explanation": "True. LH stimulates Leydig cells to produce testosterone in males, and in females LH stimulates the granulosa and theca cells of the follicle to produce estradiol, illustrating a parallel between the two systems."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-13",
+          "question": {
+            "stem": "Fertilization combines a haploid ovum and a haploid sperm to produce a diploid zygote.",
+            "correct": true,
+            "explanation": "True. Each gamete carries 23 chromosomes (haploid); their fusion restores the full 46-chromosome diploid number in the zygote."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-14",
+          "question": {
+            "stem": "The clitoris and the glans penis develop from completely different embryonic tissues and are not homologous structures.",
+            "correct": false,
+            "explanation": "False. The clitoris originates from the same bipotential tissue as the glans penis, so they are homologous. Both are richly supplied with nerve endings and can become engorged with blood under autonomic control."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-15",
+          "question": {
+            "stem": "Primordial follicles, which are present in newborn females and are the predominant follicle type throughout life, consist of a primary oocyte surrounded by a single flat layer of granulosa cells.",
+            "correct": true,
+            "explanation": "True. Primordial follicles have only a single flat (squamous) layer of granulosa cells surrounding a primary oocyte and can remain in this resting state for years."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-16",
+          "question": {
+            "stem": "During capacitation, the female reproductive tract fluids add cholesterol to the sperm head membrane to strengthen it before fertilization.",
+            "correct": false,
+            "explanation": "False. Capacitation removes cholesterol from the sperm head membrane, thinning it to facilitate release of acrosomal enzymes and allow Ca2+ entry that triggers hyperactivation. It does not add cholesterol."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-17",
+          "question": {
+            "stem": "A gamete is a specialized sex cell that carries 23 chromosomes, half the number found in a somatic cell.",
+            "correct": true,
+            "explanation": "True. Gametes (sperm and oocytes) are haploid, carrying 23 chromosomes—one half the number found in the body's somatic cells, which have 46."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-18",
+          "question": {
+            "stem": "Blood concentrations of progesterone are much higher during the luteal phase of the ovarian cycle than during the follicular phase.",
+            "correct": true,
+            "explanation": "True. After ovulation the corpus luteum forms and secretes large amounts of progesterone during the luteal phase (which corresponds to the uterine secretory phase), whereas progesterone is low during the follicular phase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-19",
+          "question": {
+            "stem": "After fertilization, the zygote reaches the uterus as a blastocyst before it has formed the morula stage.",
+            "correct": false,
+            "explanation": "False. The correct order is zygote → morula (about a 16-cell solid mass that reaches the uterus around day 3) → blastocyst (about 100 cells with a fluid-filled blastocoel). The morula precedes the blastocyst."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-20",
+          "question": {
+            "stem": "The inner cell mass (embryoblast) of the blastocyst develops into the embryo, while the outer trophoblast develops into parts of the amniotic sac and the fetal portion of the placenta.",
+            "correct": true,
+            "explanation": "True. The embryoblast is fated to become the embryo, whereas the trophoblast forms the chorionic sac and the fetal contribution to the placenta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-21",
+          "question": {
+            "stem": "Lactobacillus bacteria in the vagina secrete lactic acid, which maintains an acidic pH below 4.5 that helps kill potential pathogens.",
+            "correct": true,
+            "explanation": "The vagina is home to Lactobacillus bacteria that secrete lactic acid, keeping the pH below 4.5. This acidic environment is inhospitable to pathogenic organisms, making the vagina a self-cleansing organ."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-22",
+          "question": {
+            "stem": "Primary spermatocytes are haploid cells that divide by meiosis II to form secondary spermatocytes.",
+            "correct": false,
+            "explanation": "Primary spermatocytes are diploid and divide by meiosis I to form secondary spermatocytes, which are haploid. The secondary spermatocytes then divide by meiosis II to form spermatids."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-23",
+          "question": {
+            "stem": "During capacitation, fluids in the female reproductive tract remove cholesterol from the sperm head, thinning the membrane to facilitate release of acrosomal enzymes.",
+            "correct": true,
+            "explanation": "Capacitation primes the sperm by depleting cholesterol from the membrane of the sperm head. This thins the membrane, facilitating release of the lysosomal enzymes needed to penetrate the oocyte, and also allows Ca2+ entry that triggers hyperactivation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-24",
+          "question": {
+            "stem": "The progression of follicles from primordial to primary to secondary and early tertiary stages requires FSH and LH and only occurs during the monthly ovarian cycle.",
+            "correct": false,
+            "explanation": "The early stages of folliculogenesis (primordial to primary to secondary to early tertiary) are gonadotropin-independent and take several months, regulated by other signalling molecules. Only the later tertiary follicle stages become gonadotropin-dependent and part of the monthly cycle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-25",
+          "question": {
+            "stem": "Progesterone is produced in large amounts by the corpus luteum during the luteal phase of the ovarian cycle.",
+            "correct": true,
+            "explanation": "After ovulation, the LH surge triggers luteinization of remaining granulosa and theca cells into the corpus luteum, which produces estradiol but now also large amounts of progesterone during the luteal phase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-26",
+          "question": {
+            "stem": "A newborn female has about 1 to 2 million primary oocytes, and this number declines to roughly 400,000 by puberty.",
+            "correct": true,
+            "explanation": "Primary oocytes are formed before birth and remain arrested in prophase of meiosis I. Their number declines from 1-2 million in the infant to approximately 400,000 at puberty, reaching zero by the end of menopause."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-27",
+          "question": {
+            "stem": "A diploid cell contains 46 chromosomes, while a haploid gamete contains 23 chromosomes.",
+            "correct": true,
+            "explanation": "Diploid cells (most body cells) carry all 46 chromosomes. Gametes (sperm and ova) are haploid, carrying only 23 chromosomes, so that fertilization restores the diploid number of 46."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-28",
+          "question": {
+            "stem": "The clitoris and the glans penis develop from the same embryonic tissue and both can become engorged with blood under autonomic nervous system control.",
+            "correct": true,
+            "explanation": "The clitoris originates from the same cells as the glans penis. Like the penis, it has abundant nerve endings, can become engorged with blood, and is regulated by the autonomic nervous system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-29",
+          "question": {
+            "stem": "The morula stage occurs after the blastocyst stage, once the embryo has implanted in the uterine wall.",
+            "correct": false,
+            "explanation": "The morula (a 16-cell solid mass) comes before the blastocyst. The zygote divides into a morula, which then develops into a blastocyst with a fluid-filled cavity; it is the blastocyst that implants in the uterine wall."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-tf-30",
+          "question": {
+            "stem": "The embryoblast (inner cell mass) develops into the embryo, while the trophoblast (outer shell) develops into parts of the amniotic sac and the fetal portion of the placenta.",
+            "correct": true,
+            "explanation": "In the blastocyst, the inner cell mass (embryoblast) is fated to become the embryo, while the outer trophoblast cells develop into the chorionic sac and the fetal portion of the placenta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u3-basic-fitb-01",
+          "question": {
+            "stem": "The hormone ____________, secreted by the trophoblast after implantation, maintains the corpus luteum so it keeps producing estrogens and progesterone early in pregnancy.",
+            "answer": "chorionic gonadotropin (human)",
+            "accepted_synonyms": [
+              "human chorionic gonadotropin",
+              "hCG",
+              "chorionic gonadotropin",
+              "human chorionic gonadotropin (hCG)"
+            ],
+            "explanation": "hCG from the trophoblast directs the corpus luteum to survive and continue secreting hormones until the placenta takes over."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-02",
+          "question": {
+            "stem": "The dramatic burst of ____________ caused by a switch to positive feedback from the dominant follicle's high estrogen is what directly triggers ovulation.",
+            "answer": "luteinizing hormone (LH)",
+            "accepted_synonyms": [
+              "luteinizing hormone",
+              "LH"
+            ],
+            "explanation": "High estrogen from the dominant follicle triggers positive feedback and the LH surge, which causes ovulation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-03",
+          "question": {
+            "stem": "Approximately three days after fertilization, the solid 16-cell mass that reaches the uterus is called the ____________.",
+            "answer": "morula",
+            "accepted_synonyms": [
+              "morulae"
+            ],
+            "explanation": "After cleavage, the 16-cell compacted mass that reaches the uterus is the morula, which later hollows into a blastocyst."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-04",
+          "question": {
+            "stem": "During gastrulation the embryo forms three germ layers; the ____________ gives rise to the central and peripheral nervous systems, sensory organs, epidermis, hair, and nails.",
+            "answer": "ectoderm",
+            "accepted_synonyms": [
+              "ectoderm layer"
+            ],
+            "explanation": "The ectoderm is the outermost germ layer producing nervous system, sensory organs, epidermis, hair, and nails."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-05",
+          "question": {
+            "stem": "The process of ____________ occurs as fluids in the female reproductive tract remove cholesterol from the sperm head, thinning the membrane so the sperm gains the ability to penetrate the oocyte.",
+            "answer": "capacitation",
+            "accepted_synonyms": [
+              "capacitation (priming)",
+              "priming"
+            ],
+            "explanation": "Capacitation primes the sperm by depleting cholesterol from its membrane, enabling later release of acrosomal enzymes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-06",
+          "question": {
+            "stem": "A specialized sex cell carrying 23 chromosomes—half the number found in somatic cells—is called a(n) ____________.",
+            "answer": "gametes",
+            "accepted_synonyms": [
+              "gamete"
+            ],
+            "explanation": "Gametes are the haploid sex cells (sperm and oocyte) carrying 23 chromosomes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-07",
+          "question": {
+            "stem": "In the ovarian cycle, the follicle type with a large, fully formed, fluid-filled antrum is the tertiary (antral) follicle, which develops during the ____________ phase.",
+            "answer": "follicular phase",
+            "accepted_synonyms": [
+              "follicular"
+            ],
+            "explanation": "Tertiary follicle development and estrogen secretion mark the follicular phase of the ovarian cycle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-08",
+          "question": {
+            "stem": "In the testis, testosterone is produced by the interstitial cells, also known as the ____________, located between the seminiferous tubules.",
+            "answer": "interstitial cells / Leydig cells",
+            "accepted_synonyms": [
+              "Leydig cells",
+              "Leydig cell",
+              "interstitial cells",
+              "interstitial cell"
+            ],
+            "explanation": "Leydig (interstitial) cells sit between the seminiferous tubules and produce testosterone in response to LH."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-09",
+          "question": {
+            "stem": "After roughly 5–6 cleavage divisions, the 16-cell solid mass that reaches the uterus about 3 days after fertilization is called the ____________.",
+            "answer": "morula",
+            "accepted_synonyms": [
+              "morula stage"
+            ],
+            "explanation": "The morula is the compacted 16-cell mass that arrives in the uterus before becoming a blastocyst."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-10",
+          "question": {
+            "stem": "In spermatogenesis, diploid spermatogonia divide by ____________ to produce more diploid cells before any cell enters meiosis.",
+            "answer": "mitosis",
+            "accepted_synonyms": [
+              "mitotic division"
+            ],
+            "explanation": "Spermatogonia undergo mitosis to maintain the stem cell population and form primary spermatocytes, which then enter meiosis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-11",
+          "question": {
+            "stem": "The uterine phase during which the endometrial glands secrete glycogen-rich fluid, driven by progesterone from the corpus luteum, is called the ____________.",
+            "answer": "secretory phase",
+            "accepted_synonyms": [
+              "secretory"
+            ],
+            "explanation": "The ovarian luteal phase maps onto the uterine secretory phase, when high progesterone maintains and prepares the endometrium for implantation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-12",
+          "question": {
+            "stem": "The male gonads, which produce both sperm and androgens such as testosterone, are the ____________.",
+            "answer": "testes",
+            "accepted_synonyms": [
+              "testis",
+              "testicles",
+              "testicle"
+            ],
+            "explanation": "Slide 4 identifies the testes as the male gonads responsible for sperm and androgen production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-13",
+          "question": {
+            "stem": "Before they can penetrate the oocyte, sperm must be primed in the female reproductive tract by removing cholesterol from their membrane, a process called ____________.",
+            "answer": "capacitation",
+            "accepted_synonyms": [
+              "capacitated"
+            ],
+            "explanation": "Capacitation thins the sperm head membrane, enabling release of lysosomal enzymes needed for fertilization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-14",
+          "question": {
+            "stem": "During organogenesis in the embryonic period, the tissue between developing fingers and toes disintegrates by a process of programmed cell death known as ____________.",
+            "answer": "apoptosis",
+            "accepted_synonyms": [
+              "programmed cell death"
+            ],
+            "explanation": "Slide 64 states that apoptosis removes the webbing between digits as hands and feet form."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-15",
+          "question": {
+            "stem": "During folliculogenesis, the outer supporting cells of a secondary follicle differentiate into ____________, which produce androgens that granulosa cells convert into estrogens.",
+            "answer": "theca cells",
+            "accepted_synonyms": [
+              "theca",
+              "thecal cells"
+            ],
+            "explanation": "Theca cells produce androgens that granulosa cells convert to estrogens during the gonadotropin-independent secondary follicle stage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-16",
+          "question": {
+            "stem": "The hormone secreted by the trophoblast after implantation, which maintains the corpus luteum and is detected by pregnancy tests, is ____________.",
+            "answer": "chorionic gonadotropin (human)",
+            "accepted_synonyms": [
+              "human chorionic gonadotropin",
+              "hCG",
+              "chorionic gonadotropin",
+              "HCG"
+            ],
+            "explanation": "hCG directs the corpus luteum to survive and continue producing progesterone and estrogens until the placenta takes over."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-17",
+          "question": {
+            "stem": "The inner cell mass of the blastocyst, which is fated to become the embryo itself, is called the ____________.",
+            "answer": "embryoblast",
+            "accepted_synonyms": [
+              "inner cell mass",
+              "embryo blast"
+            ],
+            "explanation": "The embryoblast forms the embryo, while the outer trophoblast develops into the placenta and chorionic sac."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-18",
+          "question": {
+            "stem": "The thick-walled muscular tube that transports sperm from the epididymis up into the pelvic cavity, and the segment cut during a vasectomy, is the ____________.",
+            "answer": "ductus (vas) deferens",
+            "accepted_synonyms": [
+              "ductus deferens",
+              "vas deferens",
+              "ductus (vas) deferens"
+            ],
+            "explanation": "The ductus (vas) deferens carries sperm from the epididymis toward the ampulla and is the structure severed in a vasectomy."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-19",
+          "question": {
+            "stem": "After fertilization, the zygote undergoes rapid cell divisions and reaches the uterus about 3 days later as a solid 16-cell ball called the ____________.",
+            "answer": "morula",
+            "accepted_synonyms": [
+              "morulae"
+            ],
+            "explanation": "The morula is the compact 16-cell stage that reaches the uterus before becoming a blastocyst."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-20",
+          "question": {
+            "stem": "In the timeline of gestation, a developing human is referred to as a ____________ from the ninth week of gestation until birth.",
+            "answer": "fetus",
+            "accepted_synonyms": [
+              "foetus"
+            ],
+            "explanation": "The embryonic period spans weeks 3–8; from week 9 until birth the developing human is called a fetus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-21",
+          "question": {
+            "stem": "The uterine phase in which estradiol and progesterone from the corpus luteum maintain the thickened endometrium and the endometrial glands secrete a glycogen-rich fluid is called the ____________.",
+            "answer": "secretory phase",
+            "accepted_synonyms": [
+              "secretory"
+            ],
+            "explanation": "The secretory phase of the uterine cycle corresponds to the ovarian luteal phase, when high progesterone maintains the stratum functionalis and endometrial glands secrete glycogen-rich fluid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-22",
+          "question": {
+            "stem": "A developing human is referred to as a ____________ from the ninth week of gestation until birth.",
+            "answer": "fetus",
+            "accepted_synonyms": [
+              "foetus"
+            ],
+            "explanation": "The embryonic period lasts weeks 3–8; from week 9 until birth the developing human is called a fetus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-23",
+          "question": {
+            "stem": "The innermost layer of the uterine wall, consisting of a stratum basalis and a stratum functionalis, is the ____________.",
+            "answer": "endometrium",
+            "accepted_synonyms": [],
+            "explanation": "The endometrium is the innermost uterine layer; only its stratum functionalis is shed during menstruation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-24",
+          "question": {
+            "stem": "During their journey through the female reproductive tract, sperm acquire the ability to fertilize an oocyte through a priming process called ____________, which depletes cholesterol from the sperm head membrane.",
+            "answer": "capacitation",
+            "accepted_synonyms": [],
+            "explanation": "Capacitation primes sperm by thinning the head membrane, allowing later release of acrosomal enzymes and enabling fertilization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-25",
+          "question": {
+            "stem": "The male gonads, which produce both sperm and androgens, are the ____________.",
+            "answer": "testes",
+            "accepted_synonyms": [
+              "testis",
+              "testicles",
+              "testicle"
+            ],
+            "explanation": "The testes are the male gonads that produce sperm and androgens such as testosterone, paralleling the ovaries in females."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-26",
+          "question": {
+            "stem": "In the HPG axis, the anterior pituitary gonadotropin that binds to Sertoli cells to promote spermatogenesis is ____________.",
+            "answer": "follicle-stimulating hormone (FSH)",
+            "accepted_synonyms": [
+              "FSH",
+              "follicle-stimulating hormone",
+              "follicle stimulating hormone"
+            ],
+            "explanation": "FSH binds predominantly to Sertoli cells in the seminiferous tubules to promote spermatogenesis, while LH acts on Leydig cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-27",
+          "question": {
+            "stem": "Diploid spermatogonia first divide by mitosis, but the division that converts diploid primary spermatocytes into haploid secondary spermatocytes is called ____________.",
+            "answer": "meiosis",
+            "accepted_synonyms": [],
+            "explanation": "Meiosis reduces the chromosome number from diploid to haploid during spermatogenesis, producing haploid secondary spermatocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-28",
+          "question": {
+            "stem": "The external female reproductive organ that originates from the same embryonic tissue as the glans penis and can become engorged with blood is the ____________.",
+            "answer": "clitoris",
+            "accepted_synonyms": [],
+            "explanation": "The clitoris develops from the same bipotential tissue as the glans penis and, like the penis, becomes engorged with blood under autonomic control."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-29",
+          "question": {
+            "stem": "During the gonadotropin-independent stage of folliculogenesis, the single flat layer of support cells that surrounds the oocyte in a primordial follicle are the ____________.",
+            "answer": "granulosa cells",
+            "accepted_synonyms": [
+              "granulosa"
+            ],
+            "explanation": "Granulosa cells are the support cells surrounding the oocyte; in primordial follicles they form a single flat (squamous) layer before proliferating in later stages."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fitb-30",
+          "question": {
+            "stem": "The hormone ____________ is secreted by the trophoblast after implantation and directs the corpus luteum to survive and continue producing progesterone and estrogens.",
+            "answer": "chorionic gonadotropin (human)",
+            "accepted_synonyms": [
+              "human chorionic gonadotropin",
+              "hCG",
+              "chorionic gonadotropin",
+              "human chorionic gonadotrophin"
+            ],
+            "explanation": "hCG from the trophoblast maintains the corpus luteum early in pregnancy and is the hormone detected by pregnancy tests."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u3-basic-fr-01",
+          "question": {
+            "prompt": "Describe what happens to sperm during capacitation in the female reproductive tract. State where capacitation occurs and explain one specific change that it causes to the sperm.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that capacitation occurs in the female reproductive tract (upper tract / uterine tubes)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies that cholesterol is removed from the sperm head membrane, thinning it."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains a consequence of this thinning (facilitates release of lysosomal/acrosomal enzymes, OR allows Ca2+ entry causing hyperactivation/increased motility)."
+              }
+            ],
+            "model_answer": "Capacitation occurs as sperm travel through the female reproductive tract (upper tract / uterine tubes). Fluids there deplete cholesterol from the membrane of the sperm head, thinning it. This thinning facilitates the later release of the lysosomal (acrosomal) enzymes needed to penetrate the oocyte, and also allows Ca2+ entry that triggers hyperactivation (increased motility) to drive the sperm toward the egg."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fr-02",
+          "question": {
+            "prompt": "Explain how the newborn is triggered to take its first breath at birth. In your answer, describe how labour affects the umbilical blood vessels and CO2 levels, explain the resulting chemical change in the blood (including its effect on pH), and identify the brain region that responds to this change to trigger breathing.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that labour constricts umbilical blood vessels, raising CO2 levels."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that CO2 forms carbonic acid, lowering pH / causing acidosis."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the respiratory centre in the medulla oblongata as responding to trigger breathing."
+              }
+            ],
+            "model_answer": "During labour, contractions constrict the umbilical blood vessels, reducing oxygen delivery and raising CO2 in the newborn's body fluids. The CO2 dissolves to form carbonic acid, which lowers blood pH and causes acidosis. This acidosis acts on the respiratory centre in the medulla oblongata, triggering the newborn to take its first breath."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fr-03",
+          "question": {
+            "prompt": "After fertilization, the conceptus passes through several developmental stages before implantation. Name the two stages in order (the solid ball of cells, then the hollow fluid-filled stage) and state one feature of each.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Names the morula as the solid 16-cell ball of cells that reaches the uterus."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a feature of the morula (e.g., ~16 cells, compact solid mass, no increase in overall size)."
+              },
+              {
+                "points": 1,
+                "criterion": "Names the blastocyst as the fluid-filled stage."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a feature of the blastocyst (e.g., ~100 cells, fluid-filled blastocoel, inner embryoblast and outer trophoblast)."
+              }
+            ],
+            "model_answer": "First is the morula, a compact solid mass of about 16 cells that reaches the uterus around 3 days after fertilization; the cell divisions increase cell number but not overall size. Next is the blastocyst, a ball of about 100 cells organized around a fluid-filled cavity called the blastocoel, with an inner cell mass (embryoblast) and an outer shell (trophoblast)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fr-04",
+          "question": {
+            "prompt": "A cell may be described as either diploid or haploid. Define each term and give one example of a cell type in this unit that is diploid and one that is haploid.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Defines diploid as having the full set of 46 chromosomes (two sets)."
+              },
+              {
+                "points": 1,
+                "criterion": "Defines haploid as having 23 chromosomes (half / one set)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct diploid example (e.g., zygote, primary spermatocyte, spermatogonia, primary oocyte, somatic cell)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives a correct haploid example (e.g., sperm, secondary spermatocyte, spermatid, secondary oocyte, ovum)."
+              }
+            ],
+            "model_answer": "A diploid cell has the full complement of 46 chromosomes (two sets), for example a zygote or a primary spermatocyte. A haploid cell has 23 chromosomes (one set / half), for example a mature sperm or an ovum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fr-05",
+          "question": {
+            "prompt": "The ovarian cycle is correlated with the uterine (menstrual) cycle. Identify which uterine phase corresponds to the ovarian follicular phase and which uterine phase corresponds to the ovarian luteal phase, and state what is happening to the endometrium during each.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies the proliferative phase as corresponding to the (latter) follicular phase."
+              },
+              {
+                "points": 1,
+                "criterion": "States that during the proliferative phase the endometrium thickens/enlarges (driven by rising estradiol)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the secretory phase as corresponding to the luteal phase."
+              },
+              {
+                "points": 1,
+                "criterion": "States that during the secretory phase the thickened endometrium is maintained and endometrial glands secrete glycogen-rich fluid (driven by progesterone and estradiol)."
+              }
+            ],
+            "model_answer": "The proliferative phase of the uterine cycle corresponds to the (latter) follicular phase of the ovarian cycle; during it, rising estradiol causes the endometrial stratum functionalis to thicken and enlarge. The secretory phase corresponds to the luteal phase; during it, progesterone and estradiol from the corpus luteum maintain the thickened endometrium and the endometrial glands secrete a glycogen-rich fluid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fr-06",
+          "question": {
+            "prompt": "Folliculogenesis proceeds through a gonadotropin-independent phase and a gonadotropin-dependent phase. State when (in life) each phase begins, and describe the duration and regulation of the gonadotropin-independent phase (from primordial to early tertiary). State what the gonadotropin-dependent phase corresponds to in terms of the ovarian cycle, and identify which gonadotropin stimulates further development of tertiary follicles in the monthly cycle.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that the gonadotropin-independent phase (primordial to early tertiary) proceeds continuously and takes several months, regulated by signals other than LH/FSH."
+              },
+              {
+                "points": 1,
+                "criterion": "States that both phases operate from puberty onward (follicle development begins at puberty) and continues until menopause."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the gonadotropin-dependent phase is the monthly ovarian cycle."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies FSH as promoting further development of tertiary follicles each month."
+              }
+            ],
+            "model_answer": "The gonadotropin-independent phase takes follicles from primordial to primary, secondary, and early tertiary stages over several months, regulated by signals other than the gonadotropins. Follicle development begins at puberty and continues until menopause. The gonadotropin-dependent phase is the monthly ovarian cycle, in which FSH promotes further development of a few tertiary follicles each month."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fr-07",
+          "question": {
+            "prompt": "After the blastocyst forms, its cells have two different fates. Identify the fate of the trophoblast cells and the fate of the embryoblast (inner cell mass), and name ONE embryonic membrane that forms during this period and state its function.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that the embryoblast (inner cell mass) develops into the embryo."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the trophoblast develops into part of the placenta and/or chorionic (amniotic) sac membranes."
+              },
+              {
+                "points": 1,
+                "criterion": "Names one embryonic membrane (amnion, yolk sac, allantois, or chorion)."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives the correct function of the named membrane (e.g., amnion/amniotic fluid = protective environment; yolk sac = nutrients/primitive circulation; allantois = primitive excretory duct → bladder; chorion = forms embryonic part of placenta)."
+              }
+            ],
+            "model_answer": "The embryoblast (inner cell mass) develops into the embryo itself, while the trophoblast (outer shell) develops into the fetal portion of the placenta and parts of the chorionic/amniotic sac. One embryonic membrane is the amnion, which fills with amniotic fluid to provide a protective, cushioning environment for the embryo."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fr-08",
+          "question": {
+            "prompt": "The clitoris and the glans penis develop from the same embryonic tissue. Explain what this means about their developmental origin, including the role of DHT in determining whether the penis or clitoris forms, and name one further structural or functional feature these two structures share.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that both develop from the same bipotential/undifferentiated external genital tissue (homologous structures)."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that DHT presence leads to the penis while its absence leads to the clitoris."
+              },
+              {
+                "points": 1,
+                "criterion": "Names a shared feature (e.g., high concentration of nerve endings important in sexual sensation, OR can become engorged with blood/erect under ANS control)."
+              }
+            ],
+            "model_answer": "The clitoris and glans penis are homologous structures that both arise from the same bipotential undifferentiated external genital tissue; with DHT this tissue forms the penis, and without DHT it forms the clitoris. Both share a high concentration of nerve endings important in sexual sensation, and both can become engorged with blood (erect) under control of the autonomic nervous system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fr-09",
+          "question": {
+            "prompt": "A sperm cell has three main regions: head, midpiece, and tail (flagellum). For the head and the midpiece, identify one structure found in that region and state its function.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies a head structure: haploid nucleus OR acrosome."
+              },
+              {
+                "points": 1,
+                "criterion": "Gives the function (nucleus = carries haploid genetic material; acrosome = cap of lysosomal enzymes to penetrate the oocyte)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies the midpiece structure: mitochondria."
+              },
+              {
+                "points": 1,
+                "criterion": "States that midpiece mitochondria generate ATP to power the flagellum / movement."
+              }
+            ],
+            "model_answer": "The head contains the compact haploid nucleus, which carries the sperm's genetic material, and the acrosome, a cap filled with lysosomal enzymes that allow the sperm to penetrate the oocyte. The midpiece is packed with mitochondria, which generate the ATP needed to power the flagellum and move the sperm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-basic-fr-10",
+          "question": {
+            "prompt": "Human chorionic gonadotropin (hCG) is a hormone important in early pregnancy. Identify which cells secrete hCG, describe its main function in maintaining the pregnancy by explaining its effect on the corpus luteum, and explain the resulting consequence for progesterone (and estrogen) production and the endometrium.",
+            "total_marks": 3,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that hCG is secreted by the trophoblast cells."
+              },
+              {
+                "points": 1,
+                "criterion": "States that hCG directs the corpus luteum to survive / continue functioning."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains the consequence: the corpus luteum keeps producing progesterone (and estrogens), maintaining the endometrium / preventing menses."
+              }
+            ],
+            "model_answer": "hCG is secreted by the trophoblast cells of the implanting blastocyst. It directs the corpus luteum to survive rather than degrade, so that the corpus luteum continues to produce progesterone and estrogens. These hormones maintain the endometrium and suppress menses, preserving the pregnancy until the placenta takes over hormone production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    },
+    "advanced": {
+      "mc": [
+        {
+          "id": "u3-advanced-mc-01",
+          "question": {
+            "stem": "A pregnant woman's blood is tested shortly after a successful implantation. Which hormone would be elevated specifically because of the trophoblast's activity, and what is its role at this point?",
+            "options": [
+              "Inhibin, which suppresses LH to prevent further ovulation",
+              "FSH, which stimulates a new cohort of tertiary follicles to develop",
+              "hCG, which maintains the corpus luteum so it keeps secreting progesterone and estrogens",
+              "Prolactin, which immediately begins milk synthesis in the breasts",
+              "Oxytocin, which triggers strong uterine contractions to expel the blastocyst"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The trophoblast secretes human chorionic gonadotropin (hCG), which directs the corpus luteum to survive and continue producing progesterone and estrogens to maintain the endometrium.\n\n**Why the other options are wrong:**\n- **(A)** Inhibin is a testicular/follicular hormone and is not secreted by the trophoblast.\n- **(B)** FSH is suppressed during early pregnancy by the maintained corpus luteum, not released by the trophoblast.\n- **(D)** Milk synthesis is inhibited during pregnancy by estrogens and progesterone and does not begin until after placental delivery.\n- **(E)** Oxytocin-driven contractions are suppressed in early pregnancy to protect the embryo, not triggered by implantation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-02",
+          "question": {
+            "stem": "Two hours after fertilization fails to prevent twinning, a researcher examines two developing structures: one trophoblast cell and one embryoblast cell. Which statement correctly pairs each with its fate?",
+            "options": [
+              "Trophoblast → umbilical cord only; embryoblast → maternal endometrium",
+              "Trophoblast → the three germ layers; embryoblast → amniotic fluid",
+              "Both develop into the embryo proper, while the chorion forms separately",
+              "Trophoblast → embryo proper; embryoblast → placenta and chorionic sac",
+              "Trophoblast → fetal portion of placenta and chorionic sac; embryoblast → embryo proper"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The outer trophoblast develops into the fetal portion of the placenta and the chorionic sac, while the inner embryoblast becomes the embryo itself.\n\n**Why the other options are wrong:**\n- **(A)** The embryoblast forms the embryo, and maternal endometrium is not derived from either cell type.\n- **(B)** The germ layers form from the embryoblast, not the trophoblast.\n- **(C)** Only the embryoblast becomes the embryo; the trophoblast does not.\n- **(D)** This reverses the two cell fates."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-03",
+          "question": {
+            "stem": "A sperm reaches the uterine tube but is unable to penetrate the oocyte's outer layers. The most likely explanation is that it has not yet undergone capacitation. What membrane change does capacitation produce that enables penetration?",
+            "options": [
+              "It coats the sperm in mucopolysaccharides to form a fertilization membrane",
+              "It causes the sperm nucleus to become diploid",
+              "It depolarizes the sperm membrane to block polyspermy",
+              "It adds cholesterol to the sperm head to strengthen the acrosome",
+              "It removes cholesterol from the sperm head membrane, thinning it to facilitate release of acrosomal enzymes"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Capacitation depletes cholesterol from the sperm head membrane, thinning it so that acrosomal (lysosomal) enzymes can later be released to penetrate the oocyte, and allowing Ca²⁺ entry to drive hyperactivation.\n\n**Why the other options are wrong:**\n- **(A)** Mucopolysaccharide coating forms the fertilization membrane on the oocyte, not the sperm.\n- **(B)** The sperm nucleus remains haploid until fusion with the ovum forms a zygote.\n- **(C)** The fast block depolarizes the oocyte, not the sperm.\n- **(D)** Capacitation removes rather than adds cholesterol."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-04",
+          "question": {
+            "stem": "During a monthly ovarian cycle, the LH surge restarts meiosis in a primary oocyte. Which outcome of this division correctly describes the resulting cells?",
+            "options": [
+              "One haploid secondary oocyte (which retains most cytoplasm) and a first polar body that disintegrates",
+              "Two diploid primary oocytes that re-enter arrest",
+              "Two identical haploid secondary oocytes, each capable of being ovulated",
+              "Four haploid ova, only one of which survives",
+              "One diploid secondary oocyte and a haploid polar body"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Meiosis I of the primary oocyte divides the cytoplasm unequally, producing one large haploid secondary oocyte and a small first polar body that eventually disintegrates.\n\n**Why the other options are wrong:**\n- **(B)** The LH surge resumes meiosis rather than returning cells to arrest as diploid primary oocytes.\n- **(C)** The division is unequal, so the two cells are not identical and only the secondary oocyte can be ovulated.\n- **(D)** The ovum forms only after fertilization completes meiosis II, not immediately.\n- **(E)** The secondary oocyte is haploid after meiosis I, not diploid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-05",
+          "question": {
+            "stem": "A student compares the clitoris and the penis. Which statement best captures their anatomical and functional relationship?",
+            "options": [
+              "Both structures produce gametes and gonadal hormones",
+              "The clitoris transports urine while the penis does not",
+              "The clitoris derives from the same tissue as the scrotum, while the penis derives from the labia",
+              "They derive from different embryonic tissues and neither becomes engorged with blood",
+              "They derive from the same bipotential tissue, both have many nerve endings, and both can become engorged under autonomic control"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The clitoris and glans penis originate from the same bipotential external genital tissue, both have abundant nerve endings, and both become engorged with blood under autonomic nervous system control.\n\n**Why the other options are wrong:**\n- **(A)** Neither structure produces gametes; the gonads do.\n- **(B)** The male urethra runs through the penis to transport urine, whereas the clitoris does not transport urine.\n- **(C)** The clitoris is homologous to the glans penis, not the scrotum, and the labia majora are homologous to the scrotum.\n- **(D)** They share the same embryonic origin and both can become engorged."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-06",
+          "question": {
+            "stem": "Folliculogenesis proceeds through a gonadotropin-independent and a gonadotropin-dependent phase. During which transition does a follicle first become dependent on FSH and LH for continued development?",
+            "options": [
+              "When the corpus luteum forms after ovulation",
+              "When granulosa cells change from squamous to cuboidal in the primary follicle",
+              "When the antrum becomes large and the follicle reaches the tertiary stage",
+              "When theca cells first appear in the secondary follicle",
+              "When primordial follicles are first recruited into primary follicles"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** The tertiary (antral) stage marks the start of gonadotropin dependence, when monthly fluctuations in FSH and LH drive further follicular development.\n\n**Why the other options are wrong:**\n- **(A)** The corpus luteum forms after ovulation, which is well past the onset of gonadotropin dependence.\n- **(B)** Granulosa cell shape change in the primary follicle occurs in the gonadotropin-independent phase.\n- **(D)** Theca cell appearance in the secondary follicle is still gonadotropin-independent.\n- **(E)** Recruitment of primordial to primary follicles is gonadotropin-independent."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-07",
+          "question": {
+            "stem": "A student encounters the terms 'morula' and 'blastocyst' and must distinguish them. Which statement correctly contrasts the two?",
+            "options": [
+              "A morula contains a fluid-filled blastocoel, while a blastocyst is a solid ball of cells",
+              "A morula is a compact solid ball of ~16 cells, while a blastocyst (~100 cells) has a fluid-filled blastocoel and distinct inner cell mass and trophoblast",
+              "A blastocyst forms before fertilization, while the morula forms after",
+              "A morula is haploid, while a blastocyst is diploid",
+              "Both terms refer to the same stage and are used interchangeably"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The morula is a compact solid cluster of about 16 cells, whereas the later blastocyst (~100 cells) has organized into a fluid-filled blastocoel with a distinct embryoblast and trophoblast.\n\n**Why the other options are wrong:**\n- **(A)** This reverses the two structures — the blastocyst, not the morula, has the blastocoel.\n- **(C)** Both form after fertilization; the blastocyst develops from the morula.\n- **(D)** Both stages are diploid, having formed from the diploid zygote.\n- **(E)** They are distinct developmental stages, not synonyms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-08",
+          "question": {
+            "stem": "A sperm cell's ploidy changes across its life cycle. At which stage does the male gamete lineage FIRST become haploid?",
+            "options": [
+              "Zygote",
+              "Spermatogonium",
+              "Primary spermatocyte",
+              "Secondary spermatocyte",
+              "Leydig cell"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** Primary spermatocytes (diploid) divide via meiosis I to form secondary spermatocytes, which are the first haploid cells in the lineage.\n\n**Why the other options are wrong:**\n- **(A)** The zygote forms after fertilization and is diploid, not haploid.\n- **(B)** Spermatogonia are diploid germ stem cells.\n- **(C)** Primary spermatocytes are still diploid before meiosis I.\n- **(E)** Leydig cells are somatic hormone-producing cells, not part of the gamete lineage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-09",
+          "question": {
+            "stem": "A secondary oocyte is ovulated in a state of arrested development. Under what condition is meiosis II completed, and what diploid cell results?",
+            "options": [
+              "Meiosis II completes when the corpus luteum forms, producing a diploid polar body",
+              "Meiosis II completes only if a sperm penetrates the oocyte; the fusion of haploid ovum and haploid sperm nuclei forms a diploid zygote",
+              "Meiosis II completes at ovulation, producing a diploid secondary oocyte",
+              "Meiosis II never completes, so the ovum remains haploid permanently",
+              "Meiosis II completes during the LH surge, producing a diploid ovum"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Meiosis II of the secondary oocyte finishes only when a sperm penetrates it; the haploid ovum then fuses with the haploid sperm nucleus to form the diploid zygote.\n\n**Why the other options are wrong:**\n- **(A)** Corpus luteum formation does not drive completion of meiosis II in the oocyte.\n- **(C)** The oocyte is ovulated in arrest and does not complete meiosis II at ovulation.\n- **(D)** Meiosis II does complete upon fertilization, forming the ovum and then zygote.\n- **(E)** The LH surge triggers meiosis I (primary to secondary oocyte), not completion of meiosis II."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-10",
+          "question": {
+            "stem": "In a typical 28-day cycle, the uterine secretory phase corresponds to which ovarian phase, and what hormone profile characterizes this overlap?",
+            "options": [
+              "Ovarian luteal phase, with high progesterone (and estradiol) from the corpus luteum maintaining the endometrium",
+              "Ovarian follicular phase, with high FSH and low progesterone",
+              "Ovarian menses phase, with low estradiol and low progesterone",
+              "Ovarian follicular phase, with rising estradiol alone from tertiary follicles",
+              "Ovarian luteal phase, with only an LH surge and no progesterone"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The uterine secretory phase maps onto the ovarian luteal phase, during which the corpus luteum secretes large amounts of progesterone (plus estradiol) that maintain the thickened stratum functionalis.\n\n**Why the other options are wrong:**\n- **(B)** The follicular phase corresponds to the proliferative phase, not the secretory phase.\n- **(C)** The menses phase coincides with the start of the follicular phase, not the secretory phase.\n- **(D)** Rising estradiol from tertiary follicles characterizes the follicular/proliferative phase, not the secretory phase.\n- **(E)** The luteal phase is defined by sustained progesterone secretion, not merely an LH surge."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-11",
+          "question": {
+            "stem": "A developing blastocyst consists of an outer trophoblast layer and an inner embryoblast. Which statement correctly pairs these cell populations with their eventual fates?",
+            "options": [
+              "Both the trophoblast and embryoblast develop into the three germ layers.",
+              "The embryoblast becomes the embryo proper, while the trophoblast forms the fetal portion of the placenta and the chorionic sac.",
+              "The trophoblast secretes amniotic fluid, while the embryoblast forms the umbilical arteries.",
+              "The trophoblast becomes the embryo proper, while the embryoblast forms the placenta and chorionic sac.",
+              "The embryoblast becomes the maternal portion of the placenta, while the trophoblast becomes the amnion."
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The inner cell mass (embryoblast) is fated to become the embryo, whereas the outer trophoblast develops into the chorionic sac and the fetal portion of the placenta.\n\n**Why the other options are wrong:**\n- **(A)** Only the embryoblast gives rise to the germ layers, not the trophoblast.\n- **(C)** Amniotic fluid fills the amnion and the umbilical vessels derive from embryonic mesoderm, not from these simple assignments.\n- **(D)** This reverses the two fates.\n- **(E)** The maternal portion of the placenta derives from maternal endometrium, not the embryoblast."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-12",
+          "question": {
+            "stem": "During capacitation and fertilization, what is the correct sequence of events a sperm undergoes after being ejaculated into the vagina?",
+            "options": [
+              "Binding to zona pellucida → capacitation → fusion with oocyte membrane → acrosomal reaction",
+              "Fusion with oocyte membrane → acrosomal reaction → capacitation → binding to zona pellucida",
+              "Capacitation → binding to zona pellucida → acrosomal reaction → fusion with oocyte membrane",
+              "Acrosomal reaction → capacitation → binding to zona pellucida → fusion with oocyte membrane",
+              "Capacitation → acrosomal reaction → fusion with oocyte membrane → binding to zona pellucida"
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Sperm are first capacitated in the female tract (cholesterol removed, motility increased), then burrow through the corona radiata and bind the zona pellucida, triggering the acrosomal reaction, and finally one sperm fuses with the oocyte plasma membrane.\n\n**Why the other options are wrong:**\n- **(A)** Capacitation occurs before reaching the oocyte, not after binding the zona.\n- **(B)** Fusion cannot occur before the sperm has penetrated the protective layers.\n- **(D)** Capacitation must precede the acrosomal reaction, which is triggered by zona pellucida binding.\n- **(E)** Fusion occurs after, not before, zona pellucida binding."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-13",
+          "question": {
+            "stem": "Which statement correctly distinguishes the gonadotropin-independent and gonadotropin-dependent stages of folliculogenesis?",
+            "options": [
+              "Ovulation is gonadotropin-independent, while antrum formation requires the LH surge.",
+              "Progression from primordial to early tertiary follicle occurs without FSH/LH, whereas the final tertiary development and ovulation depend on FSH and the LH surge.",
+              "Primordial follicle formation occurs each month under FSH control, beginning at puberty.",
+              "The entire process from primordial follicle to ovulation is driven by monthly surges of GnRH.",
+              "Development from primordial to early tertiary follicle requires FSH and LH, while the final tertiary stages do not."
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** Follicles advance from primordial through early tertiary stages over several months independent of gonadotropins, but their final development, selection, and ovulation require FSH and the LH surge.\n\n**Why the other options are wrong:**\n- **(A)** Ovulation is triggered by the LH surge (gonadotropin-dependent), not independent.\n- **(C)** Primordial follicles form before birth, not monthly after puberty.\n- **(D)** The early stages are not driven by monthly GnRH surges.\n- **(E)** This reverses which stages require gonadotropins."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-14",
+          "question": {
+            "stem": "According to the gestational timeline, a developing human is correctly referred to as an 'embryo' during which period, and what is its developmental state at the end of that period?",
+            "options": [
+              "Weeks 3–8; rudimentary organ systems are present but organs are non- or semi-functional",
+              "Week 9 until birth; cell division has just begun",
+              "The first two weeks after fertilization; the germ layers have not yet formed",
+              "Implantation through week 2; all organ systems are fully functional",
+              "Weeks 3–8; all organs are fully functional and the fetus can survive outside the womb"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** The embryonic period spans weeks 3–8, by the end of which all organ systems are structured in rudimentary form but the organs themselves are only non- or semi-functional.\n\n**Why the other options are wrong:**\n- **(B)** Week 9 until birth is the fetal period, not the embryonic period.\n- **(C)** The first two weeks is the pre-embryonic stage, not the embryonic period.\n- **(D)** Implantation through week 2 is the pre-embryonic stage, and organs are not functional then.\n- **(E)** Organs are not fully functional at the end of the embryonic period."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-15",
+          "question": {
+            "stem": "The prostate gland contributes enzymes and citric acid to semen. How does this secretion support successful reproduction?",
+            "options": [
+              "It lubricates the urethra and cleans out urine residue before ejaculation.",
+              "It permanently liquefies the semen so sperm can swim immediately upon ejaculation.",
+              "It first causes the semen to coagulate for retention in the female tract, then helps it de-coagulate so sperm can swim onward.",
+              "It provides the fructose that sperm mitochondria use to generate ATP.",
+              "It neutralizes the acidity of the vagina by secreting large amounts of bicarbonate."
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Prostate secretions regulate semen consistency so it first coagulates (aiding retention in the female tract) and then de-coagulates, releasing sperm to swim onward.\n\n**Why the other options are wrong:**\n- **(A)** Lubrication and urine cleanup are functions of the bulbourethral glands.\n- **(B)** The semen first thickens/coagulates before becoming fluid; it is not permanently liquefied.\n- **(D)** Fructose is provided by the seminal vesicles, not the prostate.\n- **(E)** The slides describe prostate function in terms of consistency, not vaginal pH neutralization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-16",
+          "question": {
+            "stem": "At which point in oogenesis does the cell first become haploid, and at which point does it become diploid again?",
+            "options": [
+              "The primary oocyte becomes haploid at the LH surge and the zygote remains haploid.",
+              "The ovum is diploid; it becomes haploid only after fertilization.",
+              "The oogonium is already haploid; diploidy is restored at ovulation.",
+              "The secondary oocyte is haploid (after meiosis I); the diploid state returns only when the sperm and ovum nuclei fuse to form the zygote.",
+              "A primary oocyte is haploid; it becomes diploid upon completing meiosis I."
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The primary oocyte (diploid) completes meiosis I at the LH surge to form a haploid secondary oocyte, and diploidy is only restored when the haploid sperm and ovum nuclei fuse into a diploid zygote.\n\n**Why the other options are wrong:**\n- **(A)** The zygote is diploid, not haploid.\n- **(B)** The ovum is haploid, and fertilization makes it diploid, not the reverse.\n- **(C)** Oogonia and primary oocytes are diploid, not haploid.\n- **(E)** The primary oocyte is diploid, not haploid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-17",
+          "question": {
+            "stem": "Comparing male and female gametogenesis, which statement is accurate?",
+            "options": [
+              "In both sexes, the gamete completes meiosis only after fertilization.",
+              "Oogenesis produces four ova per primary oocyte, while spermatogenesis produces only one sperm.",
+              "Spermatogenesis produces four functional sperm per primary spermatocyte, while oogenesis produces one functional ovum plus polar bodies per primary oocyte.",
+              "Both processes are complete before puberty in males and females.",
+              "Both produce four functional gametes per diploid germ cell that enters meiosis."
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** Spermatogenesis divides cytoplasm equally yielding four sperm per primary spermatocyte, whereas oogenesis divides cytoplasm unequally, yielding one ovum plus non-functional polar bodies per primary oocyte.\n\n**Why the other options are wrong:**\n- **(A)** Only the oocyte completes meiosis after fertilization; sperm complete meiosis before fertilization.\n- **(B)** This reverses the two processes.\n- **(D)** Spermatogenesis begins at puberty and continues throughout life; it is not complete before puberty.\n- **(E)** Only spermatogenesis yields four functional gametes; oogenesis yields one."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-18",
+          "question": {
+            "stem": "A home pregnancy test detects hCG secreted by the trophoblast. During early gestation, what is the primary function of this hCG?",
+            "options": [
+              "It causes the placenta to immediately take over all hormone production at week 2.",
+              "It converts the morula into a blastocyst.",
+              "It maintains the corpus luteum so it continues secreting progesterone and estrogens, preventing menstruation.",
+              "It directly stimulates uterine contractions to begin implantation.",
+              "It triggers the shedding of the stratum functionalis."
+            ],
+            "correct_index": 2,
+            "explanation": "**Why (C) is correct:** hCG directs the corpus luteum to survive and keep producing progesterone and estrogens, which maintains the endometrium and suppresses menses until the placenta takes over.\n\n**Why the other options are wrong:**\n- **(A)** The placenta only gradually takes over hormone production during weeks 12–17, not at week 2.\n- **(B)** The morula-to-blastocyst transition is driven by cell division and cavity formation, not hCG.\n- **(D)** hCG does not stimulate uterine contractions to begin implantation.\n- **(E)** hCG prevents shedding of the stratum functionalis rather than triggering it."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-19",
+          "question": {
+            "stem": "The clitoris and the glans penis are described as homologous structures. Which statement best captures the relationship between male and female external and internal reproductive anatomy?",
+            "options": [
+              "Male and female internal accessory organs are identical structures that simply differentiate by size.",
+              "Both external genitalia and internal accessory organs arise from a single bipotential set of tissues.",
+              "Internal accessory organs develop from bipotential tissue, while external genitalia come from separate Wolffian and Müllerian structures.",
+              "The clitoris is homologous to the uterus, and the labia majora are homologous to the prostate.",
+              "External genitalia develop from bipotential tissue, while the internal accessory sex organs develop from separate male (Wolffian) and female (Müllerian) ducts both present early in development."
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** External genitalia form from one bipotential set of tissues (DHT masculinizes them), whereas the internal accessory organs arise from two separate duct systems—Wolffian and Müllerian—both present in early development.\n\n**Why the other options are wrong:**\n- **(A)** The male and female internal accessory organs derive from different duct systems, not the same structure differentiated by size.\n- **(B)** Only the external genitalia are bipotential; the internal ducts are two distinct sets.\n- **(C)** This reverses which structures are bipotential.\n- **(D)** The clitoris is homologous to the glans penis, and the labia majora to the scrotum, not these pairings."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-20",
+          "question": {
+            "stem": "Which pairing of a term from this unit with its correct definition is accurate?",
+            "options": [
+              "Atresia — the resumption of meiosis in a primary oocyte triggered by the LH surge",
+              "Capacitation — the fusion of the sperm and ovum nuclei to form a zygote",
+              "Luteinization — the process by which sperm gain the capacity to penetrate an oocyte",
+              "Corpus albicans — the non-functional 'whitish body' that the corpus luteum degrades into when pregnancy does not occur",
+              "Morula — the fluid-filled, ~100-cell stage that implants in the uterus"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** When pregnancy does not occur, the corpus luteum stops secreting hormones and degrades into the corpus albicans, a non-functional 'whitish body.'\n\n**Why the other options are wrong:**\n- **(A)** Atresia is the death of follicles, not the resumption of meiosis.\n- **(B)** Capacitation is the priming of sperm in the female tract, not nuclear fusion.\n- **(C)** Luteinization is the reorganization of follicle cells into the corpus luteum, not sperm priming.\n- **(E)** The morula is a solid ~16-cell mass; the fluid-filled ~100-cell stage that implants is the blastocyst."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-21",
+          "question": {
+            "stem": "During pregnancy, the breasts are anatomically prepared for milk production, yet little or no milk is secreted until after delivery. What best explains why milk production only commences once the placenta is expelled?",
+            "options": [
+              "hCG directly blocks milk secretion throughout pregnancy",
+              "The mammary alveoli do not form until after birth",
+              "Prolactin levels do not rise until after the placenta is delivered",
+              "Placental estrogens and progesterone inhibit prolactin-mediated milk synthesis",
+              "Oxytocin is not released until the baby first suckles"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** During pregnancy, estrogen and progesterone from the placenta inhibit prolactin's ability to stimulate milk synthesis, and removing the placenta lifts this inhibition.\n\n**Why the other options are wrong:**\n- **(A)** hCG maintains the corpus luteum; it is not the agent inhibiting milk synthesis.\n- **(B)** Alveoli bud and expand during pregnancy in response to progesterone.\n- **(C)** Prolactin levels actually rise greatly (10–20 fold) during pregnancy, well before delivery.\n- **(E)** Oxytocin triggers milk let-down, not the inhibition of synthesis during pregnancy."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-22",
+          "question": {
+            "stem": "A student compares gametogenesis in males and females. Which statement correctly identifies a difference between the two processes?",
+            "options": [
+              "Spermatogenesis arrests before birth, whereas oogenesis runs continuously",
+              "Only male gametes are haploid after meiosis is complete",
+              "FSH is required for spermatogenesis but plays no role in female follicle development",
+              "Primary spermatocytes are haploid while primary oocytes are diploid",
+              "Male gametogenesis produces four functional gametes per meiosis, whereas female gametogenesis typically produces one"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** Spermatogenesis yields four functional sperm per primary spermatocyte, while oogenesis divides cytoplasm unequally so that only one ovum survives (polar bodies disintegrate).\n\n**Why the other options are wrong:**\n- **(A)** It is oogenesis, not spermatogenesis, that arrests before birth (prophase of meiosis I).\n- **(B)** Both mature sperm and ova are haploid.\n- **(C)** FSH stimulates follicle growth in females, so it is essential to both sexes.\n- **(D)** Primary spermatocytes and primary oocytes are both diploid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-23",
+          "question": {
+            "stem": "In the blastocyst, the trophoblast and embryoblast cells have distinct fates. Which pairing correctly matches each cell group to its fate?",
+            "options": [
+              "Both develop into the three germ layers equally",
+              "Trophoblast → germ layers; embryoblast → amniotic fluid",
+              "Embryoblast → umbilical arteries only; trophoblast → embryo",
+              "Trophoblast → fetal portion of placenta and chorionic sac; embryoblast → embryo",
+              "Trophoblast → embryo proper; embryoblast → placenta"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** The outer trophoblast forms the chorionic sac and the fetal portion of the placenta, while the inner embryoblast (inner cell mass) becomes the embryo itself.\n\n**Why the other options are wrong:**\n- **(A)** The two cell groups have distinct, not equal, fates.\n- **(B)** The embryoblast becomes the embryo, not amniotic fluid.\n- **(C)** The embryoblast does not form umbilical arteries exclusively, and the trophoblast does not form the embryo.\n- **(E)** The fates are reversed; the trophoblast forms placental tissue and the embryoblast forms the embryo."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-24",
+          "question": {
+            "stem": "A cell is described as 'diploid.' Which cell in the reproductive life cycle is correctly described by this term?",
+            "options": [
+              "A mature sperm",
+              "A secondary oocyte just before ovulation",
+              "A spermatid",
+              "A primary spermatocyte",
+              "A first polar body"
+            ],
+            "correct_index": 3,
+            "explanation": "**Why (D) is correct:** A primary spermatocyte has not yet completed meiosis I, so it retains the full diploid set of 46 chromosomes.\n\n**Why the other options are wrong:**\n- **(A)** A mature sperm is haploid.\n- **(B)** The secondary oocyte is haploid, having completed meiosis I.\n- **(C)** A spermatid is haploid, formed after meiosis II.\n- **(E)** The first polar body is haploid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-25",
+          "question": {
+            "stem": "A sperm reaches the uterine tube but has not yet undergone capacitation. What consequence would you predict?",
+            "options": [
+              "It will be unable to penetrate the oocyte's outer layers because its membrane has not been thinned",
+              "It will fuse immediately with the first granulosa cell it contacts",
+              "It will cause polyspermy by binding many sperm receptors at once",
+              "It will trigger the cortical reaction in the oocyte prematurely",
+              "It will complete meiosis II on behalf of the oocyte"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Capacitation removes cholesterol from the sperm head membrane, thinning it to allow release of acrosomal enzymes; without this, the sperm cannot penetrate the oocyte's protective layers.\n\n**Why the other options are wrong:**\n- **(B)** Fusion with granulosa cells is not how fertilization occurs; sperm must digest through the corona radiata.\n- **(C)** Polyspermy is prevented by oocyte blocks, not caused by uncapacitated sperm.\n- **(D)** The cortical reaction is triggered by the oocyte after a sperm fuses, not by an uncapacitated sperm.\n- **(E)** Meiosis II of the oocyte resumes only after a sperm successfully penetrates."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-26",
+          "question": {
+            "stem": "Place these developmental stages in the correct order from fertilization onward: zygote, morula, blastocyst, embryo, fetus.",
+            "options": [
+              "Blastocyst → morula → zygote → embryo → fetus",
+              "Zygote → morula → blastocyst → embryo → fetus",
+              "Morula → zygote → blastocyst → fetus → embryo",
+              "Zygote → morula → embryo → blastocyst → fetus",
+              "Zygote → blastocyst → morula → embryo → fetus"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** The zygote divides into the 16-cell morula, which cavitates into the blastocyst; after implantation the conceptus is called an embryo (weeks 3–8) and then a fetus (week 9 to birth).\n\n**Why the other options are wrong:**\n- **(A)** The zygote is the earliest stage and must come first.\n- **(C)** The zygote is the first stage, not the morula.\n- **(D)** The blastocyst forms before the embryonic period, not after.\n- **(E)** The morula precedes the blastocyst, not the reverse."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-27",
+          "question": {
+            "stem": "An obstetrician sets a patient's due date at 284 days from the first day of her last menstrual period rather than from the estimated date of conception. What assumption underlies this choice?",
+            "options": [
+              "That ovulation occurs during the menses phase",
+              "That conception occurred on the first day of menstruation",
+              "That full-term pregnancy lasts 284 days from conception",
+              "That the menstrual cycle lasts exactly 40 weeks",
+              "That conception occurred on about day 14 of the ovarian cycle"
+            ],
+            "correct_index": 4,
+            "explanation": "**Why (E) is correct:** The due date is set 284 days (~40.5 weeks) from the LMP because it assumes conception on day 14 of the cycle, roughly 14 days after the LMP, adding to the ~270-day gestation.\n\n**Why the other options are wrong:**\n- **(A)** Ovulation occurs around mid-cycle, not during the menses phase.\n- **(B)** Conception occurs around ovulation, not on the first day of menses.\n- **(C)** Full-term pregnancy is ~270 days from conception, not 284.\n- **(D)** The menstrual cycle averages about 28 days, not 40 weeks."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-28",
+          "question": {
+            "stem": "Which statement correctly matches a gestational stage to an event that characterizes it?",
+            "options": [
+              "Embryonic stage (weeks 3–8): organogenesis establishes rudimentary organ structures",
+              "Pre-embryonic stage (weeks 1–2): the fetus becomes capable of survival outside the womb",
+              "Pre-embryonic stage (weeks 1–2): all organ systems become fully functional",
+              "Embryonic stage (weeks 3–8): the placenta is fully complete and the umbilical cord fully formed",
+              "Fetal stage (week 9 to birth): implantation of the blastocyst occurs"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** During the embryonic period (weeks 3–8), organogenesis builds the rudimentary structures of all organ systems, though organs are only non- or semi-functional.\n\n**Why the other options are wrong:**\n- **(B)** Capability of survival outside the womb is achieved later in the fetal stage, not pre-embryonically.\n- **(C)** Organ systems are not fully functional in the pre-embryonic stage; they are only rudimentary by the end of the embryonic stage.\n- **(D)** Placentation is complete by weeks 14–16, during the fetal period, not within the embryonic stage.\n- **(E)** Implantation occurs during the pre-embryonic stage, not the fetal stage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-29",
+          "question": {
+            "stem": "During the luteal phase of a non-pregnant cycle, which hormone is secreted in large amounts and keeps GnRH, LH, and FSH low through negative feedback?",
+            "options": [
+              "Follicle-stimulating hormone from the pituitary",
+              "Progesterone from the corpus luteum",
+              "Human chorionic gonadotropin (hCG)",
+              "Inhibin from Sertoli cells",
+              "Prolactin from the anterior pituitary"
+            ],
+            "correct_index": 1,
+            "explanation": "**Why (B) is correct:** After ovulation the corpus luteum secretes large amounts of progesterone (with estradiol), which exerts negative feedback to keep GnRH, LH, and FSH low so no new follicle develops.\n\n**Why the other options are wrong:**\n- **(A)** FSH is suppressed during the luteal phase, not the hormone driving the feedback.\n- **(C)** hCG appears only if implantation occurs, not during an ordinary luteal phase.\n- **(D)** Inhibin is produced by Sertoli cells in males, not during the female luteal phase.\n- **(E)** Prolactin governs lactation, not luteal-phase gonadotropin suppression."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-mc-30",
+          "question": {
+            "stem": "Tracing a sperm from a germ cell to fertilization, at which point does the cell first become haploid?",
+            "options": [
+              "When a primary spermatocyte completes meiosis I to form secondary spermatocytes",
+              "When the sperm fuses with the oocyte membrane",
+              "When a spermatid matures into a formed sperm",
+              "When a spermatogonium divides by mitosis",
+              "When the sperm undergoes capacitation in the female tract"
+            ],
+            "correct_index": 0,
+            "explanation": "**Why (A) is correct:** Meiosis I reduces the diploid primary spermatocyte to haploid secondary spermatocytes, the first haploid stage in spermatogenesis.\n\n**Why the other options are wrong:**\n- **(B)** Fusion with the oocyte creates a diploid zygote, not a haploid cell.\n- **(C)** The spermatid is already haploid from meiosis II; maturation does not change ploidy.\n- **(D)** Mitosis of spermatogonia produces more diploid cells.\n- **(E)** Capacitation improves motility and penetration ability but does not change ploidy."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "tf": [
+        {
+          "id": "u3-advanced-tf-01",
+          "question": {
+            "stem": "During menstruation, both the stratum basalis and the stratum functionalis of the endometrium are shed.",
+            "correct": false,
+            "explanation": "Only the stratum functionalis is shed during menstruation. The stratum basalis is adjacent to the myometrium, is part of the lamina propria, and remains in place to regenerate the functionalis in the next cycle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-02",
+          "question": {
+            "stem": "A primary spermatocyte is diploid, whereas a secondary spermatocyte is haploid.",
+            "correct": true,
+            "explanation": "Primary spermatocytes still have 46 chromosomes (diploid). After meiosis I, the resulting secondary spermatocytes are haploid (23 chromosomes). Meiosis II then produces haploid spermatids and sperm."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-03",
+          "question": {
+            "stem": "The clitoris and the glans penis both develop from the same bipotential external genital tissue and can become engorged with blood under autonomic control.",
+            "correct": true,
+            "explanation": "External genitalia arise from bipotential tissue: with DHT it forms the penis and scrotum, without DHT it forms the clitoris and labia. The clitoris, like the glans penis, is richly innervated and can become erect via engorgement controlled by the autonomic nervous system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-04",
+          "question": {
+            "stem": "During the embryonic period (weeks 3-8), all organ systems are fully functional before the fetal stage begins.",
+            "correct": false,
+            "explanation": "By the end of the embryonic period the organ systems are structured in rudimentary form, but the organs themselves are either nonfunctional or only semi-functional. Full development of structure and function of the organ systems occurs during the fetal period (week 9 to birth)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-05",
+          "question": {
+            "stem": "Progesterone levels are much higher during the luteal phase than during the follicular phase of the ovarian cycle.",
+            "correct": true,
+            "explanation": "The corpus luteum, which forms after ovulation (luteal phase), produces large amounts of progesterone. During the follicular phase the developing follicles primarily secrete estradiol, so progesterone remains low until the corpus luteum forms."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-06",
+          "question": {
+            "stem": "After the zygote forms, the morula stage occurs before the blastocyst stage.",
+            "correct": true,
+            "explanation": "The zygote undergoes rapid mitotic cleavage to reach the 16-cell morula (about 3 days after fertilization), and only afterward organizes around a fluid-filled blastocoel to become a blastocyst of roughly 100 cells, which then implants."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-07",
+          "question": {
+            "stem": "In both males and females, LH acts on the cells that produce androgens, while FSH acts on the supporting cells of the gonad.",
+            "correct": true,
+            "explanation": "In males, LH stimulates Leydig cells to make testosterone and FSH acts on Sertoli (nurse) cells. In females, LH stimulates theca cells to produce androgens (converted to estrogens) and FSH stimulates follicular/granulosa growth. The pattern of LH-on-steroidogenic-cells and FSH-on-support-cells is parallel in both sexes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-08",
+          "question": {
+            "stem": "During capacitation, fluids in the female reproductive tract add cholesterol to the sperm head membrane to strengthen it before fertilization.",
+            "correct": false,
+            "explanation": "Capacitation involves the removal of cholesterol from the sperm head membrane, which thins it. This thinning facilitates the release of acrosomal lysosomal enzymes and allows Ca2+ entry that triggers hyperactivation (increased motility)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-09",
+          "question": {
+            "stem": "The very first sperm to reach the oocyte is the one that penetrates the plasma membrane and fertilizes it.",
+            "correct": false,
+            "explanation": "Hundreds of sperm must undergo the acrosomal reaction, collectively degrading the corona radiata and zona pellucida, before a single sperm can reach and fuse with the oocyte's plasma membrane. The 'winning' sperm is not simply the first to arrive."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-10",
+          "question": {
+            "stem": "Progression of follicles from primordial through early tertiary stages is independent of the gonadotropins LH and FSH, which only regulate the later tertiary stages.",
+            "correct": true,
+            "explanation": "Folliculogenesis from primordial to primary to secondary to early tertiary is gonadotropin-independent and takes several months, regulated by other signalling molecules. Only the later tertiary stages leading to ovulation become gonadotropin-dependent (driven by the monthly FSH/LH cycle)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-11",
+          "question": {
+            "stem": "The progression of a follicle from primordial to primary to secondary and early tertiary stages occurs without the involvement of FSH and LH, whereas the final stages of tertiary development and ovulation require these gonadotropins.",
+            "correct": true,
+            "explanation": "True. The early stages of folliculogenesis are gonadotropin-independent and take several months, driven by other signalling molecules; only the final tertiary development, oocyte maturation, and ovulation are gonadotropin-dependent and occur on the monthly cycle."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-12",
+          "question": {
+            "stem": "A developing human is called an embryo during weeks 3–8 of gestation and a fetus from the ninth week until birth.",
+            "correct": true,
+            "explanation": "True. The pre-embryonic period covers implantation through week 2, the embryonic period spans weeks 3–8 (organogenesis), and the fetal period runs from week 9 to birth."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-13",
+          "question": {
+            "stem": "The embryoblast (inner cell mass) of the blastocyst gives rise to the chorionic sac and the fetal portion of the placenta, while the trophoblast becomes the embryo proper.",
+            "correct": false,
+            "explanation": "False. This is reversed: the embryoblast (inner cell mass) is fated to become the embryo, while the trophoblast (outer shell) develops into the chorionic sac and the fetal portion of the placenta."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-14",
+          "question": {
+            "stem": "If pregnancy does not occur, the corpus luteum degrades into the corpus albicans, and the resulting drop in estradiol and progesterone permits FSH and LH to rise again, restarting the follicular phase.",
+            "correct": true,
+            "explanation": "True. Within 10–12 days without pregnancy, the corpus luteum becomes the non-functional corpus albicans and stops secreting hormones; the fall in estradiol and progesterone removes negative feedback, so FSH and LH rise and a new cohort of tertiary follicles begins to grow."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-15",
+          "question": {
+            "stem": "The clitoris and the glans penis both develop from the same bipotential embryonic tissue and can both become engorged with blood under the control of the autonomic nervous system.",
+            "correct": true,
+            "explanation": "True. External genitalia arise from bipotential tissue; with DHT it masculinizes into penis and scrotum, and without DHT it forms the clitoris and labia. The clitoris, like the glans penis, is richly innervated and becomes erect via engorgement controlled by the ANS."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-16",
+          "question": {
+            "stem": "After fertilization, the correct developmental sequence is zygote, then morula, then blastocyst, with implantation occurring at the blastocyst stage.",
+            "correct": true,
+            "explanation": "True. The zygote undergoes rapid cleavage to form a 16-cell morula (~day 3, reaching the uterus), which develops into a blastocyst (~100 cells with a blastocoel), and it is the blastocyst that implants in the uterine wall around the end of the first week."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-17",
+          "question": {
+            "stem": "In females, the labia minora are the outer, hair-covered folds, and the labia majora are the thinner inner folds that directly protect the urethral opening.",
+            "correct": false,
+            "explanation": "False. This is reversed: the labia majora are the outer, hair-covered folds, while the thinner, more pigmented labia minora lie medial to them and serve to protect the female urethra and the entrance to the reproductive tract."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-18",
+          "question": {
+            "stem": "The proliferative phase of the uterine cycle overlaps with the latter part of the ovarian follicular phase, when rising estradiol causes the stratum functionalis of the endometrium to thicken.",
+            "correct": true,
+            "explanation": "True. During the follicular phase the growing tertiary follicles secrete increasing estradiol, which drives proliferation (thickening) of the endometrial stratum functionalis—this corresponds to the uterine proliferative phase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-19",
+          "question": {
+            "stem": "Progesterone blood concentrations are low during the follicular phase and high during the luteal phase, because large amounts of progesterone are produced only after the corpus luteum forms.",
+            "correct": true,
+            "explanation": "True. Developing follicles primarily produce estradiol; it is only after ovulation, when the corpus luteum forms via luteinization, that large amounts of progesterone are secreted, so progesterone is high in the luteal phase and low in the follicular phase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-20",
+          "question": {
+            "stem": "During capacitation, fluids in the female reproductive tract add cholesterol to the sperm head, thickening its membrane to protect the acrosomal enzymes until contact with the oocyte.",
+            "correct": false,
+            "explanation": "False. Capacitation involves the removal of cholesterol from the sperm head membrane, which thins it; this facilitates release of lysosomal (acrosomal) enzymes and allows Ca²⁺ entry that triggers hyperactivation and increased motility."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-21",
+          "question": {
+            "stem": "The allantois develops as a finger-like outpocketing of the yolk sac and eventually becomes part of the urinary bladder.",
+            "correct": true,
+            "explanation": "During week 3, the allantois arises as an outpocketing of the yolk sac and functions as a primitive excretory duct that later contributes to the urinary bladder. The stalks of the yolk sac and allantois together form the outer structure of the umbilical cord."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-22",
+          "question": {
+            "stem": "The progression of follicles from primordial to primary to secondary and early tertiary stages requires FSH and LH, whereas the final maturation to ovulation is gonadotropin-independent.",
+            "correct": false,
+            "explanation": "This is reversed. The early progression (primordial through early tertiary) is gonadotropin-independent and takes many months. It is the final tertiary development, oocyte maturation, and ovulation that are gonadotropin-dependent, driven by FSH and the LH surge."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-23",
+          "question": {
+            "stem": "The ovarian luteal phase corresponds to the secretory phase of the uterine cycle, during which progesterone from the corpus luteum maintains the thickened endometrium.",
+            "correct": true,
+            "explanation": "After ovulation, the corpus luteum secretes progesterone (and estradiol) during the ovarian luteal phase. This maintains the stratum functionalis and drives endometrial glands to secrete glycogen-rich fluid, which is the uterine secretory phase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-24",
+          "question": {
+            "stem": "During the embryonic period (weeks 3–8), the organ systems are structured in rudimentary form, but the organs themselves are either nonfunctional or only semi-functional.",
+            "correct": true,
+            "explanation": "By the end of the embryonic period, organogenesis has established all organ systems in rudimentary form, but full functional maturation of those organs occurs later during the fetal period (week 9 to birth)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-25",
+          "question": {
+            "stem": "After fertilization, the correct developmental sequence is zygote, then morula, then blastocyst, with the blastocyst stage being the point at which implantation into the uterine wall occurs.",
+            "correct": true,
+            "explanation": "The zygote divides by cleavage into a 16-cell morula (~day 3, reaching the uterus), which then becomes a fluid-filled blastocyst (~100 cells). It is the blastocyst that implants in the endometrium about a week after fertilization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-26",
+          "question": {
+            "stem": "The clitoris and the glans penis develop from the same embryonic tissue, and both can become engorged with blood under autonomic nervous system control.",
+            "correct": true,
+            "explanation": "The clitoris and glans penis are homologous structures derived from the same bipotential external genital tissue. Both are richly innervated and can become erect through blood engorgement regulated by the autonomic nervous system."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-27",
+          "question": {
+            "stem": "Under high systemic estrogen concentrations, the cervix produces thin, stringy mucus that facilitates sperm movement through the reproductive tract.",
+            "correct": true,
+            "explanation": "The cervix, the inferior portion of the uterus projecting into the vagina, secretes mucus whose consistency changes with the ovarian cycle. High estrogen (around ovulation) makes this mucus thin and stringy, aiding sperm transit."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-28",
+          "question": {
+            "stem": "In both males and females, GnRH from the hypothalamus stimulates the anterior pituitary to release FSH and LH, but only in males does a hormone from the gonad (inhibin) selectively suppress FSH independently of LH.",
+            "correct": false,
+            "explanation": "The HPG axis structure (GnRH → FSH/LH) is shared by both sexes, but the claim that inhibin-like selective FSH suppression is unique to males is misleading given the shared logic of the axis; moreover, the statement is false because females also have FSH-selective feedback via estradiol/inhibin. The key shared feature is GnRH-driven gonadotropin release, with negative feedback from gonadal steroids in both sexes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-29",
+          "question": {
+            "stem": "A secondary oocyte is haploid, whereas a primary oocyte is diploid and arrested in prophase of meiosis I.",
+            "correct": true,
+            "explanation": "Primary oocytes are diploid and remain arrested in prophase of meiosis I from the fetal period until puberty. Following the LH surge, a primary oocyte completes meiosis I to form a haploid secondary oocyte (which then arrests in meiosis II)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-tf-30",
+          "question": {
+            "stem": "The trophoblast cells of the blastocyst give rise to the embryo proper, while the inner embryoblast develops into the placenta and chorionic sac.",
+            "correct": false,
+            "explanation": "The fates are reversed. The inner cell mass (embryoblast) develops into the embryo, while the outer trophoblast develops into the fetal portion of the placenta and the chorionic sac."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fitb": [
+        {
+          "id": "u3-advanced-fitb-01",
+          "question": {
+            "stem": "A developing human is referred to as an ____________ during weeks 3 to 8 of gestation, the period during which all organ systems are structured in rudimentary form.",
+            "answer": "embryo",
+            "accepted_synonyms": [
+              "embryos"
+            ],
+            "explanation": "Weeks 3–8 constitute the embryonic stage; before that is the pre-embryonic stage, and after week 9 the conceptus is called a fetus."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-02",
+          "question": {
+            "stem": "The female ____________ and the male glans penis both originate from the same bipotential tissue and can become engorged with blood under autonomic control.",
+            "answer": "clitoris",
+            "accepted_synonyms": [
+              "glans clitoris"
+            ],
+            "explanation": "The clitoris is homologous to the glans penis, originating from the same embryonic cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-03",
+          "question": {
+            "stem": "During the proliferative phase of the uterine cycle, rising ____________ secreted by the growing tertiary follicles stimulates the stratum functionalis of the endometrium to thicken.",
+            "answer": "estradiol",
+            "accepted_synonyms": [
+              "oestradiol"
+            ],
+            "explanation": "Estradiol from follicles during the ovarian follicular phase drives endometrial proliferation; progesterone dominates later in the secretory phase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-04",
+          "question": {
+            "stem": "After a sperm penetrates the secondary oocyte, meiosis II is completed and a haploid ovum forms; the instant its nucleus fuses with the sperm nucleus, a diploid ____________ is produced.",
+            "answer": "zygote",
+            "accepted_synonyms": [
+              "zygotes"
+            ],
+            "explanation": "Fusion of the haploid ovum and haploid sperm nuclei creates the first diploid cell of the new offspring, the zygote."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-05",
+          "question": {
+            "stem": "The male ____________, the paired accessory glands that contribute roughly 60% of semen volume with fructose-rich fluid, have no homologous counterpart in the female reproductive tract, which instead relies on the uterus for nourishing a conceptus.",
+            "answer": "seminal vesicles",
+            "accepted_synonyms": [
+              "seminal vesicle"
+            ],
+            "explanation": "Among male accessory structures, only the seminal vesicles contribute ~60% of semen volume with fructose; they illustrate a male-specific structure with no direct female homologue."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-06",
+          "question": {
+            "stem": "The outer shell of cells of the blastocyst, called the ____________, secretes human chorionic gonadotropin and develops into the fetal portion of the placenta.",
+            "answer": "trophoblast",
+            "accepted_synonyms": [
+              "trophoblasts",
+              "trophoblast cells"
+            ],
+            "explanation": "Trophoblast cells form the placenta and secrete hCG, whereas the inner embryoblast becomes the embryo."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-07",
+          "question": {
+            "stem": "The female gonads, which produce both oocytes and reproductive hormones, are the paired ____________.",
+            "answer": "ovaries",
+            "accepted_synonyms": [
+              "ovary"
+            ],
+            "explanation": "The ovaries are the female primary sex organ, producing gametes and hormones; this parallels the male testes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-08",
+          "question": {
+            "stem": "During folliculogenesis, the outer layer of cells of a secondary follicle differentiates into ____________, which produce androgens that the granulosa cells then convert into estrogens.",
+            "answer": "theca cells",
+            "accepted_synonyms": [
+              "theca cell",
+              "theca"
+            ],
+            "explanation": "Theca cells produce androgens; granulosa cells convert these to estrogens, a cooperative process in secondary and tertiary follicles."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-09",
+          "question": {
+            "stem": "The process by which fluids in the upper female reproductive tract remove cholesterol from the sperm head, enabling it to penetrate the oocyte, is called ____________.",
+            "answer": "capacitation",
+            "accepted_synonyms": [],
+            "explanation": "Capacitation primes sperm by thinning the membrane and increasing motility, giving them the capacity to fertilize."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-10",
+          "question": {
+            "stem": "During its transit through the female reproductive tract, the sperm undergoes ____________, in which cholesterol is removed from its head membrane, thinning it so that lysosomal enzymes can later be released.",
+            "answer": "capacitation",
+            "accepted_synonyms": [
+              "priming"
+            ],
+            "explanation": "Capacitation is the priming process in which fluids of the upper female tract deplete cholesterol from the sperm head, enabling the acrosomal reaction and increasing motility."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-11",
+          "question": {
+            "stem": "The ovarian luteal phase, when the corpus luteum secretes large amounts of progesterone, corresponds to the ____________ of the uterine cycle, during which endometrial glands secrete a glycogen-rich fluid.",
+            "answer": "secretory phase",
+            "accepted_synonyms": [
+              "secretory"
+            ],
+            "explanation": "The ovarian luteal phase maps onto the uterine secretory phase, when progesterone maintains the endometrium and glands secrete glycogen-rich fluid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-12",
+          "question": {
+            "stem": "During the gonadotropin-dependent phase of folliculogenesis, ____________ promotes the further development of a few tertiary follicles each month, as reflected in its name.",
+            "answer": "follicle-stimulating hormone (FSH)",
+            "accepted_synonyms": [
+              "FSH",
+              "follicle-stimulating hormone",
+              "follicle stimulating hormone"
+            ],
+            "explanation": "FSH drives the growth of tertiary follicles during the monthly gonadotropin-dependent phase."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-13",
+          "question": {
+            "stem": "Within the seminiferous tubules, developing germ cells are supported by ____________, which secrete signaling molecules that promote sperm production.",
+            "answer": "nurse cells / Sertoli cells",
+            "accepted_synonyms": [
+              "Sertoli cells",
+              "nurse cells",
+              "Sertoli cell",
+              "nurse cell"
+            ],
+            "explanation": "Sertoli (nurse) cells surround developing sperm and support spermatogenesis."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-14",
+          "question": {
+            "stem": "A primary spermatocyte is ____________, meaning it carries the full complement of 46 chromosomes, before it divides via meiosis I.",
+            "answer": "diploid",
+            "accepted_synonyms": [
+              "2n"
+            ],
+            "explanation": "Primary spermatocytes are still diploid; only after meiosis I do secondary spermatocytes become haploid."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-15",
+          "question": {
+            "stem": "In females, the organ that develops from the same embryonic tissue as the glans penis and can become engorged with blood is the ____________.",
+            "answer": "clitoris",
+            "accepted_synonyms": [
+              "glans clitoris"
+            ],
+            "explanation": "The clitoris is homologous to the glans penis, both arising from the same bipotential external genital tissue."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-16",
+          "question": {
+            "stem": "During the pre-embryonic period, roughly three days after fertilization, a 16-cell solid mass reaches the uterus; this stage is called the ____________.",
+            "answer": "morula",
+            "accepted_synonyms": [
+              "morulae"
+            ],
+            "explanation": "The morula is the compact 16-cell mass that forms before the fluid-filled blastocyst stage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-17",
+          "question": {
+            "stem": "A cell with 23 chromosomes—half the number in a somatic cell—is described as ____________.",
+            "answer": "haploid",
+            "accepted_synonyms": [
+              "1n"
+            ],
+            "explanation": "Gametes carry 23 chromosomes and are therefore haploid, as opposed to diploid somatic cells."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-18",
+          "question": {
+            "stem": "Before a sperm can penetrate an oocyte, fluids in the upper female reproductive tract remove cholesterol from its head membrane in a priming process called ____________.",
+            "answer": "capacitation",
+            "accepted_synonyms": [
+              "capacitate"
+            ],
+            "explanation": "Capacitation thins the sperm membrane to enable release of acrosomal enzymes and triggers hyperactivation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-19",
+          "question": {
+            "stem": "Secreted by the trophoblast after implantation, ____________ directs the corpus luteum to survive and keep producing progesterone and estrogens; it is the hormone detected by pregnancy tests.",
+            "answer": "chorionic gonadotropin (human)",
+            "accepted_synonyms": [
+              "human chorionic gonadotropin",
+              "hCG",
+              "HCG",
+              "chorionic gonadotropin"
+            ],
+            "explanation": "hCG from the trophoblast maintains the corpus luteum until the placenta takes over hormone production."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-20",
+          "question": {
+            "stem": "Obstetricians set the due date at approximately 284 days from the first day of the last menstrual period, which marks the start of the ovarian ____________.",
+            "answer": "follicular phase",
+            "accepted_synonyms": [
+              "follicular"
+            ],
+            "explanation": "The menses/last menstrual period coincides with the first portion of the ovarian follicular phase, used as the dating reference point."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-21",
+          "question": {
+            "stem": "A developing human is referred to as a(n) ____________ specifically during weeks 3 through 8 of gestation, when the rudimentary structures of all organ systems are being established through organogenesis.",
+            "answer": "embryo",
+            "accepted_synonyms": [
+              "embryos"
+            ],
+            "explanation": "Weeks 3–8 is the embryonic period; from week 9 to birth the developing human is called a fetus, and the first 2 weeks are the pre-embryonic stage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-22",
+          "question": {
+            "stem": "The outer layer of a secondary follicle that produces androgens, which the granulosa cells then convert into estrogens, is made up of ____________.",
+            "answer": "theca cells",
+            "accepted_synonyms": [
+              "theca cell",
+              "theca"
+            ],
+            "explanation": "Theca cells produce androgens that granulosa cells convert to estrogens; the terminology distinguishes them from granulosa cells, which do the conversion."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-23",
+          "question": {
+            "stem": "When the ball of roughly 100 cells organizes around a fluid-filled blastocoel and differentiates into an inner cell mass and an outer trophoblast shell, it is called a(n) ____________, the stage at which implantation occurs.",
+            "answer": "blastocyst",
+            "accepted_synonyms": [
+              "blastocysts"
+            ],
+            "explanation": "After the morula (16-cell solid mass), fluid accumulation forms the blastocyst with a blastocoel, embryoblast, and trophoblast; this is the implanting stage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-24",
+          "question": {
+            "stem": "Under high estrogen levels, the narrow inferior portion of the uterus that projects into the vagina, the ____________, produces thin, stringy mucus that facilitates sperm movement through the reproductive tract.",
+            "answer": "cervix",
+            "accepted_synonyms": [
+              "cervix of uterus",
+              "uterine cervix"
+            ],
+            "explanation": "The cervix produces mucus whose consistency changes with estrogen levels, becoming thin and stringy to aid sperm passage."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-25",
+          "question": {
+            "stem": "In the male testes, LH binds to the ____________, located between the seminiferous tubules, to stimulate testosterone production, paralleling the way LH stimulates steroid production in the female ovary.",
+            "answer": "interstitial cells / Leydig cells",
+            "accepted_synonyms": [
+              "Leydig cells",
+              "interstitial cells",
+              "Leydig cell",
+              "interstitial cell",
+              "cells of Leydig"
+            ],
+            "explanation": "Leydig (interstitial) cells, found between the seminiferous tubules, respond to LH by making testosterone, analogous to theca/granulosa cells in females."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-26",
+          "question": {
+            "stem": "As sperm travel through the female reproductive tract, fluids thin the sperm head membrane by removing cholesterol, a priming process called ____________ that gives sperm the ability to penetrate the oocyte.",
+            "answer": "capacitation",
+            "accepted_synonyms": [
+              "capacitating",
+              "sperm capacitation"
+            ],
+            "explanation": "Capacitation removes cholesterol from the sperm head membrane, thinning it to facilitate the acrosomal reaction and enabling fertilization."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-27",
+          "question": {
+            "stem": "After rapid mitotic divisions, the 16-cell solid ball that reaches the uterus about 3 days after fertilization is called the ____________.",
+            "answer": "morula",
+            "accepted_synonyms": [
+              "morulae"
+            ],
+            "explanation": "The morula is the 16-cell compacted mass stage that forms before the fluid-filled blastocyst develops."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-28",
+          "question": {
+            "stem": "The gonadotropin-dependent stage of folliculogenesis begins when the ____________ phase of the ovarian cycle starts, as FSH drives several tertiary follicles to develop further.",
+            "answer": "follicular phase",
+            "accepted_synonyms": [
+              "follicular",
+              "ovarian follicular phase"
+            ],
+            "explanation": "Once follicles reach the tertiary stage they become gonadotropin-dependent, marking the start of the follicular phase, during which FSH stimulates further development."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-29",
+          "question": {
+            "stem": "The germ layer called the ____________ gives rise to the central and peripheral nervous systems, sensory organs, epidermis, hair, and nails.",
+            "answer": "ectoderm",
+            "accepted_synonyms": [
+              "ectodermal"
+            ],
+            "explanation": "Ectoderm forms the nervous system, sensory organs, and epidermal structures; endoderm forms gut/lung lining and mesoderm forms skeleton/muscle/heart."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fitb-30",
+          "question": {
+            "stem": "After implantation, the trophoblast secretes ____________, which maintains the corpus luteum so it continues producing progesterone and estrogens until the placenta can take over.",
+            "answer": "chorionic gonadotropin (human)",
+            "accepted_synonyms": [
+              "human chorionic gonadotropin",
+              "hCG",
+              "HCG",
+              "chorionic gonadotropin",
+              "human chorionic gonadotropin (hCG)"
+            ],
+            "explanation": "hCG from the trophoblast rescues the corpus luteum so it keeps secreting progesterone and estrogens; it is also the hormone detected by pregnancy tests."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ],
+      "fr": [
+        {
+          "id": "u3-advanced-fr-01",
+          "question": {
+            "prompt": "The clitoris and the penis develop from the same embryonic tissue, and so do the labia majora and the scrotum. In contrast, the uterine tubes/uterus and the vas deferens/seminal vesicles do NOT develop from a shared bipotential tissue. Explain this difference, noting that the external genitalia are bipotential while the internal accessory sex organs are not. Name which hormone drives the external genitalia development one way or the other (stating what its presence versus absence produces), and name the two separate duct systems present in early development that give rise to the internal accessory sex organs, identifying which duct system gives rise to the male structures (vas deferens, seminal vesicles) and which gives rise to the female structures (uterine tubes, uterus, cervix).",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that the external genitalia are bipotential — a single set of tissue that is directed to become either penis/scrotum or clitoris/labia."
+              },
+              {
+                "points": 1,
+                "criterion": "States that DHT (dihydrotestosterone) presence masculinizes the external genitalia (forms penis and scrotum), while its absence leads to clitoris and labia."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the internal accessory sex organs are NOT bipotential; instead both duct systems are present early in development."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies that the Wolffian ducts develop into male structures (vas deferens, seminal vesicles)."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies that the Müllerian ducts develop into female structures (uterine tubes, uterus, cervix)."
+              }
+            ],
+            "model_answer": "The external genitalia begin as a single bipotential set of tissue. In the presence of DHT, this tissue forms the penis and scrotum; in its absence, it forms the clitoris and labia — so the two sexes' external genitalia are homologous. The internal accessory sex organs are different: they are not bipotential. Instead, both a male (Wolffian) and a female (Müllerian) duct system are present in early development. With testicular hormones (testosterone and Müllerian-inhibiting hormone), the Wolffian ducts develop into the vas deferens and seminal vesicles while the Müllerian ducts disintegrate. Without these hormones, the Wolffian ducts disintegrate and the Müllerian ducts develop into the uterine tubes, uterus, and cervix."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fr-02",
+          "question": {
+            "prompt": "A secondary oocyte is ovulated still in an arrested stage of meiosis. Explain what must occur for it to become a true ovum, what structure is expelled during this final step, and what cell results once the sperm and ovum nuclei fuse. State the ploidy (haploid or diploid) of the secondary oocyte, the ovum, and the resulting cell.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that meiosis II is only completed when a sperm penetrates the oocyte."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the second polar body is expelled during this step."
+              },
+              {
+                "points": 1,
+                "criterion": "Identifies that the resulting cell (after nuclei fuse) is a zygote."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the secondary oocyte and the ovum are both haploid."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the zygote is diploid."
+              }
+            ],
+            "model_answer": "The secondary oocyte is arrested in meiosis II and only completes it if a sperm penetrates it. When meiosis II resumes, a second polar body is ejected and the mature ovum forms. The ovum then fuses its nucleus with the sperm's nucleus, producing a zygote. The secondary oocyte and the ovum are both haploid (23 chromosomes); upon fusion of the haploid ovum with the haploid sperm, the zygote is diploid (46 chromosomes)."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fr-03",
+          "question": {
+            "prompt": "In the blastocyst, two populations of cells are distinguished: the embryoblast (inner cell mass) and the trophoblast (outer shell). State the developmental fate of each cell population. Then name TWO of the extra-embryonic membranes that form and give the function of each.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that the embryoblast (inner cell mass) develops into the embryo."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the trophoblast develops into the fetal portion of the placenta and/or chorionic (amniotic) sac membranes."
+              },
+              {
+                "points": 2,
+                "criterion": "Names one extra-embryonic membrane and gives its correct function (e.g. amnion — fills with amniotic fluid providing a protective environment; yolk sac — provides nutrients/primitive circulation; allantois — primitive excretory duct/becomes part of bladder; chorion — surrounds all others/forms embryonic part of placenta)."
+              },
+              {
+                "points": 2,
+                "criterion": "Names a second, different extra-embryonic membrane and gives its correct function."
+              }
+            ],
+            "model_answer": "The embryoblast (inner cell mass) is fated to become the embryo itself. The trophoblast (outer shell) develops into part of the amniotic/chorionic sac and the fetal portion of the placenta. Two extra-embryonic membranes: the amnion fills with amniotic fluid, providing a protective cushioning environment for the embryo; the chorion surrounds all the other membranes and forms the embryonic portion of the placenta (together with the maternal endometrium). (Other acceptable membranes: the yolk sac supplies nutrients and primitive blood circulation; the allantois is a primitive excretory duct that becomes part of the bladder.)"
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fr-04",
+          "question": {
+            "prompt": "Prenatal development is divided into three gestational periods. Name these three periods in order, give the approximate weeks (from fertilization) spanned by each, and state one characteristic event or feature of each period.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Identifies the pre-embryonic period (implantation to ~week 2) with an event, e.g. implantation of the blastocyst / cleavage divisions."
+              },
+              {
+                "points": 2,
+                "criterion": "Identifies the embryonic period (weeks 3–8) with an event, e.g. organogenesis / formation of rudimentary organ systems and germ layers."
+              },
+              {
+                "points": 2,
+                "criterion": "Identifies the fetal period (week 9 to birth) with an event, e.g. growth and maturation of organ systems / sexual differentiation."
+              }
+            ],
+            "model_answer": "The three gestational periods are: (1) the pre-embryonic period, from implantation through about week 2 — this is when cleavage divisions produce the morula and blastocyst, and the blastocyst implants in the uterine wall; (2) the embryonic period, weeks 3–8 — during this time organogenesis occurs and all organ systems are structured in rudimentary form (germ layers form during gastrulation, the heart begins beating, limbs appear); and (3) the fetal period, week 9 until birth — marked by continued cell growth, differentiation, sexual differentiation, and maturation of the organ systems toward being capable of survival outside the womb."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fr-05",
+          "question": {
+            "prompt": "Human chorionic gonadotropin (hCG) is secreted by the trophoblast after implantation. Explain the function of hCG with respect to the corpus luteum, why this function matters for maintaining the pregnancy, and describe when hCG levels are high. Also state one practical use of detecting hCG.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that hCG directs/maintains the corpus luteum so that it survives rather than degrading."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the maintained corpus luteum continues producing progesterone (and estrogens)."
+              },
+              {
+                "points": 1,
+                "criterion": "Explains that these hormones maintain the endometrium / suppress menses, preventing loss of the pregnancy."
+              },
+              {
+                "points": 1,
+                "criterion": "States that hCG is high early in pregnancy (secreted after implantation, before the placenta takes over)."
+              },
+              {
+                "points": 1,
+                "criterion": "States that hCG is the hormone detected by (urine/blood) pregnancy tests."
+              }
+            ],
+            "model_answer": "After implantation, the trophoblast secretes hCG, which directs the corpus luteum to survive and enlarge rather than degrade. The maintained corpus luteum continues producing progesterone and estrogens. These hormones maintain the stratum functionalis of the endometrium and suppress menses, which is necessary to sustain the early pregnancy until the placenta takes over hormone production (around weeks 12–17). hCG levels are therefore high early in pregnancy, after implantation. Because hCG accumulates in maternal blood and urine, it is the hormone detected by pregnancy tests."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fr-06",
+          "question": {
+            "prompt": "The breasts are considered accessory organs of the female reproductive system. Identify the type of gland that produces milk and the gland it is a modified form of, explain the function of the areolar glands, and state what structure the milk passes through to exit the breast.",
+            "total_marks": 4,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "Identifies the mammary glands as the milk-producing glands."
+              },
+              {
+                "points": 1,
+                "criterion": "States that mammary glands are modified sweat glands."
+              },
+              {
+                "points": 1,
+                "criterion": "States that areolar glands secrete a lubricating fluid during lactation that protects the nipple from chafing."
+              },
+              {
+                "points": 1,
+                "criterion": "States that milk exits the breast through the lactiferous ducts (opening on the nipple)."
+              }
+            ],
+            "model_answer": "Milk is produced by the mammary glands, which are modified sweat glands. The raised areolar glands on the areola secrete a lubricating fluid during lactation that protects the nipple from chafing while the infant nurses. The milk itself exits the breast through the lactiferous ducts, which open on the surface of the nipple."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fr-07",
+          "question": {
+            "prompt": "Both the male and female gonads are regulated by the hypothalamic–pituitary–gonadal (HPG) axis using the same two gonadotropins. For FSH and for LH, state the target cell and the main effect in the male AND the target cell and main effect in the female. (Four target-cell/effect pairings total.)",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "In the male, FSH binds Sertoli (nurse) cells to promote spermatogenesis (and inhibin release)."
+              },
+              {
+                "points": 2,
+                "criterion": "In the male, LH binds Leydig (interstitial) cells to stimulate testosterone production."
+              },
+              {
+                "points": 1,
+                "criterion": "In the female, FSH stimulates follicle growth/development (of tertiary follicles)."
+              },
+              {
+                "points": 2,
+                "criterion": "In the female, LH stimulates estradiol production by follicle cells and/or triggers ovulation and luteinization."
+              }
+            ],
+            "model_answer": "In the male, FSH binds to the Sertoli (nurse) cells of the seminiferous tubules to promote spermatogenesis (and stimulate inhibin release), while LH binds to the Leydig (interstitial) cells to stimulate testosterone production. In the female, FSH stimulates the growth and development of the tertiary follicles, while LH stimulates the granulosa and theca cells to produce estradiol, and the LH surge triggers ovulation and the luteinization of the remaining follicle into the corpus luteum."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fr-08",
+          "question": {
+            "prompt": "Define the following three terms and distinguish them from one another: emission, ejaculation, and erection. For each, briefly state which branch of the autonomic nervous system is primarily involved.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Defines erection (corpora cavernosa filling with blood allowing penetration) AND attributes it to parasympathetic activation."
+              },
+              {
+                "points": 2,
+                "criterion": "Defines emission (movement of sperm/semen into the urethra via smooth muscle) AND attributes it to sympathetic activation (SNS/oxytocin)."
+              },
+              {
+                "points": 2,
+                "criterion": "Defines ejaculation (expulsion of semen out of the body via pelvic-floor skeletal muscles) AND attributes it to sympathetic stimulation."
+              }
+            ],
+            "model_answer": "Erection is the filling of the corpora cavernosa with venous blood, making the penis rigid so it can penetrate the vagina; it is driven by parasympathetic activation. Emission is the movement of sperm and seminal fluids into the urethra by smooth muscle contraction; it is controlled by the sympathetic nervous system (and oxytocin). Ejaculation is the forceful expulsion of semen out of the body by contraction of the skeletal muscles of the pelvic floor; it is driven by sympathetic stimulation. The three are sequential and distinct: parasympathetic erection prepares for intercourse, while sympathetic signals drive emission and then ejaculation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fr-09",
+          "question": {
+            "prompt": "The ovarian cycle and the uterine (menstrual) cycle run in parallel. For the ovarian follicular phase and the ovarian luteal phase, name the corresponding uterine phase(s) and describe what is happening to the endometrium in each. Then state which hormone's rise drives endometrial proliferation and which hormone's drop triggers menstruation.",
+            "total_marks": 6,
+            "rubric": [
+              {
+                "points": 1,
+                "criterion": "States that the follicular phase corresponds to the menses phase (early) and then the proliferative phase of the uterine cycle."
+              },
+              {
+                "points": 1,
+                "criterion": "Describes that during the proliferative phase the endometrium (stratum functionalis) thickens/rebuilds."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the luteal phase corresponds to the secretory phase."
+              },
+              {
+                "points": 1,
+                "criterion": "Describes that during the secretory phase the thickened endometrium is maintained and glands secrete glycogen-rich fluid."
+              },
+              {
+                "points": 1,
+                "criterion": "States that rising estradiol drives endometrial proliferation."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the drop in estradiol and progesterone triggers menstruation."
+              }
+            ],
+            "model_answer": "The ovarian follicular phase corresponds to the uterine menses phase (during its early, low-hormone portion) followed by the proliferative phase, during which the stratum functionalis of the endometrium thickens and rebuilds. The ovarian luteal phase corresponds to the uterine secretory phase, during which the thickened endometrium is maintained and the endometrial glands secrete a glycogen-rich fluid in preparation for implantation. The rise in estradiol from the growing follicles drives the proliferation (thickening) of the endometrium, while the drop in estradiol and progesterone (when the corpus luteum degrades) triggers shedding of the stratum functionalis — menstruation."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        },
+        {
+          "id": "u3-advanced-fr-10",
+          "question": {
+            "prompt": "Trace the sequence of cells in spermatogenesis from the germ stem cell to a formed sperm, naming the cell types in order (spermatogonia → primary spermatocyte → secondary spermatocyte → spermatid → sperm). Identify which cell types are diploid and which are haploid, state at which step the cells become haploid, and name the type of cell division responsible for that transition.",
+            "total_marks": 5,
+            "rubric": [
+              {
+                "points": 2,
+                "criterion": "Lists the cell types in correct order: spermatogonia → primary spermatocytes → secondary spermatocytes → spermatids → sperm."
+              },
+              {
+                "points": 1,
+                "criterion": "States that spermatogonia and primary spermatocytes are diploid."
+              },
+              {
+                "points": 1,
+                "criterion": "States that the secondary spermatocytes (and onward) are haploid."
+              },
+              {
+                "points": 1,
+                "criterion": "States that meiosis I (dividing primary into secondary spermatocytes) is the division that produces haploid cells."
+              }
+            ],
+            "model_answer": "The sequence is: diploid spermatogonia (germ stem cells) divide by mitosis to form primary spermatocytes (diploid); these undergo meiosis I to form secondary spermatocytes (haploid); meiosis II forms spermatids (haploid, immature), which mature into formed sperm. The cells become haploid at the secondary spermatocyte stage. The division responsible for the diploid-to-haploid transition is meiosis I, which divides the diploid primary spermatocytes into haploid secondary spermatocytes."
+          },
+          "gen_model": "claude-opus-4-8",
+          "verified": "pass"
+        }
+      ]
+    }
+  }
+}

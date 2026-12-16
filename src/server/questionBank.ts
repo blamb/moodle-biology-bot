@@ -1,7 +1,7 @@
 /**
  * Reads the pre-generated question bank produced by scripts/build_question_bank.ts.
  *
- * Files live at `content/question-bank/unit-NN.json` (committed, like the unit
+ * Files live at `content/<COURSE>/question-bank/unit-NN.json` (committed, like the unit
  * content). Each file holds every stored question for one unit, grouped by
  * display level (basic / advanced) and type (mc / tf / fitb / fr). Every stored
  * question carries a STABLE id (e.g. "u17-basic-mc-01") so a student's attempts
@@ -15,12 +15,11 @@
  */
 
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
+import { course } from './course.js';
 import type { McQuestion, TfQuestion, FitbQuestion, FrQuestion } from './quiz.js';
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const BANK_DIR = join(ROOT, 'content', 'question-bank');
+const BANK_DIR = course.bankDir;
 
 /** Student-facing difficulty labels. Map to internal difficulties at build time. */
 export type BankLevel = 'basic' | 'advanced';

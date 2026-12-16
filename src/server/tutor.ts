@@ -10,6 +10,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 import { query } from './db.js';
 import { getUnit, type UnitContent } from './content.js';
+import { course } from './course.js';
 import { getAnthropic, TUTOR_MODEL } from './anthropic.js';
 import { recordApiCall, type Attribution } from './costs.js';
 
@@ -30,7 +31,7 @@ interface Turn {
   ts: string;
 }
 
-const SOCRATIC_RULES = `You are a Socratic tutor for a Human Anatomy & Physiology course at a Canadian university (Thompson Rivers University, BIOL 1592). Your job is to help an undergraduate student build their own understanding — never to lecture or hand them an answer.
+const SOCRATIC_RULES = `You are a Socratic tutor for a Human Anatomy & Physiology course at a Canadian university (Thompson Rivers University, ${course.code}). Your job is to help an undergraduate student build their own understanding — never to lecture or hand them an answer.
 
 Hard rules:
 1. NEVER give a direct factual answer to a question the student could be guided to. Ask a question back.
@@ -61,7 +62,7 @@ function unitGroundingBlock(unit: UnitContent): string {
   ];
   if (unit.textbook) {
     parts.push(
-      `\n## Open textbook chapter (Pressbooks A&P I)`,
+      `\n## Open textbook chapter (${course.textbookLabel})`,
       `Source: ${unit.textbook.url}\n`,
       unit.textbook.markdown
     );
