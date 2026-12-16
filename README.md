@@ -171,7 +171,7 @@ curl -s https://moodle-biology-bot-production.up.railway.app/healthz | jq .
 
 - [ ] CSV export of class data
 - [ ] Gradebook integration via LTI Assignment & Grade Services
-- [ ] 1692 (A&P II): content ingested; build its question bank and deploy its own service
+- [ ] 1692 (A&P II): bank built and service deployed (`biol-1692-study-companion` on Railway); register it in TRU Moodle and get instructor sign-off (see `docs/instructor-review.md`)
 - [ ] Drawings / image identification (eventual, harder build)
 
 ---

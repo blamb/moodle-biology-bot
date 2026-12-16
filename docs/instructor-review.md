@@ -6,7 +6,7 @@ items done rather than deleting them.
 
 Status: **open** (not yet raised) · **asked** (waiting on a reply) · **done**
 
-Last updated: 2026-12-10
+Last updated: 2026-12-16
 
 ## BIOL 1692
 
@@ -33,7 +33,7 @@ Last updated: 2026-12-10
 
 | # | Item | Detail | Status |
 |---|------|--------|--------|
-| N1 | Separate tool in Moodle | 1692 runs as its own deployment with its own database, so it needs its own registration in TRU Moodle and appears as "Human Anatomy Study Companion (BIOL 1692)". Student progress and the instructor dashboard are separate from 1592. | open |
+| N1 | Separate tool in Moodle | 1692 runs as its own deployment with its own database, so it needs its own registration in TRU Moodle and appears as "Human Anatomy Study Companion (BIOL 1692)". Deployed 2026-12-16 at `https://biol-1692-study-companion-production.up.railway.app`; not yet registered in Moodle. Student progress and the instructor dashboard are separate from 1592. | open |
 | N2 | How the practice final is used | It is extracted as a style reference only (`content/1692/exam_style.json`). It is never shown to students, and at present the server does not feed it to the question generator either (same as 1592). | open |
 | N3 | No introductory unit | 1592 had a "Unit 0" intro deck, which the tool skips. 1692 has none, so nothing is skipped. | open |
 | N4 | Small errors noticed in the source files | Not fixed, since they are the instructor's files: (a) `BIOL 1692 Practice Final Exam.docx` (the student copy) is titled "…Practice Final Exam Key"; (b) in the key, the fill-in-the-blank answer "endometrium" is not highlighted like the others; (c) free-response answer 1 says "T3 and T3" (presumably T3 and T4); (d) spellings "defibrilator", "areteriole". | open |
